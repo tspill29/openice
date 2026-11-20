@@ -1,0 +1,172 @@
+{
+  "rinks": [
+    {
+      "id": "us-mi-detroit-campus-martius",
+      "name": "The Rink at Campus Martius Park",
+      "kind": "unknown",
+      "lat": 42.33156,
+      "lon": -83.04662,
+      "city": "Detroit",
+      "region": "MI",
+      "country": "US",
+      "timezone": "America/Detroit",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Paid admission. The rate is set each season — Bank of America cardholders get $2 off, and military and first responders have their own rate.",
+      "hours_note": "Open seven days a week, holidays included, November through March.",
+      "maintainer": "private",
+      "url": "https://downtowndetroit.org/experience-downtown/things-to-do/the-rink/",
+      "notes": "Detroit’s downtown rink, on Woodward beside the Christmas tree, run by the Downtown Detroit Partnership. Chalet 313 is a heated two-storey lounge looking over the ice. A show rink rather than a hockey rink.",
+      "sources": [
+        {
+          "name": "Downtown Detroit Partnership — The Rink at Campus Martius Park",
+          "url": "https://downtowndetroit.org/experience-downtown/things-to-do/the-rink/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mi-farmington-riley-park",
+      "name": "Riley Park Ice Rink",
+      "kind": "refrigerated",
+      "lat": 42.46338,
+      "lon": -83.37393,
+      "city": "Farmington",
+      "region": "MI",
+      "country": "US",
+      "timezone": "America/Detroit",
+      "sheets": 1,
+      "size_ft": {
+        "length": 80,
+        "width": 60
+      },
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "Hours are weather-dependent.",
+      "maintainer": "city",
+      "notes": "A small refrigerated pad — 80 by 60 feet — in downtown Farmington. Refrigerated means it survives a thaw, but it is too small for a game.",
+      "sources": [
+        {
+          "name": "Hour Detroit — Outdoor ice skating rinks to visit in metro Detroit",
+          "url": "https://www.hourdetroit.com/recreation-topics/outdoor-ice-skating-rinks-to-visit-in-metro-detroit/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "us-mi-harrison-township-lake-st-clair",
+      "name": "Lake St. Clair Metropark Ice Rink & Hockey Rink",
+      "kind": "flooded",
+      "lat": 42.57308,
+      "lon": -82.79631,
+      "address": "31300 Metro Parkway",
+      "city": "Harrison Township",
+      "region": "MI",
+      "country": "US",
+      "timezone": "America/Detroit",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": true,
+      "restrooms": true,
+      "pickup": true,
+      "cost": "fee",
+      "cost_note": "No separate charge to skate, but the Metropark gate takes $10 a day per vehicle — an annual pass is cheaper if you go more than a few times.",
+      "hours_note": "Hours depend entirely on the weather; check conditions before setting off.",
+      "maintainer": "district",
+      "notes": "A skating rink and a separate hockey rink at West Playfield, with picnic tables and a warming station by the car park. One of the few outdoor hockey rinks in metro Detroit.",
+      "sources": [
+        {
+          "name": "Metro Parent — Metro Detroit’s outdoor ice skating rinks",
+          "url": "https://www.metroparent.com/things-to-do/these-are-metro-detroits-coolest-outdoor-ice-skating-rinks-for-families-a1a5e2e1/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "us-mi-rochester-bear-creek",
+      "name": "Bear Creek Nature Park Ice Rink",
+      "kind": "flooded",
+      "lat": 42.73573,
+      "lon": -83.15378,
+      "address": "740 W. Snell Road",
+      "city": "Rochester",
+      "region": "MI",
+      "country": "US",
+      "timezone": "America/Detroit",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "hours_note": "10 am to 5 pm daily, conditions permitting. Ring the hotline on 248-651-4440 ext. 289 first.",
+      "maintainer": "city",
+      "phone": "248-651-4440",
+      "notes": "Free, open-air and unsupervised: under-12s need an adult along and helmets are required for 6 and under. Trails, boardwalks and a playground beside it.",
+      "sources": [
+        {
+          "name": "Metro Parent — Metro Detroit’s outdoor ice skating rinks",
+          "url": "https://www.metroparent.com/things-to-do/these-are-metro-detroits-coolest-outdoor-ice-skating-rinks-for-families-a1a5e2e1/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "us-mi-sterling-heights-dodge-park",
+      "name": "Dodge Park Ice Rink",
+      "kind": "unknown",
+      "lat": 42.59239,
+      "lon": -83.0124,
+      "address": "40620 Utica Road",
+      "city": "Sterling Heights",
+      "region": "MI",
+      "country": "US",
+      "timezone": "America/Detroit",
+      "sheets": 1,
+      "boards": "none",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Free for Sterling Heights residents with ID, $5 for everyone else. Rentals $4, sharpening $5. Prices are from last season’s listing.",
+      "maintainer": "city",
+      "notes": "A community rink with long open-skate hours and Sensory Friendly Sundays — dimmed lights, no music — on the second Sunday of the month. Free lot on site.",
+      "sources": [
+        {
+          "name": "Metro Parent — Metro Detroit’s outdoor ice skating rinks",
+          "url": "https://www.metroparent.com/things-to-do/these-are-metro-detroits-coolest-outdoor-ice-skating-rinks-for-families-a1a5e2e1/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    }
+  ]
+}

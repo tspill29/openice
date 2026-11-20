@@ -1,9 +1,9 @@
 // Mirrors data/rink.schema.json. If you change one, change both and re-run
 // `npm run validate` at the repo root.
 
-export type RinkKind = 'refrigerated' | 'flooded' | 'natural' | 'pond' | 'lake';
+export type RinkKind = 'refrigerated' | 'flooded' | 'natural' | 'pond' | 'lake' | 'unknown';
 export type Boards = 'none' | 'low' | 'full';
-export type Cost = 'free' | 'fee' | 'membership';
+export type Cost = 'free' | 'fee' | 'membership' | 'unknown';
 export type Maintainer = 'city' | 'county' | 'district' | 'volunteer' | 'private' | 'resort' | 'none';
 export type RinkStatus = 'active' | 'seasonal' | 'closed' | 'unverified';
 

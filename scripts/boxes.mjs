@@ -1,0 +1,29 @@
+// Where each region is, as [minLon, minLat, maxLon, maxLat].
+//
+// This exists because of a real bug. The Beaver Creek rink's address is
+// "60 Avondale Lane, Avon, CO" — and there is an Avondale Lane in Avon,
+// *Virginia*. Nominatim preferred the Virginia one, so the first cut of the
+// dataset put a Colorado ski-village rink 1,500 miles away in Nelson County,
+// and nothing caught it.
+//
+// Two users now:
+//   - scripts/seed.mjs sends the box to Nominatim as a bounded viewbox, so a
+//     hit outside the region is impossible rather than merely unlikely.
+//   - scripts/validate.mjs re-checks every published coordinate against it, so
+//     a hand-edited file cannot reintroduce the same mistake.
+//
+// The boxes are deliberately generous — they only need to exclude other states.
+export const BOXES = {
+  'US-CO': [-109.2, 36.9, -101.9, 41.1],
+  'US-IL': [-91.7, 36.9, -86.9, 42.6],
+  'US-MA': [-73.6, 41.1, -69.8, 43.0],
+  'US-MI': [-90.5, 41.6, -82.1, 48.4],
+  'US-MN': [-97.3, 43.4, -89.4, 49.5],
+  'US-NY': [-79.8, 40.4, -71.8, 45.1],
+  'US-WI': [-93.0, 42.4, -86.7, 47.2],
+};
+
+/** The box for a rink's country+region, or undefined if we have not described it. */
+export function boxFor(country, region) {
+  return BOXES[`${country.toUpperCase()}-${region.toUpperCase()}`];
+}

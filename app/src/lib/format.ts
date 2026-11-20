@@ -9,6 +9,9 @@ export const KIND_LABEL: Record<RinkKind, string> = {
   natural: 'Natural ice',
   pond: 'Pond',
   lake: 'Lake',
+  // Plenty of town and plaza rinks never say whether they are chilled from
+  // below or flooded by hand, and that decides whether a thaw ends your plans.
+  unknown: 'Outdoor ice',
 };
 
 /** One line explaining what that kind means for whether you can skate today. */
@@ -18,6 +21,8 @@ export const KIND_BLURB: Record<RinkKind, string> = {
   natural: 'Whatever the weather makes. Judge it yourself before you step on.',
   pond: 'Natural pond ice. Thickness is nobody’s promise — check locally, and never go out alone.',
   lake: 'Natural lake ice. Thickness is nobody’s promise — check locally, and never go out alone.',
+  unknown:
+    'Outdoor ice. Nobody has told us whether it is refrigerated or flooded, so treat a warm week as a reason to ring ahead.',
 };
 
 export const BOARDS_LABEL: Record<Boards, string> = {
@@ -30,6 +35,9 @@ export const COST_LABEL: Record<Cost, string> = {
   free: 'Free',
   fee: 'Paid',
   membership: 'Members',
+  // Plenty of town rinks publish no price at all. Saying "Free" for those would
+  // be a guess, and saying "Paid" would be a worse one.
+  unknown: 'Cost unknown',
 };
 
 export const MAINTAINER_LABEL: Record<Maintainer, string> = {
@@ -114,7 +122,8 @@ export function timeAgo(iso: string, now = Date.now()): string {
 
 /** Short amenity list for a card. Only what the dataset actually asserts. */
 export function amenityLine(rink: Rink): string {
-  const bits: string[] = [COST_LABEL[rink.cost]];
+  // An unpublished cost is left off the line rather than announced on it.
+  const bits: string[] = rink.cost === 'unknown' ? [] : [COST_LABEL[rink.cost]];
   if (rink.sheets > 1) bits.push(`${rink.sheets} sheets`);
   if (rink.boards !== 'none') bits.push(BOARDS_LABEL[rink.boards].toLowerCase());
   if (rink.lights) bits.push('lights');

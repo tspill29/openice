@@ -85,6 +85,6 @@ unattended queue is the thing that gets an app pulled.
 npx wrangler d1 execute openice --remote --command "SELECT id, kind, rink_id, payload, note FROM submission WHERE status = 'pending';"
 ```
 
-Promote the good ones into `scripts/records-co.mjs` (or a new region file), run
+Promote the good ones into the right `scripts/regions/*.mjs` module, run
 `npm run validate` and `npm run snapshot` at the root, then re-seed. Mark the row
 accepted or rejected so the queue stays honest.

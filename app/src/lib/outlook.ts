@@ -183,6 +183,18 @@ export function buildOutlook(rink: Rink, weather: HourlyWeather, now = new Date(
     reasons.push('This is natural water. No forecast tells you the ice is thick enough — check locally before you step on.');
   }
 
+  // A rink whose surface nobody has described got judged by the natural-ice
+  // model above, which is the cautious half of the guess. It is not a fair
+  // basis for telling somebody not to go: if there is a chiller under it, a
+  // warm week means very little. So an unknown rink never returns a confident
+  // no — the worst it says is "maybe", and it says why.
+  if (rink.kind === 'unknown' && (verdict === 'no_ice_yet' || verdict === 'probably_not')) {
+    verdict = 'maybe';
+    reasons.push(
+      'And nobody has told us whether this one is refrigerated. If it is, the weather above matters far less than it looks — worth a call before you write it off.',
+    );
+  }
+
   return {
     verdict,
     reasons,

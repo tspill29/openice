@@ -119,7 +119,7 @@ export default function RinkScreen() {
         <Text style={styles.bandBlurb}>{KIND_BLURB[rink.kind]}</Text>
 
         <View style={styles.bandChips}>
-          <Chip label={COST_LABEL[rink.cost]} />
+          {rink.cost !== 'unknown' ? <Chip label={COST_LABEL[rink.cost]} /> : null}
           {rink.sheets > 1 ? <Chip label={`${rink.sheets} sheets`} /> : null}
           {playable(rink) ? <Chip label="Hockey" tone="accent" /> : null}
           {rink.status !== 'active' && rink.status !== 'seasonal' ? (
@@ -203,7 +203,10 @@ export default function RinkScreen() {
           <Fact label="Sheets" value={String(rink.sheets)} />
           <Fact label="Boards" value={BOARDS_LABEL[rink.boards]} />
           {rink.size_ft ? <Fact label="Size" value={`${rink.size_ft.length} × ${rink.size_ft.width} ft`} /> : null}
-          <Fact label="Cost" value={rink.cost_note ?? COST_LABEL[rink.cost]} />
+          <Fact
+            label="Cost"
+            value={rink.cost_note ?? (rink.cost === 'unknown' ? 'Nobody has said' : COST_LABEL[rink.cost])}
+          />
           {season ? <Fact label="Usual season" value={season} /> : null}
           {elev ? <Fact label="Elevation" value={elev} /> : null}
           <Fact label="Upkeep" value={MAINTAINER_LABEL[rink.maintainer]} />

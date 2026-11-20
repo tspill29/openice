@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 // The schema declares draft 2020-12, so use Ajv's 2020 build, not its draft-07 default.
 import Ajv from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
+import { boxFor } from './boxes.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const dir = resolve(root, 'data/rinks');
@@ -75,6 +76,20 @@ for (const file of files) {
       if (decimals > 5) problems.push(`${at}: ${key} has ${decimals} decimal places, max 5`);
     }
     if (rink.lat === 0 && rink.lon === 0) problems.push(`${at}: coordinates are 0,0`);
+
+    // And inside the region they claim. This is the check that would have caught
+    // the Beaver Creek rink sitting in Virginia; see scripts/boxes.mjs.
+    const box = boxFor(rink.country, rink.region);
+    if (!box) {
+      problems.push(`${at}: no bounding box for ${rink.country}-${rink.region} — add one to scripts/boxes.mjs`);
+    } else {
+      const [minLon, minLat, maxLon, maxLat] = box;
+      if (rink.lat < minLat || rink.lat > maxLat || rink.lon < minLon || rink.lon > maxLon) {
+        problems.push(
+          `${at}: ${rink.lat},${rink.lon} is outside ${rink.country}-${rink.region} — wrong place, or the box is wrong`,
+        );
+      }
+    }
 
     // A rink nobody can point to is not in the dataset. Schema requires >=1 source;
     // this catches a source that is present but useless.

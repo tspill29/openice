@@ -146,6 +146,34 @@ describe('buildOutlook — refrigerated', () => {
   });
 });
 
+describe('buildOutlook — surface nobody has described', () => {
+  const vague = rink({ kind: 'unknown' });
+
+  it('never tells you not to bother', () => {
+    // Judged as natural ice this is a flat "no ice yet". But an unknown rink
+    // may well have a chiller under it, and a confident no would be a guess
+    // dressed up as a forecast.
+    const out = buildOutlook(vague, weather({ now: NOW, pastTemp: 45, futureTemp: 45 }), NOW);
+    expect(out.verdict).toBe('maybe');
+    expect(out.reasons.join(' ')).toContain('refrigerated');
+  });
+
+  it('still says yes when the cold is unarguable', () => {
+    // Hard freeze and no thaw means ice either way, so the good news stands.
+    const out = buildOutlook(vague, weather({ now: NOW, pastTemp: 10 }), NOW);
+    expect(out.verdict).toBe('likely_good');
+  });
+
+  it('defers to a stated season over the weather', () => {
+    const out = buildOutlook(
+      rink({ kind: 'unknown', season: { opens: '06-01', closes: '08-31' } }),
+      weather({ now: NOW, pastTemp: 10 }),
+      NOW,
+    );
+    expect(out.verdict).toBe('off_season');
+  });
+});
+
 describe('buildOutlook — season and wind', () => {
   it('says off season rather than guessing at the ice', () => {
     const july = new Date('2026-07-04T12:00:00Z');

@@ -1,4 +1,4 @@
-import { amenityLine, miles, playable, seasonRange, timeAgo } from '../format';
+import { amenityLine, COST_LABEL, KIND_BLURB, KIND_LABEL, miles, playable, seasonRange, timeAgo } from '../format';
 import { distanceMiles } from '../geo';
 import type { Rink } from '@/data/types';
 
@@ -110,6 +110,30 @@ describe('amenityLine', () => {
 
   it('leaves out a flag that is explicitly false', () => {
     expect(amenityLine(rink({ lights: false }))).toBe('Free');
+  });
+
+  it('says nothing about a cost nobody has published', () => {
+    // Most town rinks publish no price. "Free" would be a guess and "Paid" a
+    // worse one, so the line simply does not mention cost.
+    expect(amenityLine(rink({ cost: 'unknown' }))).toBe('');
+    expect(amenityLine(rink({ cost: 'unknown', lights: true }))).toBe('lights');
+  });
+});
+
+describe('labels cover every value the schema allows', () => {
+  // A missing entry renders as "undefined" on a card, which is how a new enum
+  // value quietly breaks the UI.
+  it('has a label and a blurb for every ice kind', () => {
+    for (const kind of ['refrigerated', 'flooded', 'natural', 'pond', 'lake', 'unknown'] as const) {
+      expect(KIND_LABEL[kind]).toBeTruthy();
+      expect(KIND_BLURB[kind]).toBeTruthy();
+    }
+  });
+
+  it('has a label for every cost', () => {
+    for (const cost of ['free', 'fee', 'membership', 'unknown'] as const) {
+      expect(COST_LABEL[cost]).toBeTruthy();
+    }
   });
 });
 

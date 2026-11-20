@@ -1,0 +1,503 @@
+{
+  "rinks": [
+    {
+      "id": "us-wi-madison-door-creek",
+      "name": "Door Creek Park",
+      "kind": "flooded",
+      "lat": 43.09436,
+      "lon": -89.25409,
+      "city": "Madison",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "warming_house": true,
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "maintainer": "city",
+      "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+      "notes": "A general skating rink. Madison Parks says hockey may be played on other rinks only if no other skaters are present — general rinks are meant for skating.",
+      "sources": [
+        {
+          "name": "City of Madison Parks — Ice Skating",
+          "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-madison-elver",
+      "name": "Elver Park",
+      "kind": "flooded",
+      "lat": 43.03729,
+      "lon": -89.50687,
+      "city": "Madison",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "nets": true,
+      "warming_house": true,
+      "skate_rental": true,
+      "pickup": true,
+      "cost": "free",
+      "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "maintainer": "city",
+      "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+      "notes": "A groomed hockey rink with boards plus a general rink, a staffed warming shelter and hockey sticks for rent. Madison closes a rink as soon as meltwater shows, to keep the ice from being wrecked for the rest of the week. Check the status before you drive.",
+      "sources": [
+        {
+          "name": "City of Madison Parks — Ice Skating",
+          "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-madison-goodman",
+      "name": "Goodman Park",
+      "kind": "flooded",
+      "lat": 43.0516,
+      "lon": -89.38734,
+      "city": "Madison",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "cost_note": "Free. No rentals listed at this one — bring your own.",
+      "maintainer": "city",
+      "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+      "notes": "A general skating rink. Madison Parks says hockey may be played on other rinks only if no other skaters are present — general rinks are meant for skating.",
+      "sources": [
+        {
+          "name": "City of Madison Parks — Ice Skating",
+          "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-madison-heritage-heights",
+      "name": "Heritage Heights Park",
+      "kind": "flooded",
+      "lat": 43.0877,
+      "lon": -89.2956,
+      "city": "Madison",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "cost_note": "Free. No rentals listed at this one — bring your own.",
+      "maintainer": "city",
+      "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+      "notes": "A general skating rink. Madison Parks says hockey may be played on other rinks only if no other skaters are present — general rinks are meant for skating.",
+      "sources": [
+        {
+          "name": "City of Madison Parks — Ice Skating",
+          "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-madison-hillington-green",
+      "name": "Hillington Green Park",
+      "kind": "flooded",
+      "lat": 43.06379,
+      "lon": -89.42641,
+      "city": "Madison",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "cost_note": "Free. No rentals listed at this one — bring your own.",
+      "maintainer": "city",
+      "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+      "notes": "A general skating rink. Madison Parks says hockey may be played on other rinks only if no other skaters are present — general rinks are meant for skating.",
+      "sources": [
+        {
+          "name": "City of Madison Parks — Ice Skating",
+          "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-madison-nakoma",
+      "name": "Nakoma Park",
+      "kind": "flooded",
+      "lat": 43.04712,
+      "lon": -89.44104,
+      "city": "Madison",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "cost_note": "Free. No rentals listed at this one — bring your own.",
+      "maintainer": "city",
+      "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+      "notes": "A general skating rink. Madison Parks says hockey may be played on other rinks only if no other skaters are present — general rinks are meant for skating.",
+      "sources": [
+        {
+          "name": "City of Madison Parks — Ice Skating",
+          "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-madison-olbrich",
+      "name": "Olbrich Park",
+      "kind": "flooded",
+      "lat": 43.09168,
+      "lon": -89.33358,
+      "city": "Madison",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "nets": true,
+      "lights": true,
+      "warming_house": true,
+      "skate_rental": true,
+      "pickup": true,
+      "cost": "free",
+      "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "maintainer": "city",
+      "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+      "notes": "Boards, nets and lights until 10 pm — the best bet in Madison for a late skate. Free loaner skates inside the shelter. Madison closes a rink as soon as meltwater shows, to keep the ice from being wrecked for the rest of the week. Check the status before you drive.",
+      "sources": [
+        {
+          "name": "City of Madison Parks — Ice Skating",
+          "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-madison-rennebohm",
+      "name": "Rennebohm Park",
+      "kind": "flooded",
+      "lat": 43.07044,
+      "lon": -89.46107,
+      "city": "Madison",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "warming_house": true,
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "maintainer": "city",
+      "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+      "notes": "A general skating rink. Madison Parks says hockey may be played on other rinks only if no other skaters are present — general rinks are meant for skating. Free loaner skates from inside the warming shelter.",
+      "sources": [
+        {
+          "name": "City of Madison Parks — Ice Skating",
+          "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-madison-sunset",
+      "name": "Sunset Park",
+      "kind": "flooded",
+      "lat": 43.06247,
+      "lon": -89.44559,
+      "city": "Madison",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "cost_note": "Free. No rentals listed at this one — bring your own.",
+      "maintainer": "city",
+      "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+      "notes": "A general skating rink. Madison Parks says hockey may be played on other rinks only if no other skaters are present — general rinks are meant for skating.",
+      "sources": [
+        {
+          "name": "City of Madison Parks — Ice Skating",
+          "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-madison-tenney",
+      "name": "Tenney Park",
+      "kind": "flooded",
+      "lat": 43.09323,
+      "lon": -89.36976,
+      "city": "Madison",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "nets": true,
+      "warming_house": true,
+      "skate_rental": true,
+      "pickup": true,
+      "cost": "free",
+      "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "maintainer": "city",
+      "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+      "notes": "A groomed hockey rink with boards, plus the frozen lagoon beside it. Staffed warming shelter and stick rental. Madison closes a rink as soon as meltwater shows, to keep the ice from being wrecked for the rest of the week. Check the status before you drive.",
+      "sources": [
+        {
+          "name": "City of Madison Parks — Ice Skating",
+          "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-madison-vilas",
+      "name": "Vilas (Henry) Park",
+      "kind": "flooded",
+      "lat": 43.05957,
+      "lon": -89.4147,
+      "city": "Madison",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 3,
+      "boards": "full",
+      "nets": true,
+      "warming_house": true,
+      "skate_rental": true,
+      "pickup": true,
+      "cost": "free",
+      "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "maintainer": "city",
+      "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+      "notes": "Three surfaces: a boarded hockey rink, a general rink and the frozen lagoon. Staffed warming shelter and stick rental. Madison closes a rink as soon as meltwater shows, to keep the ice from being wrecked for the rest of the week. Check the status before you drive.",
+      "sources": [
+        {
+          "name": "City of Madison Parks — Ice Skating",
+          "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-madison-warner",
+      "name": "Warner Park",
+      "kind": "pond",
+      "lat": 43.1287,
+      "lon": -89.3719,
+      "city": "Madison",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "warming_house": true,
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "maintainer": "city",
+      "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+      "notes": "A designated skating lagoon rather than a rink, with free loaner skates in the shelter. Lagoon ice is only skateable when the city says it is — check the status first.",
+      "sources": [
+        {
+          "name": "City of Madison Parks — Ice Skating",
+          "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-madison-westmorland",
+      "name": "Westmorland Park",
+      "kind": "flooded",
+      "lat": 43.05472,
+      "lon": -89.44508,
+      "city": "Madison",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "nets": true,
+      "warming_house": true,
+      "skate_rental": true,
+      "pickup": true,
+      "cost": "free",
+      "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "maintainer": "city",
+      "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+      "notes": "A groomed hockey rink with boards and a general rink. Free loaner skates from inside the warming shelter. Madison closes a rink as soon as meltwater shows, to keep the ice from being wrecked for the rest of the week. Check the status before you drive.",
+      "sources": [
+        {
+          "name": "City of Madison Parks — Ice Skating",
+          "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-madison-wexford",
+      "name": "Wexford Park",
+      "kind": "flooded",
+      "lat": 43.08189,
+      "lon": -89.50862,
+      "city": "Madison",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "cost_note": "Free. No rentals listed at this one — bring your own.",
+      "maintainer": "city",
+      "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+      "notes": "A general skating rink. Madison Parks says hockey may be played on other rinks only if no other skaters are present — general rinks are meant for skating.",
+      "sources": [
+        {
+          "name": "City of Madison Parks — Ice Skating",
+          "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-milwaukee-red-arrow",
+      "name": "Slice of Ice at Red Arrow Park",
+      "kind": "unknown",
+      "lat": 43.04289,
+      "lon": -87.91003,
+      "city": "Milwaukee",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "Free if you bring your own skates. Rentals are extra.",
+      "maintainer": "county",
+      "url": "https://county.milwaukee.gov/EN/Parks/Explore/Slice-of-Ice",
+      "notes": "Milwaukee County’s downtown rink, in the plaza beside the Starbucks on Water Street. It is a public-skate rink, not a hockey rink: nothing published says whether sticks are allowed.",
+      "sources": [
+        {
+          "name": "Milwaukee County Parks — Slice of Ice at Red Arrow Park",
+          "url": "https://county.milwaukee.gov/EN/Parks/Explore/Slice-of-Ice",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "Milwaukee County Parks — Slice of Ice opens for the season (press release)",
+          "url": "https://urbanmilwaukee.com/pressrelease/milwaukee-county-parks-opens-slice-of-ice-at-red-arrow-park-for-2025-26-season/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

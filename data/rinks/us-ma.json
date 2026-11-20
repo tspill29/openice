@@ -1,0 +1,40 @@
+{
+  "rinks": [
+    {
+      "id": "us-ma-boston-frog-pond",
+      "name": "Boston Common Frog Pond",
+      "kind": "unknown",
+      "lat": 42.35609,
+      "lon": -71.06571,
+      "city": "Boston",
+      "region": "MA",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Charged by height: anyone over 58 inches pays the adult rate, shorter skaters have paid nothing in past seasons. The rate changes year to year — check before you go.",
+      "hours_note": "The city says November through March.",
+      "maintainer": "private",
+      "phone": "617-635-2120",
+      "url": "https://cityofboston.gov/parks/TTD/frogpond_winter.asp",
+      "notes": "Run by the Skating Club of Boston in partnership with Boston Parks, in the middle of the Common. A skating pond with a café and a warming area, not a hockey rink.",
+      "sources": [
+        {
+          "name": "City of Boston Parks and Recreation — Skating on Frog Pond",
+          "url": "https://cityofboston.gov/parks/TTD/frogpond_winter.asp",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

@@ -32,7 +32,7 @@ Conditions are not a tab — they belong to a rink, so they live in rink detail.
 |------------------|-------------------------------------------------------------|-------|
 | `id`             | slug `us-co-colorado-springs-memorial-park`                 | stable forever; never reuse |
 | `name`           | string                                                      | as signed at the rink |
-| `kind`           | `refrigerated` \| `flooded` \| `natural` \| `pond` \| `lake` | how the ice gets made |
+| `kind`           | `refrigerated` \| `flooded` \| `natural` \| `pond` \| `lake` \| `unknown` | how the ice gets made |
 | `lat` `lon`      | number                                                      | 5 decimals, the ice itself not the parking lot |
 | `address`        | string?                                                     | |
 | `city` `region` `country` | string                                             | `region` = state/province code |
@@ -46,7 +46,7 @@ Conditions are not a tab — they belong to a rink, so they live in rink detail.
 | `warming_house`  | boolean?                                                    | |
 | `restrooms`      | boolean?                                                    | |
 | `skate_rental`   | boolean?                                                    | |
-| `cost`           | `free` \| `fee` \| `membership`                             | |
+| `cost`           | `free` \| `fee` \| `membership` \| `unknown`                 | |
 | `cost_note`      | string?                                                     | |
 | `pickup`         | boolean?                                                    | pickup hockey normal here |
 | `stick_and_puck` | boolean?                                                    | sticks allowed at all (many city rinks ban them) |
