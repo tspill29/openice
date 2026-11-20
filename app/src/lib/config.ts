@@ -3,10 +3,11 @@
 
 export const config = {
   /**
-   * The Worker. workers.dev until rinks.fjallout.com has a DNS record, and both
-   * keep working after that, so a shipped build never breaks on a DNS change.
+   * The Worker, live on its custom domain since 2026-11-20. The workers.dev URL
+   * (https://openice-api.tspill29.workers.dev) still answers and is the fallback
+   * worth pointing a build at if the DNS record ever goes away.
    */
-  apiBase: process.env.EXPO_PUBLIC_API_BASE ?? 'https://openice-api.tspill29.workers.dev',
+  apiBase: process.env.EXPO_PUBLIC_API_BASE ?? 'https://rinks.fjallout.com',
 
   /** Pages we link out to: the dataset, the privacy note, the contribution guide. */
   datasetUrl: 'https://github.com/fjallout/openice/tree/main/data',

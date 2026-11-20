@@ -15,8 +15,8 @@
     {
       "binding": "DB",
       "database_name": "openice",
-      // Fill in after: wrangler d1 create openice   (see api/README.md)
-      "database_id": "REPLACE_WITH_D1_ID"
+      // Created 2026-11-20 in region WNAM.
+      "database_id": "732d3e3c-fc1a-418d-bd18-70b1a12440e7"
     }
   ],
 

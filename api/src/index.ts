@@ -420,7 +420,12 @@ async function route(request: Request, env: Env): Promise<Response> {
   const path = url.pathname.replace(/\/+$/, '') || '/';
   const method = request.method.toUpperCase();
 
+  // The two static endpoints answer reads only: a DELETE to /v1/health used to
+  // come back 200, which is a lie about what happened.
+  const isRead = method === 'GET' || method === 'HEAD';
+
   if (path === '/' || path === '/v1') {
+    if (!isRead) throw new HttpError(405, `${method} not allowed here`);
     return json({
       name: 'Open Ice API',
       version: 1,
@@ -430,7 +435,10 @@ async function route(request: Request, env: Env): Promise<Response> {
     });
   }
 
-  if (path === '/v1/health') return json({ ok: true, rinks: snapshot.count, etag: snapshot.etag });
+  if (path === '/v1/health') {
+    if (!isRead) throw new HttpError(405, `${method} not allowed here`);
+    return json({ ok: true, rinks: snapshot.count, etag: snapshot.etag });
+  }
   if (path === '/v1/snapshot' && method === 'GET') return getSnapshot(request);
   if (path === '/v1/rinks' && method === 'GET') return listRinks(url, env);
   if (path === '/v1/submissions' && method === 'POST') return postSubmission(request, env);

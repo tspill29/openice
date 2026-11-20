@@ -6,34 +6,25 @@ The `rink` table is a **cache** of `data/rinks/*.json`. The file is the source o
 truth; `npm run seed:*` rebuilds the table from it. Condition reports, ratings,
 flags and submissions originate here and exist nowhere else.
 
-## First-time setup
+## Already deployed
+
+Live since 2026-11-20 on the Tspill29 account:
+
+- Worker `openice-api`, served at <https://rinks.fjallout.com> and at
+  <https://openice-api.tspill29.workers.dev>. The custom domain created its own
+  DNS record on the Fjallout zone; nothing to add by hand.
+- D1 database `openice`, id `732d3e3c-fc1a-418d-bd18-70b1a12440e7`, region WNAM.
+  Both migrations applied.
+
+So first-time setup is only:
 
 ```powershell
 npm install
 ```
 
-```powershell
-npx wrangler d1 create openice
-```
-
-Put the id it prints into `wrangler.jsonc` → `d1_databases[0].database_id`,
-replacing `REPLACE_WITH_D1_ID`. Then:
-
-```powershell
-npm run migrate:remote
-```
-
-```powershell
-npm run seed:remote
-```
-
-```powershell
-npm run deploy
-```
-
-`rinks.fjallout.com` needs a DNS record on the Fjallout zone before the custom
-route resolves; until then the `workers.dev` URL works and is what the app
-points at.
+Remote D1 refuses `BEGIN TRANSACTION` and `COMMIT`, which is why `scripts/seed.mjs`
+emits neither — a file given to `d1 execute` is applied as one atomic batch anyway.
+Local SQLite accepts them, so this is a difference only the remote run shows.
 
 ## Day to day
 

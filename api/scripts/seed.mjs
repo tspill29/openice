@@ -29,7 +29,10 @@ const snapshot = JSON.parse(readFileSync(resolve(root, 'src/snapshot.json'), 'ut
 const q = (v) => (v === null || v === undefined ? 'NULL' : `'${String(v).replace(/'/g, "''")}'`);
 const b = (v) => (v === undefined || v === null ? 'NULL' : v ? 1 : 0);
 
-const lines = ['BEGIN TRANSACTION;'];
+// No BEGIN/COMMIT: remote D1 rejects SQL transaction statements outright, and
+// it does not need them -- `d1 execute --file` sends the statements as one batch,
+// which D1 already applies atomically.
+const lines = [];
 
 // Anything no longer in the dataset goes. ON DELETE CASCADE takes its reports
 // and ratings with it, which is what we want — the rink isn't there any more.
@@ -48,8 +51,6 @@ ON CONFLICT (id) DO UPDATE SET
   lights = excluded.lights, cost = excluded.cost, updated_at = excluded.updated_at;`,
   );
 }
-
-lines.push('COMMIT;');
 
 const file = join(mkdtempSync(join(tmpdir(), 'openice-seed-')), 'seed.sql');
 writeFileSync(file, lines.join('\n') + '\n');
