@@ -1,0 +1,21 @@
+{
+  "pending": [
+    {
+      "id": "us-co-breckenridge-gold-run",
+      "name": "Gold Run Nordic Center Pond",
+      "city": "Breckenridge",
+      "region": "CO",
+      "country": "US",
+      "kind": "pond",
+      "blocked_on": "No geocodable address. \"Gold Run Nordic Center\" returns nothing from Nominatim; the pond shares a site with the Breckenridge Nordic/golf course but we have no published address tying the ice to a coordinate.",
+      "notes": "Natural pond ice at the Nordic Center, open seasonally from about January. The Stephen C. West Ice Arena in town has the covered sheet.",
+      "sources": [
+        {
+          "name": "Summit Daily — Skating options expand for Summit County visitors",
+          "url": "https://www.summitdaily.com/explore-summit/explore-summit-magazine/hit-the-ice-skating-options-expand-for-summit-county-visitors-during-pandemic/",
+          "retrieved": "2026-11-20"
+        }
+      ]
+    }
+  ]
+}
