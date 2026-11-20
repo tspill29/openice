@@ -1,0 +1,32 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "openice-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "account_id": "b6509987f73c0d82b0e9c5bbdecbc4be",
+  "workers_dev": true,
+  "preview_urls": false,
+
+  // rinks.fjallout.com once the DNS record exists. The app's EXPO_PUBLIC_API_BASE
+  // points at the workers.dev URL until then, and both keep working after.
+  "routes": [{ "pattern": "rinks.fjallout.com", "custom_domain": true }],
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "openice",
+      // Fill in after: wrangler d1 create openice   (see api/README.md)
+      "database_id": "REPLACE_WITH_D1_ID"
+    }
+  ],
+
+  // Sweeps spent write budgets. Nothing user-visible depends on it.
+  "triggers": { "crons": ["17 9 * * *"] },
+
+  "vars": {
+    // Browser callers only; the iOS app sends no Origin and needs none of this.
+    "ALLOWED_ORIGINS": "https://fjallout.com,https://www.fjallout.com"
+  },
+
+  "observability": { "enabled": true }
+}

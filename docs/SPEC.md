@@ -1,0 +1,149 @@
+# Open Ice — spec
+
+Decided 2026-11-20. Outdoor hockey rink directory. Public product, iOS first.
+
+- **Bundle id** `com.fjallout.openice` · **slug** `openice` · **scheme** `openice`
+- **API** `https://rinks.fjallout.com` (Worker + D1), workers.dev fallback for builds
+- **Dataset** `data/rinks/*.json`, CC BY 4.0, open to pull requests
+
+## 1. What v1 is
+
+The directory, done properly. A skater opens the app cold, standing in a parking
+lot with one bar of signal, and answers: *is there ice near me, and is it worth
+lacing up?*
+
+| v1 (this milestone)                               | v2 (specced, not built)        |
+|---------------------------------------------------|--------------------------------|
+| Browse / search / filter rinks                    | Pickup + league organizing     |
+| Map, nearby, rink detail                          | Backyard rink build planner    |
+| Ice outlook per rink from weather                 | Accounts, follows, notifications |
+| Crowd-sourced condition reports + ratings         | Photo uploads to R2            |
+| Submit a rink / propose a correction              | Android                        |
+| Saved rinks, offline snapshot                     |                                |
+
+The four tabs: **Rinks**, **Map**, **Saved**, **More**.
+Conditions are not a tab — they belong to a rink, so they live in rink detail.
+
+## 2. Data model
+
+### 2.1 `rink` — the dataset (file-backed, reviewed)
+
+| Field            | Type                                                        | Notes |
+|------------------|-------------------------------------------------------------|-------|
+| `id`             | slug `us-co-colorado-springs-memorial-park`                 | stable forever; never reuse |
+| `name`           | string                                                      | as signed at the rink |
+| `kind`           | `refrigerated` \| `flooded` \| `natural` \| `pond` \| `lake` | how the ice gets made |
+| `lat` `lon`      | number                                                      | 5 decimals, the ice itself not the parking lot |
+| `address`        | string?                                                     | |
+| `city` `region` `country` | string                                             | `region` = state/province code |
+| `timezone`       | IANA                                                        | |
+| `elevation_ft`   | number?                                                     | matters for freeze modelling |
+| `sheets`         | integer                                                     | number of sheets of ice, ≥1 |
+| `size_ft`        | `{ length, width }`?                                        | |
+| `boards`         | `none` \| `low` \| `full`                                   | |
+| `nets`           | boolean?                                                    | |
+| `lights`         | boolean?                                                    | night skating |
+| `warming_house`  | boolean?                                                    | |
+| `restrooms`      | boolean?                                                    | |
+| `skate_rental`   | boolean?                                                    | |
+| `cost`           | `free` \| `fee` \| `membership`                             | |
+| `cost_note`      | string?                                                     | |
+| `pickup`         | boolean?                                                    | pickup hockey normal here |
+| `stick_and_puck` | boolean?                                                    | sticks allowed at all (many city rinks ban them) |
+| `season`         | `{ opens: "MM-DD", closes: "MM-DD" }`?                      | typical, not promised |
+| `hours_note`     | string?                                                     | |
+| `maintainer`     | `city` \| `county` \| `district` \| `volunteer` \| `private` \| `resort` \| `none` | who floods it |
+| `phone` `url`    | string?                                                     | |
+| `notes`          | string?                                                     | one or two sentences, plain |
+| `photos`         | `[{ url, credit, caption? }]`                               | credit is required |
+| `sources`        | `[{ name, url, retrieved: "YYYY-MM-DD" }]`                  | ≥1 required; this is how the dataset stays honest |
+| `status`         | `active` \| `seasonal` \| `closed` \| `unverified`           | |
+| `verified_at`    | `YYYY-MM-DD`?                                               | last time a human confirmed it |
+
+### 2.2 Live tables (D1 only)
+
+- `condition_report` — `rink_id`, `created_at`, `device_id`, `ice` (`great|good|fair|rough|unskateable|no_ice`), `crowd` (`empty|light|busy|packed`), `cleared`, `note`, `photo_url?`
+- `rating` — `rink_id`, `device_id`, `stars` 1–5, `review?`; one per device per rink
+- `submission` — a proposed new rink or a correction: `kind` (`new|edit`), `rink_id?`, `payload` JSON, `status` (`pending|accepted|rejected`), `device_id`, `created_at`
+- `rink` — mirror of the dataset, seeded by `npm run seed`. Never hand-edited.
+
+A `device_id` is a random UUID in `expo-secure-store`. No accounts in v1, so no
+email, no name, nothing that identifies a person.
+
+### 2.3 Ice outlook (computed, not stored)
+
+Per rink, from Open-Meteo for its lat/lon/elevation — no key, free, generous.
+Report, honestly and with its reasoning shown:
+
+- **freeze hours** below 25 °F in the last 72 h (a flood needs a solid night)
+- **thaw exposure** hours above 34 °F in the last 48 h
+- **snow** since the last hard freeze
+- **wind + sun** the next 24 h
+- a verdict: `likely good` / `maybe` / `probably not` / `no ice yet` / `off season`
+
+Refrigerated rinks skip the freeze model and only warn about snow and rain.
+The verdict is always shown next to "last report: 2 h ago" from a human — a
+human beats the model, and the UI says so.
+
+## 3. API
+
+Base `https://rinks.fjallout.com/v1`. No auth in v1; writes are rate-limited per
+device and per IP, and every write lands as reviewable data, never straight live.
+
+| Method | Path                        | Does |
+|--------|-----------------------------|------|
+| GET    | `/rinks`                    | list; `?near=lat,lon&radius=mi&region=&kind=&q=&limit=` |
+| GET    | `/rinks/:id`               | one rink, with recent reports + rating summary |
+| GET    | `/rinks/:id/conditions`    | reports, newest first |
+| POST   | `/rinks/:id/conditions`    | file a report |
+| POST   | `/rinks/:id/rating`        | rate (upsert by device) |
+| POST   | `/submissions`              | new rink or correction |
+| GET    | `/snapshot`                 | whole dataset, gzipped, `ETag` — what the app caches offline |
+| GET    | `/health`                   | |
+
+## 4. Moderation, and why it is in v1
+
+Condition reports carry a free-text note, which makes Open Ice an app with user
+content. App Review guideline 1.2 then applies, and it is not optional:
+
+| Apple asks for        | What we do                                                      |
+|-----------------------|-----------------------------------------------------------------|
+| Filter objectionable content | Every report has a **Report** control on the report itself |
+| A way to report it    | `POST /v1/conditions/:id/flag`, one flag per device              |
+| Act on what's reported| 2 flags hides the report from everyone, immediately              |
+| Block abusive users   | No accounts to block; the per-device write throttle is the substitute, and the trade is written down here |
+| A published contact   | `config.contactEmail`, shown in More and mailto-linked           |
+
+The review queue is the `flagged_queue` view in D1 — hidden reports with their
+flag counts, newest first. Hiding first and reviewing after is the right way
+round for a one-line note about ice: a wrongly hidden report costs nobody
+anything, and an abusive one left up costs the app.
+
+**Open before submission:** the contact mailbox does not exist yet, and Review
+checks it. Also outstanding from the account checklist: the Paid Apps Agreement
+is unsigned (fine — v1 is free, no IAP) and EU trader status is undeclared, so
+v1 ships outside the EU.
+
+## 5. Build notes
+
+- **Brand art is not drawn.** `app.json` deliberately carries no `icon`,
+  splash `image` or `favicon`: pointing those at files that don't exist breaks
+  the build. Add the keys back with the art.
+- **Light-only.** Dark mode is v2. For a night-skating app it is a real gap, and
+  the tokens in `src/theme` are already structured to take a second set.
+- **The outlook runs on the phone**, not in the Worker — one less thing to cache
+  and it keeps working off the bundled dataset. It asks Open-Meteo in **UTC**,
+  never `timezone=auto`: those stamps carry no offset, and parsing them as device
+  time mis-counts every window when the phone and the rink are in different
+  zones.
+
+## 6. Non-negotiables
+
+1. **Every rink cites a source.** No rink enters the dataset from memory.
+2. **Offline works.** The snapshot ships in the build and refreshes by ETag. A
+   rink detail page renders with no network.
+3. **No alcohol in media** (Fjallout house rule, applies here too).
+4. **No accounts, no personal data, in v1.** `device_id` only.
+5. **The model never outranks a person.** A human report always displays above
+   the computed outlook.
+6. Photos need a credit line or they don't ship.

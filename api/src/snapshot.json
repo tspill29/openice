@@ -1,0 +1,1281 @@
+{
+  "version": 1,
+  "etag": "8628c7cf0bf49cfa",
+  "count": 34,
+  "regions": [
+    "US-CO"
+  ],
+  "rinks": [
+    {
+      "id": "us-co-alamosa-carroll-park",
+      "name": "Carroll Park Ice Rink",
+      "kind": "flooded",
+      "lat": 37.48325,
+      "lon": -105.89135,
+      "city": "Alamosa",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 7540,
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "maintainer": "city",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "us-co-aspen-silver-circle",
+      "name": "Silver Circle Ice Rink",
+      "kind": "refrigerated",
+      "lat": 39.18709,
+      "lon": -106.81943,
+      "address": "433 E Durant Ave, Aspen, CO 81611",
+      "city": "Aspen",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 7900,
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "skate_rental": true,
+      "cost": "fee",
+      "maintainer": "private",
+      "url": "https://www.aspenchamber.org/explore/recreation/ice-skating",
+      "notes": "Aspen’s only outdoor rink, at the foot of Aspen Mountain. Becomes a mini-golf course in summer.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-aurora-southlands-pond",
+      "name": "The Pond at Southlands",
+      "kind": "refrigerated",
+      "lat": 39.60468,
+      "lon": -104.70651,
+      "city": "Aurora",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 5800,
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "skate_rental": true,
+      "cost": "fee",
+      "season": {
+        "opens": "11-08",
+        "closes": "03-02"
+      },
+      "maintainer": "private",
+      "notes": "Full-sized rink at Southlands and one of the longest seasons in the metro — early November into March.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "Westword — Five best outdoor skating rinks in metro Denver",
+          "url": "https://www.westword.com/arts-culture/five-best-outdoor-skating-rinks-in-metro-denver-9836224/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-co-avon-beaver-creek-village",
+      "name": "Beaver Creek Ice Rink",
+      "kind": "refrigerated",
+      "lat": 37.99971,
+      "lon": -78.82387,
+      "address": "60 Avondale Ln, Avon, CO 81620",
+      "city": "Avon",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 8100,
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "skate_rental": true,
+      "cost": "fee",
+      "maintainer": "resort",
+      "phone": "970-845-0438",
+      "url": "https://www.beavercreek.com/explore-the-resort/activities/winter-activities/winter-ice-skating.aspx",
+      "notes": "Rink in the middle of Beaver Creek Village with couches around the edge and a walk-up rental booth next to Base Mountain Sports.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-colorado-springs-acacia-park",
+      "name": "Skate in the Park at Acacia Park",
+      "kind": "refrigerated",
+      "lat": 38.8378,
+      "lon": -104.81293,
+      "address": "115 E Platte Ave, Colorado Springs, CO 80903",
+      "city": "Colorado Springs",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 6035,
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "skate_rental": true,
+      "stick_and_puck": false,
+      "cost": "fee",
+      "cost_note": "Admission includes skate rental, discounted for service members and first responders; under-5s skate free with a paying adult. Tickets sold on site only.",
+      "season": {
+        "opens": "11-14",
+        "closes": "01-31"
+      },
+      "hours_note": "Public sessions late afternoon and evening. Confirm the season dates with the city — they move every year.",
+      "maintainer": "city",
+      "phone": "719-886-0088",
+      "url": "https://www.downtowncs.com/event/skate",
+      "notes": "Downtown Colorado Springs’ holiday rink in Acacia Park, now past its twelfth season. Public skating only — no hockey. For outdoor pickup near the Springs, Meadow Wood up Ute Pass is the option.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "Visit Colorado Springs — Ice Rinks",
+          "url": "https://www.visitcos.com/blog/ice-rinks/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-crested-butte-big-mine",
+      "name": "Big Mine Ice Arena",
+      "kind": "refrigerated",
+      "lat": 38.86781,
+      "lon": -106.9876,
+      "address": "620 2nd St, Crested Butte, CO 81224",
+      "city": "Crested Butte",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 8885,
+      "sheets": 1,
+      "boards": "full",
+      "nets": true,
+      "lights": true,
+      "warming_house": true,
+      "skate_rental": true,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "fee",
+      "maintainer": "city",
+      "phone": "970-349-5338",
+      "url": "https://cbnordic.org/ice-skating",
+      "notes": "Town-owned outdoor sheet under a roof, three blocks from downtown and next to the Nordic Center, which runs the rentals and the warming house.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-denver-skyline-park",
+      "name": "Downtown Denver Rink at Skyline Park",
+      "kind": "refrigerated",
+      "lat": 39.7481,
+      "lon": -104.99569,
+      "address": "1601 Arapahoe St, Denver, CO 80202",
+      "city": "Denver",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 5280,
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "stick_and_puck": false,
+      "cost": "free",
+      "cost_note": "Free if you bring your own skates; rentals cost extra, and My Denver Card holders rent at no charge.",
+      "season": {
+        "opens": "11-21",
+        "closes": "02-14"
+      },
+      "maintainer": "city",
+      "phone": "303-534-6161",
+      "url": "https://winterindenver.com/rink",
+      "notes": "The big downtown rink in Skyline Park at 16th and Arapahoe — more than 50,000 skaters a season. Public skating only, no sticks.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "Westword — Five best outdoor skating rinks in metro Denver",
+          "url": "https://www.westword.com/arts-culture/five-best-outdoor-skating-rinks-in-metro-denver-9836224/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-dillon-dillon-reservoir",
+      "name": "Dillon Reservoir",
+      "kind": "lake",
+      "lat": 39.60003,
+      "lon": -106.05599,
+      "city": "Dillon",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 9020,
+      "sheets": 1,
+      "boards": "none",
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "free",
+      "maintainer": "none",
+      "notes": "Host of the Colorado Pond Hockey Tournament in good years. The ice is not managed and has failed before, moving the tournament elsewhere — judge the ice yourself, and do not go out alone.",
+      "sources": [
+        {
+          "name": "The Colorado Sun — Colorado pond hockey",
+          "url": "https://coloradosun.com/2024/02/09/backyard-hockey-pond-colorado-ice-skating/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "Summit Daily — Skating options expand for Summit County visitors",
+          "url": "https://www.summitdaily.com/explore-summit/explore-summit-magazine/hit-the-ice-skating-options-expand-for-summit-county-visitors-during-pandemic/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "us-co-estes-park-ymca-rockies",
+      "name": "YMCA of the Rockies Ice Rink",
+      "kind": "flooded",
+      "lat": 40.33756,
+      "lon": -105.57802,
+      "city": "Estes Park",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 8010,
+      "sheets": 1,
+      "boards": "none",
+      "cost": "fee",
+      "maintainer": "private",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "us-co-evergreen-evergreen-lake",
+      "name": "Evergreen Lake Ice Rink",
+      "kind": "lake",
+      "lat": 39.63162,
+      "lon": -105.33124,
+      "address": "29612 Upper Bear Creek Rd, Evergreen, CO 80439",
+      "city": "Evergreen",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 7040,
+      "sheets": 11,
+      "boards": "none",
+      "nets": true,
+      "lights": false,
+      "warming_house": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "fee",
+      "cost_note": "Admission and rentals at the Lake House; walking the shore is free.",
+      "season": {
+        "opens": "12-20",
+        "closes": "03-01"
+      },
+      "hours_note": "Opens only once the ice is thick enough. Call the skating hotline (720-880-1391) first — this rink is weather-gated every single day.",
+      "maintainer": "district",
+      "phone": "720-880-1391",
+      "url": "https://evergreenrecreation.com/public-ice-skating",
+      "notes": "Among the largest Zamboni-groomed outdoor sheets in North America — roughly 8.5 acres of groomed ice carrying about a dozen hockey rinks plus open skating. Crews want around 16 inches of ice before the Zamboni goes out, and a warm spell can shut the whole lake for weeks.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "Denver Gazette — Colorado home to the world’s largest Zamboni-groomed outdoor rink",
+          "url": "https://www.denvergazette.com/outtherecolorado/2025/12/02/colorado-home-to-worlds-largest-zamboni-groomed-outdoor-ice-rink/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "The Colorado Sun — Colorado pond hockey",
+          "url": "https://coloradosun.com/2024/02/09/backyard-hockey-pond-colorado-ice-skating/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-fort-collins-foothills",
+      "name": "The Pond Ice Rink at Foothills",
+      "kind": "refrigerated",
+      "lat": 40.5442,
+      "lon": -105.07418,
+      "city": "Fort Collins",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 5000,
+      "sheets": 1,
+      "boards": "none",
+      "cost": "fee",
+      "maintainer": "private",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "us-co-glenwood-springs-community-center",
+      "name": "Glenwood Springs Community Center Ice Rink",
+      "kind": "refrigerated",
+      "lat": 39.55128,
+      "lon": -107.33889,
+      "address": "100 Wulfsohn Rd, Glenwood Springs, CO 81601",
+      "city": "Glenwood Springs",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 5760,
+      "sheets": 1,
+      "size_ft": {
+        "length": 200,
+        "width": 85
+      },
+      "boards": "full",
+      "nets": true,
+      "lights": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "fee",
+      "cost_note": "Resident, non-resident and member rates differ. Skate sharpening on site during rink hours.",
+      "season": {
+        "opens": "11-01",
+        "closes": "03-15"
+      },
+      "maintainer": "city",
+      "phone": "970-384-6304",
+      "url": "https://www.glenwoodrec.com/189/ice-rink",
+      "notes": "NHL-sized sheet, outdoors but under a roof, with drop-in hockey and stick and puck. November to mid-March, weather permitting.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-gunnison-jorgensen",
+      "name": "Jorgensen Ice Rink",
+      "kind": "refrigerated",
+      "lat": 38.54273,
+      "lon": -106.91991,
+      "city": "Gunnison",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 7700,
+      "sheets": 1,
+      "boards": "full",
+      "cost": "fee",
+      "maintainer": "city",
+      "notes": "Jorgensen has both an indoor and an outdoor sheet; this is the outdoor one.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "us-co-idaho-springs-frozen-fire",
+      "name": "Frozen Fire Ice Rink",
+      "kind": "refrigerated",
+      "lat": 39.7426,
+      "lon": -105.51364,
+      "city": "Idaho Springs",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 7525,
+      "sheets": 1,
+      "boards": "none",
+      "cost": "fee",
+      "maintainer": "district",
+      "notes": "Run by Clear Creek Recreation. We have no address for it yet — if you know the spot, send a correction.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "us-co-keystone-dercum-square",
+      "name": "Dercum Square Ice Rink",
+      "kind": "refrigerated",
+      "lat": 39.60767,
+      "lon": -105.94575,
+      "city": "Keystone",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 9220,
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "skate_rental": true,
+      "cost": "fee",
+      "maintainer": "resort",
+      "url": "https://www.keystoneresort.com/explore-the-resort/activities-and-events/winter-activities/village-and-valley-activities.aspx",
+      "notes": "Small plaza rink in River Run Village, open day and night. Keystone Lake is the one to go to if you want to play.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "Summit Daily — Skating options expand for Summit County visitors",
+          "url": "https://www.summitdaily.com/explore-summit/explore-summit-magazine/hit-the-ice-skating-options-expand-for-summit-county-visitors-during-pandemic/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-keystone-keystone-lake",
+      "name": "Keystone Lake",
+      "kind": "lake",
+      "lat": 39.60664,
+      "lon": -105.9676,
+      "city": "Keystone",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 9280,
+      "sheets": 2,
+      "boards": "low",
+      "nets": true,
+      "warming_house": true,
+      "skate_rental": true,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "fee",
+      "season": {
+        "opens": "12-15",
+        "closes": "03-15"
+      },
+      "maintainer": "resort",
+      "phone": "970-496-4386",
+      "url": "https://www.keystoneresort.com/explore-the-resort/activities-and-events/winter-activities/village-and-valley-activities.aspx",
+      "notes": "About five acres of Zamboni-maintained lake ice in Lakeside Village, with a boarded hockey area kept separate from recreational skating. Rentals on site.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "UCHealth Today — Top outdoor skating spots in Colorado",
+          "url": "https://www.uchealth.org/today/top-outdoor-skating-spots-in-colorado",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-lake-city-town-park",
+      "name": "Town Park Ice Rink",
+      "kind": "flooded",
+      "lat": 38.02853,
+      "lon": -107.31702,
+      "city": "Lake City",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 8660,
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "maintainer": "city",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "us-co-lakewood-belmar",
+      "name": "The Rink at Belmar",
+      "kind": "refrigerated",
+      "lat": 39.70929,
+      "lon": -105.07884,
+      "address": "7337 W Alaska Dr, Lakewood, CO 80226",
+      "city": "Lakewood",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 5500,
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "skate_rental": true,
+      "cost": "fee",
+      "season": {
+        "opens": "11-21",
+        "closes": "01-31"
+      },
+      "maintainer": "private",
+      "phone": "303-742-1525",
+      "url": "https://www.belmarcolorado.com/the-rink-at-belmar",
+      "notes": "String-lit rink on the plaza in the Belmar shopping district, late November to the end of January.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "Westword — Five best outdoor skating rinks in metro Denver",
+          "url": "https://www.westword.com/arts-culture/five-best-outdoor-skating-rinks-in-metro-denver-9836224/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-longmont-roosevelt-park",
+      "name": "Longmont Ice Pavilion",
+      "kind": "refrigerated",
+      "lat": 40.17262,
+      "lon": -105.10561,
+      "address": "725 8th Ave, Longmont, CO 80501",
+      "city": "Longmont",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 4980,
+      "sheets": 1,
+      "boards": "full",
+      "nets": true,
+      "lights": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "fee",
+      "season": {
+        "opens": "11-15",
+        "closes": "03-01"
+      },
+      "hours_note": "Drop-in hockey takes reservations; open skating does not.",
+      "maintainer": "city",
+      "phone": "303-776-6050",
+      "url": "https://www.longmontcolorado.gov/recreation-services/locations/ice-rink",
+      "notes": "Seasonal outdoor rink in Roosevelt Park with a real drop-in hockey program, lessons and rentals. One of the better Front Range options if you actually want to play.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-louisville-old-town-skate",
+      "name": "Louisville WinterSkate",
+      "kind": "refrigerated",
+      "lat": 39.9784,
+      "lon": -105.13055,
+      "address": "824 Front St, Louisville, CO 80027",
+      "city": "Louisville",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 5340,
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Ticket holders must sign a waiver.",
+      "maintainer": "city",
+      "phone": "303-666-6565",
+      "url": "https://www.skatelouisville.com",
+      "notes": "In historic downtown Louisville next to Steinbaugh Pavilion — one of the larger outdoor rinks near Denver.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "Westword — Five best outdoor skating rinks in metro Denver",
+          "url": "https://www.westword.com/arts-culture/five-best-outdoor-skating-rinks-in-metro-denver-9836224/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-loveland-centerra",
+      "name": "The Ice Rink at The Promenade Shops at Centerra",
+      "kind": "refrigerated",
+      "lat": 40.41056,
+      "lon": -104.98822,
+      "address": "5791 Sky Pond Dr, Loveland, CO 80538",
+      "city": "Loveland",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 4980,
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "skate_rental": true,
+      "cost": "fee",
+      "season": {
+        "opens": "12-01",
+        "closes": "02-28"
+      },
+      "maintainer": "private",
+      "phone": "970-667-5283",
+      "url": "https://icerinkattheshops.com",
+      "notes": "Seasonal rink in the middle of the Promenade Shops, roughly December through February.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-mountain-village-reflection-plaza",
+      "name": "Mountain Village Ice Rink",
+      "kind": "refrigerated",
+      "lat": 37.93313,
+      "lon": -107.85079,
+      "address": "568 Mountain Village Blvd, Telluride, CO 81435",
+      "city": "Mountain Village",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 9545,
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "skate_rental": true,
+      "cost": "fee",
+      "maintainer": "private",
+      "phone": "855-923-7640",
+      "url": "https://aubergeresorts.com/madeline",
+      "notes": "On Reflection Plaza, run by the Madeline Hotel. Open daily in season; the hotel’s adventure guide covers kids’ rentals.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-nederland-nedrink",
+      "name": "NedRINK",
+      "kind": "refrigerated",
+      "lat": 39.97308,
+      "lon": -105.52835,
+      "address": "500 Indian Peaks Dr, Nederland, CO 80466",
+      "city": "Nederland",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 8230,
+      "sheets": 1,
+      "boards": "full",
+      "nets": true,
+      "skate_rental": true,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "fee",
+      "season": {
+        "opens": "12-01",
+        "closes": "02-28"
+      },
+      "maintainer": "volunteer",
+      "phone": "720-514-9624",
+      "url": "https://nedicerink.wixsite.com/nedrink",
+      "notes": "Community rink above Boulder, running since 2005. Hockey, curling, stick and puck, lessons and private rentals — a lot of ice for a small town.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-pagosa-springs-pavilion",
+      "name": "Pagosa Multi-Purpose Pavilion Ice Rink",
+      "kind": "refrigerated",
+      "lat": 37.26957,
+      "lon": -107.01082,
+      "city": "Pagosa Springs",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 7125,
+      "sheets": 1,
+      "boards": "full",
+      "cost": "fee",
+      "maintainer": "city",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "us-co-parker-discovery-park",
+      "name": "Parker Ice Trail at Discovery Park",
+      "kind": "refrigerated",
+      "lat": 39.51494,
+      "lon": -104.80324,
+      "address": "2011 E Mainstreet, Parker, CO 80138",
+      "city": "Parker",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 5870,
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "skate_rental": true,
+      "stick_and_puck": false,
+      "cost": "fee",
+      "maintainer": "city",
+      "phone": "303-805-0766",
+      "url": "https://www.parkerrec.com/1954/Parker-Ice-Trail",
+      "notes": "Not a rink but a refrigerated ice trail winding through the park like a frozen canal, with fire pits alongside. No hockey.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-silverthorne-north-pond-park",
+      "name": "North Pond Park",
+      "kind": "pond",
+      "lat": 39.65918,
+      "lon": -106.08194,
+      "city": "Silverthorne",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 8730,
+      "sheets": 1,
+      "boards": "none",
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "free",
+      "season": {
+        "opens": "12-28",
+        "closes": "03-01"
+      },
+      "hours_note": "The town plows part of the pond for skating and pond hockey; the far side is left for ice fishing.",
+      "maintainer": "city",
+      "notes": "Plowed pond ice, free, and one of the few Summit County spots where pond hockey is the point rather than an afterthought. Traditionally opens at the end of December.",
+      "sources": [
+        {
+          "name": "Summit Daily — Skating options expand for Summit County visitors",
+          "url": "https://www.summitdaily.com/explore-summit/explore-summit-magazine/hit-the-ice-skating-options-expand-for-summit-county-visitors-during-pandemic/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-co-silverton-kendall-mountain",
+      "name": "Kendall Mountain Ice Rink",
+      "kind": "flooded",
+      "lat": 37.81145,
+      "lon": -107.65546,
+      "city": "Silverton",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 9320,
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "maintainer": "city",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "us-co-snowmass-base-village",
+      "name": "Snowmass Base Village Plaza Ice Rink",
+      "kind": "refrigerated",
+      "lat": 39.20971,
+      "lon": -106.94787,
+      "city": "Snowmass Village",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 8210,
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "maintainer": "resort",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "us-co-telluride-core-area",
+      "name": "Core Area Ice Rink",
+      "kind": "flooded",
+      "lat": 37.9369,
+      "lon": -107.80979,
+      "address": "500 E Colorado Ave, Telluride, CO 81435",
+      "city": "Telluride",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 8750,
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "maintainer": "city",
+      "phone": "970-728-2173",
+      "url": "https://www.telluride-co.gov/481/Winter-Facilities",
+      "notes": "One of the town-run outdoor sheets in Telluride Town Park, alongside the Volleyball rink. Hanley, in the same park, is covered and runs longer.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-telluride-hanley",
+      "name": "Hanley Ice Rink",
+      "kind": "refrigerated",
+      "lat": 37.93419,
+      "lon": -107.80589,
+      "city": "Telluride",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 8750,
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "cost": "fee",
+      "maintainer": "city",
+      "phone": "970-728-2173",
+      "url": "https://www.telluride-co.gov/481/Winter-Facilities",
+      "notes": "Covered rink in Telluride Town Park, open roughly mid-October to mid-March — the longest outdoor season in town.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-vail-solaris-plaza",
+      "name": "Solaris Plaza Ice Rink",
+      "kind": "refrigerated",
+      "lat": 39.64222,
+      "lon": -106.37596,
+      "city": "Vail",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 8150,
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "skate_rental": true,
+      "cost": "fee",
+      "maintainer": "private",
+      "phone": "970-306-0356",
+      "url": "https://www.solarisresidences.com/solaris-plaza",
+      "notes": "Small rink in the middle of Vail Village, ringed by restaurants. Hosts exhibition skating some evenings.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-vail-vail-square",
+      "name": "Vail Square Ice Rink",
+      "kind": "refrigerated",
+      "lat": 39.64338,
+      "lon": -106.38825,
+      "address": "675 Lionshead Pl, Vail, CO 81657",
+      "city": "Vail",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 8150,
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "skate_rental": true,
+      "cost": "fee",
+      "maintainer": "resort",
+      "phone": "970-754-7750",
+      "notes": "String-lit rink in Lionshead Village beside the Arrabelle, typically open early afternoon to evening.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-winter-park-village-pond",
+      "name": "Winter Park Village Ice Rink",
+      "kind": "refrigerated",
+      "lat": 39.88684,
+      "lon": -105.76259,
+      "address": "85 Parsenn Rd, Winter Park, CO 80482",
+      "city": "Winter Park",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 9060,
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "skate_rental": true,
+      "cost": "fee",
+      "maintainer": "resort",
+      "phone": "970-726-5514",
+      "url": "https://www.winterparkresort.com/things-to-do/activities/ice-skating",
+      "notes": "At the Village Pond in the centre of the resort base, with cosmic skating sessions on the schedule. Rentals from Adventure & Supply Co.",
+      "sources": [
+        {
+          "name": "Uncover Colorado — 20+ Top Outdoor Ice Rinks in Colorado",
+          "url": "https://www.uncovercolorado.com/outdoor-ice-skating-in-colorado/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-woodland-park-meadow-wood",
+      "name": "Meadow Wood Ice Rink",
+      "kind": "flooded",
+      "lat": 39.00418,
+      "lon": -105.07483,
+      "city": "Woodland Park",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "elevation_ft": 8465,
+      "sheets": 1,
+      "boards": "full",
+      "skate_rental": false,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "free",
+      "maintainer": "city",
+      "notes": "A short drive up Ute Pass from Colorado Springs and the nearest outdoor pickup hockey to the city. No rentals on site — bring your own skates.",
+      "sources": [
+        {
+          "name": "Visit Colorado Springs — Ice Rinks",
+          "url": "https://www.visitcos.com/blog/ice-rinks/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    }
+  ]
+}

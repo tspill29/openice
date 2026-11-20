@@ -1,0 +1,111 @@
+// Talking to the Worker.
+//
+// Every call here is optional. The directory comes from the bundled dataset, so
+// a failed request degrades to "no reports yet" rather than an error screen —
+// which is the normal state at a rink with no signal.
+import { config } from './config';
+import { deviceId } from './device';
+import type { ConditionReport, Crowd, Ice, RatingSummary } from '@/data/types';
+
+export type ApiResult<T> =
+  | { ok: true; data: T }
+  | { ok: false; error: string; offline: boolean };
+
+async function request<T>(
+  path: string,
+  init: RequestInit & { withDevice?: boolean } = {},
+): Promise<ApiResult<T>> {
+  const { withDevice, headers, ...rest } = init;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), config.timeoutMs);
+
+  try {
+    const sent: Record<string, string> = { accept: 'application/json' };
+    if (withDevice) sent['X-Device-Id'] = await deviceId();
+    for (const [key, value] of Object.entries((headers ?? {}) as Record<string, string>)) {
+      sent[key] = value;
+    }
+
+    const res = await fetch(`${config.apiBase}${path}`, {
+      ...rest,
+      signal: controller.signal,
+      headers: sent,
+    });
+
+    const text = await res.text();
+    const body = text ? (JSON.parse(text) as unknown) : {};
+
+    if (!res.ok) {
+      const message =
+        typeof body === 'object' && body && 'error' in body && typeof body.error === 'string'
+          ? body.error
+          : `Request failed (${res.status})`;
+      return { ok: false, error: message, offline: false };
+    }
+
+    return { ok: true, data: body as T };
+  } catch (err) {
+    // Abort, DNS failure, airplane mode — from the skater's side these are all
+    // "no signal", and that is what we say.
+    const aborted = err instanceof Error && err.name === 'AbortError';
+    return {
+      ok: false,
+      error: aborted ? 'The network timed out.' : 'No connection.',
+      offline: true,
+    };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+/** Reports and ratings for a rink. The rink itself comes from the bundle. */
+export function fetchRinkLive(id: string) {
+  return request<{ conditions: ConditionReport[]; rating: RatingSummary }>(`/v1/rinks/${id}`);
+}
+
+export function fetchConditions(id: string, limit = 25) {
+  return request<{ conditions: ConditionReport[] }>(`/v1/rinks/${id}/conditions?limit=${limit}`);
+}
+
+export function postCondition(
+  id: string,
+  report: { ice: Ice; crowd?: Crowd; cleared?: boolean; note?: string },
+) {
+  return request<{ ok: true; id: string }>(`/v1/rinks/${id}/conditions`, {
+    method: 'POST',
+    withDevice: true,
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify(report),
+  });
+}
+
+export function postRating(id: string, stars: number, review?: string) {
+  return request<{ ok: true }>(`/v1/rinks/${id}/rating`, {
+    method: 'POST',
+    withDevice: true,
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ stars, review }),
+  });
+}
+
+/**
+ * Report somebody else's condition report. Required by App Review guideline 1.2
+ * for any app carrying user content — and the notes field is user content.
+ */
+export function flagCondition(reportId: string, reason: 'wrong' | 'offensive' | 'spam' | 'other') {
+  return request<{ ok: true; message: string }>(`/v1/conditions/${reportId}/flag`, {
+    method: 'POST',
+    withDevice: true,
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ reason }),
+  });
+}
+
+export function postSubmission(payload: Record<string, unknown>, note?: string, rinkId?: string) {
+  return request<{ ok: true; id: string; status: string; message: string }>('/v1/submissions', {
+    method: 'POST',
+    withDevice: true,
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ kind: rinkId ? 'edit' : 'new', rink_id: rinkId, payload, note }),
+  });
+}

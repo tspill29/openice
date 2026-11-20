@@ -1,0 +1,69 @@
+{
+  "expo": {
+    "name": "Open Ice",
+    "slug": "openice",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "openice",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#f7fafc",
+    "_assets_note": "Brand art (icon-1024.png, splash-mark.png, android-foreground.png, favicon.png) is not drawn yet. The icon/splash/favicon keys stay out until it exists — pointing them at missing files breaks the build. See docs/SPEC.md §5.",
+    "ios": {
+      "bundleIdentifier": "com.fjallout.openice",
+      "supportsTablet": false,
+      "backgroundColor": "#f7fafc",
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSMotionUsageDescription": "Open Ice does not use motion or fitness data. iOS requires this note because the location library the app uses can read motion activity; the app never asks for it."
+      }
+    },
+    "android": {
+      "package": "com.fjallout.openice",
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "output": "single",
+      "backgroundColor": "#f7fafc"
+    },
+    "plugins": [
+      "expo-router",
+      ["expo-splash-screen", { "backgroundColor": "#0f1419" }],
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./node_modules/@expo-google-fonts/oswald/400Regular/Oswald_400Regular.ttf",
+            "./node_modules/@expo-google-fonts/oswald/600SemiBold/Oswald_600SemiBold.ttf",
+            "./node_modules/@expo-google-fonts/inter/400Regular/Inter_400Regular.ttf",
+            "./node_modules/@expo-google-fonts/inter/500Medium/Inter_500Medium.ttf",
+            "./node_modules/@expo-google-fonts/inter/600SemiBold/Inter_600SemiBold.ttf",
+            "./node_modules/@expo-google-fonts/inter/700Bold/Inter_700Bold.ttf"
+          ]
+        }
+      ],
+      "expo-web-browser",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Open Ice uses your location on this iPhone to sort rinks by how close they are and to show where you are on the map. Your location is not sent anywhere.",
+          "isIosBackgroundLocationEnabled": false
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {}
+    },
+    "owner": "tspill29"
+  }
+}

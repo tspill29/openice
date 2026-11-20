@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.expo/
+dist/
+*.log
+.DS_Store
+
+# Geocoder cache. Checked in on purpose would be nicer for reproducibility, but
+# it holds raw Nominatim responses; the dataset itself carries the coordinates.
+data/.geocache.json
