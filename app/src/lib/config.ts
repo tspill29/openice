@@ -17,8 +17,9 @@ export const config = {
    * Published contact for content complaints. App Review guideline 1.2 requires a
    * working address for any app carrying user content, and Review does check it.
    *
-   * TODO before the first submission: create this mailbox. Shipping an address
-   * that bounces is a rejection.
+   * Live since 2026-11-20: a Zoho alias on the trey@fjallout.com mailbox, so mail
+   * to it lands in an inbox somebody reads. Do not change this to an address that
+   * only forwards somewhere unattended — a bounce here is a rejection.
    */
   contactEmail: 'openice@fjallout.com',
 

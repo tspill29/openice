@@ -119,8 +119,9 @@ flag counts, newest first. Hiding first and reviewing after is the right way
 round for a one-line note about ice: a wrongly hidden report costs nobody
 anything, and an abusive one left up costs the app.
 
-**Open before submission:** the contact mailbox does not exist yet, and Review
-checks it. Also outstanding from the account checklist: the Paid Apps Agreement
+**Open before submission:** nothing on the moderation side — `openice@fjallout.com`
+went live on 2026-11-20 as a Zoho alias on the `trey@fjallout.com` mailbox, so the
+published contact reaches a read inbox. Outstanding from the account checklist: the Paid Apps Agreement
 is unsigned (fine — v1 is free, no IAP) and EU trader status is undeclared, so
 v1 ships outside the EU.
 
