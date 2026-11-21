@@ -1789,6 +1789,18 @@
       "source": "https://metroparkstoledo.com/features-and-rentals/winter-at-the-ribbon/"
     },
     {
+      "id": "us-or-bend-the-pavilion",
+      "name": "The Pavilion",
+      "region": "OR",
+      "city": "Bend",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Current Conditions\".",
+      "source": "https://www.bendparksandrec.org/facility/the-pavilion/"
+    },
+    {
       "id": "us-wi-madison-door-creek",
       "name": "Door Creek Park",
       "region": "WI",

@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 66,
+    "done": 67,
     "partial": 23,
-    "closed": 14,
-    "todo": 289,
-    "rinks": 164
+    "closed": 19,
+    "todo": 283,
+    "rinks": 165
   },
   "targets": [
     {
@@ -2301,31 +2301,31 @@
       "region": "OR",
       "place": "Portland",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. Lloyd Center, the only permanent rink in the city (indoor), closed in Aug. 2026 (KPTV, Aug. 8, 2026). The seasonal downtown Portland Winter Ice Rink on Naito Parkway ran in 2023-24 and 2024-25, but its site, wintericerinkpdx.com, is now a parked domain and no 2026-27 season was found. OMSI On Ice (Nov. 14, 2026 to Jan. 3, 2027) is indoor synthetic ice. No Portland Parks page listing outdoor ice was found."
     },
     {
       "key": "OR/Eugene",
       "region": "OR",
       "place": "Eugene",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. Searches found only The Rink Exchange at the Lane Events Center (796 W. 13th Ave.), indoor, which Eugene Weekly (Dec. 2023) called the city's only ice rink. No city or park-district page listing outdoor ice was found (none was read)."
     },
     {
       "key": "OR/Salem",
       "region": "OR",
       "place": "Salem",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. Salem on Ice, a seasonal rink at Riverfront City Park, appears only in 2017-19 news; salemonice.com did not load, and no current season or City of Salem page was found."
     },
     {
       "key": "OR/Bend",
       "region": "OR",
       "place": "Bend",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -2333,16 +2333,16 @@
       "region": "OR",
       "place": "Medford",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The only Medford ice found is The RRRink, indoor (1349 Center Dr.). The nearest outdoor ice is the Ashland Rotary Centennial Ice Rink in Ashland (its own queue entry), which did not open in 2025-26. No Medford Parks page was read."
     },
     {
       "key": "OR/Hood River",
       "region": "OR",
       "place": "Hood River",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The Hood River Valley Parks + Recreation District parks overview (hoodriverparksandrec.org/parks-overview) lists its parks and facilities (Aquatic Center, Skate Park, pump track) with no ice rink or skating pond, and searches found no outdoor ice in Hood River."
     },
     {
       "key": "OR/Corvallis",

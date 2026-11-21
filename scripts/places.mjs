@@ -100,6 +100,16 @@ export const CLOSED = {
     'Checked 2026-11-21. The city’s ice is The River’s Edge, 700 W. River Dr., which is indoor. The Vander Veer Botanical Park page mentions the lagoon only for fishing; lagoon skating appears only in 2021 radio reports, with no current city page behind it.',
   'IA/Waterloo':
     'Checked 2026-11-21. Waterloo Leisure Services lists only Young Arena (indoor, 125 Commercial St.) for skating; no city page lists outdoor ice. Most "Waterloo outdoor rink" results are Waterloo, Ontario.',
+  'OR/Portland':
+    'Checked 2026-11-21. Lloyd Center, the only permanent rink in the city (indoor), closed in Aug. 2026 (KPTV, Aug. 8, 2026). The seasonal downtown Portland Winter Ice Rink on Naito Parkway ran in 2023-24 and 2024-25, but its site, wintericerinkpdx.com, is now a parked domain and no 2026-27 season was found. OMSI On Ice (Nov. 14, 2026 to Jan. 3, 2027) is indoor synthetic ice. No Portland Parks page listing outdoor ice was found.',
+  'OR/Eugene':
+    'Checked 2026-11-21. Searches found only The Rink Exchange at the Lane Events Center (796 W. 13th Ave.), indoor, which Eugene Weekly (Dec. 2023) called the city\'s only ice rink. No city or park-district page listing outdoor ice was found (none was read).',
+  'OR/Salem':
+    'Checked 2026-11-21. Salem on Ice, a seasonal rink at Riverfront City Park, appears only in 2017-19 news; salemonice.com did not load, and no current season or City of Salem page was found.',
+  'OR/Medford':
+    'Checked 2026-11-21. The only Medford ice found is The RRRink, indoor (1349 Center Dr.). The nearest outdoor ice is the Ashland Rotary Centennial Ice Rink in Ashland (its own queue entry), which did not open in 2025-26. No Medford Parks page was read.',
+  'OR/Hood River':
+    'Checked 2026-11-21. The Hood River Valley Parks + Recreation District parks overview (hoodriverparksandrec.org/parks-overview) lists its parks and facilities (Aquatic Center, Skate Park, pump track) with no ice rink or skating pond, and searches found no outdoor ice in Hood River.',
   'CT/Bridgeport':
     'Checked 2026-11-20. The city-owned rink, Wonderland of Ice on Glenwood Ave, is indoor. No city parks page lists outdoor ice, and the "downtown artificial rink" listing that turns up in search is on a West Virginia tourism site.',
 };

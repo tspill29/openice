@@ -18,6 +18,7 @@ import { region as nh } from './us-nh.mjs';
 import { region as nj } from './us-nj.mjs';
 import { region as ny } from './us-ny.mjs';
 import { region as oh } from './us-oh.mjs';
+import { region as or } from './us-or.mjs';
 import { region as wi } from './us-wi.mjs';
 
-export const regions = [ak, co, ct, ia, id, il, in_, ma, me, mi, mn, mt, nd, ne, nh, nj, ny, oh, wi];
+export const regions = [ak, co, ct, ia, id, il, in_, ma, me, mi, mn, mt, nd, ne, nh, nj, ny, oh, or, wi];
