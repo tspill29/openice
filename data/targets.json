@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 47,
-    "partial": 11,
-    "closed": 3,
-    "todo": 331,
-    "rinks": 122
+    "done": 51,
+    "partial": 12,
+    "closed": 4,
+    "todo": 325,
+    "rinks": 126
   },
   "targets": [
     {
@@ -637,23 +637,23 @@
       "region": "ID",
       "place": "Boise",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. Boise Parks and Recreation skates only at Idaho IceWorld (7072 S. Eisenman Rd.), which is indoor. Downtown’s Glide on Grove (Downtown Boise Association, Grove Plaza) is synthetic ice — sheeted plastic on a platform, per Boise State Public Radio 2023 and Lite 2025 — not ice. No city page lists outdoor ice."
     },
     {
       "key": "ID/Meridian",
       "region": "ID",
       "place": "Meridian",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "ID/Idaho Falls",
       "region": "ID",
       "place": "Idaho Falls",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -661,23 +661,23 @@
       "region": "ID",
       "place": "Pocatello",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added yet. Search summaries say the city’s Parks & Recreation Facilities PDF (pocatello.gov/DocumentCenter/View/3275) lists a winter-only ice rink at Oak St. and Yellowstone Ave. (Westello), but the PDF returns the city’s 404 page, so the listing could not be read. Retry that PDF or ask Parks & Rec (208-234-6232). The nearby Chubbuck rink is a different city. Checked 2026-11-21."
     },
     {
       "key": "ID/Coeur d’Alene",
       "region": "ID",
       "place": "Coeur d’Alene",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "ID/Sun Valley",
       "region": "ID",
       "place": "Sun Valley",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {

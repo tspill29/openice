@@ -74,6 +74,8 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'ID/Boise':
+    'Checked 2026-11-21. Boise Parks and Recreation skates only at Idaho IceWorld (7072 S. Eisenman Rd.), which is indoor. Downtown’s Glide on Grove (Downtown Boise Association, Grove Plaza) is synthetic ice — sheeted plastic on a platform, per Boise State Public Radio 2023 and Lite 2025 — not ice. No city page lists outdoor ice.',
   'IA/Davenport':
     'Checked 2026-11-21. The city’s ice is The River’s Edge, 700 W. River Dr., which is indoor. The Vander Veer Botanical Park page mentions the lagoon only for fishing; lagoon skating appears only in 2021 radio reports, with no current city page behind it.',
   'IA/Waterloo':
@@ -84,6 +86,8 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'ID/Pocatello':
+    'No rink added yet. Search summaries say the city’s Parks & Recreation Facilities PDF (pocatello.gov/DocumentCenter/View/3275) lists a winter-only ice rink at Oak St. and Yellowstone Ave. (Westello), but the PDF returns the city’s 404 page, so the listing could not be read. Retry that PDF or ask Parks & Rec (208-234-6232). The nearby Chubbuck rink is a different city. Checked 2026-11-21.',
   'IA/Des Moines':
     'Brenton Skating Plaza and Greenwood Park pond are in. Older round-ups also name MacRae Park and Witmer Park ponds, but the city’s ice-skating page now names only Greenwood and Brenton. Checked 2026-11-21.',
   'IA/Iowa City':

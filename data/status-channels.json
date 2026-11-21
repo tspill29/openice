@@ -601,6 +601,54 @@
       "source": "https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/86/252?npage=2"
     },
     {
+      "id": "us-id-coeur-d-alene-cda-on-ice",
+      "name": "CDA On Ice",
+      "region": "ID",
+      "city": "Coeur d’Alene",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://cdaonice.com/"
+    },
+    {
+      "id": "us-id-idaho-falls-tautphaus-park",
+      "name": "Tautphaus Park Outdoor Ice Rink",
+      "region": "ID",
+      "city": "Idaho Falls",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"CLOSED FOR SEASON\".",
+      "source": "https://www.idahofallsidaho.gov/572/Winter-Outdoor-Recreation"
+    },
+    {
+      "id": "us-id-meridian-village-rink",
+      "name": "The Village Rink at The Village at Meridian",
+      "region": "ID",
+      "city": "Meridian",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.thevillageatmeridian.com/event/44898-ice-skating"
+    },
+    {
+      "id": "us-id-sun-valley-outdoor-rink",
+      "name": "Sun Valley Outdoor Ice Rink",
+      "region": "ID",
+      "city": "Sun Valley",
+      "kind": "unknown",
+      "maintainer": "resort",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.sunvalley.com/things-to-do/ice-skating/"
+    },
+    {
       "id": "us-il-chicago-gallagher",
       "name": "Gallagher Ice Rink",
       "region": "IL",
