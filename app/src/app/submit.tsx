@@ -2,11 +2,13 @@
 // person promotes it into the dataset by pull request. The form says so, because
 // a contributor deserves to know what happens to their work.
 import { useState } from 'react';
-import { ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import * as Haptics from 'expo-haptics';
+import * as WebBrowser from 'expo-web-browser';
 import { Body, Button, Card, Label, Small } from '@/components/ui';
 import { postSubmission } from '@/lib/api';
+import { config } from '@/lib/config';
 import { currentLocation } from '@/lib/geo';
 import { colors, radius, space, type } from '@/theme';
 
@@ -28,6 +30,7 @@ export default function SubmitScreen() {
   const [values, setValues] = useState<Record<string, string>>({});
   const [coords, setCoords] = useState<string | null>(null);
   const [sending, setSending] = useState(false);
+  const [agreed, setAgreed] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [done, setDone] = useState<string | null>(null);
 
@@ -43,7 +46,7 @@ export default function SubmitScreen() {
   }
 
   async function submit() {
-    if (missing.length) return;
+    if (missing.length || !agreed) return;
     setSending(true);
     setError(null);
 
@@ -91,8 +94,13 @@ export default function SubmitScreen() {
       <Card style={styles.card}>
         <Label>Before you start</Label>
         <Body>
-          Outdoor ice only — indoor rinks aren't what this app is for. And we need somewhere to check
-          it: a page, a listing, a news story. A rink nobody can verify doesn't go in.
+          Outdoor ice only — indoor rinks aren't what this app is for. If there is a page we can
+          check — a parks listing, a news story — give us the link, and the rink goes in confirmed.
+        </Body>
+        <Body>
+          No page for it? Send it anyway. A rink the parks department has never written down is
+          exactly the kind worth having, and it goes in marked as added by a skater until somebody
+          checks it.
         </Body>
       </Card>
 
@@ -132,6 +140,40 @@ export default function SubmitScreen() {
         />
       </Card>
 
+      <Card style={styles.card}>
+        <Label>Before you send</Label>
+        <Body>
+          You keep your copyright. You are giving permission to publish what you send under CC BY
+          4.0, the same licence as the rest of the rink dataset — so anyone may reuse it with
+          credit, including commercially. No name, no account, no email: only a random id for this
+          phone.
+        </Body>
+        <Pressable
+          accessibilityRole="link"
+          accessibilityLabel="Read the contributor terms in full"
+          onPress={() => void WebBrowser.openBrowserAsync(config.contributorTermsUrl)}
+        >
+          <Text style={styles.termsLink}>Read the terms in full ›</Text>
+        </Pressable>
+        <Pressable
+          accessibilityRole="checkbox"
+          accessibilityState={{ checked: agreed }}
+          accessibilityLabel="I agree to the contributor terms"
+          onPress={() => {
+            void Haptics.selectionAsync();
+            setAgreed((prev) => !prev);
+          }}
+          style={styles.agreeRow}
+        >
+          <View style={[styles.box, agreed && styles.boxOn]}>
+            <Text style={styles.boxMark}>{agreed ? '✓' : ''}</Text>
+          </View>
+          <Text style={styles.agreeText}>
+            This is mine to give, and I agree to the contributor terms.
+          </Text>
+        </Pressable>
+      </Card>
+
       {error ? <Text style={styles.error}>{error}</Text> : null}
 
       {missing.length ? (
@@ -140,7 +182,7 @@ export default function SubmitScreen() {
 
       <Button
         title={sending ? 'Sending…' : 'Send it in'}
-        disabled={missing.length > 0 || sending}
+        disabled={missing.length > 0 || sending || !agreed}
         style={missing.length > 0 || sending ? styles.disabled : undefined}
         onPress={() => void submit()}
       />
@@ -195,6 +237,40 @@ const styles = StyleSheet.create({
   coords: {
     ...type.mono,
     color: colors.textSecondary,
+  },
+  termsLink: {
+    ...type.smallStrong,
+    color: colors.accent,
+  },
+  agreeRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: space.md,
+    minHeight: 44,
+  },
+  box: {
+    width: 26,
+    height: 26,
+    borderRadius: radius.sm,
+    borderWidth: 2,
+    borderColor: colors.borderStrong,
+    alignItems: 'center',
+    justifyContent: 'center',
+    backgroundColor: colors.surface,
+  },
+  boxOn: {
+    borderColor: colors.accent,
+    backgroundColor: colors.accent,
+  },
+  boxMark: {
+    ...type.bodyStrong,
+    color: colors.onAccent,
+    lineHeight: 20,
+  },
+  agreeText: {
+    ...type.body,
+    color: colors.text,
+    flex: 1,
   },
   error: {
     ...type.body,

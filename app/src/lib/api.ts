@@ -128,11 +128,22 @@ export function flagCondition(reportId: string, reason: 'wrong' | 'offensive' | 
   });
 }
 
+/**
+ * Send a rink or a correction. `terms_version` is not optional: the Worker
+ * refuses a submission without it, because the terms are what grant the licence
+ * to publish the contribution at all.
+ */
 export function postSubmission(payload: Record<string, unknown>, note?: string, rinkId?: string) {
   return request<{ ok: true; id: string; status: string; message: string }>('/v1/submissions', {
     method: 'POST',
     withDevice: true,
     headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ kind: rinkId ? 'edit' : 'new', rink_id: rinkId, payload, note }),
+    body: JSON.stringify({
+      kind: rinkId ? 'edit' : 'new',
+      rink_id: rinkId,
+      payload,
+      note,
+      terms_version: config.contributorTermsVersion,
+    }),
   });
 }

@@ -8,6 +8,7 @@
     "art": "node scripts/art.mjs",
     "seed": "node scripts/seed.mjs",
     "snapshot": "node scripts/snapshot.mjs",
+    "submissions": "node scripts/submissions.mjs",
     "targets": "node scripts/targets.mjs",
     "status-channels": "node scripts/status-channels.mjs"
   },

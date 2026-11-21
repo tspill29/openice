@@ -64,6 +64,17 @@ const WRITE_LIMITS: Record<string, number> = {
  */
 const PHOTO_MAX_BYTES = 5 * 1024 * 1024;
 
+/**
+ * The contributor terms a submission must be made under. They grant us the CC
+ * BY licence that lets a contribution be published at all, so a submission
+ * without one is refused rather than stored and sorted out later — an
+ * unlicensed contribution in the table is a thing we can never publish.
+ *
+ * Bumping this is a deliberate act: see data/CONTRIBUTOR-TERMS.md. Old
+ * submissions keep the version they were made under.
+ */
+const TERMS_VERSION = '1';
+
 /** Shapes checked before either value reaches the database. */
 const PHOTO_KEY = /^[0-9a-f]{32}$/;
 const REPORT_ID = /^[0-9a-f-]{36}$/;
@@ -396,6 +407,17 @@ async function postSubmission(request: Request, env: Env): Promise<Response> {
   const payload = JSON.stringify(body.payload);
   if (payload.length > 8000) throw new HttpError(400, 'payload is too large');
 
+  // No grant, no submission. The client shows the terms and sends back the
+  // version it showed; anything else means we would be holding content we have
+  // no right to publish.
+  const terms = str(body.terms_version, 'terms_version', { max: 8, required: true });
+  if (terms !== TERMS_VERSION) {
+    throw new HttpError(
+      409,
+      `Those contributor terms are out of date. This app needs version ${TERMS_VERSION} — update it and try again.`,
+    );
+  }
+
   if (kind === 'edit' && rinkId) {
     const exists = await env.DB.prepare('SELECT 1 FROM rink WHERE id = ?').bind(rinkId).first();
     if (!exists) throw new HttpError(404, 'No such rink to correct');
@@ -405,12 +427,14 @@ async function postSubmission(request: Request, env: Env): Promise<Response> {
 
   const id = crypto.randomUUID();
   await env.DB.prepare(
-    'INSERT INTO submission (id, kind, rink_id, payload, device_id, note) VALUES (?, ?, ?, ?, ?, ?)',
+    'INSERT INTO submission (id, kind, rink_id, payload, device_id, note, terms_version) VALUES (?, ?, ?, ?, ?, ?, ?)',
   )
-    .bind(id, kind, rinkId, payload, device, note)
+    .bind(id, kind, rinkId, payload, device, note, terms)
     .run();
 
   // Nothing goes live from here. Say so, so the app can say so too.
+  // When it does go live it is marked as contributed, not passed off as a
+  // parks department's word — see data/CONTRIBUTOR-TERMS.md.
   return json(
     { ok: true, id, status: 'pending', message: 'Thanks — a person reviews every submission before it reaches the map.' },
     { status: 201 },
@@ -531,6 +555,15 @@ async function route(request: Request, env: Env): Promise<Response> {
   if (path === '/v1/snapshot' && method === 'GET') return getSnapshot(request);
   if (path === '/v1/rinks' && method === 'GET') return listRinks(url, env);
   if (path === '/v1/submissions' && method === 'POST') return postSubmission(request, env);
+
+  if (path === '/v1/contributor-terms' && isRead) {
+    return json({
+      version: TERMS_VERSION,
+      url: 'https://github.com/fjallout/openice/blob/main/data/CONTRIBUTOR-TERMS.md',
+      summary:
+        'You keep your copyright. You grant permission to publish what you send under CC BY 4.0, the same licence as the rest of the rink dataset. No name, no account, no email — only a random id for your phone.',
+    });
+  }
 
 
   // Serving a photo and attaching one. Keys and report ids are checked by shape

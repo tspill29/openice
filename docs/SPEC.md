@@ -146,6 +146,20 @@ not travel with the picture. The Worker checks the magic bytes rather than the
 `content-type` header, caps the body at 5 MB, and only the device that wrote the
 report may attach to it, once.
 
+### Contributions
+
+A skater can send a rink or a correction. That goes to `submission` in D1 as
+`pending`, and `npm run submissions` is the review queue — list, accept, reject.
+Accepting marks the row; it does not put a rink on the map, because the dataset
+is files in git. Write the record, seed, validate, then mark it accepted, in
+that order, so the queue never claims something is live that is not.
+
+Every submission carries the version of `data/CONTRIBUTOR-TERMS.md` it was made
+under, and the Worker refuses one that does not: the terms are the CC BY grant
+that makes publishing the contribution lawful, and an unlicensed row is one we
+could never use. A row with no version predates the terms and must not be
+published — `npm run submissions` shouts about those.
+
 **Open before submission:** nothing on the moderation side — `openice@fjallout.com`
 went live on 2026-11-20 as a Zoho alias on the `trey@fjallout.com` mailbox, so the
 published contact reaches a read inbox. Outstanding from the account checklist: the Paid Apps Agreement

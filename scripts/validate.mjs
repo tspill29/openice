@@ -91,8 +91,35 @@ for (const file of files) {
       }
     }
 
-    // A rink nobody can point to is not in the dataset. Schema requires >=1 source;
-    // this catches a source that is present but useless.
+    /*
+     * Where the rink came from decides what it must carry.
+     *
+     * A 'published' rink cites at least one operator page — that is rule 1 and
+     * it is the default, so a record that says nothing is held to it.
+     *
+     * A 'contributed' rink came from a skater through the app. There is no page
+     * to cite, which is the whole point: the rinks with no operator at all are
+     * exactly the ones only a skater can add. It carries a date instead, and the
+     * app marks it as unconfirmed so nobody reads it as a parks department's word.
+     */
+    const provenance = rink.provenance ?? 'published';
+    if (provenance === 'contributed') {
+      if (!rink.contributed_at) {
+        problems.push(`${at}: contributed rinks need contributed_at (the day it was accepted)`);
+      }
+      if (rink.verified_at && rink.sources.length === 0) {
+        problems.push(`${at}: verified_at says a person confirmed it, so it needs the source they confirmed against`);
+      }
+    } else if (rink.sources.length === 0) {
+      problems.push(`${at}: a published rink must cite at least one source (AGENTS.md rule 1)`);
+    }
+
+    if (rink.contributed_at && provenance !== 'contributed') {
+      problems.push(`${at}: contributed_at is set but provenance is '${provenance}'`);
+    }
+
+    // A rink nobody can point to is not in the dataset. This catches a source
+    // that is present but useless.
     for (const [i, src] of rink.sources.entries()) {
       if (!/^https?:\/\//.test(src.url)) {
         problems.push(`${at}: sources[${i}].url is not an http(s) URL`);

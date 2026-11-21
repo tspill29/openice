@@ -123,6 +123,7 @@ export default function RinkScreen() {
           {rink.cost !== 'unknown' ? <Chip label={COST_LABEL[rink.cost]} /> : null}
           {rink.sheets > 1 ? <Chip label={`${rink.sheets} sheets`} /> : null}
           {playable(rink) ? <Chip label="Hockey" tone="accent" /> : null}
+          {rink.provenance === 'contributed' ? <Chip label="From a skater" tone="fair" /> : null}
           {rink.status !== 'active' && rink.status !== 'seasonal' ? (
             <Chip label={STATUS_LABEL[rink.status]} tone={rink.status === 'closed' ? 'poor' : 'fair'} />
           ) : null}
@@ -288,11 +289,20 @@ export default function RinkScreen() {
         {/* The dataset's promise: you can always see where a rink came from. */}
         <Card style={styles.card}>
           <Label>Where this came from</Label>
-          <Body>
-            {rink.verified_at
-              ? `Last checked by a person on ${rink.verified_at}.`
-              : 'Not yet checked by a person.'}
-          </Body>
+          {rink.provenance === 'contributed' ? (
+            <Body>
+              {`A skater added this one through the app${rink.contributed_at ? ` on ${rink.contributed_at}` : ''}. `}
+              {rink.verified_at
+                ? `Somebody checked it against a published page on ${rink.verified_at}.`
+                : 'Nobody has checked it against a published page yet, so treat it as one person’s word.'}
+            </Body>
+          ) : (
+            <Body>
+              {rink.verified_at
+                ? `Last checked by a person on ${rink.verified_at}.`
+                : 'Not yet checked by a person.'}
+            </Body>
+          )}
           {rink.sources.map((source) => (
             <Row
               key={source.url + source.name}

@@ -18,8 +18,15 @@ Read `docs/SPEC.md` first. It is short and it is the contract.
 
 ## Rules that are not style preferences
 
-1. **Every rink cites a source.** No rink enters the dataset from memory or from
-   a model's recollection. `sources[]` is required and the validator enforces it.
+1. **Every rink cites a source — unless a skater sent it.** No rink enters the
+   dataset from memory or from a model's recollection. A `published` rink (the
+   default) must cite at least one operator page and the validator enforces it.
+   A `contributed` rink came from a real person through the app: it carries
+   `provenance: 'contributed'` and `contributed_at`, may have no sources, and
+   the app marks it "From a skater" until somebody checks it. That exception
+   exists because the rinks nobody has written down — the neighbourhood flood,
+   the pond everyone uses — can only arrive that way. It is not a licence to
+   invent one: a contributed rink traces to a submission row in D1.
 2. **Coordinates are geocoded, never typed.** `scripts/seed.mjs` resolves them
    through Nominatim, bounded to the region's own box, and caches the result. A
    rink that will not geocode goes in `data/rinks/_pending.json`, not in the

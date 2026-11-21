@@ -42,6 +42,13 @@ export type Rink = {
   url?: string;
   notes?: string;
   photos?: Photo[];
+  /**
+   * Where the rink came from. 'published' cites an operator page; 'contributed'
+   * came from a skater through the app and is shown as unconfirmed until
+   * somebody checks it. Absent means published.
+   */
+  provenance?: 'published' | 'contributed';
+  contributed_at?: string;
   sources: Source[];
   status: RinkStatus;
   verified_at?: string;

@@ -53,7 +53,11 @@ export const RinkCard = memo(function RinkCard({ rink, distanceMi, rating, saved
             <RinkPhoto id={rink.id} kind={rink.kind} boards={rink.boards} height={148} />
             <View style={styles.photoChips}>
               {playable(rink) ? <Chip label="Hockey" tone="accent" /> : null}
-              {rink.status === 'unverified' ? <Chip label="Unconfirmed" tone="fair" /> : null}
+              {rink.provenance === 'contributed' ? (
+                <Chip label="From a skater" tone="fair" />
+              ) : rink.status === 'unverified' ? (
+                <Chip label="Unconfirmed" tone="fair" />
+              ) : null}
               {rink.status === 'closed' ? <Chip label="Closed" tone="poor" /> : null}
             </View>
           </View>

@@ -23,6 +23,15 @@ export const config = {
    */
   contactEmail: 'openice@fjallout.com',
 
+  /**
+   * The contributor terms a submission is made under. The Worker refuses any
+   * submission that does not carry a version, because an unlicensed
+   * contribution is one we could never publish. Bump only together with
+   * data/CONTRIBUTOR-TERMS.md and TERMS_VERSION in the Worker.
+   */
+  contributorTermsVersion: '1',
+  contributorTermsUrl: 'https://github.com/fjallout/openice/blob/main/data/CONTRIBUTOR-TERMS.md',
+
   /** Open-Meteo needs no key and asks for no identity. */
   weatherBase: 'https://api.open-meteo.com/v1/forecast',
 
