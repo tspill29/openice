@@ -1,0 +1,3148 @@
+{
+  "summary": {
+    "places": 392,
+    "done": 43,
+    "partial": 5,
+    "closed": 0,
+    "todo": 344,
+    "rinks": 110
+  },
+  "targets": [
+    {
+      "key": "AK/Anchorage",
+      "region": "AK",
+      "place": "Anchorage",
+      "rinks": 8,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "AK/Fairbanks",
+      "region": "AK",
+      "place": "Fairbanks",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AK/Juneau",
+      "region": "AK",
+      "place": "Juneau",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AK/Wasilla",
+      "region": "AK",
+      "place": "Wasilla",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AK/Palmer",
+      "region": "AK",
+      "place": "Palmer",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AK/Soldotna",
+      "region": "AK",
+      "place": "Soldotna",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AK/Kenai",
+      "region": "AK",
+      "place": "Kenai",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AK/Homer",
+      "region": "AK",
+      "place": "Homer",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AK/Sitka",
+      "region": "AK",
+      "place": "Sitka",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AK/Eagle River",
+      "region": "AK",
+      "place": "Eagle River",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CO/Denver",
+      "region": "CO",
+      "place": "Denver",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Colorado Springs",
+      "region": "CO",
+      "place": "Colorado Springs",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Boulder",
+      "region": "CO",
+      "place": "Boulder",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CO/Fort Collins",
+      "region": "CO",
+      "place": "Fort Collins",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Aurora",
+      "region": "CO",
+      "place": "Aurora",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Lakewood",
+      "region": "CO",
+      "place": "Lakewood",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Longmont",
+      "region": "CO",
+      "place": "Longmont",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Loveland",
+      "region": "CO",
+      "place": "Loveland",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Durango",
+      "region": "CO",
+      "place": "Durango",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CO/Steamboat Springs",
+      "region": "CO",
+      "place": "Steamboat Springs",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CO/Breckenridge",
+      "region": "CO",
+      "place": "Breckenridge",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CO/Frisco",
+      "region": "CO",
+      "place": "Frisco",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CO/Leadville",
+      "region": "CO",
+      "place": "Leadville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CO/Grand Lake",
+      "region": "CO",
+      "place": "Grand Lake",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CO/Buena Vista",
+      "region": "CO",
+      "place": "Buena Vista",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CO/Salida",
+      "region": "CO",
+      "place": "Salida",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CO/Gunnison",
+      "region": "CO",
+      "place": "Gunnison",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Vail",
+      "region": "CO",
+      "place": "Vail",
+      "rinks": 2,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Aspen",
+      "region": "CO",
+      "place": "Aspen",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Telluride",
+      "region": "CO",
+      "place": "Telluride",
+      "rinks": 2,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Crested Butte",
+      "region": "CO",
+      "place": "Crested Butte",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Evergreen",
+      "region": "CO",
+      "place": "Evergreen",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Parker",
+      "region": "CO",
+      "place": "Parker",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Louisville",
+      "region": "CO",
+      "place": "Louisville",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Silverthorne",
+      "region": "CO",
+      "place": "Silverthorne",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Dillon",
+      "region": "CO",
+      "place": "Dillon",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Keystone",
+      "region": "CO",
+      "place": "Keystone",
+      "rinks": 2,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Winter Park",
+      "region": "CO",
+      "place": "Winter Park",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Estes Park",
+      "region": "CO",
+      "place": "Estes Park",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Woodland Park",
+      "region": "CO",
+      "place": "Woodland Park",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Alamosa",
+      "region": "CO",
+      "place": "Alamosa",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Silverton",
+      "region": "CO",
+      "place": "Silverton",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Lake City",
+      "region": "CO",
+      "place": "Lake City",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Glenwood Springs",
+      "region": "CO",
+      "place": "Glenwood Springs",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Pagosa Springs",
+      "region": "CO",
+      "place": "Pagosa Springs",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Idaho Springs",
+      "region": "CO",
+      "place": "Idaho Springs",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Nederland",
+      "region": "CO",
+      "place": "Nederland",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Mountain Village",
+      "region": "CO",
+      "place": "Mountain Village",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Snowmass Village",
+      "region": "CO",
+      "place": "Snowmass Village",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Avon",
+      "region": "CO",
+      "place": "Avon",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "CO/Fort Morgan",
+      "region": "CO",
+      "place": "Fort Morgan",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CO/Greeley",
+      "region": "CO",
+      "place": "Greeley",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CO/Montrose",
+      "region": "CO",
+      "place": "Montrose",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CO/Cañon City",
+      "region": "CO",
+      "place": "Cañon City",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CT/Hartford",
+      "region": "CT",
+      "place": "Hartford",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CT/New Haven",
+      "region": "CT",
+      "place": "New Haven",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CT/Bridgeport",
+      "region": "CT",
+      "place": "Bridgeport",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CT/Stamford",
+      "region": "CT",
+      "place": "Stamford",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CT/Waterbury",
+      "region": "CT",
+      "place": "Waterbury",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CT/West Hartford",
+      "region": "CT",
+      "place": "West Hartford",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CT/Greenwich",
+      "region": "CT",
+      "place": "Greenwich",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CT/Norwalk",
+      "region": "CT",
+      "place": "Norwalk",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CT/Danbury",
+      "region": "CT",
+      "place": "Danbury",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CT/Simsbury",
+      "region": "CT",
+      "place": "Simsbury",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CT/Litchfield",
+      "region": "CT",
+      "place": "Litchfield",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "CT/New Britain",
+      "region": "CT",
+      "place": "New Britain",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IA/Des Moines",
+      "region": "IA",
+      "place": "Des Moines",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IA/Cedar Rapids",
+      "region": "IA",
+      "place": "Cedar Rapids",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IA/Davenport",
+      "region": "IA",
+      "place": "Davenport",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IA/Iowa City",
+      "region": "IA",
+      "place": "Iowa City",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IA/Waterloo",
+      "region": "IA",
+      "place": "Waterloo",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IA/Dubuque",
+      "region": "IA",
+      "place": "Dubuque",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IA/Ames",
+      "region": "IA",
+      "place": "Ames",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IA/Sioux City",
+      "region": "IA",
+      "place": "Sioux City",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IA/Council Bluffs",
+      "region": "IA",
+      "place": "Council Bluffs",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IA/Mason City",
+      "region": "IA",
+      "place": "Mason City",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IA/Cedar Falls",
+      "region": "IA",
+      "place": "Cedar Falls",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IA/Marion",
+      "region": "IA",
+      "place": "Marion",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ID/Boise",
+      "region": "ID",
+      "place": "Boise",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ID/Meridian",
+      "region": "ID",
+      "place": "Meridian",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ID/Idaho Falls",
+      "region": "ID",
+      "place": "Idaho Falls",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ID/Pocatello",
+      "region": "ID",
+      "place": "Pocatello",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ID/Coeur d’Alene",
+      "region": "ID",
+      "place": "Coeur d’Alene",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ID/Sun Valley",
+      "region": "ID",
+      "place": "Sun Valley",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ID/McCall",
+      "region": "ID",
+      "place": "McCall",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ID/Moscow",
+      "region": "ID",
+      "place": "Moscow",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ID/Twin Falls",
+      "region": "ID",
+      "place": "Twin Falls",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ID/Sandpoint",
+      "region": "ID",
+      "place": "Sandpoint",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ID/Hailey",
+      "region": "ID",
+      "place": "Hailey",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ID/Rexburg",
+      "region": "ID",
+      "place": "Rexburg",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IL/Chicago",
+      "region": "IL",
+      "place": "Chicago",
+      "rinks": 7,
+      "status": "partial",
+      "note": "The six Park District outdoor rinks are in. Private and suburban rinks around the city are not."
+    },
+    {
+      "key": "IL/Naperville",
+      "region": "IL",
+      "place": "Naperville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IL/Rockford",
+      "region": "IL",
+      "place": "Rockford",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IL/Evanston",
+      "region": "IL",
+      "place": "Evanston",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "IL/Peoria",
+      "region": "IL",
+      "place": "Peoria",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IL/Champaign",
+      "region": "IL",
+      "place": "Champaign",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IL/Springfield",
+      "region": "IL",
+      "place": "Springfield",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IL/Aurora",
+      "region": "IL",
+      "place": "Aurora",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IL/Schaumburg",
+      "region": "IL",
+      "place": "Schaumburg",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IL/Arlington Heights",
+      "region": "IL",
+      "place": "Arlington Heights",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IL/Oak Park",
+      "region": "IL",
+      "place": "Oak Park",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IL/Glencoe",
+      "region": "IL",
+      "place": "Glencoe",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "IL/Rosemont",
+      "region": "IL",
+      "place": "Rosemont",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "IL/Wilmette",
+      "region": "IL",
+      "place": "Wilmette",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IL/Highland Park",
+      "region": "IL",
+      "place": "Highland Park",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IL/Skokie",
+      "region": "IL",
+      "place": "Skokie",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IN/Indianapolis",
+      "region": "IN",
+      "place": "Indianapolis",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IN/Fort Wayne",
+      "region": "IN",
+      "place": "Fort Wayne",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IN/South Bend",
+      "region": "IN",
+      "place": "South Bend",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IN/Evansville",
+      "region": "IN",
+      "place": "Evansville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IN/Carmel",
+      "region": "IN",
+      "place": "Carmel",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IN/Fishers",
+      "region": "IN",
+      "place": "Fishers",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IN/Bloomington",
+      "region": "IN",
+      "place": "Bloomington",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IN/Valparaiso",
+      "region": "IN",
+      "place": "Valparaiso",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IN/Elkhart",
+      "region": "IN",
+      "place": "Elkhart",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IN/Hammond",
+      "region": "IN",
+      "place": "Hammond",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IN/Michigan City",
+      "region": "IN",
+      "place": "Michigan City",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "IN/Lafayette",
+      "region": "IN",
+      "place": "Lafayette",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MA/Boston",
+      "region": "MA",
+      "place": "Boston",
+      "rinks": 1,
+      "status": "partial",
+      "note": "Frog Pond only. The DCR rinks in Boston have not been checked."
+    },
+    {
+      "key": "MA/Worcester",
+      "region": "MA",
+      "place": "Worcester",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MA/Springfield",
+      "region": "MA",
+      "place": "Springfield",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MA/Cambridge",
+      "region": "MA",
+      "place": "Cambridge",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MA/Somerville",
+      "region": "MA",
+      "place": "Somerville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MA/Brookline",
+      "region": "MA",
+      "place": "Brookline",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MA/Lowell",
+      "region": "MA",
+      "place": "Lowell",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MA/Newton",
+      "region": "MA",
+      "place": "Newton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MA/Framingham",
+      "region": "MA",
+      "place": "Framingham",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MA/Pittsfield",
+      "region": "MA",
+      "place": "Pittsfield",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MA/Quincy",
+      "region": "MA",
+      "place": "Quincy",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MA/Medford",
+      "region": "MA",
+      "place": "Medford",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MA/Arlington",
+      "region": "MA",
+      "place": "Arlington",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MA/Northampton",
+      "region": "MA",
+      "place": "Northampton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ME/Portland",
+      "region": "ME",
+      "place": "Portland",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ME/Lewiston",
+      "region": "ME",
+      "place": "Lewiston",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ME/Bangor",
+      "region": "ME",
+      "place": "Bangor",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ME/Augusta",
+      "region": "ME",
+      "place": "Augusta",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ME/Brunswick",
+      "region": "ME",
+      "place": "Brunswick",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ME/Camden",
+      "region": "ME",
+      "place": "Camden",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ME/Scarborough",
+      "region": "ME",
+      "place": "Scarborough",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ME/Kennebunk",
+      "region": "ME",
+      "place": "Kennebunk",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ME/Presque Isle",
+      "region": "ME",
+      "place": "Presque Isle",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ME/Rangeley",
+      "region": "ME",
+      "place": "Rangeley",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ME/Bath",
+      "region": "ME",
+      "place": "Bath",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ME/Waterville",
+      "region": "ME",
+      "place": "Waterville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ME/Orono",
+      "region": "ME",
+      "place": "Orono",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ME/Carrabassett Valley",
+      "region": "ME",
+      "place": "Carrabassett Valley",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Detroit",
+      "region": "MI",
+      "place": "Detroit",
+      "rinks": 1,
+      "status": "partial",
+      "note": "Campus Martius only. Detroit Parks & Recreation has not been checked."
+    },
+    {
+      "key": "MI/Grand Rapids",
+      "region": "MI",
+      "place": "Grand Rapids",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Ann Arbor",
+      "region": "MI",
+      "place": "Ann Arbor",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Lansing",
+      "region": "MI",
+      "place": "Lansing",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Traverse City",
+      "region": "MI",
+      "place": "Traverse City",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Marquette",
+      "region": "MI",
+      "place": "Marquette",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Kalamazoo",
+      "region": "MI",
+      "place": "Kalamazoo",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Flint",
+      "region": "MI",
+      "place": "Flint",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Midland",
+      "region": "MI",
+      "place": "Midland",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Houghton",
+      "region": "MI",
+      "place": "Houghton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Petoskey",
+      "region": "MI",
+      "place": "Petoskey",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Royal Oak",
+      "region": "MI",
+      "place": "Royal Oak",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Sterling Heights",
+      "region": "MI",
+      "place": "Sterling Heights",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "MI/Harrison Township",
+      "region": "MI",
+      "place": "Harrison Township",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "MI/Rochester",
+      "region": "MI",
+      "place": "Rochester",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "MI/Farmington",
+      "region": "MI",
+      "place": "Farmington",
+      "rinks": 1,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "MI/Dearborn",
+      "region": "MI",
+      "place": "Dearborn",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Livonia",
+      "region": "MI",
+      "place": "Livonia",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Saginaw",
+      "region": "MI",
+      "place": "Saginaw",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Escanaba",
+      "region": "MI",
+      "place": "Escanaba",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Sault Ste. Marie",
+      "region": "MI",
+      "place": "Sault Ste. Marie",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MI/Holland",
+      "region": "MI",
+      "place": "Holland",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Minneapolis",
+      "region": "MN",
+      "place": "Minneapolis",
+      "rinks": 21,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "MN/Saint Paul",
+      "region": "MN",
+      "place": "Saint Paul",
+      "rinks": 8,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "MN/Duluth",
+      "region": "MN",
+      "place": "Duluth",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Rochester",
+      "region": "MN",
+      "place": "Rochester",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Bloomington",
+      "region": "MN",
+      "place": "Bloomington",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/St. Cloud",
+      "region": "MN",
+      "place": "St. Cloud",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Edina",
+      "region": "MN",
+      "place": "Edina",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Eagan",
+      "region": "MN",
+      "place": "Eagan",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Woodbury",
+      "region": "MN",
+      "place": "Woodbury",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Plymouth",
+      "region": "MN",
+      "place": "Plymouth",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Maple Grove",
+      "region": "MN",
+      "place": "Maple Grove",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Brooklyn Park",
+      "region": "MN",
+      "place": "Brooklyn Park",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Burnsville",
+      "region": "MN",
+      "place": "Burnsville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Minnetonka",
+      "region": "MN",
+      "place": "Minnetonka",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Hopkins",
+      "region": "MN",
+      "place": "Hopkins",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Roseville",
+      "region": "MN",
+      "place": "Roseville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/White Bear Lake",
+      "region": "MN",
+      "place": "White Bear Lake",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Moorhead",
+      "region": "MN",
+      "place": "Moorhead",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Hibbing",
+      "region": "MN",
+      "place": "Hibbing",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Warroad",
+      "region": "MN",
+      "place": "Warroad",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Eveleth",
+      "region": "MN",
+      "place": "Eveleth",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Bemidji",
+      "region": "MN",
+      "place": "Bemidji",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Mankato",
+      "region": "MN",
+      "place": "Mankato",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Winona",
+      "region": "MN",
+      "place": "Winona",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Grand Rapids",
+      "region": "MN",
+      "place": "Grand Rapids",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Stillwater",
+      "region": "MN",
+      "place": "Stillwater",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Shoreview",
+      "region": "MN",
+      "place": "Shoreview",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Apple Valley",
+      "region": "MN",
+      "place": "Apple Valley",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Blaine",
+      "region": "MN",
+      "place": "Blaine",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MN/Richfield",
+      "region": "MN",
+      "place": "Richfield",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MT/Billings",
+      "region": "MT",
+      "place": "Billings",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MT/Missoula",
+      "region": "MT",
+      "place": "Missoula",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MT/Great Falls",
+      "region": "MT",
+      "place": "Great Falls",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MT/Bozeman",
+      "region": "MT",
+      "place": "Bozeman",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MT/Butte",
+      "region": "MT",
+      "place": "Butte",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MT/Helena",
+      "region": "MT",
+      "place": "Helena",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MT/Kalispell",
+      "region": "MT",
+      "place": "Kalispell",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MT/Whitefish",
+      "region": "MT",
+      "place": "Whitefish",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MT/Havre",
+      "region": "MT",
+      "place": "Havre",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MT/Anaconda",
+      "region": "MT",
+      "place": "Anaconda",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MT/Columbia Falls",
+      "region": "MT",
+      "place": "Columbia Falls",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MT/Livingston",
+      "region": "MT",
+      "place": "Livingston",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ND/Bismarck",
+      "region": "ND",
+      "place": "Bismarck",
+      "rinks": 7,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "ND/Fargo",
+      "region": "ND",
+      "place": "Fargo",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ND/Grand Forks",
+      "region": "ND",
+      "place": "Grand Forks",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ND/Minot",
+      "region": "ND",
+      "place": "Minot",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ND/West Fargo",
+      "region": "ND",
+      "place": "West Fargo",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ND/Williston",
+      "region": "ND",
+      "place": "Williston",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ND/Dickinson",
+      "region": "ND",
+      "place": "Dickinson",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ND/Jamestown",
+      "region": "ND",
+      "place": "Jamestown",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ND/Devils Lake",
+      "region": "ND",
+      "place": "Devils Lake",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ND/Mandan",
+      "region": "ND",
+      "place": "Mandan",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NE/Omaha",
+      "region": "NE",
+      "place": "Omaha",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NE/Lincoln",
+      "region": "NE",
+      "place": "Lincoln",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NE/Bellevue",
+      "region": "NE",
+      "place": "Bellevue",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NE/Grand Island",
+      "region": "NE",
+      "place": "Grand Island",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NE/Kearney",
+      "region": "NE",
+      "place": "Kearney",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NE/Norfolk",
+      "region": "NE",
+      "place": "Norfolk",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NE/Hastings",
+      "region": "NE",
+      "place": "Hastings",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NE/North Platte",
+      "region": "NE",
+      "place": "North Platte",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NE/Columbus",
+      "region": "NE",
+      "place": "Columbus",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NE/Scottsbluff",
+      "region": "NE",
+      "place": "Scottsbluff",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NH/Manchester",
+      "region": "NH",
+      "place": "Manchester",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NH/Nashua",
+      "region": "NH",
+      "place": "Nashua",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NH/Concord",
+      "region": "NH",
+      "place": "Concord",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NH/Keene",
+      "region": "NH",
+      "place": "Keene",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NH/Portsmouth",
+      "region": "NH",
+      "place": "Portsmouth",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NH/Dover",
+      "region": "NH",
+      "place": "Dover",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NH/Laconia",
+      "region": "NH",
+      "place": "Laconia",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NH/North Conway",
+      "region": "NH",
+      "place": "North Conway",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NH/Hanover",
+      "region": "NH",
+      "place": "Hanover",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NH/Berlin",
+      "region": "NH",
+      "place": "Berlin",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NH/Jackson",
+      "region": "NH",
+      "place": "Jackson",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NH/Lebanon",
+      "region": "NH",
+      "place": "Lebanon",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NJ/Newark",
+      "region": "NJ",
+      "place": "Newark",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NJ/Jersey City",
+      "region": "NJ",
+      "place": "Jersey City",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NJ/Princeton",
+      "region": "NJ",
+      "place": "Princeton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NJ/Morristown",
+      "region": "NJ",
+      "place": "Morristown",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NJ/Hoboken",
+      "region": "NJ",
+      "place": "Hoboken",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NJ/Montclair",
+      "region": "NJ",
+      "place": "Montclair",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NJ/Toms River",
+      "region": "NJ",
+      "place": "Toms River",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NJ/Cherry Hill",
+      "region": "NJ",
+      "place": "Cherry Hill",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NJ/Paramus",
+      "region": "NJ",
+      "place": "Paramus",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NJ/Summit",
+      "region": "NJ",
+      "place": "Summit",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NJ/Mahwah",
+      "region": "NJ",
+      "place": "Mahwah",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NJ/Ridgewood",
+      "region": "NJ",
+      "place": "Ridgewood",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Buffalo",
+      "region": "NY",
+      "place": "Buffalo",
+      "rinks": 1,
+      "status": "partial",
+      "note": "Canalside only. Buffalo city parks have not been checked."
+    },
+    {
+      "key": "NY/Rochester",
+      "region": "NY",
+      "place": "Rochester",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Syracuse",
+      "region": "NY",
+      "place": "Syracuse",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Albany",
+      "region": "NY",
+      "place": "Albany",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/New York",
+      "region": "NY",
+      "place": "New York",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Lake Placid",
+      "region": "NY",
+      "place": "Lake Placid",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Saranac Lake",
+      "region": "NY",
+      "place": "Saranac Lake",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Potsdam",
+      "region": "NY",
+      "place": "Potsdam",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Watertown",
+      "region": "NY",
+      "place": "Watertown",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Utica",
+      "region": "NY",
+      "place": "Utica",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Ithaca",
+      "region": "NY",
+      "place": "Ithaca",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Plattsburgh",
+      "region": "NY",
+      "place": "Plattsburgh",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Binghamton",
+      "region": "NY",
+      "place": "Binghamton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Schenectady",
+      "region": "NY",
+      "place": "Schenectady",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Oswego",
+      "region": "NY",
+      "place": "Oswego",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Canton",
+      "region": "NY",
+      "place": "Canton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Niagara Falls",
+      "region": "NY",
+      "place": "Niagara Falls",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Yonkers",
+      "region": "NY",
+      "place": "Yonkers",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/White Plains",
+      "region": "NY",
+      "place": "White Plains",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NY/Lake George",
+      "region": "NY",
+      "place": "Lake George",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OH/Cleveland",
+      "region": "OH",
+      "place": "Cleveland",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OH/Columbus",
+      "region": "OH",
+      "place": "Columbus",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OH/Cincinnati",
+      "region": "OH",
+      "place": "Cincinnati",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OH/Toledo",
+      "region": "OH",
+      "place": "Toledo",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OH/Akron",
+      "region": "OH",
+      "place": "Akron",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OH/Dayton",
+      "region": "OH",
+      "place": "Dayton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OH/Youngstown",
+      "region": "OH",
+      "place": "Youngstown",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OH/Kent",
+      "region": "OH",
+      "place": "Kent",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OH/Cuyahoga Falls",
+      "region": "OH",
+      "place": "Cuyahoga Falls",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OH/Lakewood",
+      "region": "OH",
+      "place": "Lakewood",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OH/Shaker Heights",
+      "region": "OH",
+      "place": "Shaker Heights",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OH/Sylvania",
+      "region": "OH",
+      "place": "Sylvania",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OR/Portland",
+      "region": "OR",
+      "place": "Portland",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OR/Eugene",
+      "region": "OR",
+      "place": "Eugene",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OR/Salem",
+      "region": "OR",
+      "place": "Salem",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OR/Bend",
+      "region": "OR",
+      "place": "Bend",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OR/Medford",
+      "region": "OR",
+      "place": "Medford",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OR/Hood River",
+      "region": "OR",
+      "place": "Hood River",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OR/Corvallis",
+      "region": "OR",
+      "place": "Corvallis",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OR/Klamath Falls",
+      "region": "OR",
+      "place": "Klamath Falls",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OR/Ashland",
+      "region": "OR",
+      "place": "Ashland",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OR/Sunriver",
+      "region": "OR",
+      "place": "Sunriver",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OR/La Grande",
+      "region": "OR",
+      "place": "La Grande",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "OR/Baker City",
+      "region": "OR",
+      "place": "Baker City",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PA/Philadelphia",
+      "region": "PA",
+      "place": "Philadelphia",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PA/Pittsburgh",
+      "region": "PA",
+      "place": "Pittsburgh",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PA/Erie",
+      "region": "PA",
+      "place": "Erie",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PA/Scranton",
+      "region": "PA",
+      "place": "Scranton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PA/Allentown",
+      "region": "PA",
+      "place": "Allentown",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PA/State College",
+      "region": "PA",
+      "place": "State College",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PA/Bethlehem",
+      "region": "PA",
+      "place": "Bethlehem",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PA/Wilkes-Barre",
+      "region": "PA",
+      "place": "Wilkes-Barre",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PA/Harrisburg",
+      "region": "PA",
+      "place": "Harrisburg",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PA/Altoona",
+      "region": "PA",
+      "place": "Altoona",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PA/Johnstown",
+      "region": "PA",
+      "place": "Johnstown",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PA/Meadville",
+      "region": "PA",
+      "place": "Meadville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "RI/Providence",
+      "region": "RI",
+      "place": "Providence",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "RI/Warwick",
+      "region": "RI",
+      "place": "Warwick",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "RI/Cranston",
+      "region": "RI",
+      "place": "Cranston",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "RI/Pawtucket",
+      "region": "RI",
+      "place": "Pawtucket",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "RI/Newport",
+      "region": "RI",
+      "place": "Newport",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "RI/Woonsocket",
+      "region": "RI",
+      "place": "Woonsocket",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "RI/South Kingstown",
+      "region": "RI",
+      "place": "South Kingstown",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "RI/Smithfield",
+      "region": "RI",
+      "place": "Smithfield",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SD/Sioux Falls",
+      "region": "SD",
+      "place": "Sioux Falls",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SD/Rapid City",
+      "region": "SD",
+      "place": "Rapid City",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SD/Aberdeen",
+      "region": "SD",
+      "place": "Aberdeen",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SD/Brookings",
+      "region": "SD",
+      "place": "Brookings",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SD/Watertown",
+      "region": "SD",
+      "place": "Watertown",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SD/Huron",
+      "region": "SD",
+      "place": "Huron",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SD/Mitchell",
+      "region": "SD",
+      "place": "Mitchell",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SD/Pierre",
+      "region": "SD",
+      "place": "Pierre",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SD/Yankton",
+      "region": "SD",
+      "place": "Yankton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SD/Spearfish",
+      "region": "SD",
+      "place": "Spearfish",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "UT/Salt Lake City",
+      "region": "UT",
+      "place": "Salt Lake City",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "UT/Provo",
+      "region": "UT",
+      "place": "Provo",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "UT/Ogden",
+      "region": "UT",
+      "place": "Ogden",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "UT/Park City",
+      "region": "UT",
+      "place": "Park City",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "UT/West Valley City",
+      "region": "UT",
+      "place": "West Valley City",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "UT/Logan",
+      "region": "UT",
+      "place": "Logan",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "UT/Sandy",
+      "region": "UT",
+      "place": "Sandy",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "UT/Orem",
+      "region": "UT",
+      "place": "Orem",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "UT/Heber City",
+      "region": "UT",
+      "place": "Heber City",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "UT/Midway",
+      "region": "UT",
+      "place": "Midway",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "VT/Burlington",
+      "region": "VT",
+      "place": "Burlington",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "VT/South Burlington",
+      "region": "VT",
+      "place": "South Burlington",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "VT/Rutland",
+      "region": "VT",
+      "place": "Rutland",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "VT/Montpelier",
+      "region": "VT",
+      "place": "Montpelier",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "VT/Barre",
+      "region": "VT",
+      "place": "Barre",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "VT/Stowe",
+      "region": "VT",
+      "place": "Stowe",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "VT/Middlebury",
+      "region": "VT",
+      "place": "Middlebury",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "VT/St. Johnsbury",
+      "region": "VT",
+      "place": "St. Johnsbury",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "VT/Fairlee",
+      "region": "VT",
+      "place": "Fairlee",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "VT/North Hero",
+      "region": "VT",
+      "place": "North Hero",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "VT/Brattleboro",
+      "region": "VT",
+      "place": "Brattleboro",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "VT/Waitsfield",
+      "region": "VT",
+      "place": "Waitsfield",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WA/Seattle",
+      "region": "WA",
+      "place": "Seattle",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WA/Spokane",
+      "region": "WA",
+      "place": "Spokane",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WA/Tacoma",
+      "region": "WA",
+      "place": "Tacoma",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WA/Bellingham",
+      "region": "WA",
+      "place": "Bellingham",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WA/Wenatchee",
+      "region": "WA",
+      "place": "Wenatchee",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WA/Leavenworth",
+      "region": "WA",
+      "place": "Leavenworth",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WA/Yakima",
+      "region": "WA",
+      "place": "Yakima",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WA/Olympia",
+      "region": "WA",
+      "place": "Olympia",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WA/Everett",
+      "region": "WA",
+      "place": "Everett",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WA/Spokane Valley",
+      "region": "WA",
+      "place": "Spokane Valley",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WA/Walla Walla",
+      "region": "WA",
+      "place": "Walla Walla",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WA/Pullman",
+      "region": "WA",
+      "place": "Pullman",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Madison",
+      "region": "WI",
+      "place": "Madison",
+      "rinks": 14,
+      "status": "done",
+      "note": null
+    },
+    {
+      "key": "WI/Milwaukee",
+      "region": "WI",
+      "place": "Milwaukee",
+      "rinks": 1,
+      "status": "partial",
+      "note": "Only the downtown Slice of Ice rink. Milwaukee County Parks runs others that have not been checked."
+    },
+    {
+      "key": "WI/Green Bay",
+      "region": "WI",
+      "place": "Green Bay",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Appleton",
+      "region": "WI",
+      "place": "Appleton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Eau Claire",
+      "region": "WI",
+      "place": "Eau Claire",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/La Crosse",
+      "region": "WI",
+      "place": "La Crosse",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Wausau",
+      "region": "WI",
+      "place": "Wausau",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Oshkosh",
+      "region": "WI",
+      "place": "Oshkosh",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Kenosha",
+      "region": "WI",
+      "place": "Kenosha",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Racine",
+      "region": "WI",
+      "place": "Racine",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Sheboygan",
+      "region": "WI",
+      "place": "Sheboygan",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Superior",
+      "region": "WI",
+      "place": "Superior",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Stevens Point",
+      "region": "WI",
+      "place": "Stevens Point",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Janesville",
+      "region": "WI",
+      "place": "Janesville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Waukesha",
+      "region": "WI",
+      "place": "Waukesha",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Fond du Lac",
+      "region": "WI",
+      "place": "Fond du Lac",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Rhinelander",
+      "region": "WI",
+      "place": "Rhinelander",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Hayward",
+      "region": "WI",
+      "place": "Hayward",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Middleton",
+      "region": "WI",
+      "place": "Middleton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WI/Sun Prairie",
+      "region": "WI",
+      "place": "Sun Prairie",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WY/Cheyenne",
+      "region": "WY",
+      "place": "Cheyenne",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WY/Casper",
+      "region": "WY",
+      "place": "Casper",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WY/Laramie",
+      "region": "WY",
+      "place": "Laramie",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WY/Gillette",
+      "region": "WY",
+      "place": "Gillette",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WY/Rock Springs",
+      "region": "WY",
+      "place": "Rock Springs",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WY/Sheridan",
+      "region": "WY",
+      "place": "Sheridan",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WY/Jackson",
+      "region": "WY",
+      "place": "Jackson",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WY/Cody",
+      "region": "WY",
+      "place": "Cody",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WY/Riverton",
+      "region": "WY",
+      "place": "Riverton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "WY/Green River",
+      "region": "WY",
+      "place": "Green River",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+// The work queue: every place in the US worth checking for public outdoor ice.
+//
+// This is a LIST OF PLACES TO GO LOOK, not data about rinks. That distinction
+// matters. A rink only enters the dataset with a published source behind it
+// (AGENTS.md rule 1); a target is just a note to open a parks department's page
+// and see what is there. So this list may be assembled from general knowledge,
+// and being wrong about a place costs an hour, not a false record.
+//
+// Status is NOT stored here. It is computed in scripts/targets.mjs from what is
+// actually in data/rinks/, so the queue cannot drift from the dataset. The only
+// hand-maintained state is CLOSED below: places checked that turned out to have
+// no public outdoor ice, which otherwise would be revisited forever.
+
+/** Northern-tier states, plus the ones already underway. */
+export const PLACES = {
+  AK: ['Anchorage', 'Fairbanks', 'Juneau', 'Wasilla', 'Palmer', 'Soldotna', 'Kenai', 'Homer', 'Sitka', 'Eagle River'],
+  CO: [
+    'Denver', 'Colorado Springs', 'Boulder', 'Fort Collins', 'Aurora', 'Lakewood', 'Longmont', 'Loveland',
+    'Durango', 'Steamboat Springs', 'Breckenridge', 'Frisco', 'Leadville', 'Grand Lake', 'Buena Vista',
+    'Salida', 'Gunnison', 'Vail', 'Aspen', 'Telluride', 'Crested Butte', 'Evergreen', 'Parker', 'Louisville',
+    'Silverthorne', 'Dillon', 'Keystone', 'Winter Park', 'Estes Park', 'Woodland Park', 'Alamosa',
+    'Silverton', 'Lake City', 'Glenwood Springs', 'Pagosa Springs', 'Idaho Springs', 'Nederland',
+    'Mountain Village', 'Snowmass Village', 'Avon', 'Fort Morgan', 'Greeley', 'Montrose', 'Cañon City',
+  ],
+  CT: ['Hartford', 'New Haven', 'Bridgeport', 'Stamford', 'Waterbury', 'West Hartford', 'Greenwich', 'Norwalk', 'Danbury', 'Simsbury', 'Litchfield', 'New Britain'],
+  IA: ['Des Moines', 'Cedar Rapids', 'Davenport', 'Iowa City', 'Waterloo', 'Dubuque', 'Ames', 'Sioux City', 'Council Bluffs', 'Mason City', 'Cedar Falls', 'Marion'],
+  ID: ['Boise', 'Meridian', 'Idaho Falls', 'Pocatello', 'Coeur d’Alene', 'Sun Valley', 'McCall', 'Moscow', 'Twin Falls', 'Sandpoint', 'Hailey', 'Rexburg'],
+  IL: ['Chicago', 'Naperville', 'Rockford', 'Evanston', 'Peoria', 'Champaign', 'Springfield', 'Aurora', 'Schaumburg', 'Arlington Heights', 'Oak Park', 'Glencoe', 'Rosemont', 'Wilmette', 'Highland Park', 'Skokie'],
+  IN: ['Indianapolis', 'Fort Wayne', 'South Bend', 'Evansville', 'Carmel', 'Fishers', 'Bloomington', 'Valparaiso', 'Elkhart', 'Hammond', 'Michigan City', 'Lafayette'],
+  MA: ['Boston', 'Worcester', 'Springfield', 'Cambridge', 'Somerville', 'Brookline', 'Lowell', 'Newton', 'Framingham', 'Pittsfield', 'Quincy', 'Medford', 'Arlington', 'Northampton'],
+  ME: ['Portland', 'Lewiston', 'Bangor', 'Augusta', 'Brunswick', 'Camden', 'Scarborough', 'Kennebunk', 'Presque Isle', 'Rangeley', 'Bath', 'Waterville', 'Orono', 'Carrabassett Valley'],
+  MI: [
+    'Detroit', 'Grand Rapids', 'Ann Arbor', 'Lansing', 'Traverse City', 'Marquette', 'Kalamazoo', 'Flint',
+    'Midland', 'Houghton', 'Petoskey', 'Royal Oak', 'Sterling Heights', 'Harrison Township', 'Rochester',
+    'Farmington', 'Dearborn', 'Livonia', 'Saginaw', 'Escanaba', 'Sault Ste. Marie', 'Holland',
+  ],
+  MN: [
+    'Minneapolis', 'Saint Paul', 'Duluth', 'Rochester', 'Bloomington', 'St. Cloud', 'Edina', 'Eagan',
+    'Woodbury', 'Plymouth', 'Maple Grove', 'Brooklyn Park', 'Burnsville', 'Minnetonka', 'Hopkins',
+    'Roseville', 'White Bear Lake', 'Moorhead', 'Hibbing', 'Warroad', 'Eveleth', 'Bemidji', 'Mankato',
+    'Winona', 'Grand Rapids', 'Stillwater', 'Shoreview', 'Apple Valley', 'Blaine', 'Richfield',
+  ],
+  MT: ['Billings', 'Missoula', 'Great Falls', 'Bozeman', 'Butte', 'Helena', 'Kalispell', 'Whitefish', 'Havre', 'Anaconda', 'Columbia Falls', 'Livingston'],
+  ND: ['Bismarck', 'Fargo', 'Grand Forks', 'Minot', 'West Fargo', 'Williston', 'Dickinson', 'Jamestown', 'Devils Lake', 'Mandan'],
+  NE: ['Omaha', 'Lincoln', 'Bellevue', 'Grand Island', 'Kearney', 'Norfolk', 'Hastings', 'North Platte', 'Columbus', 'Scottsbluff'],
+  NH: ['Manchester', 'Nashua', 'Concord', 'Keene', 'Portsmouth', 'Dover', 'Laconia', 'North Conway', 'Hanover', 'Berlin', 'Jackson', 'Lebanon'],
+  NJ: ['Newark', 'Jersey City', 'Princeton', 'Morristown', 'Hoboken', 'Montclair', 'Toms River', 'Cherry Hill', 'Paramus', 'Summit', 'Mahwah', 'Ridgewood'],
+  NY: [
+    'Buffalo', 'Rochester', 'Syracuse', 'Albany', 'New York', 'Lake Placid', 'Saranac Lake', 'Potsdam',
+    'Watertown', 'Utica', 'Ithaca', 'Plattsburgh', 'Binghamton', 'Schenectady', 'Oswego', 'Canton',
+    'Niagara Falls', 'Yonkers', 'White Plains', 'Lake George',
+  ],
+  OH: ['Cleveland', 'Columbus', 'Cincinnati', 'Toledo', 'Akron', 'Dayton', 'Youngstown', 'Kent', 'Cuyahoga Falls', 'Lakewood', 'Shaker Heights', 'Sylvania'],
+  OR: ['Portland', 'Eugene', 'Salem', 'Bend', 'Medford', 'Hood River', 'Corvallis', 'Klamath Falls', 'Ashland', 'Sunriver', 'La Grande', 'Baker City'],
+  PA: ['Philadelphia', 'Pittsburgh', 'Erie', 'Scranton', 'Allentown', 'State College', 'Bethlehem', 'Wilkes-Barre', 'Harrisburg', 'Altoona', 'Johnstown', 'Meadville'],
+  RI: ['Providence', 'Warwick', 'Cranston', 'Pawtucket', 'Newport', 'Woonsocket', 'South Kingstown', 'Smithfield'],
+  SD: ['Sioux Falls', 'Rapid City', 'Aberdeen', 'Brookings', 'Watertown', 'Huron', 'Mitchell', 'Pierre', 'Yankton', 'Spearfish'],
+  UT: ['Salt Lake City', 'Provo', 'Ogden', 'Park City', 'West Valley City', 'Logan', 'Sandy', 'Orem', 'Heber City', 'Midway'],
+  VT: ['Burlington', 'South Burlington', 'Rutland', 'Montpelier', 'Barre', 'Stowe', 'Middlebury', 'St. Johnsbury', 'Fairlee', 'North Hero', 'Brattleboro', 'Waitsfield'],
+  WA: ['Seattle', 'Spokane', 'Tacoma', 'Bellingham', 'Wenatchee', 'Leavenworth', 'Yakima', 'Olympia', 'Everett', 'Spokane Valley', 'Walla Walla', 'Pullman'],
+  WI: [
+    'Madison', 'Milwaukee', 'Green Bay', 'Appleton', 'Eau Claire', 'La Crosse', 'Wausau', 'Oshkosh',
+    'Kenosha', 'Racine', 'Sheboygan', 'Superior', 'Stevens Point', 'Janesville', 'Waukesha', 'Fond du Lac',
+    'Rhinelander', 'Hayward', 'Middleton', 'Sun Prairie',
+  ],
+  WY: ['Cheyenne', 'Casper', 'Laramie', 'Gillette', 'Rock Springs', 'Sheridan', 'Jackson', 'Cody', 'Riverton', 'Green River'],
+};
+
+/**
+ * Checked, and there is no public outdoor ice to add. Without this the queue
+ * would offer the same dead ends forever. Each needs a reason — "I looked and
+ * found nothing" is a finding and should be written down like one.
+ *
+ * Format: 'REGION/Place': 'why, and what was checked'.
+ */
+export const CLOSED = {};
+
+/** Places whose rinks are in the dataset but which are not finished. */
+export const PARTIAL = {
+  'WI/Milwaukee': 'Only the downtown Slice of Ice rink. Milwaukee County Parks runs others that have not been checked.',
+  'IL/Chicago': 'The six Park District outdoor rinks are in. Private and suburban rinks around the city are not.',
+  'MI/Detroit': 'Campus Martius only. Detroit Parks & Recreation has not been checked.',
+  'NY/Buffalo': 'Canalside only. Buffalo city parks have not been checked.',
+  'MA/Boston': 'Frog Pond only. The DCR rinks in Boston have not been checked.',
+};
