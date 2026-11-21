@@ -79,6 +79,33 @@ export function postCondition(
   });
 }
 
+/**
+ * Attach a photo to a report that has already been posted.
+ *
+ * Deliberately a second call. The report is the thing worth saving; if the
+ * upload fails on a bad connection at the rink, the words still landed.
+ *
+ * The body is raw JPEG bytes, not multipart: there is one file and no fields,
+ * so a multipart envelope would be packaging around nothing.
+ */
+export async function uploadConditionPhoto(reportId: string, jpeg: Blob) {
+  return request<{ ok: true; photo_url: string }>(`/v1/conditions/${reportId}/photo`, {
+    method: 'POST',
+    withDevice: true,
+    headers: { 'content-type': 'image/jpeg' },
+    body: jpeg,
+  });
+}
+
+/**
+ * The API stores a path, not an absolute URL, so the host stays out of the
+ * database. Turn it into something an <Image> can load.
+ */
+export function photoUrl(path: string | null | undefined): string | null {
+  if (!path) return null;
+  return path.startsWith('/') ? `${config.apiBase}${path}` : path;
+}
+
 export function postRating(id: string, stars: number, review?: string) {
   return request<{ ok: true }>(`/v1/rinks/${id}/rating`, {
     method: 'POST',

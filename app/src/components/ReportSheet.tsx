@@ -1,17 +1,29 @@
 // "What's the ice like?" — the one write in v1 that skaters do standing on the ice.
 // Big targets, four taps at most, no keyboard required.
 import { useState } from 'react';
-import { Modal, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Alert, Modal, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import * as Haptics from 'expo-haptics';
+import { Image } from 'expo-image';
+import * as ImagePicker from 'expo-image-picker';
+import { ImageManipulator, SaveFormat } from 'expo-image-manipulator';
 import { Body, Button, Label, Small, Title } from './ui';
 import { CROWD_LABEL, ICE_LABEL } from '@/lib/format';
-import { postCondition } from '@/lib/api';
+import { postCondition, uploadConditionPhoto } from '@/lib/api';
 import { colors, HIT, radius, space, type } from '@/theme';
 import type { Crowd, Ice } from '@/data/types';
 
 const ICE_ORDER: Ice[] = ['great', 'good', 'fair', 'rough', 'unskateable', 'no_ice'];
 const CROWD_ORDER: Crowd[] = ['empty', 'light', 'busy', 'packed'];
+
+/**
+ * Shrunk on the phone before it ever leaves: a 1600 px JPEG at q0.7 is around
+ * 300 KB, which uploads on a bad signal at a cold rink. Re-encoding also drops
+ * the EXIF block, so the GPS fix and timestamp the camera wrote do not travel
+ * with the picture.
+ */
+const PHOTO_WIDTH = 1600;
+const PHOTO_QUALITY = 0.7;
 
 const ICE_TONE: Record<Ice, string> = {
   great: colors.good,
@@ -35,16 +47,51 @@ export function ReportSheet({ visible, rinkId, rinkName, onClose, onPosted }: Pr
   const [crowd, setCrowd] = useState<Crowd | null>(null);
   const [cleared, setCleared] = useState<boolean | null>(null);
   const [note, setNote] = useState('');
+  const [photo, setPhoto] = useState<string | null>(null);
   const [sending, setSending] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  // The report landed but the photo did not. The words are the valuable part,
+  // so this is a notice and not a failure.
+  const [photoFailed, setPhotoFailed] = useState(false);
 
   function reset() {
     setIce(null);
     setCrowd(null);
     setCleared(null);
     setNote('');
+    setPhoto(null);
     setError(null);
+    setPhotoFailed(false);
     setSending(false);
+  }
+
+  async function choosePhoto(from: 'camera' | 'library') {
+    const permission =
+      from === 'camera'
+        ? await ImagePicker.requestCameraPermissionsAsync()
+        : await ImagePicker.requestMediaLibraryPermissionsAsync();
+
+    if (!permission.granted) {
+      Alert.alert(
+        from === 'camera' ? 'No camera access' : 'No photo access',
+        'You can turn this on in Settings. A report works fine without a photo.',
+      );
+      return;
+    }
+
+    const picked =
+      from === 'camera'
+        ? await ImagePicker.launchCameraAsync({ mediaTypes: ['images'], quality: 1 })
+        : await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 1 });
+
+    const asset = picked.canceled ? null : picked.assets[0];
+    if (!asset) return;
+
+    const rendered = await ImageManipulator.manipulate(asset.uri)
+      .resize({ width: PHOTO_WIDTH })
+      .renderAsync();
+    const shrunk = await rendered.saveAsync({ format: SaveFormat.JPEG, compress: PHOTO_QUALITY });
+    setPhoto(shrunk.uri);
   }
 
   async function submit() {
@@ -60,6 +107,20 @@ export function ReportSheet({ visible, rinkId, rinkName, onClose, onPosted }: Pr
     });
 
     if (result.ok) {
+      if (photo) {
+        const blob = await fetch(photo).then((r) => r.blob());
+        const upload = await uploadConditionPhoto(result.data.id, blob);
+        if (!upload.ok) {
+          // The report is already saved. Say what happened and let them leave,
+          // rather than implying the whole thing failed.
+          void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Warning);
+          setSending(false);
+          setPhotoFailed(true);
+          setError('Your report posted, but the photo would not upload.');
+          return;
+        }
+      }
+
       void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
       reset();
       onPosted();
@@ -143,18 +204,58 @@ export function ReportSheet({ visible, rinkId, rinkName, onClose, onPosted }: Pr
           />
         </View>
 
+        <View style={styles.group}>
+          <Label>A photo (optional)</Label>
+          {photo ? (
+            <View style={styles.photoRow}>
+              <Image source={{ uri: photo }} style={styles.thumb} contentFit="cover" />
+              <View style={styles.photoSide}>
+                <Small style={styles.photoNote}>
+                  Shrunk on this phone, and the location the camera recorded is stripped before it
+                  is sent.
+                </Small>
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel="Remove the photo"
+                  hitSlop={8}
+                  onPress={() => setPhoto(null)}
+                >
+                  <Text style={styles.remove}>Remove</Text>
+                </Pressable>
+              </View>
+            </View>
+          ) : (
+            <View style={styles.options}>
+              <Option label="Take a photo" selected={false} onPress={() => void choosePhoto('camera')} />
+              <Option label="Choose one" selected={false} onPress={() => void choosePhoto('library')} />
+            </View>
+          )}
+        </View>
+
         {error ? <Body style={styles.error}>{error}</Body> : null}
 
         <View style={styles.footer}>
-          <Button
-            title={sending ? 'Sending…' : 'Post report'}
-            disabled={!ice || sending}
-            style={!ice || sending ? styles.disabled : undefined}
-            onPress={() => void submit()}
-          />
+          {photoFailed ? (
+            <Button
+              title="Done"
+              onPress={() => {
+                reset();
+                onPosted();
+                onClose();
+              }}
+            />
+          ) : (
+            <Button
+              title={sending ? 'Sending…' : 'Post report'}
+              disabled={!ice || sending}
+              style={!ice || sending ? styles.disabled : undefined}
+              onPress={() => void submit()}
+            />
+          )}
           <Small style={styles.privacy}>
-            Posted anonymously. We send the rink, your answers and a random id for this phone — no
-            name, no location, nothing else.
+            Posted anonymously. We send the rink, your answers, any photo you attach and a random id
+            for this phone — no name, no location, nothing else. Anyone can report a photo or note
+            as wrong or offensive, and two reports hide it until a person has looked.
           </Small>
         </View>
       </SafeAreaView>
@@ -250,6 +351,30 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: colors.borderStrong,
     backgroundColor: colors.surface,
+  },
+  photoRow: {
+    flexDirection: 'row',
+    gap: space.md,
+    alignItems: 'flex-start',
+  },
+  thumb: {
+    width: 96,
+    height: 96,
+    borderRadius: radius.md,
+    backgroundColor: colors.surfaceSunk,
+  },
+  photoSide: {
+    flex: 1,
+    gap: space.sm,
+  },
+  photoNote: {
+    color: colors.textFaint,
+    fontSize: 12,
+    lineHeight: 17,
+  },
+  remove: {
+    ...type.bodyStrong,
+    color: colors.poor,
   },
   error: {
     marginTop: space.lg,

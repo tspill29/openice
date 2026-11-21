@@ -63,6 +63,13 @@
       ],
       "expo-web-browser",
       [
+        "expo-image-picker",
+        {
+          "photosPermission": "Open Ice needs your photo library only when you pick a picture to attach to an ice report. It never reads your library otherwise.",
+          "cameraPermission": "Open Ice uses the camera so you can photograph the ice you are reporting on. Photos are resized on this phone and stripped of location before they are sent."
+        }
+      ],
+      [
         "expo-location",
         {
           "locationWhenInUsePermission": "Open Ice uses your location on this iPhone to sort rinks by how close they are and to show where you are on the map. Your location is not sent anywhere.",

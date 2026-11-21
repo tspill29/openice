@@ -20,7 +20,17 @@
     }
   ],
 
-  // Sweeps spent write budgets. Nothing user-visible depends on it.
+  // Condition photos. Public access on the bucket stays OFF: photos are served
+  // through the Worker at /v1/photos/:key, which refuses a photo whose report
+  // has been hidden by flags. A public bucket URL would survive moderation.
+  "r2_buckets": [
+    {
+      "binding": "PHOTOS",
+      "bucket_name": "openice-photos"
+    }
+  ],
+
+  // Sweeps spent write budgets and photos whose report is gone.
   "triggers": { "crons": ["17 9 * * *"] },
 
   "vars": {

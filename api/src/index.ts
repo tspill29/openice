@@ -14,6 +14,8 @@ import snapshotJson from './snapshot.json';
 
 export interface Env {
   DB: D1Database;
+  /** Condition photos. Not public: everything is served through /v1/photos/:key. */
+  PHOTOS: R2Bucket;
   /** Comma-separated origins allowed to call this from a browser. The app doesn't need it. */
   ALLOWED_ORIGINS?: string;
 }
@@ -52,7 +54,19 @@ const WRITE_LIMITS: Record<string, number> = {
   rating: 4,
   submission: 3,
   flag: 10,
+  photo: 6,
 };
+
+/**
+ * A photo is capped well above what the app sends. The app resizes to 1600 px
+ * and re-encodes at JPEG q0.7, which lands around 300 KB, so anything near this
+ * limit did not come from our client.
+ */
+const PHOTO_MAX_BYTES = 5 * 1024 * 1024;
+
+/** Shapes checked before either value reaches the database. */
+const PHOTO_KEY = /^[0-9a-f]{32}$/;
+const REPORT_ID = /^[0-9a-f-]{36}$/;
 
 /**
  * Flags that hide a condition report from everyone, pending human review.
@@ -250,7 +264,7 @@ async function getRink(id: string, env: Env): Promise<Response> {
 
   const [reports, rating] = await env.DB.batch<Record<string, unknown>>([
     env.DB.prepare(
-      `SELECT id, ice, crowd, cleared, note, created_at
+      `SELECT id, ice, crowd, cleared, note, photo_url, created_at
          FROM condition_report WHERE rink_id = ? AND hidden = 0
         ORDER BY created_at DESC LIMIT 10`,
     ).bind(id),
@@ -415,6 +429,81 @@ function getSnapshot(request: Request): Response {
 
 // ---------------------------------------------------------------- entry
 
+/**
+ * Attach a photo to a condition report you just posted.
+ *
+ * Two steps rather than one multipart write: the report lands first and is
+ * useful on its own, so a photo that fails to upload at a cold rink costs the
+ * picture rather than the whole report.
+ *
+ * The body is raw JPEG bytes. Only the device that wrote the report may attach
+ * to it, and only once.
+ */
+async function postPhoto(reportId: string, request: Request, env: Env): Promise<Response> {
+  const device = deviceId(request);
+
+  const report = await env.DB.prepare(
+    'SELECT device_id, photo_url FROM condition_report WHERE id = ?',
+  )
+    .bind(reportId)
+    .first<{ device_id: string; photo_url: string | null }>();
+
+  if (!report) throw new HttpError(404, 'No such report');
+  if (report.device_id !== device) throw new HttpError(403, 'That is not your report');
+  if (report.photo_url) throw new HttpError(409, 'That report already has a photo');
+
+  const bytes = new Uint8Array(await request.arrayBuffer());
+  if (bytes.byteLength === 0) throw new HttpError(400, 'Empty body');
+  if (bytes.byteLength > PHOTO_MAX_BYTES) throw new HttpError(413, 'That photo is too big');
+
+  // Trust the bytes, not the content-type header. JPEG only: the app always
+  // sends JPEG, and one accepted format means one thing to validate.
+  const isJpeg = bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff;
+  if (!isJpeg) throw new HttpError(415, 'Photos must be JPEG');
+
+  await spendWrite(env, device, 'photo');
+
+  const key = crypto.randomUUID().split('-').join('');
+  await env.PHOTOS.put(key, bytes, {
+    httpMetadata: { contentType: 'image/jpeg' },
+    customMetadata: { reportId, device },
+  });
+
+  const path = `/v1/photos/${key}`;
+  await env.DB.prepare('UPDATE condition_report SET photo_url = ? WHERE id = ?').bind(path, reportId).run();
+
+  return json({ ok: true, photo_url: path }, { status: 201 });
+}
+
+/**
+ * Serve a photo, but only while its report is visible.
+ *
+ * This is why the bucket is not public. A public R2 URL would keep working
+ * after the report was hidden by flags, which would make the moderation a lie.
+ * The cache is deliberately short for the same reason: five minutes bounds how
+ * long a hidden photo can still be served from a cache somewhere.
+ */
+async function getPhoto(key: string, env: Env): Promise<Response> {
+  const row = await env.DB.prepare('SELECT hidden FROM condition_report WHERE photo_url = ?')
+    .bind(`/v1/photos/${key}`)
+    .first<{ hidden: number }>();
+
+  // A hidden report is a 404, not a 403: we do not confirm what we are hiding.
+  if (!row || row.hidden) throw new HttpError(404, 'No such photo');
+
+  const object = await env.PHOTOS.get(key);
+  if (!object) throw new HttpError(404, 'No such photo');
+
+  return new Response(object.body, {
+    headers: {
+      'content-type': object.httpMetadata?.contentType ?? 'image/jpeg',
+      'cache-control': 'public, max-age=300',
+      etag: object.httpEtag,
+    },
+  });
+}
+
+
 async function route(request: Request, env: Env): Promise<Response> {
   const url = new URL(request.url);
   const path = url.pathname.replace(/\/+$/, '') || '/';
@@ -443,6 +532,18 @@ async function route(request: Request, env: Env): Promise<Response> {
   if (path === '/v1/rinks' && method === 'GET') return listRinks(url, env);
   if (path === '/v1/submissions' && method === 'POST') return postSubmission(request, env);
 
+
+  // Serving a photo and attaching one. Keys and report ids are checked by shape
+  // before they reach the database.
+  if (path.startsWith('/v1/photos/') && isRead) {
+    const key = path.slice('/v1/photos/'.length);
+    if (PHOTO_KEY.test(key)) return getPhoto(key, env);
+  }
+
+  if (path.startsWith('/v1/conditions/') && path.endsWith('/photo') && method === 'POST') {
+    const reportId = path.slice('/v1/conditions/'.length, -'/photo'.length);
+    if (REPORT_ID.test(reportId)) return postPhoto(reportId, request, env);
+  }
   const flagMatch = /^\/v1\/conditions\/([0-9a-f-]{36})\/flag$/.exec(path);
   if (flagMatch && method === 'POST') return flagReport(flagMatch[1], request, env);
 
@@ -481,9 +582,30 @@ export default {
     }
   },
 
-  /** Nightly: drop spent write budgets so the table doesn't grow forever. */
+  /**
+   * Nightly housekeeping: drop spent write budgets, and delete photos whose
+   * report no longer exists.
+   *
+   * A HIDDEN report keeps its photo. Hiding is reversible by a human reviewer,
+   * and deleting the evidence would make the review pointless. Only a photo
+   * with no row at all is an orphan.
+   */
   async scheduled(_event: ScheduledController, env: Env): Promise<void> {
     const cutoff = new Date(Date.now() - 48 * 3600 * 1000).toISOString().slice(0, 13);
     await env.DB.prepare('DELETE FROM write_budget WHERE bucket < ?').bind(cutoff).run();
+
+    const listed = await env.PHOTOS.list({ limit: 1000 });
+    if (listed.objects.length === 0) return;
+
+    const { results } = await env.DB.prepare(
+      'SELECT photo_url FROM condition_report WHERE photo_url IS NOT NULL',
+    ).all<{ photo_url: string }>();
+    const kept = new Set((results ?? []).map((r) => r.photo_url.slice('/v1/photos/'.length)));
+
+    const orphans = listed.objects.map((o) => o.key).filter((key) => !kept.has(key));
+    if (orphans.length) {
+      await env.PHOTOS.delete(orphans);
+      console.log(`swept ${orphans.length} orphaned photo(s)`);
+    }
   },
 } satisfies ExportedHandler<Env>;

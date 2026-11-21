@@ -97,20 +97,23 @@ device and per IP, and every write lands as reviewable data, never straight live
 | GET    | `/rinks/:id/conditions`    | reports, newest first |
 | POST   | `/rinks/:id/conditions`    | file a report |
 | POST   | `/rinks/:id/rating`        | rate (upsert by device) |
+| POST   | `/conditions/:id/photo`     | attach a JPEG to your own report, once |
+| GET    | `/photos/:key`              | serve a photo, only while its report is visible |
 | POST   | `/submissions`              | new rink or correction |
 | GET    | `/snapshot`                 | whole dataset, gzipped, `ETag` — what the app caches offline |
 | GET    | `/health`                   | |
 
 ## 4. Moderation, and why it is in v1
 
-Condition reports carry a free-text note, which makes Open Ice an app with user
-content. App Review guideline 1.2 then applies, and it is not optional:
+Condition reports carry a free-text note and, since photos shipped, an image.
+That makes Open Ice an app with user content. App Review guideline 1.2 then
+applies, and it is not optional:
 
 | Apple asks for        | What we do                                                      |
 |-----------------------|-----------------------------------------------------------------|
 | Filter objectionable content | Every report has a **Report** control on the report itself |
 | A way to report it    | `POST /v1/conditions/:id/flag`, one flag per device              |
-| Act on what's reported| 2 flags hides the report from everyone, immediately              |
+| Act on what's reported| 2 flags hides the report from everyone, immediately — **and its photo with it** |
 | Block abusive users   | No accounts to block; the per-device write throttle is the substitute, and the trade is written down here |
 | A published contact   | `config.contactEmail`, shown in More and mailto-linked           |
 
@@ -118,6 +121,20 @@ The review queue is the `flagged_queue` view in D1 — hidden reports with their
 flag counts, newest first. Hiding first and reviewing after is the right way
 round for a one-line note about ice: a wrongly hidden report costs nobody
 anything, and an abusive one left up costs the app.
+
+**Photos are served by the Worker, never straight from R2, and the bucket has no
+public access.** `GET /v1/photos/:key` looks the report up by its path and
+refuses once that report is hidden. A public bucket URL would keep working after
+a flag hid the report, which would make the moderation a lie; the five-minute
+cache header bounds the same problem at the CDN. A hidden report keeps its photo
+in the bucket so a reviewer can see what was reported — only a photo whose
+report no longer exists is swept, nightly.
+
+The photo is shrunk to 1600 px and re-encoded as JPEG **on the phone** before
+upload, which also drops the EXIF block — the camera's GPS fix and timestamp do
+not travel with the picture. The Worker checks the magic bytes rather than the
+`content-type` header, caps the body at 5 MB, and only the device that wrote the
+report may attach to it, once.
 
 **Open before submission:** nothing on the moderation side — `openice@fjallout.com`
 went live on 2026-11-20 as a Zoho alias on the `trey@fjallout.com` mailbox, so the

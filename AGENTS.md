@@ -43,6 +43,10 @@ Read `docs/SPEC.md` first. It is short and it is the contract.
 6. **No raw hex outside `src/theme`.**
 7. **Moderation is not optional** — see SPEC §4. If you touch condition reports,
    you keep the flag path working.
+   Photos ride on reports and are hidden by the same flags. Never make the R2
+   bucket public and never hand out a direct bucket URL: `/v1/photos/:key`
+   exists so that hiding a report hides its photo, and a public URL would
+   outlive the moderation.
 
 ## Checks
 

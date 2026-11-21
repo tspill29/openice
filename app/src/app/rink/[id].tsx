@@ -5,11 +5,12 @@ import { Alert, Linking, Platform, Pressable, StyleSheet, Text, View } from 'rea
 import { useLocalSearchParams, useNavigation } from 'expo-router';
 import * as WebBrowser from 'expo-web-browser';
 import * as Haptics from 'expo-haptics';
+import { Image } from 'expo-image';
 import { Body, Button, Card, Chip, Empty, Label, ScreenScroll, Small } from '@/components/ui';
 import { OutlookPanel } from '@/components/OutlookPanel';
 import { ReportSheet } from '@/components/ReportSheet';
 import { getRink } from '@/data/rinks';
-import { fetchRinkLive, flagCondition } from '@/lib/api';
+import { fetchRinkLive, flagCondition, photoUrl } from '@/lib/api';
 import { fetchOutlook, type Outlook } from '@/lib/outlook';
 import { useSaved } from '@/lib/saved';
 import {
@@ -26,7 +27,7 @@ import {
   STATUS_LABEL,
   timeAgo,
 } from '@/lib/format';
-import { colors, space, type } from '@/theme';
+import { colors, radius, space, type } from '@/theme';
 import type { ConditionReport, Ice, RatingSummary } from '@/data/types';
 
 type OutlookState =
@@ -162,6 +163,15 @@ export default function RinkScreen() {
                   .join(' · ') || 'No other detail given.'}
               </Body>
               {latest.note ? <Body style={styles.reportNote}>“{latest.note}”</Body> : null}
+              {photoUrl(latest.photo_url) ? (
+                <Image
+                  source={{ uri: photoUrl(latest.photo_url)! }}
+                  style={styles.reportPhoto}
+                  contentFit="cover"
+                  transition={150}
+                  accessibilityLabel="Photo attached to the latest report"
+                />
+              ) : null}
               <View style={styles.reportFoot}>
                 {reports.length > 1 ? (
                   <Small style={styles.reportCount}>{reports.length} reports on file.</Small>
@@ -255,6 +265,15 @@ export default function RinkScreen() {
                   <Text style={styles.reportWhen}>{timeAgo(report.created_at)}</Text>
                 </View>
                 {report.note ? <Small style={styles.oldNote}>“{report.note}”</Small> : null}
+                {photoUrl(report.photo_url) ? (
+                  <Image
+                    source={{ uri: photoUrl(report.photo_url)! }}
+                    style={styles.oldPhoto}
+                    contentFit="cover"
+                    transition={150}
+                    accessibilityLabel="Photo attached to this report"
+                  />
+                ) : null}
                 {report.id ? (
                   <View style={styles.reportFoot}>
                     <View />
@@ -438,6 +457,20 @@ const styles = StyleSheet.create({
   },
   reportNote: {
     fontStyle: 'italic',
+  },
+  reportPhoto: {
+    width: '100%',
+    aspectRatio: 4 / 3,
+    borderRadius: radius.md,
+    marginTop: space.md,
+    backgroundColor: colors.surfaceSunk,
+  },
+  oldPhoto: {
+    width: '100%',
+    aspectRatio: 16 / 9,
+    borderRadius: radius.sm,
+    marginTop: space.sm,
+    backgroundColor: colors.surfaceSunk,
   },
   reportCount: {
     color: colors.textFaint,

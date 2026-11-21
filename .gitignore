@@ -8,3 +8,6 @@ dist/
 # Geocoder cache. Checked in on purpose would be nicer for reproducibility, but
 # it holds raw Nominatim responses; the dataset itself carries the coordinates.
 data/.geocache.json
+
+# Deep-research scratch; the finished report in reports/ is kept.
+research_notes/
