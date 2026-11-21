@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 55,
-    "partial": 12,
-    "closed": 6,
-    "todo": 319,
-    "rinks": 131
+    "done": 57,
+    "partial": 14,
+    "closed": 8,
+    "todo": 313,
+    "rinks": 141
   },
   "targets": [
     {
@@ -1068,40 +1068,40 @@
       "key": "ME/Portland",
       "region": "ME",
       "place": "Portland",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 4,
+      "status": "partial",
+      "note": "Deering Oaks, Payson Park, Ludlow Pond and the Riverside Golf Course rinks are in. The city page says its conditions map covers 5 skating ponds but names only those four places; an undated Press Herald piece also names a Breakwater School pond near Nason Corner, which no city page confirms. Checked 2026-11-21."
     },
     {
       "key": "ME/Lewiston",
       "region": "ME",
       "place": "Lewiston",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The Lewiston Recreation Department facility list (lewistonme.myrec.com) has no ice rink, and the Androscoggin Bank Colisee is indoor. A booster-club rink behind Holy Family off Sabattus St. appears only in an undated Sun Journal round-up, and a 2024 Dufresne Plaza skate was a one-day holiday event."
     },
     {
       "key": "ME/Bangor",
       "region": "ME",
       "place": "Bangor",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "Fairmount Park is in. Radio round-ups also name Broadway, Chapin, Stillwater and Bangor Gardens parks, but the city Parks & Amenities page lists a rink only at Fairmount. Checked 2026-11-21."
     },
     {
       "key": "ME/Augusta",
       "region": "ME",
       "place": "Augusta",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {
       "key": "ME/Brunswick",
       "region": "ME",
       "place": "Brunswick",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 3,
+      "status": "done",
       "note": null
     },
     {
@@ -1109,8 +1109,8 @@
       "region": "ME",
       "place": "Camden",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The town Snow Bowl pages (camdensnowbowl.com, camdenmaine.gov Parks and Recreation) mention ice skating on Hosmer Pond only as history; the current pages offer the toboggan chute onto the pond, not skating. Listings that name Hosmer Pond skating are third-party."
     },
     {
       "key": "ME/Scarborough",

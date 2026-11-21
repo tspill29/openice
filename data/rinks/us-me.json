@@ -1,0 +1,349 @@
+{
+  "rinks": [
+    {
+      "id": "us-me-augusta-mill-park",
+      "name": "Mill Park Community Ice Rink",
+      "kind": "unknown",
+      "lat": 44.32428,
+      "lon": -69.77185,
+      "city": "Augusta",
+      "region": "ME",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.augustamaine.gov/224/Parks",
+      "notes": "One of two community rinks the Parks bureau prepares each winter, with evening lighting. The park is next to the city dog park. No hours are published.",
+      "sources": [
+        {
+          "name": "City of Augusta — 2026 Third Quarter Report (Parks, published Oct. 20, 2026)",
+          "url": "https://www.augustamaine.gov/Archive/ViewFile/Item/406",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "City of Augusta — Parks",
+          "url": "https://www.augustamaine.gov/224/Parks",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-me-augusta-williams-park",
+      "name": "Williams Park Community Ice Rink",
+      "kind": "unknown",
+      "lat": 44.3211,
+      "lon": -69.76383,
+      "city": "Augusta",
+      "region": "ME",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.augustamaine.gov/224/Parks",
+      "notes": "One of two community rinks the Parks bureau prepares each winter, with evening lighting, in the park off Bangor Street. No hours are published.",
+      "sources": [
+        {
+          "name": "City of Augusta — 2026 Third Quarter Report (Parks, published Oct. 20, 2026)",
+          "url": "https://www.augustamaine.gov/Archive/ViewFile/Item/406",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "City of Augusta — Parks",
+          "url": "https://www.augustamaine.gov/224/Parks",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-me-bangor-fairmount-park",
+      "name": "Fairmount Park Rink",
+      "kind": "unknown",
+      "lat": 44.79715,
+      "lon": -68.79653,
+      "city": "Bangor",
+      "region": "ME",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "207-992-4490",
+      "url": "https://bangormaine.gov/714/Parks-Amenities",
+      "notes": "The city lists a wintertime outdoor skating rink at Fairmount Park, between Royal Rd and Norway Rd on the west side. No hours are published.",
+      "sources": [
+        {
+          "name": "City of Bangor Parks & Recreation — Parks & Amenities",
+          "url": "https://bangormaine.gov/714/Parks-Amenities",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-me-brunswick-coffin-pond",
+      "name": "Coffin Pond Ice Skating Rink",
+      "kind": "natural",
+      "lat": 43.92174,
+      "lon": -69.99001,
+      "address": "River Road",
+      "city": "Brunswick",
+      "region": "ME",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Dawn to 10 pm when open. The town posts each rink’s status on its Winter Activities page. The facility page says lighted until 8 pm.",
+      "maintainer": "city",
+      "phone": "207-725-6656",
+      "url": "https://brunswickme.gov/Facilities/Facility/Details/-54",
+      "notes": "Made in the parking-lot area of the Coffin Pond Recreation Area, about ¾ mile from Route One, across from the Brunswick Golf Club.",
+      "sources": [
+        {
+          "name": "Town of Brunswick — Coffin Pond Ice Skating Rink",
+          "url": "https://brunswickme.gov/Facilities/Facility/Details/-54",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Brunswick Parks & Recreation — Winter Activities",
+          "url": "https://brunswickme.gov/463/Winter-Activities",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-me-brunswick-lishness",
+      "name": "Lishness Hockey Rink",
+      "kind": "natural",
+      "lat": 43.91438,
+      "lon": -69.94552,
+      "address": "Pine Tree Road",
+      "city": "Brunswick",
+      "region": "ME",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Dawn to 10 pm when open. The town posts each rink’s status on its Winter Activities page. Midcoast Youth Hockey practices Tue and Thu 6–9 pm and Sat 6–10 am.",
+      "maintainer": "city",
+      "phone": "207-725-6656",
+      "url": "https://brunswickme.gov/Facilities/Facility/Details/-46",
+      "notes": "A lighted seasonal hockey rink on Sewer District land next to its facility, off Riverview Drive. There is a privy near the concession stand.",
+      "sources": [
+        {
+          "name": "Town of Brunswick — Lishness Hockey Rink",
+          "url": "https://brunswickme.gov/Facilities/Facility/Details/-46",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Brunswick Parks & Recreation — Winter Activities",
+          "url": "https://brunswickme.gov/463/Winter-Activities",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-me-brunswick-mall",
+      "name": "Mall Ice Skating Rink",
+      "kind": "natural",
+      "lat": 43.91279,
+      "lon": -69.96347,
+      "address": "Maine Street",
+      "city": "Brunswick",
+      "region": "ME",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "Dawn to 10 pm when open. The town posts each rink’s status on its Winter Activities page. No hockey Mon–Fri 3–6 pm or Sat–Sun 10 am–5 pm.",
+      "maintainer": "city",
+      "phone": "207-725-6656",
+      "url": "https://brunswickme.gov/Facilities/Facility/Details/-47",
+      "notes": "A lighted natural-ice rink on the Lower Mall lawn downtown, made only when the weather allows.",
+      "sources": [
+        {
+          "name": "Town of Brunswick — Mall Ice Skating Rink",
+          "url": "https://brunswickme.gov/Facilities/Facility/Details/-47",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Brunswick Parks & Recreation — Winter Activities",
+          "url": "https://brunswickme.gov/463/Winter-Activities",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-me-portland-deering-oaks-pond",
+      "name": "Deering Oaks Pond",
+      "kind": "pond",
+      "lat": 43.65865,
+      "lon": -70.27188,
+      "city": "Portland",
+      "region": "ME",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "207-808-5400",
+      "url": "https://portlandmaine.gov/ice-skating",
+      "notes": "City crews keep the pond cleared and groomed, but it doubles as a stormwater basin that rises and falls with rain and melt, so conditions vary. The city posts daily conditions for its skating ponds on a map on the ice-skating page. Skating is at your own risk.",
+      "sources": [
+        {
+          "name": "City of Portland Parks, Recreation & Facilities — Ice Skating",
+          "url": "https://portlandmaine.gov/ice-skating",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-me-portland-ludlow-pond",
+      "name": "Ludlow Pond",
+      "kind": "pond",
+      "lat": 43.67377,
+      "lon": -70.30116,
+      "city": "Portland",
+      "region": "ME",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "207-808-5400",
+      "url": "https://portlandmaine.gov/ice-skating",
+      "notes": "Built as a skating pond in 1932 in Deering Center and regularly maintained for skating by city crews. The city posts daily conditions for its skating ponds on a map on the ice-skating page. Skating is at your own risk.",
+      "sources": [
+        {
+          "name": "City of Portland Parks, Recreation & Facilities — Ice Skating",
+          "url": "https://portlandmaine.gov/ice-skating",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-me-portland-payson-park",
+      "name": "Payson Park Skating Pond",
+      "kind": "pond",
+      "lat": 43.68165,
+      "lon": -70.2686,
+      "city": "Portland",
+      "region": "ME",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "207-808-5400",
+      "url": "https://portlandmaine.gov/ice-skating",
+      "notes": "A 0.6-acre pond across from the tennis courts off Catafalque Drive, maintained through the winter, beside a sledding hill and terrain park. The city posts daily conditions for its skating ponds on a map on the ice-skating page. Skating is at your own risk.",
+      "sources": [
+        {
+          "name": "City of Portland Parks, Recreation & Facilities — Ice Skating",
+          "url": "https://portlandmaine.gov/ice-skating",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-me-portland-riverside-golf-course",
+      "name": "Riverside Golf Course Rinks",
+      "kind": "unknown",
+      "lat": 43.71357,
+      "lon": -70.31402,
+      "city": "Portland",
+      "region": "ME",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 2,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "207-808-5400",
+      "url": "https://portlandmaine.gov/ice-skating",
+      "notes": "Two large outdoor rinks on the city golf course, alongside ski trails and sledding. No rental equipment; the grille and its bathrooms are closed for the season, with portable toilets in the lots. The city posts daily conditions for its skating ponds on a map on the ice-skating page. Skating is at your own risk.",
+      "sources": [
+        {
+          "name": "City of Portland Parks, Recreation & Facilities — Ice Skating",
+          "url": "https://portlandmaine.gov/ice-skating",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

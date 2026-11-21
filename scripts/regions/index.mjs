@@ -8,6 +8,7 @@ import { region as id } from './us-id.mjs';
 import { region as il } from './us-il.mjs';
 import { region as in_ } from './us-in.mjs';
 import { region as ma } from './us-ma.mjs';
+import { region as me } from './us-me.mjs';
 import { region as mi } from './us-mi.mjs';
 import { region as mn } from './us-mn.mjs';
 import { region as nd } from './us-nd.mjs';
@@ -15,4 +16,4 @@ import { region as nh } from './us-nh.mjs';
 import { region as ny } from './us-ny.mjs';
 import { region as wi } from './us-wi.mjs';
 
-export const regions = [ak, co, ct, ia, id, il, in_, ma, mi, mn, nd, nh, ny, wi];
+export const regions = [ak, co, ct, ia, id, il, in_, ma, me, mi, mn, nd, nh, ny, wi];

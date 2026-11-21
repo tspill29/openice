@@ -74,6 +74,10 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'ME/Lewiston':
+    'Checked 2026-11-21. The Lewiston Recreation Department facility list (lewistonme.myrec.com) has no ice rink, and the Androscoggin Bank Colisee is indoor. A booster-club rink behind Holy Family off Sabattus St. appears only in an undated Sun Journal round-up, and a 2024 Dufresne Plaza skate was a one-day holiday event.',
+  'ME/Camden':
+    'Checked 2026-11-21. The town Snow Bowl pages (camdensnowbowl.com, camdenmaine.gov Parks and Recreation) mention ice skating on Hosmer Pond only as history; the current pages offer the toboggan chute onto the pond, not skating. Listings that name Hosmer Pond skating are third-party.',
   'IN/Fishers':
     'Checked 2026-11-21. The only ice in Fishers is Fuel Tank at Fishers Ice Arena (12900 Fuel Way), two indoor sheets. Visit Hamilton County’s Nov. 3, 2026 skating guide and Patch’s Jan. 2026 round-up name no outdoor rink or pond in Fishers; the nearest outdoor ice is Carmel’s Carter Green. fishersin.gov returned 403, so no city parks page was read.',
   'IN/Evansville':
@@ -90,6 +94,10 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'ME/Portland':
+    'Deering Oaks, Payson Park, Ludlow Pond and the Riverside Golf Course rinks are in. The city page says its conditions map covers 5 skating ponds but names only those four places; an undated Press Herald piece also names a Breakwater School pond near Nason Corner, which no city page confirms. Checked 2026-11-21.',
+  'ME/Bangor':
+    'Fairmount Park is in. Radio round-ups also name Broadway, Chapin, Stillwater and Bangor Gardens parks, but the city Parks & Amenities page lists a rink only at Fairmount. Checked 2026-11-21.',
   'ID/Pocatello':
     'No rink added yet. Search summaries say the cityâ€™s Parks & Recreation Facilities PDF (pocatello.gov/DocumentCenter/View/3275) lists a winter-only ice rink at Oak St. and Yellowstone Ave. (Westello), but the PDF returns the cityâ€™s 404 page, so the listing could not be read. Retry that PDF or ask Parks & Rec (208-234-6232). The nearby Chubbuck rink is a different city. Checked 2026-11-21.',
   'IA/Des Moines':
