@@ -8,9 +8,9 @@
       "kind": "flooded",
       "maintainer": "city",
       "weather_dependent": true,
-      "verdict": "unknown",
-      "why": "No operator page in the dataset, so nothing was checked. Not a finding either way.",
-      "source": null
+      "verdict": "none_found",
+      "why": "City rec page publishes season dates and a schedule and there is a rink office line, but no status page or conditions line was found.",
+      "source": "https://alamosa-parks-rec.specialdistrict.org/ice-roller-rink"
     },
     {
       "id": "us-co-aspen-silver-circle",
@@ -92,9 +92,9 @@
       "kind": "lake",
       "maintainer": "none",
       "weather_dependent": true,
-      "verdict": "unknown",
-      "why": "No operator page in the dataset, so nothing was checked. Not a finding either way.",
-      "source": null
+      "verdict": "none_found",
+      "why": "Nobody publishes skating status for the reservoir, and nobody can: the record has no maintainer. Dillon measures ice weekly only around its own Lake Loops track, Denver Water says non-motorised users go on at their own risk, and the sheriff advises staying off unmaintained ice.",
+      "source": "https://www.townofdillon.com/parks-rec/lake-loops"
     },
     {
       "id": "us-co-estes-park-ymca-rockies",
@@ -104,9 +104,9 @@
       "kind": "flooded",
       "maintainer": "private",
       "weather_dependent": true,
-      "verdict": "unknown",
-      "why": "No operator page in the dataset, so nothing was checked. Not a finding either way.",
-      "source": null
+      "verdict": "seasonal",
+      "why": "YMCA activities page runs a \"closed for season\" banner over tubing and skating. Undated, so it can go stale between seasons.",
+      "source": "https://ymcarockies.org/things-to-do/activities/estes-park-center/ice-skating"
     },
     {
       "id": "us-co-evergreen-evergreen-lake",
@@ -188,9 +188,9 @@
       "kind": "lake",
       "maintainer": "resort",
       "weather_dependent": true,
-      "verdict": "unknown",
-      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
-      "source": "https://www.keystoneresort.com/explore-the-resort/activities-and-events/winter-activities/village-and-valley-activities.aspx"
+      "verdict": "none_found",
+      "why": "No status page found for the lake. The resort publishes activity hours and a general information number, which is not a conditions channel.",
+      "source": "https://www.uncovercolorado.com/ice-skating/keystone-lake"
     },
     {
       "id": "us-co-lake-city-town-park",
@@ -200,9 +200,9 @@
       "kind": "flooded",
       "maintainer": "city",
       "weather_dependent": true,
-      "verdict": "unknown",
-      "why": "No operator page in the dataset, so nothing was checked. Not a finding either way.",
-      "source": null
+      "verdict": "none_found",
+      "why": "Town page says the rink is \"maintained when temperatures allow\" and stops there. No status page or conditions line found.",
+      "source": "https://www.townoflakecityco.gov/ice-skating-and-ice-hockey"
     },
     {
       "id": "us-co-lakewood-belmar",
@@ -308,9 +308,9 @@
       "kind": "pond",
       "maintainer": "city",
       "weather_dependent": true,
-      "verdict": "unknown",
-      "why": "No operator page in the dataset, so nothing was checked. Not a finding either way.",
-      "source": null
+      "verdict": "seasonal",
+      "why": "Town activities page carries a maintained per-rink line (\"The ice rink at North Pond Park is CLOSED for the 2025-26 season\"); the town also issues opening and closing press releases.",
+      "source": "https://www.silverthorne.org/discover-silverthorne/activities-adventures"
     },
     {
       "id": "us-co-silverton-kendall-mountain",
@@ -320,9 +320,9 @@
       "kind": "flooded",
       "maintainer": "city",
       "weather_dependent": true,
-      "verdict": "unknown",
-      "why": "No operator page in the dataset, so nothing was checked. Not a finding either way.",
-      "source": null
+      "verdict": "none_found",
+      "why": "Listed as free, dawn to dusk, weather permitting. No status page found; the only number is the ski area office.",
+      "source": "https://www.uncovercolorado.com/ice-skating/kendall-mountain-ice-rink"
     },
     {
       "id": "us-co-snowmass-base-village",
@@ -344,8 +344,8 @@
       "kind": "flooded",
       "maintainer": "city",
       "weather_dependent": true,
-      "verdict": "unknown",
-      "why": "The operator page could not be read (TypeError: fetch failed).",
+      "verdict": "seasonal",
+      "why": "Town Winter Facilities page gives each outdoor rink its own status with a date (\"Core Area Outdoor Ice Rink: CLOSED for the season on February 12, 2026\").",
       "source": "https://www.telluride-co.gov/481/Winter-Facilities"
     },
     {
@@ -404,9 +404,9 @@
       "kind": "flooded",
       "maintainer": "city",
       "weather_dependent": true,
-      "verdict": "unknown",
-      "why": "No operator page in the dataset, so nothing was checked. Not a finding either way.",
-      "source": null
+      "verdict": "none_found",
+      "why": "Run by the Woodland Park Hockey Association rather than the city. No status page found for either.",
+      "source": "https://www.sportsengine.com/org/woodland-park-hockey"
     },
     {
       "id": "us-il-chicago-gallagher",

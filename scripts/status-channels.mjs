@@ -49,6 +49,63 @@ const SEEN = {
   },
 };
 
+/**
+ * The Colorado weather-dependent rinks, checked by hand on 2026-11-21, because
+ * the automated pass left them all unresolved and Colorado is the state that
+ * decides whether there is a gap worth chasing.
+ *
+ * 'seasonal' is its own verdict. An operator page saying "closed for the
+ * season" is a real channel but a coarse one: it does not tell you whether
+ * there is ice today, which is the question this app exists to answer.
+ */
+const CHECKED = {
+  'us-co-silverthorne-north-pond-park': {
+    verdict: 'seasonal',
+    why: 'Town activities page carries a maintained per-rink line ("The ice rink at North Pond Park is CLOSED for the 2025-26 season"); the town also issues opening and closing press releases.',
+    source: 'https://www.silverthorne.org/discover-silverthorne/activities-adventures',
+  },
+  'us-co-telluride-core-area': {
+    verdict: 'seasonal',
+    why: 'Town Winter Facilities page gives each outdoor rink its own status with a date ("Core Area Outdoor Ice Rink: CLOSED for the season on February 12, 2026").',
+    source: 'https://www.telluride-co.gov/481/Winter-Facilities',
+  },
+  'us-co-estes-park-ymca-rockies': {
+    verdict: 'seasonal',
+    why: 'YMCA activities page runs a "closed for season" banner over tubing and skating. Undated, so it can go stale between seasons.',
+    source: 'https://ymcarockies.org/things-to-do/activities/estes-park-center/ice-skating',
+  },
+  'us-co-alamosa-carroll-park': {
+    verdict: 'none_found',
+    why: 'City rec page publishes season dates and a schedule and there is a rink office line, but no status page or conditions line was found.',
+    source: 'https://alamosa-parks-rec.specialdistrict.org/ice-roller-rink',
+  },
+  'us-co-silverton-kendall-mountain': {
+    verdict: 'none_found',
+    why: 'Listed as free, dawn to dusk, weather permitting. No status page found; the only number is the ski area office.',
+    source: 'https://www.uncovercolorado.com/ice-skating/kendall-mountain-ice-rink',
+  },
+  'us-co-lake-city-town-park': {
+    verdict: 'none_found',
+    why: 'Town page says the rink is "maintained when temperatures allow" and stops there. No status page or conditions line found.',
+    source: 'https://www.townoflakecityco.gov/ice-skating-and-ice-hockey',
+  },
+  'us-co-keystone-keystone-lake': {
+    verdict: 'none_found',
+    why: 'No status page found for the lake. The resort publishes activity hours and a general information number, which is not a conditions channel.',
+    source: 'https://www.uncovercolorado.com/ice-skating/keystone-lake',
+  },
+  'us-co-woodland-park-meadow-wood': {
+    verdict: 'none_found',
+    why: 'Run by the Woodland Park Hockey Association rather than the city. No status page found for either.',
+    source: 'https://www.sportsengine.com/org/woodland-park-hockey',
+  },
+  'us-co-dillon-dillon-reservoir': {
+    verdict: 'none_found',
+    why: 'Nobody publishes skating status for the reservoir, and nobody can: the record has no maintainer. Dillon measures ice weekly only around its own Lake Loops track, Denver Water says non-motorised users go on at their own risk, and the sheriff advises staying off unmaintained ice.',
+    source: 'https://www.townofdillon.com/parks-rec/lake-loops',
+  },
+};
+
 const STATUS_HINTS = [
   /closed for (the )?season/i,
   /open for (the )?season/i,
@@ -127,6 +184,12 @@ const out = [];
 for (const rink of rinks) {
   const url = rink.url ?? null;
 
+  const checked = CHECKED[rink.id];
+  if (checked) {
+    out.push({ ...pick(rink), ...checked });
+    continue;
+  }
+
   // Our own record first: it was written from the operator's page.
   const recordText = [rink.notes, rink.hours_note, rink.cost_note].filter(Boolean).join(' ');
   const fromRecord = RECORD_HINTS.map((re) => re.exec(recordText)).find(Boolean);
@@ -198,11 +261,28 @@ writeFileSync(resolve(root, 'data/status-channels.json'), JSON.stringify({ rinks
 const count = (f) => out.filter(f).length;
 const wd = (v) => count((r) => r.weather_dependent && r.verdict === v);
 
-console.log(`${out.length} rinks\n`);
-console.log(`  operator publishes live status : ${count((r) => r.verdict === 'yes')}`);
-console.log(`  operator does not              : ${count((r) => r.verdict === 'no')}`);
-console.log(`  not established                : ${count((r) => r.verdict === 'unknown')}`);
-console.log(`\nweather-dependent rinks only (${count((r) => r.weather_dependent)} of ${out.length}) — where status actually varies:`);
-console.log(`  operator publishes live status : ${wd('yes')}`);
-console.log(`  not established                : ${wd('unknown')}`);
-console.log('\nwrote data/status-channels.json');
+console.log(`${out.length} rinks: ${count((r) => r.weather_dependent)} weather-dependent, ${count((r) => !r.weather_dependent)} refrigerated`);
+console.log('');
+console.log('weather-dependent rinks, where "is there ice?" is a real question:');
+console.log(`  live or daily status    : ${wd('yes')}`);
+console.log(`  season open/closed only : ${wd('seasonal')}`);
+console.log(`  checked, nothing found  : ${wd('none_found')}`);
+console.log(`  not checked             : ${wd('unknown')}`);
+
+const byState = {};
+for (const r of out.filter((x) => x.weather_dependent)) {
+  byState[r.region] ??= { live: 0, seasonal: 0, none: 0, unchecked: 0, total: 0 };
+  const b = byState[r.region];
+  b.total += 1;
+  if (r.verdict === 'yes') b.live += 1;
+  else if (r.verdict === 'seasonal') b.seasonal += 1;
+  else if (r.verdict === 'none_found') b.none += 1;
+  else b.unchecked += 1;
+}
+console.log('');
+console.log('by state (weather-dependent only):');
+for (const [reg, b] of Object.entries(byState).sort()) {
+  console.log(`  ${reg}  ${String(b.total).padStart(2)} rinks | live ${b.live} | seasonal ${b.seasonal} | none found ${b.none} | unchecked ${b.unchecked}`);
+}
+console.log('');
+console.log('wrote data/status-channels.json');

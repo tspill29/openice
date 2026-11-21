@@ -1,7 +1,8 @@
 # Who already publishes rink status
 
-**Counted 2026-11-20 by `npm run status-channels`, which writes
-`data/status-channels.json`. Re-runnable as the dataset grows.**
+**Counted 2026-11-20, Colorado checked by hand 2026-11-21. Reproduce with
+`npm run status-channels`, which writes `data/status-channels.json` with a
+reason against every rink.**
 
 The question: is Open Ice filling a gap, or aggregating what operators already
 publish? It changes the pitch to a sponsor and to a parks department.
@@ -9,63 +10,84 @@ publish? It changes the pitch to a sponsor and to a parks department.
 ## The test
 
 A rink has a **status channel** if its operator says, during the season,
-whether *that rink* is open or skateable **now** — a status map, a maintained
-per-rink open/closed field, a conditions hotline, a status app, an alerts list.
+whether *that rink* is open or skateable. Published opening hours are not one,
+and nor is a season-dates page.
 
-Published opening hours are not a status channel. Nor is a season-dates page.
+Two verdicts, because the difference turned out to matter:
 
-Rinks are split by whether status is a live question at all:
+- **live** — a status map, a maintained per-rink open/closed field, a
+  conditions hotline, a status app. Tells you about *today*.
+- **seasonal** — an operator page that says "closed for the season". Real, but
+  it does not tell you whether there is ice today, which is the question this
+  app exists to answer.
 
-| | rinks | why |
-|---|---:|---|
-| Refrigerated | 29 | Hours *are* the status. No channel expected, and its absence means nothing. |
-| Weather-dependent | 66 | "Is there ice?" is a real question. This is the set that matters. |
+Rinks are split by whether status varies at all. Of 95 rinks, **29 are
+refrigerated** — their hours *are* the status — and **66 are
+weather-dependent**. Only the 66 count.
 
 ## The answer
 
-**Of the 66 weather-dependent rinks, 50 already have an operator status
-channel — 76%.** Sixteen are not established.
+| | rinks |
+|---|---:|
+| Live or daily status | **50** |
+| Season open/closed only | 3 |
+| Checked, nothing found | 6 |
+| Not checked | 7 |
 
-So Open Ice is mostly **aggregating what is already published**, not filling a
-gap. That is the honest headline and it should shape every pitch.
+So 50 of 66 are already served well. Open Ice is **mostly aggregating**, not
+filling a gap — and the pitch should say so.
 
-## But the coverage is lopsided, and Colorado is the exception
+## Except in Colorado
 
-| State | weather-dependent rinks covered |
-|---|---|
-| Minnesota | **26 / 26** |
-| Wisconsin | **14 / 15** |
-| Illinois | 7 / 9 |
-| Massachusetts | 1 / 1 |
-| Michigan | 1 / 4 |
-| New York | 0 / 1 |
-| **Colorado** | **1 / 10** |
+| State | rinks | live | seasonal | none found | unchecked |
+|---|---:|---:|---:|---:|---:|
+| Minnesota | 26 | **26** | 0 | 0 | 0 |
+| Wisconsin | 15 | 14 | 0 | 0 | 1 |
+| Illinois | 9 | 7 | 0 | 0 | 2 |
+| Michigan | 4 | 1 | 0 | 0 | 3 |
+| Massachusetts | 1 | 1 | 0 | 0 | 0 |
+| New York | 1 | 0 | 0 | 0 | 1 |
+| **Colorado** | **10** | **1** | **3** | **6** | **0** |
 
-The 50 covered rinks sit behind only **10 distinct channels**. Four big park
-systems — Minneapolis Park & Recreation Board, Saint Paul, Madison and the
-Chicago Park District — account for nearly all of it, and each already does the
-job well for its own city. A Minneapolis skater needs one page, not ten.
+Colorado is the only state checked end to end, and it is the outlier. **One
+rink in the state publishes live status** — Evergreen Lake. Three publish a
+seasonal banner: Silverthorne's North Pond, Telluride's Core Area rink, and the
+YMCA of the Rockies, whose banner is undated and can go stale between seasons.
+**Six publish nothing we could find**: Alamosa, Silverton, Lake City, Keystone
+Lake, Woodland Park and Dillon Reservoir.
 
-Colorado is the opposite: nine of ten weather-dependent rinks have no status
-channel we could establish. Colorado is also the most thoroughly seeded state
-in the dataset, and Fjallout's home.
+Dillon is the clearest case. Nobody publishes skating status for the reservoir
+and nobody can — it has no maintainer. The Town of Dillon measures ice weekly
+only around its own Lake Loops track, Denver Water says non-motorised users go
+on at their own risk, and the Summit County sheriff's advice is to stay off
+unmaintained ice. For a rink like that, a crowd-sourced report is the only
+source of truth that could exist.
 
-## What this means for the pitch
+## What this means
 
-- **In the big park-system metros**, do not claim to fill a gap. MPRB tells you
-  the rink is open; it does not tell you the ice is chewed up at the south end.
-  The defensible value is **condition detail, the outlook, and one app across
-  seven states** instead of ten separate pages.
-- **In Colorado**, there may be a real gap. That is the regional story worth
+- **In Minnesota, Wisconsin, Illinois:** do not claim to fill a gap. The park
+  systems already tell you the rink is open; they do not tell you the south end
+  is chewed up. The value is condition detail, the outlook, and one app across
+  seven states instead of ten separate pages.
+- **In Colorado:** the gap is real. Nine of ten weather-dependent rinks have no
+  live status, and six have nothing at all. That is the regional story worth
   testing first, and it is on the doorstep.
 
-## The limit of this method, stated plainly
+## Limits, and two things to check
 
-**No rink was scored "no".** The check confirms a channel's presence; it cannot
-establish absence. Of the 40 unresolved rinks, 22 have no operator page in the
-dataset at all and were never checked, and the rest loaded a page with no live
-status wording — which a site that renders status in JavaScript would also do.
+No rink outside Colorado was scored "nothing found" — the automated pass can
+confirm a channel exists, never that one does not. The seven unchecked rinks
+are in Michigan, Illinois, Wisconsin and New York.
 
-So Colorado's gap is a **hypothesis worth a couple of hours of checking**, not
-a finding. Small-town rinks may well publish status on a Facebook page or a
-phone number this method would never see.
+"Nothing found" means nothing was found in a web search of the operator, not
+that nothing exists. A small town posting status to a Facebook page would not
+show up here.
+
+Two possible dataset errors surfaced while checking and are **not yet fixed**,
+because neither was confirmed from an operator page read first-hand:
+
+- **Alamosa, Carroll Park** is recorded as `flooded`, but is described as a
+  rink in a pavilion beside the rec centre with fixed daily hours — which would
+  make it covered or refrigerated.
+- **Woodland Park, Meadow Wood** is recorded with `maintainer: city`, but
+  appears to be run by the Woodland Park Hockey Association.
