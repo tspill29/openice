@@ -1,0 +1,80 @@
+{
+  "rinks": [
+    {
+      "id": "us-ct-hartford-winterfest-bushnell-park",
+      "name": "Winterfest Hartford Rink",
+      "kind": "unknown",
+      "lat": 41.76538,
+      "lon": -72.68095,
+      "address": "Bushnell Park, beside the Pump House",
+      "city": "Hartford",
+      "region": "CT",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "Free skating, free skate rentals and free learn-to-skate classes.",
+      "season": {
+        "opens": "11-27",
+        "closes": "01-03"
+      },
+      "hours_note": "Tuesdays through Sundays, 11 am – 8 pm. The 2026–27 run is November 27 to January 3.",
+      "maintainer": "private",
+      "url": "https://www.winterfesthartford.com/",
+      "notes": "A seasonal rink in Bushnell Park produced by the iQuilt Partnership, a nonprofit. Free street parking on Elm Street (Trinity Street to Pulaski Circle) and Jewell Street while it runs.",
+      "sources": [
+        {
+          "name": "Winterfest Hartford (iQuilt Partnership)",
+          "url": "https://www.winterfesthartford.com/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "Hartford.com — Winterfest Hartford",
+          "url": "https://hartford.com/calendar/winterfest-hartford-379/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ct-stamford-cohen-skating-center",
+      "name": "Cohen Skating Center at Mill River Park",
+      "kind": "unknown",
+      "lat": 41.05319,
+      "lon": -73.54598,
+      "city": "Stamford",
+      "region": "CT",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "cost_note": "The park sells tickets, but the page gives no price.",
+      "hours_note": "The page says the rink reopens in late November; no opening day had been posted when it was read.",
+      "maintainer": "private",
+      "phone": "203-989-0321",
+      "url": "https://millriverpark.org/the-park/cohen-skating-center/",
+      "notes": "The rink at the Cohen Display Fountain in downtown Stamford, run by the Mill River Park Collaborative, a nonprofit. Rink rentals are available.",
+      "sources": [
+        {
+          "name": "Mill River Park Collaborative — Cohen Skating Center",
+          "url": "https://millriverpark.org/the-park/cohen-skating-center/",
+          "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

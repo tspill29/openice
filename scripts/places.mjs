@@ -73,10 +73,21 @@ export const PLACES = {
  *
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
-export const CLOSED = {};
+export const CLOSED = {
+  'CT/Bridgeport':
+    'Checked 2026-11-20. The city-owned rink, Wonderland of Ice on Glenwood Ave, is indoor. No city parks page lists outdoor ice, and the "downtown artificial rink" listing that turns up in search is on a West Virginia tourism site.',
+};
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'CT/New Haven':
+    'Ralph Walker Rink (1080 State St.) not added: skate-newhaven.com, its operator, now says Skate New Haven has moved to Wonderland of Ice in Bridgeport, and no city page says who runs the rink in 2026–27 or whether it is open. Checked 2026-11-20.',
+  'CT/Stamford':
+    'Cohen Skating Center is in. The Rink at Harbor Point (Commons Park) has no page of its own for 2026–27; only undated news listings were found.',
+  'CT/West Hartford':
+    'Veterans Memorial Skating Rink is indoor (climate-controlled since the 2026 renovation). An undated round-up names pond skating at Beachland, Fernridge and Wolcott parks, but no town page confirms it. Checked 2026-11-20.',
+  'CT/Waterbury':
+    'No City of Waterbury page lists outdoor ice. A 2022 Waterbury Observer piece mentions a temporary rink at a Hamilton Park event; nothing current. Beware: most "Waterbury outdoor rink" results are Waterbury, Vermont. Checked 2026-11-20.',
   'WI/Milwaukee': 'Only the downtown Slice of Ice rink. Milwaukee County Parks runs others that have not been checked.',
   'IL/Chicago': 'The six Park District outdoor rinks are in. Private and suburban rinks around the city are not.',
   'MI/Detroit': 'Campus Martius only. Detroit Parks & Recreation has not been checked.',

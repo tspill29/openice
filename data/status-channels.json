@@ -505,6 +505,30 @@
       "source": "https://www.sportsengine.com/org/woodland-park-hockey"
     },
     {
+      "id": "us-ct-hartford-winterfest-bushnell-park",
+      "name": "Winterfest Hartford Rink",
+      "region": "CT",
+      "city": "Hartford",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.winterfesthartford.com/"
+    },
+    {
+      "id": "us-ct-stamford-cohen-skating-center",
+      "name": "Cohen Skating Center at Mill River Park",
+      "region": "CT",
+      "city": "Stamford",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://millriverpark.org/the-park/cohen-skating-center/"
+    },
+    {
       "id": "us-il-chicago-gallagher",
       "name": "Gallagher Ice Rink",
       "region": "IL",
