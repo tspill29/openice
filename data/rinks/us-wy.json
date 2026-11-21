@@ -1,0 +1,44 @@
+{
+  "rinks": [
+    {
+      "id": "us-wy-casper-david-street-station",
+      "name": "Ice Rink at David Street Station",
+      "kind": "unknown",
+      "lat": 42.8483,
+      "lon": -106.32707,
+      "address": "200 S. David St.",
+      "city": "Casper",
+      "region": "WY",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Adult (13+) $12, youth (5–12) $10, age 4 and under $8; skate rental $3. Helmets are required on youth and toddler tickets and are lent free, as are skate aids. Thursdays are buy-one-get-one.",
+      "hours_note": "Thu 5–8:30 pm, Fri 5–8:30 pm, Sat 1–8:30 pm, Sun 1–6 pm. Winter break (Dec. 20 – Jan. 3): Sun–Wed 1–6 pm, Thu–Sun 1–8:30 pm. Closed Dec. 24 and 25.",
+      "maintainer": "private",
+      "phone": "307-235-6710",
+      "url": "https://www.davidstreetstation.com/ice-rink",
+      "notes": "A seasonal rink on the downtown plaza, run by the David Street Station nonprofit. The rink can be rented through info@davidstreetstation.com.",
+      "sources": [
+        {
+          "name": "David Street Station — Ice Rink at David Street Station",
+          "url": "https://www.davidstreetstation.com/ice-rink",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Visit Casper — David Street Station",
+          "url": "https://www.visitcasper.com/directory/david-street-station-unique-venues/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

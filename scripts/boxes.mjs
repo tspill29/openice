@@ -42,6 +42,7 @@ export const BOXES = {
   'US-VT': [-73.5, 42.7, -71.4, 45.1],
   'US-WA': [-124.9, 45.5, -116.9, 49.1],
   'US-WI': [-93.0, 42.4, -86.7, 47.2],
+  'US-WY': [-111.2, 40.9, -103.9, 45.1],
 };
 
 /** The box for a rink's country+region, or undefined if we have not described it. */

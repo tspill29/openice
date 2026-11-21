@@ -2195,6 +2195,18 @@
       "verdict": "unknown",
       "why": "The operator page could not be read (HTTP 404).",
       "source": "https://county.milwaukee.gov/EN/Parks/Explore/Slice-of-Ice"
+    },
+    {
+      "id": "us-wy-casper-david-street-station",
+      "name": "Ice Rink at David Street Station",
+      "region": "WY",
+      "city": "Casper",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.davidstreetstation.com/ice-rink"
     }
   ]
 }

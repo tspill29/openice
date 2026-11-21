@@ -74,6 +74,12 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'WY/Cheyenne':
+    'Checked 2026-11-21. The city’s ice is the Cheyenne Ice and Events Center (1530 W. Lincolnway), indoor; its pages (cheyennerec.org/cheyenne-ice-events-center, cheyenneiceandevents.com/skating) say only that skating runs October through March when ice is in. Visit Cheyenne’s City Parks page mentions Lions Park and Sloan’s Lake for boating and fishing, not skating. Travel Wyoming names Cheyenne only for indoor ice.',
+  'WY/Laramie':
+    'Checked 2026-11-21. The city Park Listings page (cityoflaramie.org/144) lists 20 parks with no ice, and Visit Laramie (Jan. 30, 2026) calls the Laramie Ice and Event Center (3510 Garfield St.) an indoor rink. Travel Wyoming names Laramie only for indoor ice.',
+  'WY/Rock Springs':
+    'Checked 2026-11-21. The city Family Recreation Center page (rswy.net) describes a full-size indoor ice arena (3900 Sweetwater Dr.), open August to April. The city park finder lists about 30 parks with no skating; Blairtown Park has a sledding hill. Travel Wyoming names Rock Springs only for indoor ice.',
   'WA/Tacoma':
     'Checked 2026-11-21. The only current Tacoma ice found is Pierce County\'s Sprinker Recreation Center, an indoor arena (ice bumper cars, Enchanted Ice exhibition Dec. 5, 2026). The outdoor Frozen Fountain at Point Ruston and CHI Franciscan Polar Plaza downtown appear only in 2019 and undated listings, with nothing current. No operator page listing outdoor ice was found (none was read).',
   'WA/Bellingham':
@@ -142,6 +148,10 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'WY/Gillette':
+    'No rink added. The city GIS layer of courts and fields (gisportal.gillettewy.gov, PWParksPathsRecMS/MapServer/3) has one polygon typed "Ice Rink" (OBJECTID 1889, ParkID 201110170940000000019), with no park name; the Parks layer query for that ParkID returned a server error. The city Parks page names no rink, the Campbell County Parks & Rec 2025-26 brochure on issuu did not render as text, and ccprd.com reset the connection. Spirit Hall and the Campbell County Ice Arena are indoor. Retry the brochure PDF or ask Parks (307-686-5275). Checked 2026-11-21.',
+  'WY/Sheridan':
+    'No rink added. Whitney Rink at the M&M’s Center (sheridanice.org) is the only rink found and is covered. An older Sheridan visitor listing names a Thorne-Rider Ice Rink, but the Sheridan Recreation District’s Thorne-Rider Park page lists no ice rink. Its 2026-27 Winter Program Guide PDF is over 10 MB and could not be read. Retry that guide or call the district (307-674-6421). Checked 2026-11-21.',
   'VT/Montpelier':
     'No rink added. Search results and Vermont Public stories describe The Rink at State Street on the Statehouse lawn (city with Montpelier Alive and volunteers), but neither montpelieralive.com/winter nor the city Recreation page (montpelier-vt.org/838) or Facilities list mentions it. Unread leads: montpelier-vt.org/1184/Rec-Facilities and /915/Rec-Center. Retry in December or call Recreation (802-225-8699). Checked 2026-11-21.',
   'VT/Barre':

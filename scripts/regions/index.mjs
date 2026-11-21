@@ -26,5 +26,6 @@ import { region as ut } from './us-ut.mjs';
 import { region as vt } from './us-vt.mjs';
 import { region as wa } from './us-wa.mjs';
 import { region as wi } from './us-wi.mjs';
+import { region as wy } from './us-wy.mjs';
 
-export const regions = [ak, co, ct, ia, id, il, in_, ma, me, mi, mn, mt, nd, ne, nh, nj, ny, oh, or, pa, ri, sd, ut, vt, wa, wi];
+export const regions = [ak, co, ct, ia, id, il, in_, ma, me, mi, mn, mt, nd, ne, nh, nj, ny, oh, or, pa, ri, sd, ut, vt, wa, wi, wy];
