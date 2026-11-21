@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 44,
-    "partial": 5,
-    "closed": 0,
-    "todo": 343,
-    "rinks": 114
+    "done": 45,
+    "partial": 9,
+    "closed": 1,
+    "todo": 337,
+    "rinks": 116
   },
   "targets": [
     {
@@ -444,8 +444,8 @@
       "key": "CT/Hartford",
       "region": "CT",
       "place": "Hartford",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -453,40 +453,40 @@
       "region": "CT",
       "place": "New Haven",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "Ralph Walker Rink (1080 State St.) not added: skate-newhaven.com, its operator, now says Skate New Haven has moved to Wonderland of Ice in Bridgeport, and no city page says who runs the rink in 2026–27 or whether it is open. Checked 2026-11-20."
     },
     {
       "key": "CT/Bridgeport",
       "region": "CT",
       "place": "Bridgeport",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-20. The city-owned rink, Wonderland of Ice on Glenwood Ave, is indoor. No city parks page lists outdoor ice, and the \"downtown artificial rink\" listing that turns up in search is on a West Virginia tourism site."
     },
     {
       "key": "CT/Stamford",
       "region": "CT",
       "place": "Stamford",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "Cohen Skating Center is in. The Rink at Harbor Point (Commons Park) has no page of its own for 2026–27; only undated news listings were found."
     },
     {
       "key": "CT/Waterbury",
       "region": "CT",
       "place": "Waterbury",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No City of Waterbury page lists outdoor ice. A 2022 Waterbury Observer piece mentions a temporary rink at a Hamilton Park event; nothing current. Beware: most \"Waterbury outdoor rink\" results are Waterbury, Vermont. Checked 2026-11-20."
     },
     {
       "key": "CT/West Hartford",
       "region": "CT",
       "place": "West Hartford",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "Veterans Memorial Skating Rink is indoor (climate-controlled since the 2026 renovation). An undated round-up names pond skating at Beachland, Fernridge and Wolcott parks, but no town page confirms it. Checked 2026-11-20."
     },
     {
       "key": "CT/Greenwich",

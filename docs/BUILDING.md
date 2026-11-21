@@ -81,8 +81,11 @@ npm run seed us-xx; npm run validate
 npm run snapshot; npm run status-channels
 ```
 
-   Then commit the region module, the box, the region JSON, the snapshot and
-   the status count together.
+   Then commit the region module, the box, the region JSON, the snapshot, the
+   status count **and `data/targets.json`** together. That last one is easy to
+   miss: `npm run targets` rewrites it at the start of every run, so leaving it
+   out means every run ends on a dirty tree and the next one starts on somebody
+   else's uncommitted change. `git add -A` from the repository root covers it.
 
 ## When a place has nothing
 
