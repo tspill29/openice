@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 60,
-    "partial": 16,
-    "closed": 9,
-    "todo": 307,
-    "rinks": 151
+    "done": 62,
+    "partial": 18,
+    "closed": 11,
+    "todo": 301,
+    "rinks": 156
   },
   "targets": [
     {
@@ -1772,32 +1772,32 @@
       "key": "NE/Omaha",
       "region": "NE",
       "place": "Omaha",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 3,
+      "status": "partial",
+      "note": "UNMC, the RiverFront Skate Ribbon and Heartwood Preserve are in. City of Omaha Parks lists only the indoor Motto McLean Ice Arena. Suburban rinks around the metro were not checked (Mahoney State Park is in Ashland, not Omaha). Checked 2026-11-21."
     },
     {
       "key": "NE/Lincoln",
       "region": "NE",
       "place": "Lincoln",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The Railyard Ice Rink (350 Canopy St., presented by the Lincoln Stars) is the only outdoor ice found, but its Downtown Lincoln Association listing now redirects to the DLA home page and the Lincoln Stars page is dated 2023 with no 2026-27 dates. lincoln.ne.gov has no ice-skating page. Retry in December, when the rink usually opens. Checked 2026-11-21."
     },
     {
       "key": "NE/Bellevue",
       "region": "NE",
       "place": "Bellevue",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. A search of bellevue.net (City of Bellevue, NE) for \"ice skating\" returned only food-truck and ice-cream-truck forms. No outdoor ice found; Skate City on Fort Crook Rd. is a roller rink, and most \"Bellevue ice rink\" results are Bellevue, Washington."
     },
     {
       "key": "NE/Grand Island",
       "region": "NE",
       "place": "Grand Island",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -1805,15 +1805,15 @@
       "region": "NE",
       "place": "Kearney",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. A search of cityofkearney.org for \"ice skating\" returned no results, and the Apollo Park page lists only an inline (roller) hockey rink. The only Kearney skating listing found was a Visit Kearney holiday event from Jan. 2019. Most \"Kearney outdoor rink\" results are Kearney, Ontario."
     },
     {
       "key": "NE/Norfolk",
       "region": "NE",
       "place": "Norfolk",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {

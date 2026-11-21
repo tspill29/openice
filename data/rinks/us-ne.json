@@ -1,0 +1,185 @@
+{
+  "rinks": [
+    {
+      "id": "us-ne-grand-island-sucks-lake",
+      "name": "Suck's Lake Park skating cell",
+      "kind": "flooded",
+      "lat": 40.90915,
+      "lon": -98.35191,
+      "address": "1707 W. Oklahoma Ave.",
+      "city": "Grand Island",
+      "region": "NE",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "308-389-0290",
+      "url": "https://www.giparks.com/o/gipr/page/sucks-lakepark",
+      "notes": "Weather permitting, Parks floods a detention cell beside the lake for skating. Skating on the lake itself is not allowed. Southeast corner of Harrison Rd. and W. Oklahoma Ave.",
+      "sources": [
+        {
+          "name": "Grand Island Parks and Recreation — Suck's Lake/Park",
+          "url": "https://www.giparks.com/o/gipr/page/sucks-lakepark",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ne-norfolk-johnson-park",
+      "name": "Johnson Park Ice Rink",
+      "kind": "refrigerated",
+      "lat": 42.03577,
+      "lon": -97.40591,
+      "address": "101 E. Nebraska Ave.",
+      "city": "Norfolk",
+      "region": "NE",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "skate_rental": true,
+      "pickup": true,
+      "cost": "free",
+      "cost_note": "Free admission; skate rental $3. Open hockey $3 a day or $30 for the season. Private rental $150/hour.",
+      "hours_note": "Daily 6–9 pm, weekends 1–9 pm. Open hockey Wednesdays 4–5:30 pm and weekends 9 am–noon. A waiver is required. Closes for rain, warm or humid weather, equipment trouble and severe cold.",
+      "maintainer": "city",
+      "phone": "402-844-2250",
+      "url": "https://norfolkne.gov/government/departments/parks-and-recreation/parks/johnson-park/johnson-park-ice-rink.html",
+      "notes": "The city runs chillers and a Zamboni here; in summer the slab is a basketball court. Rentals include the warming house.",
+      "sources": [
+        {
+          "name": "City of Norfolk Parks and Recreation — Johnson Park Ice Rink",
+          "url": "https://norfolkne.gov/government/departments/parks-and-recreation/parks/johnson-park/johnson-park-ice-rink.html",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "City of Norfolk Parks and Recreation — Johnson Park",
+          "url": "https://norfolkne.gov/government/departments/parks-and-recreation/parks/johnson-park/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ne-omaha-heartwood-winterland",
+      "name": "Winterland at Heartwood Preserve",
+      "kind": "unknown",
+      "lat": 41.2449,
+      "lon": -96.14482,
+      "address": "301 S. 145th St.",
+      "city": "Omaha",
+      "region": "NE",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "Skating, skate rentals and skating aids are free; reservations are required.",
+      "hours_note": "Sessions are listed on the Heartwood events calendar through Jan. 1, 2027.",
+      "maintainer": "private",
+      "url": "https://heartwoodomaha.com/events/43991-winterland-ice-skating-Saturday-2026",
+      "notes": "An outdoor rink in the Heartwood Preserve development in west Omaha, sponsored by Applied Underwriters.",
+      "sources": [
+        {
+          "name": "Heartwood Preserve — Winterland Ice Skating",
+          "url": "https://heartwoodomaha.com/events/43991-winterland-ice-skating-Saturday-2026",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ne-omaha-riverfront-skate-ribbon",
+      "name": "Skate Ribbon at Heartland of America Park",
+      "kind": "unknown",
+      "lat": 41.25717,
+      "lon": -95.92398,
+      "address": "8th St. & Farnam St.",
+      "city": "Omaha",
+      "region": "NE",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "Free with your own skates. Rentals $5 adults, $4 for 12 and under.",
+      "hours_note": "Reservations are required for ice skating Fridays through Sundays. A waiver is required for every skater; check in at the Skate Kiosk first.",
+      "maintainer": "private",
+      "phone": "402-599-6760",
+      "url": "https://theriverfrontomaha.com/visit-the-riverfront/heartland-of-america-park/",
+      "notes": "A skating loop through the park: roller skating in warm months, ice in winter. Run by The RiverFront (Omaha MECA). No skate sharpening.",
+      "sources": [
+        {
+          "name": "The RiverFront (Omaha) — Heartland of America Park, Skate Ribbon",
+          "url": "https://theriverfrontomaha.com/visit-the-riverfront/heartland-of-america-park/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ne-omaha-unmc",
+      "name": "UNMC Ice Rink",
+      "kind": "unknown",
+      "lat": 41.25466,
+      "lon": -95.975,
+      "address": "S. 42nd St. between Emile St. and Dewey Ave.",
+      "city": "Omaha",
+      "region": "NE",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "skate_rental": true,
+      "stick_and_puck": false,
+      "cost": "fee",
+      "cost_note": "$5 for the general public, skate rental included. Free for UNMC, UNO, UNL, UNK, Clarkson College and Nebraska Medicine staff and students and their families.",
+      "hours_note": "Closes when it is too cold or too warm; the rink posts closures on its Facebook page, The Ice at the UNMC, or call 402-559-0697. A waiver is required for every skater.",
+      "maintainer": "private",
+      "phone": "402-559-0697",
+      "url": "https://www.unmc.edu/cfhl/facilities/ice-rink.html",
+      "notes": "On the north side of the Sorrell Center on the UNMC campus. No organized sports or sporting equipment, so no sticks. Park in Garage 6 off 41st St.",
+      "sources": [
+        {
+          "name": "University of Nebraska Medical Center, Center for Healthy Living — Ice Skating at UNMC",
+          "url": "https://www.unmc.edu/cfhl/facilities/ice-rink.html",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

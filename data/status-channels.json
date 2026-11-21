@@ -1573,6 +1573,66 @@
       "source": "https://www.bisparks.org/parks-facilities/skating-rinks/outdoor-rinks/"
     },
     {
+      "id": "us-ne-grand-island-sucks-lake",
+      "name": "Suck's Lake Park skating cell",
+      "region": "NE",
+      "city": "Grand Island",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.giparks.com/o/gipr/page/sucks-lakepark"
+    },
+    {
+      "id": "us-ne-norfolk-johnson-park",
+      "name": "Johnson Park Ice Rink",
+      "region": "NE",
+      "city": "Norfolk",
+      "kind": "refrigerated",
+      "maintainer": "city",
+      "weather_dependent": false,
+      "verdict": "yes",
+      "why": "Operator page says \"Ice Conditions\".",
+      "source": "https://norfolkne.gov/government/departments/parks-and-recreation/parks/johnson-park/johnson-park-ice-rink.html"
+    },
+    {
+      "id": "us-ne-omaha-heartwood-winterland",
+      "name": "Winterland at Heartwood Preserve",
+      "region": "NE",
+      "city": "Omaha",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://heartwoodomaha.com/events/43991-winterland-ice-skating-Saturday-2026"
+    },
+    {
+      "id": "us-ne-omaha-riverfront-skate-ribbon",
+      "name": "Skate Ribbon at Heartland of America Park",
+      "region": "NE",
+      "city": "Omaha",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://theriverfrontomaha.com/visit-the-riverfront/heartland-of-america-park/"
+    },
+    {
+      "id": "us-ne-omaha-unmc",
+      "name": "UNMC Ice Rink",
+      "region": "NE",
+      "city": "Omaha",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.unmc.edu/cfhl/facilities/ice-rink.html"
+    },
+    {
       "id": "us-nh-concord-beaver-meadow-pond",
       "name": "Beaver Meadow Pond",
       "region": "NH",

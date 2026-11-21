@@ -74,6 +74,10 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'NE/Kearney':
+    'Checked 2026-11-21. A search of cityofkearney.org for "ice skating" returned no results, and the Apollo Park page lists only an inline (roller) hockey rink. The only Kearney skating listing found was a Visit Kearney holiday event from Jan. 2019. Most "Kearney outdoor rink" results are Kearney, Ontario.',
+  'NE/Bellevue':
+    'Checked 2026-11-21. A search of bellevue.net (City of Bellevue, NE) for "ice skating" returned only food-truck and ice-cream-truck forms. No outdoor ice found; Skate City on Fort Crook Rd. is a roller rink, and most "Bellevue ice rink" results are Bellevue, Washington.',
   'MT/Great Falls':
     'Checked 2026-11-21. The city FAQ (greatfallsmt.gov/m/faq, "Why hasn\'t Gibson Park been prepared for ice skating?") says the city has not made ice at Gibson Park for some time, because of pond dye and waterfowl, and does not own a resurfacer. It notes some people skate on Wadsworth Pond, which the city does not clear. The Great Falls Ice Plex is indoor. No city page lists outdoor ice.',
   'ME/Lewiston':
@@ -96,6 +100,10 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'NE/Lincoln':
+    'No rink added. The Railyard Ice Rink (350 Canopy St., presented by the Lincoln Stars) is the only outdoor ice found, but its Downtown Lincoln Association listing now redirects to the DLA home page and the Lincoln Stars page is dated 2023 with no 2026-27 dates. lincoln.ne.gov has no ice-skating page. Retry in December, when the rink usually opens. Checked 2026-11-21.',
+  'NE/Omaha':
+    'UNMC, the RiverFront Skate Ribbon and Heartwood Preserve are in. City of Omaha Parks lists only the indoor Motto McLean Ice Arena. Suburban rinks around the metro were not checked (Mahoney State Park is in Ashland, not Omaha). Checked 2026-11-21.',
   'MT/Billings':
     'No rink added. The Billings Parks and Recreation Veterans Park page (billingsparks.org/location/veterans/) lists no rink, and site search for "ice rink" returns nothing. The only description of the Veterans Park rink (2609 13th St. W.) found was a KTVQ story from Nov. 2022, too old to cite. Retry the parks site in December or ask Parks (406-657-8371). Checked 2026-11-21.',
   'MT/Butte':
