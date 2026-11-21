@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 62,
-    "partial": 18,
-    "closed": 11,
-    "todo": 301,
-    "rinks": 156
+    "done": 63,
+    "partial": 20,
+    "closed": 14,
+    "todo": 295,
+    "rinks": 159
   },
   "targets": [
     {
@@ -1949,47 +1949,47 @@
       "region": "NJ",
       "place": "Newark",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Newark Winter Village (Mulberry Commons Park) has an outdoor rink, but the only dated page found is a Newark City Parks Foundation release for the 2025-26 season (Dec. 13, 2025, open through Jan. 4, 2026); newarkwintervillage.com gives no 2026-27 dates or address. Branch Brook Park's rink is roller skating. Retry in December. Checked 2026-11-21."
     },
     {
       "key": "NJ/Jersey City",
       "region": "NJ",
       "place": "Jersey City",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "Newport Skates is in. The city's Charlie Heger Ice Skating Rink at Pershing Field (800 Summit Ave.) is not: jerseycitynj.gov/iceskating still shows the 2021-22 season, and news reports describe closures since. Retry the city page or call Recreation (201-547-4392). Checked 2026-11-21."
     },
     {
       "key": "NJ/Princeton",
       "region": "NJ",
       "place": "Princeton",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The Daily Princetonian (Feb. 11, 2026) reports the municipality stopped allowing skating on Lake Carnegie in 2025 on safety grounds and stopped testing the ice; the lake was last opened in 2014-15. A palmersquare.com site search for \"skating\" finds no current rink (the 2019-24 Palmer Square rink was a seasonal pop-up). Hobey Baker Rink is indoor."
     },
     {
       "key": "NJ/Morristown",
       "region": "NJ",
       "place": "Morristown",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The only ice found in Morristown is indoor: the Morris County Park Commission's Mennen Sports Arena (161 Hanover Ave.) and Twin Oaks. Searches found no town page listing outdoor ice (no town page was read). Most \"Morristown outdoor rink\" results are the fire-department rink in Morristown, New York."
     },
     {
       "key": "NJ/Hoboken",
       "region": "NJ",
       "place": "Hoboken",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The city's Johnny Ray McDonald Jr. Hockey Rink (124 Grand St.) was renovated for a youth ball-hockey program (hobokennj.gov, Aug. 26, 2025), not ice. The only Hoboken skating found was a synthetic pop-up under the 14th St. viaduct in 2016-17. Nearest outdoor ice is Newport Skates in Jersey City."
     },
     {
       "key": "NJ/Montclair",
       "region": "NJ",
       "place": "Montclair",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {

@@ -74,6 +74,12 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'NJ/Princeton':
+    'Checked 2026-11-21. The Daily Princetonian (Feb. 11, 2026) reports the municipality stopped allowing skating on Lake Carnegie in 2025 on safety grounds and stopped testing the ice; the lake was last opened in 2014-15. A palmersquare.com site search for "skating" finds no current rink (the 2019-24 Palmer Square rink was a seasonal pop-up). Hobey Baker Rink is indoor.',
+  'NJ/Morristown':
+    'Checked 2026-11-21. The only ice found in Morristown is indoor: the Morris County Park Commission\'s Mennen Sports Arena (161 Hanover Ave.) and Twin Oaks. Searches found no town page listing outdoor ice (no town page was read). Most "Morristown outdoor rink" results are the fire-department rink in Morristown, New York.',
+  'NJ/Hoboken':
+    'Checked 2026-11-21. The city\'s Johnny Ray McDonald Jr. Hockey Rink (124 Grand St.) was renovated for a youth ball-hockey program (hobokennj.gov, Aug. 26, 2025), not ice. The only Hoboken skating found was a synthetic pop-up under the 14th St. viaduct in 2016-17. Nearest outdoor ice is Newport Skates in Jersey City.',
   'NE/Kearney':
     'Checked 2026-11-21. A search of cityofkearney.org for "ice skating" returned no results, and the Apollo Park page lists only an inline (roller) hockey rink. The only Kearney skating listing found was a Visit Kearney holiday event from Jan. 2019. Most "Kearney outdoor rink" results are Kearney, Ontario.',
   'NE/Bellevue':
@@ -100,6 +106,10 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'NJ/Newark':
+    'No rink added. Newark Winter Village (Mulberry Commons Park) has an outdoor rink, but the only dated page found is a Newark City Parks Foundation release for the 2025-26 season (Dec. 13, 2025, open through Jan. 4, 2026); newarkwintervillage.com gives no 2026-27 dates or address. Branch Brook Park\'s rink is roller skating. Retry in December. Checked 2026-11-21.',
+  'NJ/Jersey City':
+    'Newport Skates is in. The city\'s Charlie Heger Ice Skating Rink at Pershing Field (800 Summit Ave.) is not: jerseycitynj.gov/iceskating still shows the 2021-22 season, and news reports describe closures since. Retry the city page or call Recreation (201-547-4392). Checked 2026-11-21.',
   'NE/Lincoln':
     'No rink added. The Railyard Ice Rink (350 Canopy St., presented by the Lincoln Stars) is the only outdoor ice found, but its Downtown Lincoln Association listing now redirects to the DLA home page and the Lincoln Stars page is dated 2023 with no 2026-27 dates. lincoln.ne.gov has no ice-skating page. Retry in December, when the rink usually opens. Checked 2026-11-21.',
   'NE/Omaha':

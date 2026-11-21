@@ -1681,6 +1681,42 @@
       "source": "https://www.concordnh.gov/1410/Winter-Activities"
     },
     {
+      "id": "us-nj-jersey-city-newport-skates",
+      "name": "Newport Skates",
+      "region": "NJ",
+      "city": "Jersey City",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Ice Conditions\".",
+      "source": "https://www.newportskates.com/"
+    },
+    {
+      "id": "us-nj-montclair-edgemont-pond",
+      "name": "Edgemont Park pond",
+      "region": "NJ",
+      "city": "Montclair",
+      "kind": "pond",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.montclairnjusa.org/Government/Departments/Recreation-Cultural-Affairs/Parks-and-Park-Facilities"
+    },
+    {
+      "id": "us-nj-montclair-yantacaw-pond",
+      "name": "Yantacaw Park pond",
+      "region": "NJ",
+      "city": "Montclair",
+      "kind": "pond",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.montclairnjusa.org/Government/Departments/Recreation-Cultural-Affairs/Parks-and-Park-Facilities"
+    },
+    {
       "id": "us-ny-buffalo-canalside",
       "name": "Ice at Canalside",
       "region": "NY",
