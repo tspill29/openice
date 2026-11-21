@@ -106,6 +106,12 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'OH/Columbus':
+    'No rink added. Searches found only indoor ice in Columbus (OhioHealth Ice Haus, the Chiller rinks, Ohio State) and a one-season Blue Jackets Winter Park rink from 2021-22. The nearest current outdoor rink is Riverside Crossing Park in Dublin, a different city. columbus.gov search returned 403 and metroparks.net has no ice-skating page (404), so no Recreation and Parks or Metro Parks pond page was read. Checked 2026-11-21.',
+  'OH/Cleveland':
+    'The Public Square rink is in. The Rink at Wade Oval (University Circle Inc.) is not: universitycircle.org/rink carries no current skating details, and the newest item found is a 2023 newsroom post. Cleveland Metroparks pond skating was not checked. Checked 2026-11-21.',
+  'OH/Akron':
+    'Lock 3 is in, but its general admission price and ice-rink hours were not on the pages read (the winter page links to separate rink hours). Checked 2026-11-21.',
   'NJ/Newark':
     'No rink added. Newark Winter Village (Mulberry Commons Park) has an outdoor rink, but the only dated page found is a Newark City Parks Foundation release for the 2025-26 season (Dec. 13, 2025, open through Jan. 4, 2026); newarkwintervillage.com gives no 2026-27 dates or address. Branch Brook Park\'s rink is roller skating. Retry in December. Checked 2026-11-21.',
   'NJ/Jersey City':

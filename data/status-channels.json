@@ -1729,6 +1729,66 @@
       "source": "https://buffalowaterfront.com/venue/canal-ice-rink"
     },
     {
+      "id": "us-oh-akron-lock-3",
+      "name": "Lock 3 ice rinks",
+      "region": "OH",
+      "city": "Akron",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://akronohio.gov/departments/lock_3/winter_activities.php"
+    },
+    {
+      "id": "us-oh-cincinnati-elm-street-plaza",
+      "name": "UC Health Ice Rink at Elm Street Plaza",
+      "region": "OH",
+      "city": "Cincinnati",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"rink status\".",
+      "source": "https://elmstreetplazacincy.com/ice-rink/"
+    },
+    {
+      "id": "us-oh-cleveland-public-square",
+      "name": "Cleveland Foundation Ice Skating Rink",
+      "region": "OH",
+      "city": "Cleveland",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://winterlandcle.com/skating"
+    },
+    {
+      "id": "us-oh-dayton-riverscape",
+      "name": "MetroParks Ice Rink at RiverScape MetroPark",
+      "region": "OH",
+      "city": "Dayton",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.metroparks.org/things-to-do/ice-skating/"
+    },
+    {
+      "id": "us-oh-toledo-the-ribbon",
+      "name": "The Ribbon at Glass City Metropark",
+      "region": "OH",
+      "city": "Toledo",
+      "kind": "refrigerated",
+      "maintainer": "district",
+      "weather_dependent": false,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://metroparkstoledo.com/features-and-rentals/winter-at-the-ribbon/"
+    },
+    {
       "id": "us-wi-madison-door-creek",
       "name": "Door Creek Park",
       "region": "WI",
