@@ -62,6 +62,12 @@ export type Snapshot = {
   etag: string;
   count: number;
   regions: string[];
+  /**
+   * Interned values, present from version 2. A rink's pooled fields hold an
+   * index into these arrays; `src/data/rinks.ts` puts them back. Absent in
+   * version 1, where the rinks carry their values directly.
+   */
+  pool?: Record<string, unknown[]>;
   rinks: Rink[];
 };
 

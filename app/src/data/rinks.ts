@@ -7,13 +7,37 @@
 import snapshot from '@/assets/data/rinks.json';
 import type { Rink, Snapshot } from './types';
 
-const data = snapshot as Snapshot;
+const data = snapshot as unknown as Snapshot;
+
+/**
+ * The bundle interns its repeated values — one parks department page is the
+ * source for every rink it runs — so those fields arrive as an index into a
+ * pool. Rebuilding them costs one pass at startup and halves what ships and
+ * what has to be parsed on a cold start.
+ *
+ * Nothing downstream knows about this: `allRinks` is ordinary `Rink[]`.
+ */
+function rehydrate(raw: Snapshot): Rink[] {
+  if (!raw.pool) return raw.rinks as Rink[];
+
+  const pool = raw.pool as Record<string, unknown[]>;
+  const fields = Object.keys(pool);
+
+  return (raw.rinks as unknown as Record<string, unknown>[]).map((packed) => {
+    const rink = { ...packed };
+    for (const field of fields) {
+      const index = rink[field];
+      if (typeof index === 'number') rink[field] = pool[field][index];
+    }
+    return rink as unknown as Rink;
+  });
+}
 
 export const DATASET_ETAG = data.etag;
 export const DATASET_REGIONS = data.regions;
 
 /** Every rink, name-sorted. Stable across launches, so list order never jumps. */
-export const allRinks: Rink[] = [...data.rinks].sort((a, b) => a.name.localeCompare(b.name));
+export const allRinks: Rink[] = rehydrate(data).sort((a, b) => a.name.localeCompare(b.name));
 
 const byId = new Map(allRinks.map((rink) => [rink.id, rink]));
 
@@ -33,7 +57,64 @@ export function regionSummary(): { code: string; label: string; count: number }[
     .sort((a, b) => a.label.localeCompare(b.label));
 }
 
-/** Only what the dataset actually covers. Add a row when a region file lands. */
+/**
+ * Every US state, not only the ones covered.
+ *
+ * This used to hold one row — Colorado — and was supposed to grow with the
+ * dataset. It didn't, so for a while the More tab listed eight states as
+ * "US-MN" and the like. A list that must be edited in step with another list
+ * will eventually not be; states do not change, so hold all of them.
+ */
 const REGION_NAMES: Record<string, string> = {
+  'US-AK': 'Alaska',
+  'US-AL': 'Alabama',
+  'US-AR': 'Arkansas',
+  'US-AZ': 'Arizona',
+  'US-CA': 'California',
   'US-CO': 'Colorado',
+  'US-CT': 'Connecticut',
+  'US-DC': 'District of Columbia',
+  'US-DE': 'Delaware',
+  'US-FL': 'Florida',
+  'US-GA': 'Georgia',
+  'US-HI': 'Hawaii',
+  'US-IA': 'Iowa',
+  'US-ID': 'Idaho',
+  'US-IL': 'Illinois',
+  'US-IN': 'Indiana',
+  'US-KS': 'Kansas',
+  'US-KY': 'Kentucky',
+  'US-LA': 'Louisiana',
+  'US-MA': 'Massachusetts',
+  'US-MD': 'Maryland',
+  'US-ME': 'Maine',
+  'US-MI': 'Michigan',
+  'US-MN': 'Minnesota',
+  'US-MO': 'Missouri',
+  'US-MS': 'Mississippi',
+  'US-MT': 'Montana',
+  'US-NC': 'North Carolina',
+  'US-ND': 'North Dakota',
+  'US-NE': 'Nebraska',
+  'US-NH': 'New Hampshire',
+  'US-NJ': 'New Jersey',
+  'US-NM': 'New Mexico',
+  'US-NV': 'Nevada',
+  'US-NY': 'New York',
+  'US-OH': 'Ohio',
+  'US-OK': 'Oklahoma',
+  'US-OR': 'Oregon',
+  'US-PA': 'Pennsylvania',
+  'US-RI': 'Rhode Island',
+  'US-SC': 'South Carolina',
+  'US-SD': 'South Dakota',
+  'US-TN': 'Tennessee',
+  'US-TX': 'Texas',
+  'US-UT': 'Utah',
+  'US-VA': 'Virginia',
+  'US-VT': 'Vermont',
+  'US-WA': 'Washington',
+  'US-WI': 'Wisconsin',
+  'US-WV': 'West Virginia',
+  'US-WY': 'Wyoming',
 };
