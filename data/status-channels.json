@@ -1129,6 +1129,54 @@
       "source": "https://www.bisparks.org/parks-facilities/skating-rinks/outdoor-rinks/"
     },
     {
+      "id": "us-nh-concord-beaver-meadow-pond",
+      "name": "Beaver Meadow Pond",
+      "region": "NH",
+      "city": "Concord",
+      "kind": "pond",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Concord points at its Facebook page for what is open, and nowhere else. A channel, but one that lives on somebody else’s platform and cannot be linked to a rink.",
+      "source": "https://www.concordnh.gov/1410/Winter-Activities"
+    },
+    {
+      "id": "us-nh-concord-rollins-park",
+      "name": "Rollins Park",
+      "region": "NH",
+      "city": "Concord",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Concord points at its Facebook page for what is open, and nowhere else. A channel, but one that lives on somebody else’s platform and cannot be linked to a rink.",
+      "source": "https://www.concordnh.gov/1410/Winter-Activities"
+    },
+    {
+      "id": "us-nh-concord-white-park-pond",
+      "name": "White Park Pond",
+      "region": "NH",
+      "city": "Concord",
+      "kind": "pond",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Concord points at its Facebook page for what is open, and nowhere else. A channel, but one that lives on somebody else’s platform and cannot be linked to a rink.",
+      "source": "https://www.concordnh.gov/1410/Winter-Activities"
+    },
+    {
+      "id": "us-nh-concord-white-park-rink",
+      "name": "White Park Hockey Rink",
+      "region": "NH",
+      "city": "Concord",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Concord points at its Facebook page for what is open, and nowhere else. A channel, but one that lives on somebody else’s platform and cannot be linked to a rink.",
+      "source": "https://www.concordnh.gov/1410/Winter-Activities"
+    },
+    {
       "id": "us-ny-buffalo-canalside",
       "name": "Ice at Canalside",
       "region": "NY",

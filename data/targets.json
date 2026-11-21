@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 43,
+    "done": 44,
     "partial": 5,
     "closed": 0,
-    "todo": 344,
-    "rinks": 110
+    "todo": 343,
+    "rinks": 114
   },
   "targets": [
     {
@@ -1868,8 +1868,8 @@
       "key": "NH/Concord",
       "region": "NH",
       "place": "Concord",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 4,
+      "status": "done",
       "note": null
     },
     {

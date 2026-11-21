@@ -51,6 +51,10 @@ const SEEN = {
     verdict: 'yes',
     why: 'Anchorage publishes a dated rink and lake table with an ice-depth column against each one — the most detailed status channel in the dataset.',
   },
+  'concordnh.gov': {
+    verdict: 'yes',
+    why: 'Concord points at its Facebook page for what is open, and nowhere else. A channel, but one that lives on somebody else’s platform and cannot be linked to a rink.',
+  },
   'bisparks.org': {
     verdict: 'seasonal',
     why: 'The outdoor rink page carries a Season Status line ("Closed for the 2025-2026 season"), but nothing per rink or per day.',
@@ -263,6 +267,21 @@ function pick(r) {
     // sheet is open when it says it is open; a flooded one is a question.
     weather_dependent: r.kind !== 'refrigerated',
   };
+}
+
+/*
+ * A verdict this file does not know about would land in the "not checked"
+ * bucket and read as honest ignorance. That already happened: a hand-written
+ * entry said 'live' where everything else says 'yes', and four New Hampshire
+ * rinks silently counted as unchecked. Refuse rather than miscount.
+ */
+const VERDICTS = new Set(['yes', 'seasonal', 'none_found', 'unknown']);
+const bad = out.filter((r) => !VERDICTS.has(r.verdict));
+if (bad.length) {
+  console.error(`${bad.length} rink(s) carry a verdict this script does not know:`);
+  for (const r of bad) console.error(`  ${r.id}: '${r.verdict}'`);
+  console.error(`Known verdicts: ${[...VERDICTS].join(', ')}`);
+  process.exit(1);
 }
 
 writeFileSync(resolve(root, 'data/status-channels.json'), JSON.stringify({ rinks: out }, null, 2) + '\n');

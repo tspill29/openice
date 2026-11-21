@@ -7,7 +7,8 @@ import { region as ma } from './us-ma.mjs';
 import { region as mi } from './us-mi.mjs';
 import { region as mn } from './us-mn.mjs';
 import { region as nd } from './us-nd.mjs';
+import { region as nh } from './us-nh.mjs';
 import { region as ny } from './us-ny.mjs';
 import { region as wi } from './us-wi.mjs';
 
-export const regions = [ak, co, il, ma, mi, mn, nd, ny, wi];
+export const regions = [ak, co, il, ma, mi, mn, nd, nh, ny, wi];

@@ -1,0 +1,129 @@
+{
+  "rinks": [
+    {
+      "id": "us-nh-concord-beaver-meadow-pond",
+      "name": "Beaver Meadow Pond",
+      "kind": "pond",
+      "lat": 43.25978,
+      "lon": -71.5654,
+      "city": "Concord",
+      "region": "NH",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.concordnh.gov/1410/Winter-Activities",
+      "notes": "Pond ice at the municipal golf course, last in line when staff flood. Concord will not open pond ice until there is at least 5.5 inches of good ice, measured in several places — enough to hold 75 skaters and the tractor that floods it.",
+      "sources": [
+        {
+          "name": "City of Concord Parks & Recreation — Winter Activities",
+          "url": "https://www.concordnh.gov/1410/Winter-Activities",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nh-concord-rollins-park",
+      "name": "Rollins Park",
+      "kind": "flooded",
+      "lat": 43.18671,
+      "lon": -71.53714,
+      "address": "North side of Broadway Street",
+      "city": "Concord",
+      "region": "NH",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.concordnh.gov/1410/Winter-Activities",
+      "notes": "A flooded skating area rather than a rink; the city lists no hockey here. When it is cold enough, staff flood in the early morning, White Park first, then Rollins, then Beaver Meadow.",
+      "sources": [
+        {
+          "name": "City of Concord Parks & Recreation — Winter Activities",
+          "url": "https://www.concordnh.gov/1410/Winter-Activities",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nh-concord-white-park-pond",
+      "name": "White Park Pond",
+      "kind": "pond",
+      "lat": 43.20663,
+      "lon": -71.5469,
+      "city": "Concord",
+      "region": "NH",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "pickup": false,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.concordnh.gov/1410/Winter-Activities",
+      "notes": "No hockey on the pond — the city says to use the rink beside it, except during special events. Concord will not open pond ice until there is at least 5.5 inches of good ice, measured in several places — enough to hold 75 skaters and the tractor that floods it.",
+      "sources": [
+        {
+          "name": "City of Concord Parks & Recreation — Winter Activities",
+          "url": "https://www.concordnh.gov/1410/Winter-Activities",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nh-concord-white-park-rink",
+      "name": "White Park Hockey Rink",
+      "kind": "flooded",
+      "lat": 43.20663,
+      "lon": -71.5469,
+      "city": "Concord",
+      "region": "NH",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "LED lights on a switch beside the rink. Flick it and they run for an hour, up to 11 pm.",
+      "maintainer": "city",
+      "url": "https://www.concordnh.gov/1410/Winter-Activities",
+      "notes": "The rink is for pick-up games and the city asks players to rotate as needed. When it is cold enough, staff flood in the early morning, White Park first, then Rollins, then Beaver Meadow.",
+      "sources": [
+        {
+          "name": "City of Concord Parks & Recreation — Winter Activities",
+          "url": "https://www.concordnh.gov/1410/Winter-Activities",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}
