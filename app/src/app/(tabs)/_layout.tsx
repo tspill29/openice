@@ -3,8 +3,10 @@ import { Text, type ColorValue } from 'react-native';
 import { colors, fonts } from '@/theme';
 
 /**
- * Four tabs, and conditions is not one of them: ice conditions belong to a rink,
- * so they live on the rink's page rather than in a list of their own.
+ * Three tabs. Conditions are not one of them — ice conditions belong to a rink,
+ * so they live on the rink's page. Neither is the map: it is a way of looking at
+ * the same search as the list, so it lives behind a toggle on Rinks rather than
+ * as a separate place with its own, separate state.
  *
  * Icons are glyphs rather than an icon font — nothing to load, nothing to license,
  * and they stay legible at the small size a tab bar gives them.
@@ -28,14 +30,6 @@ export default function TabsLayout() {
           title: 'Rinks',
           headerShown: false,
           tabBarIcon: ({ color }) => <TabGlyph glyph="◻" color={color} />,
-        }}
-      />
-      <Tabs.Screen
-        name="map"
-        options={{
-          title: 'Map',
-          headerShown: false,
-          tabBarIcon: ({ color }) => <TabGlyph glyph="◉" color={color} />,
         }}
       />
       <Tabs.Screen

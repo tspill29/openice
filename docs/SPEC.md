@@ -21,7 +21,17 @@ lacing up?*
 | Submit a rink / propose a correction              | Android                        |
 | Saved rinks, offline snapshot                     |                                |
 
-The four tabs: **Rinks**, **Map**, **Saved**, **More**.
+The three tabs: **Rinks**, **Saved**, **More**.
+
+Rinks is the browse screen and carries a **List / Map toggle**. The map is not a
+tab of its own: it is a second way of looking at the same search, and while it
+was a separate tab a filter set in one place did nothing in the other.
+
+Cards are shaped the way the trail apps shape theirs — artwork, name, place,
+then one row of the numbers that decide whether you get in the car. No rink has
+a photograph yet, so each card draws a scene instead, picked from the rink's id
+so a rink always looks like itself and shaped by whether it has boards. A real
+photo replaces the drawing the moment one exists.
 Conditions are not a tab — they belong to a rink, so they live in rink detail.
 
 ## 2. Data model

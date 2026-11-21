@@ -1,58 +1,50 @@
-// Every rink as a pin. Works with no network: the pins come from the bundled
-// dataset, and only the base tiles need a connection.
+// The map half of the browse screen.
+//
+// It takes the rinks it is given rather than reading the dataset itself, so the
+// search box and the filters apply to the map exactly as they apply to the
+// list. Pins come from the bundle, so only the base tiles need a connection.
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import MapView, { Marker, type Region } from 'react-native-maps';
 import { useRouter } from 'expo-router';
 import * as Haptics from 'expo-haptics';
-import { Small } from '@/components/ui';
-import { allRinks } from '@/data/rinks';
+import { Small } from './ui';
 import { KIND_LABEL, miles, playable } from '@/lib/format';
-import { currentLocation, distanceMiles, type Coords } from '@/lib/geo';
+import { distanceMiles, type Coords } from '@/lib/geo';
 import { colors, radius, space, type } from '@/theme';
 import type { Rink } from '@/data/types';
 
-/** Colorado, which is all the dataset covers today. Fits the whole state. */
+/** The lower 48 plus a little. Alaska is in the dataset and off this frame on purpose. */
 const FALLBACK_REGION: Region = {
-  latitude: 39.1,
-  longitude: -105.7,
-  latitudeDelta: 6.2,
-  longitudeDelta: 6.2,
+  latitude: 42.5,
+  longitude: -96.0,
+  latitudeDelta: 22,
+  longitudeDelta: 40,
 };
 
-export default function MapScreen() {
+export function RinkMap({ rinks, here }: { rinks: Rink[]; here: Coords | null }) {
   const router = useRouter();
   const mapRef = useRef<MapView>(null);
-  const [here, setHere] = useState<Coords | null>(null);
   const [selected, setSelected] = useState<Rink | null>(null);
 
   useEffect(() => {
-    let alive = true;
-    currentLocation().then((result) => {
-      if (!alive || !result.ok) return;
-      setHere(result.coords);
+    if (!here || rinks.length === 0) return;
 
-      // Only move the camera if there is actually a rink within reach; otherwise
-      // centring on the skater shows an empty map.
-      const nearest = Math.min(
-        ...allRinks.map((rink) => distanceMiles(result.coords, { lat: rink.lat, lon: rink.lon })),
+    // Only move the camera if there is actually a rink within reach; otherwise
+    // centring on the skater shows an empty map.
+    const nearest = Math.min(...rinks.map((r) => distanceMiles(here, { lat: r.lat, lon: r.lon })));
+    if (nearest <= 150) {
+      mapRef.current?.animateToRegion(
+        { latitude: here.lat, longitude: here.lon, latitudeDelta: 1.4, longitudeDelta: 1.4 },
+        600,
       );
-      if (nearest <= 150) {
-        mapRef.current?.animateToRegion(
-          {
-            latitude: result.coords.lat,
-            longitude: result.coords.lon,
-            latitudeDelta: 1.4,
-            longitudeDelta: 1.4,
-          },
-          600,
-        );
-      }
-    });
-    return () => {
-      alive = false;
-    };
-  }, []);
+    }
+  }, [here, rinks]);
+
+  // A pin that is no longer in the filtered set should not keep its callout.
+  useEffect(() => {
+    if (selected && !rinks.some((r) => r.id === selected.id)) setSelected(null);
+  }, [rinks, selected]);
 
   const distance = useMemo(
     () => (selected && here ? distanceMiles(here, { lat: selected.lat, lon: selected.lon }) : null),
@@ -70,7 +62,7 @@ export default function MapScreen() {
         toolbarEnabled={false}
         onPress={() => setSelected(null)}
       >
-        {allRinks.map((rink) => (
+        {rinks.map((rink) => (
           <Marker
             key={rink.id}
             coordinate={{ latitude: rink.lat, longitude: rink.lon }}
@@ -99,7 +91,7 @@ export default function MapScreen() {
             {selected.name}
           </Text>
           <Small>
-            {selected.city} · {KIND_LABEL[selected.kind]}
+            {selected.city}, {selected.region} · {KIND_LABEL[selected.kind]}
             {distance !== null ? ` · ${miles(distance)}` : ''}
           </Small>
           <Text style={styles.calloutGo}>Open rink ›</Text>
@@ -107,7 +99,9 @@ export default function MapScreen() {
       ) : (
         <View style={styles.hint} pointerEvents="none">
           <Small style={styles.hintText}>
-            Blue pins are rinks where somebody has confirmed you can bring a stick.
+            {rinks.length === 0
+              ? 'No rinks match that search.'
+              : 'Blue pins are rinks where somebody has confirmed you can bring a stick.'}
           </Small>
         </View>
       )}
@@ -156,7 +150,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: space.md,
     paddingVertical: space.sm,
     borderRadius: radius.md,
-    backgroundColor: 'rgba(255,255,255,0.92)',
+    backgroundColor: colors.scrimLight,
     borderWidth: 1,
     borderColor: colors.border,
   },

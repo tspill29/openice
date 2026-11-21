@@ -55,11 +55,36 @@ export const colors = {
   onBandDivider: 'rgba(247,250,252,0.14)',
 
   scrim: 'rgba(15,20,25,0.55)',
+  /** A readable plate over map tiles. */
+  scrimLight: 'rgba(255,255,255,0.92)',
   pressed: 'rgba(15,20,25,0.05)',
   transparent: 'transparent',
 } as const;
 
 export type ColorName = keyof typeof colors;
+
+/**
+ * Palettes for the drawn card artwork. Rinks have no photographs yet, so each
+ * card draws a scene instead — and a drawn scene that is the same on every card
+ * reads as a loading state rather than a design. One of these is picked from
+ * the rink's id, so a rink always looks like itself.
+ *
+ * They live here because of the no-raw-hex rule: the artwork is chrome, not
+ * content, and its colours belong with the rest of the palette.
+ */
+export const scenes = [
+  // Spread wider than looks sensible in a swatch: in a scrolling list, two
+  // neighbouring cards drawn in near-identical blues read as one repeated image
+  // rather than as two places.
+  { sky: '#cfe0ea', far: '#8fabbd', near: '#63849a', ice: '#eaf2f7' },
+  { sky: '#e6ebe8', far: '#aab9b4', near: '#7f938d', ice: '#f3f7f5' },
+  { sky: '#b4c9db', far: '#7e9ab2', near: '#55758f', ice: '#e1ecf4' },
+  { sky: '#efe8e2', far: '#c0ac9c', near: '#8f7f73', ice: '#f8f4f0' },
+  { sky: '#c7d3e2', far: '#93a3bd', near: '#6a7a96', ice: '#e7ecf5' },
+  { sky: '#dce7ea', far: '#9ab4ba', near: '#6e8e95', ice: '#eff6f7' },
+] as const;
+
+export type Scene = (typeof scenes)[number];
 
 /** Families registered by useFonts in src/app/_layout.tsx. Pick weight by family, never fontWeight. */
 export const fonts = {

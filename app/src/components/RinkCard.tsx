@@ -1,138 +1,186 @@
+// A rink in a list.
+//
+// Shaped the way the trail apps shape theirs: picture first, then the name,
+// then one line of place, then a single row of the few numbers that decide
+// whether you get in the car. The detail belongs on the rink's own page.
 import { memo } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { Link } from 'expo-router';
 import * as Haptics from 'expo-haptics';
 import { Chip } from './ui';
-import { amenityLine, KIND_LABEL, miles, playable } from '@/lib/format';
-import { colors, HIT, radius, space, type } from '@/theme';
+import { RinkPhoto } from './RinkPhoto';
+import { BOARDS_LABEL, COST_LABEL, KIND_LABEL, miles, playable } from '@/lib/format';
+import { colors, radius, space, type } from '@/theme';
 import type { Rink } from '@/data/types';
 
 type Props = {
   rink: Rink;
   /** Set when the list is sorted by distance. */
   distanceMi?: number;
+  /** Shown only where somebody has actually rated the rink. */
+  rating?: { average: number | null; count: number } | null;
   saved: boolean;
   onToggleSave: (id: string) => void;
 };
 
-export const RinkCard = memo(function RinkCard({ rink, distanceMi, saved, onToggleSave }: Props) {
+/**
+ * The stats line. Only facts the dataset asserts, in the order a skater cares
+ * about them: how far, how much ice, and whether it is a real sheet.
+ */
+function stats(rink: Rink, distanceMi?: number): string[] {
+  const bits: string[] = [];
+  if (distanceMi !== undefined) bits.push(miles(distanceMi));
+  bits.push(rink.sheets === 1 ? '1 sheet' : `${rink.sheets} sheets`);
+  if (rink.boards === 'full') bits.push('boards');
+  if (rink.lights) bits.push('lights');
+  if (rink.cost === 'free') bits.push('free');
+  else if (rink.cost !== 'unknown') bits.push(COST_LABEL[rink.cost].toLowerCase());
+  return bits;
+}
+
+export const RinkCard = memo(function RinkCard({ rink, distanceMi, rating, saved, onToggleSave }: Props) {
+  const rated = rating && rating.count > 0 && rating.average !== null;
+
   return (
-    <View style={styles.row}>
-      {/* The flex child is this View, not the Link: on web expo-router renders an
-          <a> around the Pressable, and an anchor does not inherit the flex. */}
-      <View style={styles.mainSlot}>
-        <Link href={`/rink/${rink.id}`} asChild>
+    <View style={styles.card}>
+      <Link href={`/rink/${rink.id}`} asChild>
         <Pressable
           accessibilityRole="link"
           accessibilityLabel={`${rink.name}, ${rink.city}`}
-          style={({ pressed }) => [styles.main, pressed && styles.mainPressed]}
+          style={({ pressed }) => [styles.press, pressed && styles.pressed]}
         >
-          <View style={styles.headline}>
+          <View style={styles.photoWrap}>
+            <RinkPhoto id={rink.id} kind={rink.kind} boards={rink.boards} height={148} />
+            <View style={styles.photoChips}>
+              {playable(rink) ? <Chip label="Hockey" tone="accent" /> : null}
+              {rink.status === 'unverified' ? <Chip label="Unconfirmed" tone="fair" /> : null}
+              {rink.status === 'closed' ? <Chip label="Closed" tone="poor" /> : null}
+            </View>
+          </View>
+
+          <View style={styles.body}>
             <Text style={styles.name} numberOfLines={2}>
               {rink.name}
             </Text>
-            {distanceMi !== undefined ? <Text style={styles.distance}>{miles(distanceMi)}</Text> : null}
-          </View>
 
-          <Text style={styles.where} numberOfLines={1}>
-            {rink.city} · {KIND_LABEL[rink.kind]}
-          </Text>
+            <Text style={styles.where} numberOfLines={1}>
+              {rink.city}, {rink.region} · {KIND_LABEL[rink.kind]}
+            </Text>
 
-          <Text style={styles.amenities} numberOfLines={1}>
-            {amenityLine(rink)}
-          </Text>
+            {rated ? (
+              <View style={styles.ratingRow}>
+                <Text style={styles.star}>★</Text>
+                <Text style={styles.rating}>{rating.average!.toFixed(1)}</Text>
+                <Text style={styles.ratingCount}>
+                  ({rating.count} {rating.count === 1 ? 'rating' : 'ratings'})
+                </Text>
+              </View>
+            ) : null}
 
-          <View style={styles.chips}>
-            {playable(rink) ? <Chip label="Hockey" tone="accent" /> : null}
-            {rink.status === 'unverified' ? <Chip label="Unconfirmed" tone="fair" /> : null}
-            {rink.status === 'closed' ? <Chip label="Closed" tone="poor" /> : null}
+            <Text style={styles.stats} numberOfLines={1}>
+              {stats(rink, distanceMi).join(' · ')}
+            </Text>
           </View>
         </Pressable>
-        </Link>
-      </View>
+      </Link>
 
+      {/* Over the artwork, the way the trail apps do it — reachable without
+          opening the rink, and out of the way of the text. */}
       <Pressable
         accessibilityRole="button"
         accessibilityLabel={saved ? `Remove ${rink.name} from saved` : `Save ${rink.name}`}
         accessibilityState={{ selected: saved }}
-        hitSlop={8}
+        hitSlop={10}
         onPress={() => {
           void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
           onToggleSave(rink.id);
         }}
         style={({ pressed }) => [styles.save, pressed && styles.savePressed]}
       >
-        {/* A filled vs hollow star, drawn as text so there's no icon font to load. */}
-        <Text style={[styles.star, saved && styles.starOn]}>{saved ? '★' : '☆'}</Text>
+        <Text style={[styles.saveIcon, saved && styles.saveIconOn]}>{saved ? '★' : '☆'}</Text>
       </Pressable>
     </View>
   );
 });
 
 const styles = StyleSheet.create({
-  row: {
-    flexDirection: 'row',
-    alignItems: 'stretch',
+  card: {
     backgroundColor: colors.surface,
     borderRadius: radius.lg,
     borderWidth: 1,
     borderColor: colors.border,
     overflow: 'hidden',
   },
-  mainSlot: {
-    flex: 1,
+  press: {
+    width: '100%',
   },
-  main: {
-    flex: 1,
+  pressed: {
+    backgroundColor: colors.pressed,
+  },
+  photoWrap: {
+    width: '100%',
+  },
+  photoChips: {
+    position: 'absolute',
+    left: space.md,
+    bottom: space.md,
+    flexDirection: 'row',
+    gap: space.sm,
+  },
+  body: {
     padding: space.lg,
     gap: 3,
   },
-  mainPressed: {
-    backgroundColor: colors.pressed,
-  },
-  headline: {
-    flexDirection: 'row',
-    alignItems: 'flex-start',
-    gap: space.sm,
-  },
   name: {
     ...type.heading,
-    flex: 1,
-  },
-  distance: {
-    ...type.mono,
-    color: colors.textMuted,
-    marginTop: 4,
   },
   where: {
-    ...type.smallStrong,
+    ...type.small,
+    color: colors.textMuted,
   },
-  amenities: {
+  ratingRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+    marginTop: 2,
+  },
+  star: {
+    color: colors.fair,
+    fontSize: 14,
+  },
+  rating: {
+    ...type.smallStrong,
+    color: colors.text,
+  },
+  ratingCount: {
     ...type.small,
     color: colors.textFaint,
   },
-  chips: {
-    flexDirection: 'row',
-    gap: space.sm,
-    marginTop: space.sm,
+  stats: {
+    ...type.smallStrong,
+    color: colors.textSecondary,
+    marginTop: 2,
   },
   save: {
-    width: HIT,
+    position: 'absolute',
+    top: space.sm,
+    right: space.sm,
+    width: 38,
+    height: 38,
     alignItems: 'center',
     justifyContent: 'center',
-    borderLeftWidth: 1,
-    borderLeftColor: colors.border,
-    backgroundColor: colors.surfaceAlt,
+    borderRadius: radius.pill,
+    backgroundColor: colors.scrim,
   },
   savePressed: {
-    backgroundColor: colors.surfaceSunk,
+    backgroundColor: colors.band,
   },
-  star: {
-    fontSize: 20,
-    lineHeight: 24,
-    color: colors.textFaint,
+  saveIcon: {
+    fontSize: 19,
+    lineHeight: 23,
+    color: colors.onBand,
   },
-  starOn: {
-    color: colors.accent,
+  saveIconOn: {
+    color: colors.fair,
   },
 });
