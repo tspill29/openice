@@ -1,0 +1,339 @@
+{
+  "rinks": [
+    {
+      "id": "us-mt-bozeman-beall",
+      "name": "Beall Park",
+      "kind": "unknown",
+      "lat": 45.68343,
+      "lon": -111.0351,
+      "address": "Villard Street and Black Avenue",
+      "city": "Bozeman",
+      "region": "MT",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mon–Fri noon–10 pm, Sat–Sun 10 am–10 pm. Closed when the ice is soft.",
+      "maintainer": "city",
+      "phone": "406-582-2300",
+      "url": "https://www.bozemanmt.gov/departments/parks-and-recreation/parks/ice-rinks",
+      "notes": "The city builds these as the weather allows and sets no open or close date. When read in November 2026 the page still said every rink was closed for the 2025/2026 season.",
+      "sources": [
+        {
+          "name": "City of Bozeman Parks and Recreation — Ice Rinks",
+          "url": "https://www.bozemanmt.gov/departments/parks-and-recreation/parks/ice-rinks",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mt-bozeman-bogert",
+      "name": "Anderson Pavilion at Bogert Park",
+      "kind": "unknown",
+      "lat": 45.67564,
+      "lon": -111.03118,
+      "address": "325 S. Church Ave.",
+      "city": "Bozeman",
+      "region": "MT",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mon–Fri noon–10 pm, Sat–Sun 10 am–10 pm. Closed when the ice is soft.",
+      "maintainer": "city",
+      "phone": "406-582-2300",
+      "url": "https://www.bozemanmt.gov/departments/parks-and-recreation/parks/ice-rinks",
+      "notes": "Closed to the public Tuesdays and Thursdays 4–6 pm for skating lessons, weather permitting. The city builds these as the weather allows and sets no open or close date. When read in November 2026 the page still said every rink was closed for the 2025/2026 season.",
+      "sources": [
+        {
+          "name": "City of Bozeman Parks and Recreation — Ice Rinks",
+          "url": "https://www.bozemanmt.gov/departments/parks-and-recreation/parks/ice-rinks",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mt-bozeman-southside",
+      "name": "Southside Park",
+      "kind": "unknown",
+      "lat": 45.67198,
+      "lon": -111.04316,
+      "address": "Fifth Avenue and College Street",
+      "city": "Bozeman",
+      "region": "MT",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 2,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Mon–Fri noon–10 pm, Sat–Sun 10 am–10 pm. Closed when the ice is soft.",
+      "maintainer": "city",
+      "phone": "406-582-2300",
+      "url": "https://www.bozemanmt.gov/departments/parks-and-recreation/parks/ice-rinks",
+      "notes": "Two rinks: the upper (tennis court) rink, where drop-in informal hockey is allowed, and the lower (field) rink. The city builds these as the weather allows and sets no open or close date. When read in November 2026 the page still said every rink was closed for the 2025/2026 season.",
+      "sources": [
+        {
+          "name": "City of Bozeman Parks and Recreation — Ice Rinks",
+          "url": "https://www.bozemanmt.gov/departments/parks-and-recreation/parks/ice-rinks",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mt-butte-clark-park",
+      "name": "Clark Park",
+      "kind": "unknown",
+      "lat": 45.99812,
+      "lon": -112.51285,
+      "address": "Wall Street and Texas Avenue",
+      "city": "Butte",
+      "region": "MT",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "406-497-6565",
+      "url": "https://www.bsbmt.gov/809/Ice-Skating-Rinks",
+      "notes": "Lighted. Just east of the Butte Community Ice Center.",
+      "sources": [
+        {
+          "name": "Butte-Silver Bow Parks & Recreation — Ice Skating Rinks",
+          "url": "https://www.bsbmt.gov/809/Ice-Skating-Rinks",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mt-butte-stodden-park-ribbon",
+      "name": "The Ribbon at Stodden Park",
+      "kind": "unknown",
+      "lat": 45.97871,
+      "lon": -112.52306,
+      "city": "Butte",
+      "region": "MT",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "406-497-6565",
+      "url": "https://www.bsbmt.gov/809/Ice-Skating-Rinks",
+      "notes": "Listed by Butte-Silver Bow as \"The Ribbon at Stodden Park\"; the page says nothing more about it.",
+      "sources": [
+        {
+          "name": "Butte-Silver Bow Parks & Recreation — Ice Skating Rinks",
+          "url": "https://www.bsbmt.gov/809/Ice-Skating-Rinks",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mt-helena-cunningham-park",
+      "name": "Cunningham Park",
+      "kind": "flooded",
+      "lat": 46.59718,
+      "lon": -112.05629,
+      "address": "1234 Floweree St.",
+      "city": "Helena",
+      "region": "MT",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": false,
+      "cost": "free",
+      "hours_note": "Dawn to dusk. Flooded in the mornings, weather permitting — stay off while it freezes.",
+      "maintainer": "city",
+      "url": "https://www.helenamt.gov/Departments/Parks-Recreation-and-Open-Lands/Recreation-Activities",
+      "notes": "An unattended city rink: bring your own gear and share the ice.",
+      "sources": [
+        {
+          "name": "City of Helena Parks, Recreation & Open Lands — Memorial Park Ice Rink and Free City Ice Rinks",
+          "url": "https://www.helenamt.gov/Departments/Parks-Recreation-and-Open-Lands/Recreation-Activities",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mt-helena-lincoln-park",
+      "name": "Lincoln Park",
+      "kind": "flooded",
+      "lat": 46.60395,
+      "lon": -112.01662,
+      "address": "1800 N. Roberts St.",
+      "city": "Helena",
+      "region": "MT",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": false,
+      "cost": "free",
+      "hours_note": "Dawn to dusk. Flooded in the mornings, weather permitting — stay off while it freezes.",
+      "maintainer": "city",
+      "url": "https://www.helenamt.gov/Departments/Parks-Recreation-and-Open-Lands/Recreation-Activities",
+      "notes": "An unattended city rink: bring your own gear and share the ice.",
+      "sources": [
+        {
+          "name": "City of Helena Parks, Recreation & Open Lands — Memorial Park Ice Rink and Free City Ice Rinks",
+          "url": "https://www.helenamt.gov/Departments/Parks-Recreation-and-Open-Lands/Recreation-Activities",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mt-helena-memorial-park",
+      "name": "Memorial Park Ice Rink",
+      "kind": "unknown",
+      "lat": 46.59993,
+      "lon": -112.02792,
+      "city": "Helena",
+      "region": "MT",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Daily admission, skate rental included: ages 0–3 free, 4–17 $2.00, 18+ $2.50.",
+      "season": {
+        "opens": "12-15",
+        "closes": "02-28"
+      },
+      "hours_note": "Wed–Fri 4–8 pm, Sat 11 am–8 pm, Sun noon–6 pm; daily 11 am–8 pm over the Helena school winter break. Weather dependent — if the west gate is locked the rink is closed for maintenance.",
+      "maintainer": "city",
+      "phone": "406-443-8774",
+      "url": "https://www.helenamt.gov/Departments/Parks-Recreation-and-Open-Lands/Recreation-Activities",
+      "notes": "The staffed city rink, open mid-December through February. Skates and concessions are handed out through the building windows; larger rental sizes are limited.",
+      "sources": [
+        {
+          "name": "City of Helena Parks, Recreation & Open Lands — Memorial Park Ice Rink and Free City Ice Rinks",
+          "url": "https://www.helenamt.gov/Departments/Parks-Recreation-and-Open-Lands/Recreation-Activities",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mt-missoula-pineview",
+      "name": "Pineview Park Ice Rink",
+      "kind": "natural",
+      "lat": 46.89214,
+      "lon": -113.96977,
+      "city": "Missoula",
+      "region": "MT",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "season": {
+        "opens": "12-15",
+        "closes": "02-15"
+      },
+      "hours_note": "Public skate 9 am–10 pm unless closed for maintenance. Reserved for volunteers weekdays 4–6 pm and weekends 9–11 am. The Children’s Corner is always open.",
+      "maintainer": "volunteer",
+      "url": "https://www.ci.missoula.mt.us/182/Pineview-Park",
+      "notes": "A small natural rink volunteers have built every winter since 1975. The city has no condition updates — check the signs at the rink shed.",
+      "sources": [
+        {
+          "name": "City of Missoula Parks & Recreation — Pineview Park",
+          "url": "https://www.ci.missoula.mt.us/182/Pineview-Park",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mt-ramsay-ramsay-rink",
+      "name": "Ramsay Rink",
+      "kind": "unknown",
+      "lat": 46.00494,
+      "lon": -112.68728,
+      "address": "South of Ramsay School",
+      "city": "Ramsay",
+      "region": "MT",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "406-497-6565",
+      "url": "https://www.bsbmt.gov/809/Ice-Skating-Rinks",
+      "notes": "Butte-Silver Bow Parks and Recreation keeps this rink in the winter months.",
+      "sources": [
+        {
+          "name": "Butte-Silver Bow Parks & Recreation — Ice Skating Rinks",
+          "url": "https://www.bsbmt.gov/809/Ice-Skating-Rinks",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 57,
-    "partial": 14,
-    "closed": 8,
-    "todo": 313,
-    "rinks": 141
+    "done": 60,
+    "partial": 16,
+    "closed": 9,
+    "todo": 307,
+    "rinks": 151
   },
   "targets": [
     {
@@ -1597,15 +1597,15 @@
       "region": "MT",
       "place": "Billings",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The Billings Parks and Recreation Veterans Park page (billingsparks.org/location/veterans/) lists no rink, and site search for \"ice rink\" returns nothing. The only description of the Veterans Park rink (2609 13th St. W.) found was a KTVQ story from Nov. 2022, too old to cite. Retry the parks site in December or ask Parks (406-657-8371). Checked 2026-11-21."
     },
     {
       "key": "MT/Missoula",
       "region": "MT",
       "place": "Missoula",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -1613,31 +1613,31 @@
       "region": "MT",
       "place": "Great Falls",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The city FAQ (greatfallsmt.gov/m/faq, \"Why hasn't Gibson Park been prepared for ice skating?\") says the city has not made ice at Gibson Park for some time, because of pond dye and waterfowl, and does not own a resurfacer. It notes some people skate on Wadsworth Pond, which the city does not clear. The Great Falls Ice Plex is indoor. No city page lists outdoor ice."
     },
     {
       "key": "MT/Bozeman",
       "region": "MT",
       "place": "Bozeman",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 3,
+      "status": "done",
       "note": null
     },
     {
       "key": "MT/Butte",
       "region": "MT",
       "place": "Butte",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 2,
+      "status": "partial",
+      "note": "Clark Park and The Ribbon at Stodden Park are in, plus the Ramsay rink. Racetrack, People's Park, Sesame Street Park and Centerville are parked in _pending.json: the county page gives only cross-streets, and Nominatim finds the streets but not the parks, so the only coordinates on offer are street midpoints. Checked 2026-11-21."
     },
     {
       "key": "MT/Helena",
       "region": "MT",
       "place": "Helena",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 3,
+      "status": "done",
       "note": null
     },
     {

@@ -74,6 +74,8 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'MT/Great Falls':
+    'Checked 2026-11-21. The city FAQ (greatfallsmt.gov/m/faq, "Why hasn\'t Gibson Park been prepared for ice skating?") says the city has not made ice at Gibson Park for some time, because of pond dye and waterfowl, and does not own a resurfacer. It notes some people skate on Wadsworth Pond, which the city does not clear. The Great Falls Ice Plex is indoor. No city page lists outdoor ice.',
   'ME/Lewiston':
     'Checked 2026-11-21. The Lewiston Recreation Department facility list (lewistonme.myrec.com) has no ice rink, and the Androscoggin Bank Colisee is indoor. A booster-club rink behind Holy Family off Sabattus St. appears only in an undated Sun Journal round-up, and a 2024 Dufresne Plaza skate was a one-day holiday event.',
   'ME/Camden':
@@ -94,6 +96,10 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'MT/Billings':
+    'No rink added. The Billings Parks and Recreation Veterans Park page (billingsparks.org/location/veterans/) lists no rink, and site search for "ice rink" returns nothing. The only description of the Veterans Park rink (2609 13th St. W.) found was a KTVQ story from Nov. 2022, too old to cite. Retry the parks site in December or ask Parks (406-657-8371). Checked 2026-11-21.',
+  'MT/Butte':
+    'Clark Park and The Ribbon at Stodden Park are in, plus the Ramsay rink. Racetrack, People\'s Park, Sesame Street Park and Centerville are parked in _pending.json: the county page gives only cross-streets, and Nominatim finds the streets but not the parks, so the only coordinates on offer are street midpoints. Checked 2026-11-21.',
   'ME/Portland':
     'Deering Oaks, Payson Park, Ludlow Pond and the Riverside Golf Course rinks are in. The city page says its conditions map covers 5 skating ponds but names only those four places; an undated Press Herald piece also names a Breakwater School pond near Nason Corner, which no city page confirms. Checked 2026-11-21.',
   'ME/Bangor':

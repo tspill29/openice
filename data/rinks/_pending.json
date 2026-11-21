@@ -13,7 +13,7 @@
         {
           "name": "Municipality of Anchorage Parks & Recreation — Winter Maintenance",
           "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
-          "retrieved": "2026-11-20"
+          "retrieved": "2026-11-21"
         }
       ]
     },
@@ -83,6 +83,104 @@
           "retrieved": "2026-11-20"
         }
       ]
+    },
+    {
+      "id": "us-mt-butte-centerville-park",
+      "name": "Centerville Park",
+      "address": "North Main and Mullin streets",
+      "city": "Butte",
+      "q": "North Main Street & Mullin Street, Butte, Montana",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "406-497-6565",
+      "notes": "Butte-Silver Bow Parks and Recreation keeps this rink in the winter months.",
+      "url": "https://www.bsbmt.gov/809/Ice-Skating-Rinks",
+      "sources": [
+        {
+          "name": "Butte-Silver Bow Parks & Recreation — Ice Skating Rinks",
+          "url": "https://www.bsbmt.gov/809/Ice-Skating-Rinks",
+          "retrieved": "2026-11-21"
+        }
+      ],
+      "status": "seasonal",
+      "blocked_on": "Geocoder returned nothing for \"North Main Street & Mullin Street, Butte, Montana\"."
+    },
+    {
+      "id": "us-mt-butte-peoples-park",
+      "name": "People’s Park",
+      "address": "Silver and Girard streets",
+      "city": "Butte",
+      "q": "Silver Street & Girard Street, Butte, Montana",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "406-497-6565",
+      "notes": "Lighted. One block west of Excelsior Avenue.",
+      "url": "https://www.bsbmt.gov/809/Ice-Skating-Rinks",
+      "sources": [
+        {
+          "name": "Butte-Silver Bow Parks & Recreation — Ice Skating Rinks",
+          "url": "https://www.bsbmt.gov/809/Ice-Skating-Rinks",
+          "retrieved": "2026-11-21"
+        }
+      ],
+      "status": "seasonal",
+      "blocked_on": "Geocoder returned nothing for \"Silver Street & Girard Street, Butte, Montana\"."
+    },
+    {
+      "id": "us-mt-butte-racetrack-park",
+      "name": "Racetrack Park",
+      "address": "Farragut and Grand avenues",
+      "city": "Butte",
+      "q": "Racetrack Park, Butte, Montana",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "406-497-6565",
+      "notes": "Lighted. Just south of the Racetrack fire hall.",
+      "url": "https://www.bsbmt.gov/809/Ice-Skating-Rinks",
+      "sources": [
+        {
+          "name": "Butte-Silver Bow Parks & Recreation — Ice Skating Rinks",
+          "url": "https://www.bsbmt.gov/809/Ice-Skating-Rinks",
+          "retrieved": "2026-11-21"
+        }
+      ],
+      "status": "seasonal",
+      "blocked_on": "Geocoder returned nothing for \"Racetrack Park, Butte, Montana\"."
+    },
+    {
+      "id": "us-mt-butte-sesame-street-park",
+      "name": "Sesame Street Park",
+      "address": "South Arizona Street and Sesame Street",
+      "city": "Butte",
+      "q": "Sesame Street Park, Butte, Montana",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "406-497-6565",
+      "notes": "A few blocks west of Harrison Avenue.",
+      "url": "https://www.bsbmt.gov/809/Ice-Skating-Rinks",
+      "sources": [
+        {
+          "name": "Butte-Silver Bow Parks & Recreation — Ice Skating Rinks",
+          "url": "https://www.bsbmt.gov/809/Ice-Skating-Rinks",
+          "retrieved": "2026-11-21"
+        }
+      ],
+      "status": "seasonal",
+      "blocked_on": "Geocoder returned nothing for \"Sesame Street Park, Butte, Montana\"."
     },
     {
       "id": "us-ny-rochester-city-rinks",
