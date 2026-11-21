@@ -1,0 +1,24 @@
+<!-- Favicon. A browser tab shows this at 16 px, where the centre line is one
+     muddy pixel, so it is dropped and the ice fills more of the frame. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2730"/>
+      <stop offset="1" stop-color="#0f1419"/>
+    </linearGradient>
+    <linearGradient id="sheet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dde7ed"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" rx="160" ry="160" fill="url(#field)"/>
+  <circle cx="512" cy="512" r="440" fill="url(#sheet)"/>
+
+  <g transform="translate(512 512) scale(2.81) translate(21 0)"
+     fill="none" stroke="#0f1419" stroke-width="19" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-48 54 V-52 C-48 -78 -34 -90 -14 -90 C4 -90 14 -80 17 -64"/>
+    <path d="M-98 -19 H56"/>
+    <path d="M20 -19 V50 C20 78 2 90 -24 90 C-56 90 -80 72 -83 40"/>
+  </g>
+</svg>

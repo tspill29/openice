@@ -126,9 +126,12 @@ v1 ships outside the EU.
 
 ## 5. Build notes
 
-- **Brand art is not drawn.** `app.json` deliberately carries no `icon`,
-  splash `image` or `favicon`: pointing those at files that don't exist breaks
-  the build. Add the keys back with the art.
+- **Brand art is the Fjallout livestock brand on ice.** The mark is "F Hanging
+  J", traced from the filed Colorado brand application, burned into a disc of
+  ice with a red centre line running out behind it. Masters are the SVGs in
+  `app/assets/brand/`; `npm run art` rasterises them to the PNGs `app.json`
+  points at. Never edit a generated PNG, and never redraw the brand paths — the
+  shape is a filed design. See `app/assets/brand/README.md`.
 - **Light-only.** Dark mode is v2. For a night-skating app it is a real gap, and
   the tokens in `src/theme` are already structured to take a second set.
 - **The outlook runs on the phone**, not in the Worker — one less thing to cache

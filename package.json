@@ -5,11 +5,13 @@
   "description": "Open Ice — outdoor hockey rink directory. Dataset tooling lives here; the app is in app/ and the API in api/.",
   "scripts": {
     "validate": "node scripts/validate.mjs",
+    "art": "node scripts/art.mjs",
     "seed": "node scripts/seed.mjs",
     "snapshot": "node scripts/snapshot.mjs"
   },
   "devDependencies": {
     "ajv": "^8.17.1",
-    "ajv-formats": "^3.0.1"
+    "ajv-formats": "^3.0.1",
+    "sharp": "^0.35.5"
   }
 }
