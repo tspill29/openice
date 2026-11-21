@@ -11,3 +11,6 @@ data/.geocache.json
 
 # Deep-research scratch; the finished report in reports/ is kept.
 research_notes/
+
+# Fetched operator pages; the verdicts in data/status-channels.json are kept.
+data/.statuscache.json

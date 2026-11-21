@@ -7,7 +7,8 @@
     "validate": "node scripts/validate.mjs",
     "art": "node scripts/art.mjs",
     "seed": "node scripts/seed.mjs",
-    "snapshot": "node scripts/snapshot.mjs"
+    "snapshot": "node scripts/snapshot.mjs",
+    "status-channels": "node scripts/status-channels.mjs"
   },
   "devDependencies": {
     "ajv": "^8.17.1",
