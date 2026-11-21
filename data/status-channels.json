@@ -1981,6 +1981,18 @@
       "source": "https://thegallivancenter.com/ice-rink/"
     },
     {
+      "id": "us-vt-stowe-spruce-peak-village",
+      "name": "Spruce Peak Village Ice Rink",
+      "region": "VT",
+      "city": "Stowe",
+      "kind": "unknown",
+      "maintainer": "resort",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.sprucepeak.com/play/winter-activities-iceskating"
+    },
+    {
       "id": "us-wi-madison-door-creek",
       "name": "Door Creek Park",
       "region": "WI",

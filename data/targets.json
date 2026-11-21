@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 76,
-    "partial": 30,
-    "closed": 27,
-    "todo": 259,
-    "rinks": 180
+    "done": 77,
+    "partial": 32,
+    "closed": 28,
+    "todo": 255,
+    "rinks": 181
   },
   "targets": [
     {
@@ -2733,31 +2733,31 @@
       "region": "VT",
       "place": "Rutland",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. Rutland Recreation and Parks (rutlandcity.org/departments/recreation-department, rutland-recreation.squarespace.com and its Parks & Facilities page) lists only Giorgetti Arena (2 Oak Street Ext.), an indoor ice arena open November through February. White Memorial Park lists a pool, tennis and basketball courts, no rink. A \"Rutland rink\" news item found in search is from The Landmark, a Massachusetts paper."
     },
     {
       "key": "VT/Montpelier",
       "region": "VT",
       "place": "Montpelier",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Search results and Vermont Public stories describe The Rink at State Street on the Statehouse lawn (city with Montpelier Alive and volunteers), but neither montpelieralive.com/winter nor the city Recreation page (montpelier-vt.org/838) or Facilities list mentions it. Unread leads: montpelier-vt.org/1184/Rec-Facilities and /915/Rec-Center. Retry in December or call Recreation (802-225-8699). Checked 2026-11-21."
     },
     {
       "key": "VT/Barre",
       "region": "VT",
       "place": "Barre",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city parks page (barrecity.org/city-parks-and-playgrounds.html) lists no outdoor skating. The only outdoor rink found, North Barre on Treatment Plant Dr., is in a 2017 Kids VT guide, too old to cite. BOR Ice and Turf Arena (barrecity.org/bor.html) is an enclosed arena. Retry by asking Barre Recreation. Checked 2026-11-21."
     },
     {
       "key": "VT/Stowe",
       "region": "VT",
       "place": "Stowe",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {

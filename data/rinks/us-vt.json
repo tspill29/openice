@@ -1,0 +1,44 @@
+{
+  "rinks": [
+    {
+      "id": "us-vt-stowe-spruce-peak-village",
+      "name": "Spruce Peak Village Ice Rink",
+      "kind": "unknown",
+      "lat": 44.53094,
+      "lon": -72.7813,
+      "address": "7416 Mountain Road",
+      "city": "Stowe",
+      "region": "VT",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "The Go Stowe listing says the rink is free to use and open to the public. The resort page gives no price.",
+      "hours_note": "The resort says the rink reopens on Thanksgiving, November 26, 2026, and is open daily through the winter. No daily hours are given. DJ \"Glow Skate\" nights: Dec. 26, Jan. 16, Feb. 13, Feb. 20 and Mar. 13.",
+      "maintainer": "resort",
+      "phone": "802-760-4061",
+      "url": "https://www.sprucepeak.com/play/winter-activities-iceskating",
+      "notes": "An outdoor rink in the middle of Spruce Peak Village at Stowe Mountain Resort, steps from the lodge and the Spruce Camp base lodge. Bring your own skates or rent them at the Adventure Center. The phone number is the resort's activities line, not the rink's.",
+      "sources": [
+        {
+          "name": "Spruce Peak — Ice Skating",
+          "url": "https://www.sprucepeak.com/play/winter-activities-iceskating",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Go Stowe (Stowe Area Association) — Ice Skating at Spruce Peak Village",
+          "url": "https://gostowe.com/listing/ice-skating-spruce-peak-village",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

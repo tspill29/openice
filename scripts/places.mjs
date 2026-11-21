@@ -74,6 +74,8 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'VT/Rutland':
+    'Checked 2026-11-21. Rutland Recreation and Parks (rutlandcity.org/departments/recreation-department, rutland-recreation.squarespace.com and its Parks & Facilities page) lists only Giorgetti Arena (2 Oak Street Ext.), an indoor ice arena open November through February. White Memorial Park lists a pool, tennis and basketball courts, no rink. A "Rutland rink" news item found in search is from The Landmark, a Massachusetts paper.',
   'UT/Provo':
     'Checked 2026-11-21. The only ice on Provo City pages found (provo.gov, provo.org) is Peaks Ice Arena, 100 N. Seven Peaks Blvd., two indoor sheets. provo.gov returned 403 to a direct fetch, so no parks page was read beyond search listings. Outdoor skating in Provo turned up only as history (a 1930s North Park rink marker, an old Utah Lake State Park newspaper item).',
   'UT/Ogden':
@@ -101,7 +103,7 @@ export const CLOSED = {
   'ME/Camden':
     'Checked 2026-11-21. The town Snow Bowl pages (camdensnowbowl.com, camdenmaine.gov Parks and Recreation) mention ice skating on Hosmer Pond only as history; the current pages offer the toboggan chute onto the pond, not skating. Listings that name Hosmer Pond skating are third-party.',
   'IN/Fishers':
-    'Checked 2026-11-21. The only ice in Fishers is Fuel Tank at Fishers Ice Arena (12900 Fuel Way), two indoor sheets. Visit Hamilton County’s Nov. 3, 2026 skating guide and Patch’s Jan. 2026 round-up name no outdoor rink or pond in Fishers; the nearest outdoor ice is Carmel’s Carter Green. fishersin.gov returned 403, so no city parks page was read.',
+    'Checked 2026-11-21. The only ice in Fishers is Fuel Tank at Fishers Ice Arena (12900 Fuel Way), two indoor sheets. Visit Hamilton Countyï¿½s Nov. 3, 2026 skating guide and Patchï¿½s Jan. 2026 round-up name no outdoor rink or pond in Fishers; the nearest outdoor ice is Carmelï¿½s Carter Green. fishersin.gov returned 403, so no city parks page was read.',
   'IN/Evansville':
     'Checked 2026-11-21. City-owned Swonder Ice Arena (209 N. Boeke Rd.) is two indoor arenas. The only outdoor skating found was Franklin on Ice, a synthetic rink on the West Branch Library lawn in a 2016 radio post, with nothing current. evansvillegov.org parks returned 403.',
   'ID/Boise':
@@ -132,6 +134,10 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'VT/Montpelier':
+    'No rink added. Search results and Vermont Public stories describe The Rink at State Street on the Statehouse lawn (city with Montpelier Alive and volunteers), but neither montpelieralive.com/winter nor the city Recreation page (montpelier-vt.org/838) or Facilities list mentions it. Unread leads: montpelier-vt.org/1184/Rec-Facilities and /915/Rec-Center. Retry in December or call Recreation (802-225-8699). Checked 2026-11-21.',
+  'VT/Barre':
+    'No rink added. The city parks page (barrecity.org/city-parks-and-playgrounds.html) lists no outdoor skating. The only outdoor rink found, North Barre on Treatment Plant Dr., is in a 2017 Kids VT guide, too old to cite. BOR Ice and Turf Arena (barrecity.org/bor.html) is an enclosed arena. Retry by asking Barre Recreation. Checked 2026-11-21.',
   'UT/Park City':
     'The Resort Center rink and Basin Recreationâ€™s Willow Creek pond are in. Park City Municipalâ€™s two outdoor rinks on the City Park softball field are not: the only mentions found are the cityâ€™s 2024 Year in Review PDF and a KPCW story from Jan. 22, 2026, both prior seasons, and no parkcity.gov page lists them for 2026-27. Retry parkcity.gov recreation or the Ice Arena (600 Gillmor Way) in December. Checked 2026-11-21.',
   'SD/Watertown':
