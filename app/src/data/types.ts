@@ -2,7 +2,7 @@
 // `npm run validate` at the repo root.
 
 export type RinkKind = 'refrigerated' | 'flooded' | 'natural' | 'pond' | 'lake' | 'unknown';
-export type Boards = 'none' | 'low' | 'full';
+export type Boards = 'none' | 'low' | 'full' | 'unknown';
 export type Cost = 'free' | 'fee' | 'membership' | 'unknown';
 export type Maintainer = 'city' | 'county' | 'district' | 'volunteer' | 'private' | 'resort' | 'none';
 export type RinkStatus = 'active' | 'seasonal' | 'closed' | 'unverified';

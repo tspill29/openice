@@ -1,6 +1,23 @@
 {
   "pending": [
     {
+      "id": "us-ak-anchorage-bonnie-cusack",
+      "name": "Bonnie Cusack Memorial Rinks",
+      "city": "Anchorage",
+      "region": "AK",
+      "country": "US",
+      "kind": "unknown",
+      "blocked_on": "Not in OpenStreetMap under any name tried (\"Bonnie Cusack Outdoor Ice Rinks\", \"Cusack Ice Rinks, Anchorage\", \"Bonnie Cusack, Anchorage, Alaska\"). The city names the rinks but publishes no address for them.",
+      "notes": "The one Anchorage rink the municipality does not maintain itself — its table hands this one to Alpine Services on 907-277-2050.",
+      "sources": [
+        {
+          "name": "Municipality of Anchorage Parks & Recreation — Winter Maintenance",
+          "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+          "retrieved": "2026-11-20"
+        }
+      ]
+    },
+    {
       "id": "us-co-breckenridge-gold-run",
       "name": "Gold Run Nordic Center Pond",
       "city": "Breckenridge",

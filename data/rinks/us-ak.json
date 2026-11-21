@@ -1,0 +1,246 @@
+{
+  "rinks": [
+    {
+      "id": "us-ak-anchorage-chanshtnu-muldoon-ribbon",
+      "name": "Chanshtnu Muldoon Park Skating Ribbon",
+      "kind": "unknown",
+      "lat": 61.20782,
+      "lon": -149.72465,
+      "city": "Anchorage",
+      "region": "AK",
+      "country": "US",
+      "timezone": "America/Anchorage",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+      "notes": "A skating ribbon rather than a rink — a loop to skate round, not a sheet to play on. Anchorage publishes a dated rink and lake table with an ice-depth column. Check it before you go — the city says plainly when nothing is maintained yet.",
+      "sources": [
+        {
+          "name": "Municipality of Anchorage Parks & Recreation — Winter Maintenance",
+          "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ak-anchorage-cheney-lake",
+      "name": "Cheney Lake",
+      "kind": "lake",
+      "lat": 61.20235,
+      "lon": -149.76016,
+      "city": "Anchorage",
+      "region": "AK",
+      "country": "US",
+      "timezone": "America/Anchorage",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+      "notes": "Listed by the city for skating, with an ice-depth column that stays empty until the ice is thick enough. Lake ice is nobody's promise — read the depth, and never go out alone.",
+      "sources": [
+        {
+          "name": "Municipality of Anchorage Parks & Recreation — Winter Maintenance",
+          "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ak-anchorage-cuddy-midtown-oval",
+      "name": "Cuddy Family Midtown Park Skating Oval",
+      "kind": "unknown",
+      "lat": 61.18355,
+      "lon": -149.88123,
+      "city": "Anchorage",
+      "region": "AK",
+      "country": "US",
+      "timezone": "America/Anchorage",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+      "notes": "A speed-skating oval. Anchorage publishes a dated rink and lake table with an ice-depth column. Check it before you go — the city says plainly when nothing is maintained yet.",
+      "sources": [
+        {
+          "name": "Municipality of Anchorage Parks & Recreation — Winter Maintenance",
+          "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ak-anchorage-cuddy-midtown-pond",
+      "name": "Cuddy Family Midtown Park Skating Pond",
+      "kind": "pond",
+      "lat": 61.18355,
+      "lon": -149.88123,
+      "city": "Anchorage",
+      "region": "AK",
+      "country": "US",
+      "timezone": "America/Anchorage",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+      "notes": "The pond beside the oval, maintained separately and listed with its own ice depth. Anchorage publishes a dated rink and lake table with an ice-depth column. Check it before you go — the city says plainly when nothing is maintained yet.",
+      "sources": [
+        {
+          "name": "Municipality of Anchorage Parks & Recreation — Winter Maintenance",
+          "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ak-anchorage-delaney-figure",
+      "name": "Delaney Park Figure Skating Rink",
+      "kind": "unknown",
+      "lat": 61.21311,
+      "lon": -149.89764,
+      "city": "Anchorage",
+      "region": "AK",
+      "country": "US",
+      "timezone": "America/Anchorage",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+      "notes": "Listed as figure skating, beside the hockey sheet on the Park Strip. Anchorage publishes a dated rink and lake table with an ice-depth column. Check it before you go — the city says plainly when nothing is maintained yet.",
+      "sources": [
+        {
+          "name": "Municipality of Anchorage Parks & Recreation — Winter Maintenance",
+          "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ak-anchorage-delaney-hockey",
+      "name": "Delaney Park Hockey Rink",
+      "kind": "unknown",
+      "lat": 61.21311,
+      "lon": -149.89764,
+      "city": "Anchorage",
+      "region": "AK",
+      "country": "US",
+      "timezone": "America/Anchorage",
+      "sheets": 1,
+      "boards": "full",
+      "nets": true,
+      "pickup": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+      "notes": "The city lists this one as hockey, on the Park Strip downtown. A separate figure-skating sheet sits beside it. Anchorage publishes a dated rink and lake table with an ice-depth column. Check it before you go — the city says plainly when nothing is maintained yet.",
+      "sources": [
+        {
+          "name": "Municipality of Anchorage Parks & Recreation — Winter Maintenance",
+          "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ak-anchorage-tikishla-scotty-gomez",
+      "name": "Tikishla Park — Scotty Gomez Rink",
+      "kind": "unknown",
+      "lat": 61.20022,
+      "lon": -149.83378,
+      "city": "Anchorage",
+      "region": "AK",
+      "country": "US",
+      "timezone": "America/Anchorage",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+      "notes": "Named for the Anchorage-born NHL player. The city's table names the rink and nothing else about it. Anchorage publishes a dated rink and lake table with an ice-depth column. Check it before you go — the city says plainly when nothing is maintained yet.",
+      "sources": [
+        {
+          "name": "Municipality of Anchorage Parks & Recreation — Winter Maintenance",
+          "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ak-anchorage-westchester-lagoon",
+      "name": "Westchester Lagoon",
+      "kind": "lake",
+      "lat": 61.20566,
+      "lon": -149.92005,
+      "city": "Anchorage",
+      "region": "AK",
+      "country": "US",
+      "timezone": "America/Anchorage",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+      "notes": "The best-known skating water in Anchorage, on the Coastal Trail. The city clears it and posts an ice depth once it is thick enough.",
+      "sources": [
+        {
+          "name": "Municipality of Anchorage Parks & Recreation — Winter Maintenance",
+          "url": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

@@ -14,11 +14,15 @@
 //
 // The boxes are deliberately generous — they only need to exclude other states.
 export const BOXES = {
+  // Mainland Alaska. The Aleutians cross the antimeridian and would need their
+  // own box; nothing in the dataset is out there yet.
+  'US-AK': [-170.0, 51.0, -129.0, 72.0],
   'US-CO': [-109.2, 36.9, -101.9, 41.1],
   'US-IL': [-91.7, 36.9, -86.9, 42.6],
   'US-MA': [-73.6, 41.1, -69.8, 43.0],
   'US-MI': [-90.5, 41.6, -82.1, 48.4],
   'US-MN': [-97.3, 43.4, -89.4, 49.5],
+  'US-ND': [-104.2, 45.8, -96.5, 49.1],
   'US-NY': [-79.8, 40.4, -71.8, 45.1],
   'US-WI': [-93.0, 42.4, -86.7, 47.2],
 };

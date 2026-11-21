@@ -1,0 +1,256 @@
+{
+  "rinks": [
+    {
+      "id": "us-nd-bismarck-jaycee-centennial",
+      "name": "Jaycee Centennial Park",
+      "kind": "unknown",
+      "lat": 46.83796,
+      "lon": -100.78632,
+      "address": "321 E. Century Ave.",
+      "city": "Bismarck",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "nets": true,
+      "warming_house": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses: M–F 3:30–9 pm, weekends and school holidays 1–9 pm. Christmas Eve 11 am–3 pm, closed Christmas Day.",
+      "maintainer": "district",
+      "phone": "701-222-6632",
+      "url": "https://www.bisparks.org/parks-facilities/skating-rinks/outdoor-rinks/",
+      "notes": "A hockey rink and a pleasure rink. Teams can book an hour of outdoor ice by emailing the district 48 hours ahead — one practice per rink per day. Not Jaycee or Solheim.",
+      "sources": [
+        {
+          "name": "Bismarck Parks & Recreation District — Outdoor Rinks",
+          "url": "https://www.bisparks.org/parks-facilities/skating-rinks/outdoor-rinks/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-bismarck-lions",
+      "name": "Lions Park",
+      "kind": "unknown",
+      "lat": 46.81503,
+      "lon": -100.76179,
+      "address": "1001 N. 17th St.",
+      "city": "Bismarck",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "nets": true,
+      "warming_house": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses: M–F 3:30–9 pm, weekends and school holidays 1–9 pm. Christmas Eve 11 am–3 pm, closed Christmas Day.",
+      "maintainer": "district",
+      "phone": "701-751-1827",
+      "url": "https://www.bisparks.org/parks-facilities/skating-rinks/outdoor-rinks/",
+      "notes": "A hockey rink and a pleasure rink. Teams can book an hour of outdoor ice by emailing the district 48 hours ahead — one practice per rink per day. Not Jaycee or Solheim.",
+      "sources": [
+        {
+          "name": "Bismarck Parks & Recreation District — Outdoor Rinks",
+          "url": "https://www.bisparks.org/parks-facilities/skating-rinks/outdoor-rinks/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-bismarck-municipal-ballpark",
+      "name": "Bismarck Municipal Ballpark",
+      "kind": "unknown",
+      "lat": 46.80395,
+      "lon": -100.79552,
+      "address": "303 W. Front Ave.",
+      "city": "Bismarck",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "nets": true,
+      "warming_house": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses: M–F 3:30–9 pm, weekends and school holidays 1–9 pm. Christmas Eve 11 am–3 pm, closed Christmas Day.",
+      "maintainer": "district",
+      "phone": "701-222-6636",
+      "url": "https://www.bisparks.org/parks-facilities/skating-rinks/outdoor-rinks/",
+      "notes": "One hockey rink and no pleasure sheet, so the whole surface is for hockey. Teams can book an hour of outdoor ice by emailing the district 48 hours ahead — one practice per rink per day. Not Jaycee or Solheim.",
+      "sources": [
+        {
+          "name": "Bismarck Parks & Recreation District — Outdoor Rinks",
+          "url": "https://www.bisparks.org/parks-facilities/skating-rinks/outdoor-rinks/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-bismarck-new-generations",
+      "name": "New Generations Park",
+      "kind": "unknown",
+      "lat": 46.84991,
+      "lon": -100.80885,
+      "address": "1021 Mustang Dr.",
+      "city": "Bismarck",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "nets": true,
+      "warming_house": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses: M–F 3:30–9 pm, weekends and school holidays 1–9 pm. Christmas Eve 11 am–3 pm, closed Christmas Day.",
+      "maintainer": "district",
+      "phone": "701-751-0690",
+      "url": "https://www.bisparks.org/parks-facilities/skating-rinks/outdoor-rinks/",
+      "notes": "A hockey rink and a pleasure rink. Team practices here are Tuesdays and Thursdays 6–7 pm only. Teams can book an hour of outdoor ice by emailing the district 48 hours ahead — one practice per rink per day. Not Jaycee or Solheim.",
+      "sources": [
+        {
+          "name": "Bismarck Parks & Recreation District — Outdoor Rinks",
+          "url": "https://www.bisparks.org/parks-facilities/skating-rinks/outdoor-rinks/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-bismarck-north-central",
+      "name": "North Central Park",
+      "kind": "unknown",
+      "lat": 46.82653,
+      "lon": -100.77977,
+      "address": "830 Central Ave.",
+      "city": "Bismarck",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "nets": true,
+      "warming_house": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses: M–F 3:30–9 pm, weekends and school holidays 1–9 pm. Christmas Eve 11 am–3 pm, closed Christmas Day.",
+      "maintainer": "district",
+      "phone": "701-221-6875",
+      "url": "https://www.bisparks.org/parks-facilities/skating-rinks/outdoor-rinks/",
+      "notes": "A hockey rink and a pleasure rink. Teams can book an hour of outdoor ice by emailing the district 48 hours ahead — one practice per rink per day. Not Jaycee or Solheim.",
+      "sources": [
+        {
+          "name": "Bismarck Parks & Recreation District — Outdoor Rinks",
+          "url": "https://www.bisparks.org/parks-facilities/skating-rinks/outdoor-rinks/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-bismarck-solheim-vfw",
+      "name": "Solheim School / VFW Post #1326 Family Recreational Park",
+      "kind": "unknown",
+      "lat": 46.78148,
+      "lon": -100.7969,
+      "address": "325 Munich Dr.",
+      "city": "Bismarck",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "nets": true,
+      "warming_house": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses: M–F 3:30–9 pm, weekends and school holidays 1–9 pm. Christmas Eve 11 am–3 pm, closed Christmas Day.",
+      "maintainer": "district",
+      "phone": "701-221-3499",
+      "url": "https://www.bisparks.org/parks-facilities/skating-rinks/outdoor-rinks/",
+      "notes": "A hockey rink and a pleasure rink. The district does not take practice bookings at this one.",
+      "sources": [
+        {
+          "name": "Bismarck Parks & Recreation District — Outdoor Rinks",
+          "url": "https://www.bisparks.org/parks-facilities/skating-rinks/outdoor-rinks/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-bismarck-tatley-eagles",
+      "name": "Tatley-Eagles Park",
+      "kind": "unknown",
+      "lat": 46.79965,
+      "lon": -100.76292,
+      "address": "602 Airport Rd.",
+      "city": "Bismarck",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "nets": true,
+      "warming_house": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses: M–F 3:30–9 pm, weekends and school holidays 1–9 pm. Christmas Eve 11 am–3 pm, closed Christmas Day.",
+      "maintainer": "district",
+      "phone": "701-222-6634",
+      "url": "https://www.bisparks.org/parks-facilities/skating-rinks/outdoor-rinks/",
+      "notes": "A hockey rink and a pleasure rink. Teams can book an hour of outdoor ice by emailing the district 48 hours ahead — one practice per rink per day. Not Jaycee or Solheim.",
+      "sources": [
+        {
+          "name": "Bismarck Parks & Recreation District — Outdoor Rinks",
+          "url": "https://www.bisparks.org/parks-facilities/skating-rinks/outdoor-rinks/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

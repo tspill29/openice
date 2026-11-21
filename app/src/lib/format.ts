@@ -29,6 +29,7 @@ export const BOARDS_LABEL: Record<Boards, string> = {
   none: 'No boards',
   low: 'Low boards',
   full: 'Full boards',
+  unknown: 'Boards unknown',
 };
 
 export const COST_LABEL: Record<Cost, string> = {
@@ -125,7 +126,7 @@ export function amenityLine(rink: Rink): string {
   // An unpublished cost is left off the line rather than announced on it.
   const bits: string[] = rink.cost === 'unknown' ? [] : [COST_LABEL[rink.cost]];
   if (rink.sheets > 1) bits.push(`${rink.sheets} sheets`);
-  if (rink.boards !== 'none') bits.push(BOARDS_LABEL[rink.boards].toLowerCase());
+  if (rink.boards !== 'none' && rink.boards !== 'unknown') bits.push(BOARDS_LABEL[rink.boards].toLowerCase());
   if (rink.lights) bits.push('lights');
   if (rink.warming_house) bits.push('warming house');
   if (rink.skate_rental) bits.push('rentals');
