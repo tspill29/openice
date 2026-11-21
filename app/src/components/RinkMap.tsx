@@ -22,10 +22,22 @@ const FALLBACK_REGION: Region = {
   longitudeDelta: 40,
 };
 
+/**
+ * How many pins to put on the map at once.
+ *
+ * Each Marker is a real native view, so the cost is not in our code and no
+ * amount of memoisation helps: a few hundred is comfortable, thousands is not,
+ * and the dataset is heading for thousands. Rather than thin the pins
+ * everywhere, show only what is on screen and cap that — zooming in is how you
+ * ask for detail, and it is what a skater does anyway.
+ */
+const MAX_PINS = 250;
+
 export function RinkMap({ rinks, here }: { rinks: Rink[]; here: Coords | null }) {
   const router = useRouter();
   const mapRef = useRef<MapView>(null);
   const [selected, setSelected] = useState<Rink | null>(null);
+  const [region, setRegion] = useState<Region>(FALLBACK_REGION);
 
   useEffect(() => {
     if (!here || rinks.length === 0) return;
@@ -46,6 +58,33 @@ export function RinkMap({ rinks, here }: { rinks: Rink[]; here: Coords | null })
     if (selected && !rinks.some((r) => r.id === selected.id)) setSelected(null);
   }, [rinks, selected]);
 
+  /**
+   * The pins actually rendered: what falls inside the visible region, and if
+   * that is still too many, the ones nearest the middle of it. A margin keeps
+   * pins just off-screen rendered so they do not pop in during a small pan.
+   */
+  const visible = useMemo(() => {
+    const latPad = region.latitudeDelta * 0.6;
+    const lonPad = region.longitudeDelta * 0.6;
+    const inFrame = rinks.filter(
+      (rink) =>
+        Math.abs(rink.lat - region.latitude) <= latPad &&
+        Math.abs(rink.lon - region.longitude) <= lonPad,
+    );
+    if (inFrame.length <= MAX_PINS) return inFrame;
+
+    const middle = { lat: region.latitude, lon: region.longitude };
+    return [...inFrame]
+      .sort(
+        (a, b) =>
+          distanceMiles(middle, { lat: a.lat, lon: a.lon }) -
+          distanceMiles(middle, { lat: b.lat, lon: b.lon }),
+      )
+      .slice(0, MAX_PINS);
+  }, [rinks, region]);
+
+  const capped = visible.length < rinks.length;
+
   const distance = useMemo(
     () => (selected && here ? distanceMiles(here, { lat: selected.lat, lon: selected.lon }) : null),
     [selected, here],
@@ -61,8 +100,9 @@ export function RinkMap({ rinks, here }: { rinks: Rink[]; here: Coords | null })
         showsMyLocationButton
         toolbarEnabled={false}
         onPress={() => setSelected(null)}
+        onRegionChangeComplete={setRegion}
       >
-        {rinks.map((rink) => (
+        {visible.map((rink) => (
           <Marker
             key={rink.id}
             coordinate={{ latitude: rink.lat, longitude: rink.lon }}
@@ -101,7 +141,9 @@ export function RinkMap({ rinks, here }: { rinks: Rink[]; here: Coords | null })
           <Small style={styles.hintText}>
             {rinks.length === 0
               ? 'No rinks match that search.'
-              : 'Blue pins are rinks where somebody has confirmed you can bring a stick.'}
+              : capped
+                ? `Showing ${visible.length} of ${rinks.length}. Zoom in for the rest.`
+                : 'Blue pins are rinks where somebody has confirmed you can bring a stick.'}
           </Small>
         </View>
       )}
