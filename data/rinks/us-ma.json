@@ -35,6 +35,150 @@
         }
       ],
       "status": "seasonal"
+    },
+    {
+      "id": "us-ma-boston-kelly-outdoor",
+      "name": "DCR Kelly Outdoor Rink",
+      "kind": "unknown",
+      "lat": 42.31816,
+      "lon": -71.1033,
+      "address": "1 Marbury Terrace",
+      "city": "Boston",
+      "region": "MA",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "skate_rental": true,
+      "cost": "unknown",
+      "cost_note": "DCR lists skate rental at $5 for everyone (Mon–Fri 3–7 pm, Sat 1–7 pm, Sun noon–7 pm). It gives no admission price.",
+      "hours_note": "12/12/2026 to 3/14/2027, weather permitting. Sun–Fri noon–7:30 pm, Sat 1–7:30 pm. Closed Christmas Day; Christmas Eve 10 am–2:50 pm; New Year’s Day 10 am–3:50 pm.",
+      "maintainer": "district",
+      "phone": "617-727-7000",
+      "url": "https://www.mass.gov/locations/dcr-kelly-outdoor-rink",
+      "notes": "The state Department of Conservation and Recreation’s one outdoor rink in Boston, in Jamaica Plain. Parking on site; wheelchair accessible, with adaptive skating equipment. DCR’s other Boston rinks on the same schedule are not described as outdoor.",
+      "sources": [
+        {
+          "name": "Massachusetts DCR — Kelly Outdoor Rink",
+          "url": "https://www.mass.gov/locations/dcr-kelly-outdoor-rink",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Massachusetts DCR — Ice Skating Rink Schedule",
+          "url": "https://www.mass.gov/info-details/dcr-ice-skating-rink-schedule",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ma-cambridge-kendall-square",
+      "name": "Skate @ Canal District Kendall",
+      "kind": "unknown",
+      "lat": 42.36449,
+      "lon": -71.0815,
+      "address": "300 Athenaeum Street",
+      "city": "Cambridge",
+      "region": "MA",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Adults $7, students and seniors $5, children 13 and under $3. Skate rental $12 adults, $7 children under 13. Season passes from $30. Free all day during the holiday ice show, Dec. 12–13, 2026.",
+      "hours_note": "Mid-December to mid-March, weather permitting. Mon noon–5, Tue–Thu noon–8, Fri noon–9, Sat 11–9, Sun 11–6.",
+      "maintainer": "private",
+      "phone": "617-492-0941",
+      "url": "https://www.skatekendall.com/",
+      "notes": "A seasonal outdoor rink in a landscaped plaza off 3rd Street in Kendall Square, with a heated pavilion. Rents figure and hockey skates; lessons and private rentals. Waiver required.",
+      "sources": [
+        {
+          "name": "Skate @ Canal District Kendall",
+          "url": "https://www.skatekendall.com/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Skate @ Canal District Kendall — Admission and Rates",
+          "url": "https://www.skatekendall.com/admissionandrates",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ma-worcester-common-oval",
+      "name": "Oval Ice Skating Rink, Worcester Common",
+      "kind": "unknown",
+      "lat": 42.25675,
+      "lon": -71.81155,
+      "city": "Worcester",
+      "region": "MA",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Admission $6, children 5 and under free; groups of 10 or more $5, booked ahead on 508-929-0162. Skate rental $6. Free skate events Dec. 4 and 18, Jan. 18 and Jan. 22–24.",
+      "hours_note": "Opens Dec. 4, 2026 with the Festival of Lights; last day Feb. 21, 2027. Fri 5–9 pm, Sat and Sun 1–6 pm, longer in school vacations. Weather hotline 508-929-0777.",
+      "maintainer": "private",
+      "phone": "508-929-0777",
+      "url": "https://www.worcesterma.gov/worcester-common-oval/ice-skating",
+      "notes": "A 12,000-square-foot city rink on the Common downtown, opened in 2012 and managed by Legends Global, the DCU Center operator. Music, concessions and holiday lights. Not a hockey rink.",
+      "sources": [
+        {
+          "name": "City of Worcester — Ice Skating on the Oval",
+          "url": "https://www.worcesterma.gov/worcester-common-oval/ice-skating",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ma-worcester-elm-park-ponds",
+      "name": "Elm Park Ponds",
+      "kind": "pond",
+      "lat": 42.26823,
+      "lon": -71.81618,
+      "city": "Worcester",
+      "region": "MA",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "none",
+      "url": "https://www.worcesterma.gov/city-parks/elm-park",
+      "notes": "The city’s park page says the eastern side of Elm Park, around Lincoln Pond, has ponds for ice skating in winter. It says nothing about ice checks or who decides when it is safe. Natural ice: check it yourself.",
+      "sources": [
+        {
+          "name": "City of Worcester — Elm Park",
+          "url": "https://www.worcesterma.gov/city-parks/elm-park",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
     }
   ]
 }

@@ -841,6 +841,54 @@
       "source": "https://cityofboston.gov/parks/TTD/frogpond_winter.asp"
     },
     {
+      "id": "us-ma-boston-kelly-outdoor",
+      "name": "DCR Kelly Outdoor Rink",
+      "region": "MA",
+      "city": "Boston",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "The operator page could not be read (HTTP 403).",
+      "source": "https://www.mass.gov/locations/dcr-kelly-outdoor-rink"
+    },
+    {
+      "id": "us-ma-cambridge-kendall-square",
+      "name": "Skate @ Canal District Kendall",
+      "region": "MA",
+      "city": "Cambridge",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.skatekendall.com/"
+    },
+    {
+      "id": "us-ma-worcester-common-oval",
+      "name": "Oval Ice Skating Rink, Worcester Common",
+      "region": "MA",
+      "city": "Worcester",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "The rink's own record records a channel: \"Weather hotline 508-929-0777\".",
+      "source": "https://www.worcesterma.gov/worcester-common-oval/ice-skating"
+    },
+    {
+      "id": "us-ma-worcester-elm-park-ponds",
+      "name": "Elm Park Ponds",
+      "region": "MA",
+      "city": "Worcester",
+      "kind": "pond",
+      "maintainer": "none",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"ice Report\".",
+      "source": "https://www.worcesterma.gov/city-parks/elm-park"
+    },
+    {
       "id": "us-me-augusta-mill-park",
       "name": "Mill Park Community Ice Rink",
       "region": "ME",

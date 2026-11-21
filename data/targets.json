@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 80,
-    "partial": 34,
-    "closed": 35,
-    "todo": 243,
-    "rinks": 184
+    "done": 83,
+    "partial": 35,
+    "closed": 36,
+    "todo": 238,
+    "rinks": 188
   },
   "targets": [
     {
@@ -956,16 +956,16 @@
       "key": "MA/Boston",
       "region": "MA",
       "place": "Boston",
-      "rinks": 1,
-      "status": "partial",
-      "note": "Frog Pond only. The DCR rinks in Boston have not been checked."
+      "rinks": 2,
+      "status": "done",
+      "note": null
     },
     {
       "key": "MA/Worcester",
       "region": "MA",
       "place": "Worcester",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {
@@ -973,15 +973,15 @@
       "region": "MA",
       "place": "Springfield",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The Parks & Recreation page (springfield-ma.gov/park) lists one city ice facility, Cyr Arena in Forest Park (200 Trafton Rd.), an indoor arena with locker rooms whose public skating began Oct. 11, 2026. No outdoor ice is listed."
     },
     {
       "key": "MA/Cambridge",
       "region": "MA",
       "place": "Cambridge",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -989,16 +989,16 @@
       "region": "MA",
       "place": "Somerville",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city site search (somervillema.gov) finds only 2012–13 notices for the Veterans Memorial rink and a second rink at 570 Somerville Ave., plus an undated RFP for operating the Founders Memorial rink. Nothing says whether either is outdoor or open in 2026–27. Checked 2026-11-21."
     },
     {
       "key": "MA/Brookline",
       "region": "MA",
       "place": "Brookline",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "Kirrane Rink at Larz Anderson Park is parked in _pending.json: the town facility page gives the address but no town page says whether it opens for 2026–27, and design RFQs for a replacement rink went out in October 2025. brooklinerec.com site search returned nothing for skating or Kirrane. Checked 2026-11-21."
     },
     {
       "key": "MA/Lowell",

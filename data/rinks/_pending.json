@@ -58,28 +58,21 @@
       "region": "MA",
       "country": "US",
       "kind": "unknown",
-      "blocked_on": "Only last season’s listing found: a December opening with $10 admission, $8 for Brookline residents. Not confirmed for this winter, and the town’s own page was not read.",
+      "blocked_on": "Nothing current. The town facility page (2023) gives 23 Newton St. and calls it an outdoor skating rink, but no town page read on 2026-11-21 says whether or when it opens for 2026–27, and the town put out RFQs to design a new rink in October 2025. The only prices found are last season’s third-party listing ($10, $8 residents).",
       "sources": [
+        {
+          "name": "Town of Brookline — Recreation: Kirrane Ice Skating Rink",
+          "url": "https://www.brooklinema.gov/facilities/facility/details/recreation-kirraneiceskatingrink-49",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Town of Brookline — Ice Rink Feasibility Study",
+          "url": "https://www.brooklinema.gov/1985/ice-rink-feasibility-study",
+          "retrieved": "2026-11-21"
+        },
         {
           "name": "Boston Central — Ice skating in Boston",
           "url": "https://bostoncentral.com/ice-skating-in-boston",
-          "retrieved": "2026-11-20"
-        }
-      ]
-    },
-    {
-      "id": "us-ma-cambridge-kendall-square",
-      "name": "Kendall Square Community Ice Rink",
-      "city": "Cambridge",
-      "region": "MA",
-      "country": "US",
-      "kind": "unknown",
-      "blocked_on": "Nothing current. Third-party listings disagree on admission ($1–5 against $7–19) and all describe last season; the operator’s own site at skatekendall.com was not read. Putting a price in the dataset from those would be a coin flip.",
-      "notes": "A seasonal outdoor rink open roughly mid-December to mid-March, renting both figure and hockey skates. Worth adding properly once the season is announced.",
-      "sources": [
-        {
-          "name": "Boston Central — Kendall Square Community Ice Rink",
-          "url": "https://bostoncentral.com/activities/kendall-square-community-ice-rink/p2199.php",
           "retrieved": "2026-11-20"
         }
       ]

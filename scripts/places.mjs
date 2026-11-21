@@ -74,6 +74,8 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'MA/Springfield':
+    'Checked 2026-11-21. The Parks & Recreation page (springfield-ma.gov/park) lists one city ice facility, Cyr Arena in Forest Park (200 Trafton Rd.), an indoor arena with locker rooms whose public skating began Oct. 11, 2026. No outdoor ice is listed.',
   'WY/Cheyenne':
     'Checked 2026-11-21. The city’s ice is the Cheyenne Ice and Events Center (1530 W. Lincolnway), indoor; its pages (cheyennerec.org/cheyenne-ice-events-center, cheyenneiceandevents.com/skating) say only that skating runs October through March when ice is in. Visit Cheyenne’s City Parks page mentions Lions Park and Sloan’s Lake for boating and fishing, not skating. Travel Wyoming names Cheyenne only for indoor ice.',
   'WY/Laramie':
@@ -148,6 +150,10 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'MA/Brookline':
+    'Kirrane Rink at Larz Anderson Park is parked in _pending.json: the town facility page gives the address but no town page says whether it opens for 2026–27, and design RFQs for a replacement rink went out in October 2025. brooklinerec.com site search returned nothing for skating or Kirrane. Checked 2026-11-21.',
+  'MA/Somerville':
+    'No rink added. The city site search (somervillema.gov) finds only 2012–13 notices for the Veterans Memorial rink and a second rink at 570 Somerville Ave., plus an undated RFP for operating the Founders Memorial rink. Nothing says whether either is outdoor or open in 2026–27. Checked 2026-11-21.',
   'WY/Gillette':
     'No rink added. The city GIS layer of courts and fields (gisportal.gillettewy.gov, PWParksPathsRecMS/MapServer/3) has one polygon typed "Ice Rink" (OBJECTID 1889, ParkID 201110170940000000019), with no park name; the Parks layer query for that ParkID returned a server error. The city Parks page names no rink, the Campbell County Parks & Rec 2025-26 brochure on issuu did not render as text, and ccprd.com reset the connection. Spirit Hall and the Campbell County Ice Arena are indoor. Retry the brochure PDF or ask Parks (307-686-5275). Checked 2026-11-21.',
   'WY/Sheridan':
@@ -210,5 +216,4 @@ export const PARTIAL = {
   'IL/Chicago': 'The six Park District outdoor rinks are in. Private and suburban rinks around the city are not.',
   'MI/Detroit': 'Campus Martius only. Detroit Parks & Recreation has not been checked.',
   'NY/Buffalo': 'Canalside only. Buffalo city parks have not been checked.',
-  'MA/Boston': 'Frog Pond only. The DCR rinks in Boston have not been checked.',
 };
