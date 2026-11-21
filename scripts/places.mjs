@@ -126,6 +126,8 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'SD/Watertown':
+    'No rink added. The city Parks & Athletic Complexes and Recreation Programs & Facilities pages (watertownsd.gov) list no outdoor rink; search summaries say the city 2025-29 capital book lists an outdoor ice rink among park assets, with no location. Casey Park rink appears only in a 2015 news story. Prairie Lakes Ice Arena is indoor. Retry the Park and Rec program catalog or call Parks & Rec (605-882-6260). Checked 2026-11-21.',
   'RI/Newport':
     'No rink added. Newport Harbor Island Resort (1 Goat Island, formerly Gurneys Newport) says only "skating on a charming ice rink" on its home page; the site has no rink page, address, season or price, and the recent rink dates found are in local news. The downtown Newport Skating Center domain (newportskatingcenter.com) is parked. Retry the resort site in December. Checked 2026-11-21.',
   'RI/Woonsocket':

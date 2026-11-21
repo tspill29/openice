@@ -1,0 +1,215 @@
+{
+  "rinks": [
+    {
+      "id": "us-sd-aberdeen-lincoln",
+      "name": "Lincoln Outdoor Rink",
+      "kind": "unknown",
+      "lat": 45.46024,
+      "lon": -98.50515,
+      "address": "1124 5th Ave SW",
+      "city": "Aberdeen",
+      "region": "SD",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "warming_house": true,
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "No charge for the outdoor rinks. Skate rental $2 single, $5 family; a limited number of skates.",
+      "hours_note": "Opens late December, weather permitting. Warming houses weekdays 4–9 pm, weekends 1–9 pm. Closed at 15 below, at 5 below with 10 mph wind, or with fewer than 5 skaters between 0 and 15 below. A green flag on the hockey rink means open, a red flag closed.",
+      "maintainer": "city",
+      "phone": "605-626-7009",
+      "url": "https://www.aberdeen.sd.us/1378/Youth-Athletic-Activities",
+      "notes": "One of the city’s two outdoor rinks, used for hockey and pleasure skating. Hot drinks at the warming house.",
+      "sources": [
+        {
+          "name": "City of Aberdeen Parks, Recreation & Forestry — Ice Skating",
+          "url": "https://www.aberdeen.sd.us/1378/Youth-Athletic-Activities",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-sd-aberdeen-manor-park",
+      "name": "Manor Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 45.47583,
+      "lon": -98.48103,
+      "address": "12th Ave NE and Jay St",
+      "city": "Aberdeen",
+      "region": "SD",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "warming_house": true,
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "No charge for the outdoor rinks. Skate rental $2 single, $5 family; a limited number of skates.",
+      "hours_note": "Opens late December, weather permitting. Warming houses weekdays 4–9 pm, weekends 1–9 pm. Closed at 15 below, at 5 below with 10 mph wind, or with fewer than 5 skaters between 0 and 15 below. A green flag on the hockey rink means open, a red flag closed.",
+      "maintainer": "city",
+      "phone": "605-626-3589",
+      "url": "https://www.aberdeen.sd.us/1378/Youth-Athletic-Activities",
+      "notes": "One of the city’s two outdoor rinks, used for hockey and pleasure skating. Hot drinks at the warming house.",
+      "sources": [
+        {
+          "name": "City of Aberdeen Parks, Recreation & Forestry — Ice Skating",
+          "url": "https://www.aberdeen.sd.us/1378/Youth-Athletic-Activities",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-sd-brookings-lions-park",
+      "name": "Lions Park Skating Pond",
+      "kind": "unknown",
+      "lat": 44.30448,
+      "lon": -96.78671,
+      "address": "1st St. & Orchard Dr.",
+      "city": "Brookings",
+      "region": "SD",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Park hours sunrise to 11 pm. The page says only that the pond is available in winter.",
+      "maintainer": "city",
+      "phone": "605-692-2708",
+      "url": "https://www.cityofbrookings-sd.gov/Facilities/Facility/Details/Lions-Park-23",
+      "notes": "The city lists an outdoor ice skating pond at this small park off Medary Ave., north of the railroad tracks; access is from the alley. There is a park shelter and restrooms, but the page does not call the shelter a warming house.",
+      "sources": [
+        {
+          "name": "City of Brookings — Lions Park",
+          "url": "https://www.cityofbrookings-sd.gov/Facilities/Facility/Details/Lions-Park-23",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-sd-huron-prospect-park",
+      "name": "Prospect Park Outdoor Rink (Glide & Slide)",
+      "kind": "unknown",
+      "lat": 44.3473,
+      "lon": -98.21059,
+      "address": "1675 Idaho Ave SE",
+      "city": "Huron",
+      "region": "SD",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.huronsd.com/visiting-huron/recreation-entertainment/parks-and-trails/",
+      "notes": "The Glide & Slide warming house and outdoor rink are in Prospect Park (the Rocket Slide park). The only page found is the chamber’s, undated, with no season, hours or price — check with Huron Parks & Recreation before going.",
+      "sources": [
+        {
+          "name": "Huron Chamber & Visitors Bureau — Parks & Trails",
+          "url": "https://www.huronsd.com/visiting-huron/recreation-entertainment/parks-and-trails/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "us-sd-rapid-city-main-street-square",
+      "name": "Ice Rink at Main Street Square",
+      "kind": "unknown",
+      "lat": 44.08132,
+      "lon": -103.22645,
+      "city": "Rapid City",
+      "region": "SD",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Day pass $10, free for 5 and under with an adult. Skate rental $5. Family pass (4 skaters, 4 rentals) $50. $1 off for military, first responders, seniors and students.",
+      "hours_note": "Opens Nov. 28, noon–8 pm daily, subject to weather and events. Closes below 10°F or below −10°F wind chill.",
+      "maintainer": "private",
+      "phone": "605-716-7979",
+      "url": "https://www.visitrapidcity.com/downtown-rapid-city/main-street-square/ice-rink/",
+      "notes": "Downtown Rapid City’s outdoor rink under the holiday tree, which it calls the region’s only maintained outdoor rink with real ice. Waiver required each season; free helmets and walkers.",
+      "sources": [
+        {
+          "name": "Downtown Rapid City — Ice Rink at Main Street Square",
+          "url": "https://www.visitrapidcity.com/downtown-rapid-city/main-street-square/ice-rink/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-sd-sioux-falls-jacobson-plaza-ribbon",
+      "name": "The Ribbon at Jacobson Plaza",
+      "kind": "refrigerated",
+      "lat": 43.55555,
+      "lon": -96.72594,
+      "address": "810 N Phillips Ave",
+      "city": "Sioux Falls",
+      "region": "SD",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Sun 11 am–8 pm, Mon–Thu 4–8 pm, Fri 4–10 pm, Sat 11 am–8 pm. Longer hours over the school holiday break. Closed Thanksgiving and Christmas.",
+      "maintainer": "city",
+      "phone": "605-367-8222",
+      "url": "https://www.explorethefalls.org/parks-paths/jacobson-plaza/ribbon",
+      "notes": "A 14,000 sq ft refrigerated skating ribbon in Falls Park West. Skating only: no hockey, no dogs on the ice. The city’s Memorial and Tuthill park rinks are not operating this season, so this is the only city ice.",
+      "sources": [
+        {
+          "name": "City of Sioux Falls — Outdoor Ice Skating Rinks",
+          "url": "https://www.siouxfalls.gov/activities-recreation/parks-trails/directory/ice-rinks",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Explore the Falls — The Ribbon & Warming House",
+          "url": "https://www.explorethefalls.org/parks-paths/jacobson-plaza/ribbon",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

@@ -1861,6 +1861,78 @@
       "source": "https://theprovidencerink.com/"
     },
     {
+      "id": "us-sd-aberdeen-lincoln",
+      "name": "Lincoln Outdoor Rink",
+      "region": "SD",
+      "city": "Aberdeen",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.aberdeen.sd.us/1378/Youth-Athletic-Activities"
+    },
+    {
+      "id": "us-sd-aberdeen-manor-park",
+      "name": "Manor Park Outdoor Rink",
+      "region": "SD",
+      "city": "Aberdeen",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.aberdeen.sd.us/1378/Youth-Athletic-Activities"
+    },
+    {
+      "id": "us-sd-brookings-lions-park",
+      "name": "Lions Park Skating Pond",
+      "region": "SD",
+      "city": "Brookings",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cityofbrookings-sd.gov/Facilities/Facility/Details/Lions-Park-23"
+    },
+    {
+      "id": "us-sd-huron-prospect-park",
+      "name": "Prospect Park Outdoor Rink (Glide & Slide)",
+      "region": "SD",
+      "city": "Huron",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.huronsd.com/visiting-huron/recreation-entertainment/parks-and-trails/"
+    },
+    {
+      "id": "us-sd-rapid-city-main-street-square",
+      "name": "Ice Rink at Main Street Square",
+      "region": "SD",
+      "city": "Rapid City",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.visitrapidcity.com/downtown-rapid-city/main-street-square/ice-rink/"
+    },
+    {
+      "id": "us-sd-sioux-falls-jacobson-plaza-ribbon",
+      "name": "The Ribbon at Jacobson Plaza",
+      "region": "SD",
+      "city": "Sioux Falls",
+      "kind": "refrigerated",
+      "maintainer": "city",
+      "weather_dependent": false,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.explorethefalls.org/parks-paths/jacobson-plaza/ribbon"
+    },
+    {
       "id": "us-wi-madison-door-creek",
       "name": "Door Creek Park",
       "region": "WI",
