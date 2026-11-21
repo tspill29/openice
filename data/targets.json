@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 68,
-    "partial": 26,
-    "closed": 21,
-    "todo": 277,
-    "rinks": 169
+    "done": 69,
+    "partial": 28,
+    "closed": 24,
+    "todo": 271,
+    "rinks": 170
   },
   "targets": [
     {
@@ -2492,8 +2492,8 @@
       "key": "RI/Providence",
       "region": "RI",
       "place": "Providence",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -2501,40 +2501,40 @@
       "region": "RI",
       "place": "Warwick",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. Thayer Arena (975 Sandy Lane) is indoor. Goddard Memorial State Park pond skating appears only in a 2009 DEM release; the current RI State Parks winter-safety page (riparks.ri.gov) lists Goddard for sledding and snow activities, not skating, and names no monitored ponds. warwickri.gov parks returned 404."
     },
     {
       "key": "RI/Cranston",
       "region": "RI",
       "place": "Cranston",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The Cranston Parks and Recreation page (cranstonri.gov) lists no ice, and the city rink (Cranston Veterans Memorial Ice Rink) is indoor. Meshanticut pond skating appears only in an undated state release; the current RI State Parks winter-safety page names no monitored skating ponds."
     },
     {
       "key": "RI/Pawtucket",
       "region": "RI",
       "place": "Pawtucket",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The city Parks and Recreation seasonal page (pawtucketri.gov/parks-and-recreation/seasonal-booklet-and-information) lists Slater Park rentals, the carousel and the pool, and nothing on skating. The only Pawtucket ice found is the Dennis M. Lynch Arena (Blackstone Valley Sports Center), which is indoor."
     },
     {
       "key": "RI/Newport",
       "region": "RI",
       "place": "Newport",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Newport Harbor Island Resort (1 Goat Island, formerly Gurneys Newport) says only \"skating on a charming ice rink\" on its home page; the site has no rink page, address, season or price, and the recent rink dates found are in local news. The downtown Newport Skating Center domain (newportskatingcenter.com) is parked. Retry the resort site in December. Checked 2026-11-21."
     },
     {
       "key": "RI/Woonsocket",
       "region": "RI",
       "place": "Woonsocket",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The River Island Park rink (Bernon St.) appears only in undated directory and news listings, one saying it failed inspection and closed for a season; a woonsocketri.gov site search for \"skating\" returns only council minutes, and the old parks URL 404s. Bernon Park pond flooding is in 2018 news. Retry by calling Parks and Recreation. Checked 2026-11-21."
     },
     {
       "key": "RI/South Kingstown",

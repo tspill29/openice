@@ -114,12 +114,22 @@ export const CLOSED = {
     'Checked 2026-11-21. The only Medford ice found is The RRRink, indoor (1349 Center Dr.). The nearest outdoor ice is the Ashland Rotary Centennial Ice Rink in Ashland (its own queue entry), which did not open in 2025-26. No Medford Parks page was read.',
   'OR/Hood River':
     'Checked 2026-11-21. The Hood River Valley Parks + Recreation District parks overview (hoodriverparksandrec.org/parks-overview) lists its parks and facilities (Aquatic Center, Skate Park, pump track) with no ice rink or skating pond, and searches found no outdoor ice in Hood River.',
+  'RI/Pawtucket':
+    'Checked 2026-11-21. The city Parks and Recreation seasonal page (pawtucketri.gov/parks-and-recreation/seasonal-booklet-and-information) lists Slater Park rentals, the carousel and the pool, and nothing on skating. The only Pawtucket ice found is the Dennis M. Lynch Arena (Blackstone Valley Sports Center), which is indoor.',
+  'RI/Cranston':
+    'Checked 2026-11-21. The Cranston Parks and Recreation page (cranstonri.gov) lists no ice, and the city rink (Cranston Veterans Memorial Ice Rink) is indoor. Meshanticut pond skating appears only in an undated state release; the current RI State Parks winter-safety page names no monitored skating ponds.',
+  'RI/Warwick':
+    'Checked 2026-11-21. Thayer Arena (975 Sandy Lane) is indoor. Goddard Memorial State Park pond skating appears only in a 2009 DEM release; the current RI State Parks winter-safety page (riparks.ri.gov) lists Goddard for sledding and snow activities, not skating, and names no monitored ponds. warwickri.gov parks returned 404.',
   'CT/Bridgeport':
     'Checked 2026-11-20. The city-owned rink, Wonderland of Ice on Glenwood Ave, is indoor. No city parks page lists outdoor ice, and the "downtown artificial rink" listing that turns up in search is on a West Virginia tourism site.',
 };
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'RI/Newport':
+    'No rink added. Newport Harbor Island Resort (1 Goat Island, formerly Gurneys Newport) says only "skating on a charming ice rink" on its home page; the site has no rink page, address, season or price, and the recent rink dates found are in local news. The downtown Newport Skating Center domain (newportskatingcenter.com) is parked. Retry the resort site in December. Checked 2026-11-21.',
+  'RI/Woonsocket':
+    'No rink added. The River Island Park rink (Bernon St.) appears only in undated directory and news listings, one saying it failed inspection and closed for a season; a woonsocketri.gov site search for "skating" returns only council minutes, and the old parks URL 404s. Bernon Park pond flooding is in 2018 news. Retry by calling Parks and Recreation. Checked 2026-11-21.',
   'PA/Philadelphia':
     'Dilworth Park and RiverRink are in. Philadelphia Parks & Recreation’s five rinks (Rizzo, Scanlon, Laura Sims Skatehouse, Simons, Tarken) are not: the only page found (phila.gov, Jan. 9, 2026) is last season’s, and it does not say which are open-air. Retry phila.gov in December for 2026-27 hours. Checked 2026-11-21.',
   'PA/Pittsburgh':

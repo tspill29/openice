@@ -1849,6 +1849,18 @@
       "source": "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Schenley-Skating-Rink"
     },
     {
+      "id": "us-ri-providence-the-providence-rink",
+      "name": "The Providence Rink",
+      "region": "RI",
+      "city": "Providence",
+      "kind": "refrigerated",
+      "maintainer": "city",
+      "weather_dependent": false,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://theprovidencerink.com/"
+    },
+    {
       "id": "us-wi-madison-door-creek",
       "name": "Door Creek Park",
       "region": "WI",

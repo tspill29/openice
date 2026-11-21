@@ -1,0 +1,54 @@
+{
+  "rinks": [
+    {
+      "id": "us-ri-providence-the-providence-rink",
+      "name": "The Providence Rink",
+      "kind": "refrigerated",
+      "lat": 41.82548,
+      "lon": -71.41026,
+      "address": "2 Kennedy Plaza",
+      "city": "Providence",
+      "region": "RI",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Admission (3 hours from purchase): adults $9, children 12 and under $6, seniors 65+ $6. Walk-up specials: military $7 adult daily; $7 college night Wed. 6-10 pm; $7 adult weekday lunch (12-2 pm) and after work (4-6 pm), not on school vacations or holidays. Skate rental $8.41, locker $3.27, helmet $2 (plus tax). Season passes: adult $90, child or senior $50, family 4-pack $250.",
+      "hours_note": "Winter 2026-2027 season late November to early March, weather permitting. Public skating daily 10 am-10 pm, with special hours for holidays and events. Ice bumper cars on weekends. Weather closures are posted on the rink site and its social accounts.",
+      "maintainer": "city",
+      "phone": "401-680-7390",
+      "url": "https://theprovidencerink.com/",
+      "notes": "City of Providence rink in Kennedy Plaza downtown, renovated in 2024 with a new cold floor, chiller and clear dasher boards. Public skating, Learn to Skate, ice bumper cars and private full-ice rentals, including hockey rentals ($400 an hour). Rental skates come in hockey and figure styles; children 12 and under need an adult on site.",
+      "sources": [
+        {
+          "name": "The Providence Rink - Home (Winter 2026-2027 season)",
+          "url": "https://theprovidencerink.com/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "The Providence Rink - Ice Skating (admission and rental rates)",
+          "url": "https://theprovidencerink.com/skating/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "The Providence Rink - Winter FAQs",
+          "url": "https://theprovidencerink.com/skating/faq/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "City of Providence - Mayor Smiley Announces Opening of Providence Ice Rink and Start of Winter Programming (Dec. 23, 2024)",
+          "url": "https://www.providenceri.gov/mayor-smiley-announces-opening-of-providence-ice-rink-and-start-of-winter-programming/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}
