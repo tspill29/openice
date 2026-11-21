@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 69,
-    "partial": 28,
+    "done": 74,
+    "partial": 29,
     "closed": 24,
-    "todo": 271,
-    "rinks": 170
+    "todo": 265,
+    "rinks": 176
   },
   "targets": [
     {
@@ -2556,32 +2556,32 @@
       "key": "SD/Sioux Falls",
       "region": "SD",
       "place": "Sioux Falls",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "SD/Rapid City",
       "region": "SD",
       "place": "Rapid City",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "SD/Aberdeen",
       "region": "SD",
       "place": "Aberdeen",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {
       "key": "SD/Brookings",
       "region": "SD",
       "place": "Brookings",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -2589,15 +2589,15 @@
       "region": "SD",
       "place": "Watertown",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city Parks & Athletic Complexes and Recreation Programs & Facilities pages (watertownsd.gov) list no outdoor rink; search summaries say the city 2025-29 capital book lists an outdoor ice rink among park assets, with no location. Casey Park rink appears only in a 2015 news story. Prairie Lakes Ice Arena is indoor. Retry the Park and Rec program catalog or call Parks & Rec (605-882-6260). Checked 2026-11-21."
     },
     {
       "key": "SD/Huron",
       "region": "SD",
       "place": "Huron",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
