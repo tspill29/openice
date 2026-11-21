@@ -1801,6 +1801,54 @@
       "source": "https://www.bendparksandrec.org/facility/the-pavilion/"
     },
     {
+      "id": "us-pa-erie-misery-bay",
+      "name": "Misery Bay, Presque Isle State Park",
+      "region": "PA",
+      "city": "Erie",
+      "kind": "lake",
+      "maintainer": "none",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/presque-isle-state-park/winter"
+    },
+    {
+      "id": "us-pa-philadelphia-dilworth-park",
+      "name": "Rothman Orthopaedics Ice Rink at Dilworth Park",
+      "region": "PA",
+      "city": "Philadelphia",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://centercityphila.org/explore/dilworth-park-winter/rink/"
+    },
+    {
+      "id": "us-pa-philadelphia-riverrink",
+      "name": "Independence Blue Cross RiverRink Winterfest",
+      "region": "PA",
+      "city": "Philadelphia",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.riverrink.com/"
+    },
+    {
+      "id": "us-pa-pittsburgh-schenley-park",
+      "name": "Schenley Skating Rink",
+      "region": "PA",
+      "city": "Pittsburgh",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"ice Report\".",
+      "source": "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Schenley-Skating-Rink"
+    },
+    {
       "id": "us-wi-madison-door-creek",
       "name": "Door Creek Park",
       "region": "WI",

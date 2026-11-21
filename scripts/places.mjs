@@ -74,6 +74,10 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'PA/Scranton':
+    'Checked 2026-11-21. A scrantonpa.gov site search for "ice skating" returns no results, and the Nay Aug Park listings found cover its pool, not ice. Downtown on Ice (Jan. 2026) is an ice-sculpture festival, and the Courthouse Square rink that county officials sought proposals for was synthetic, in an undated radio report. No outdoor ice found.',
+  'PA/Allentown':
+    'Checked 2026-11-21. An allentownpa.gov site search for "ice skating" returns nothing. The only Allentown outdoor skating found was the Union Terrace pond in a 2023 personal blog recollection, with no city page behind it. The nearby rinks are in Bethlehem (its own queue entry).',
   'NJ/Princeton':
     'Checked 2026-11-21. The Daily Princetonian (Feb. 11, 2026) reports the municipality stopped allowing skating on Lake Carnegie in 2025 on safety grounds and stopped testing the ice; the lake was last opened in 2014-15. A palmersquare.com site search for "skating" finds no current rink (the 2019-24 Palmer Square rink was a seasonal pop-up). Hobey Baker Rink is indoor.',
   'NJ/Morristown':
@@ -116,6 +120,12 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'PA/Philadelphia':
+    'Dilworth Park and RiverRink are in. Philadelphia Parks & Recreation’s five rinks (Rizzo, Scanlon, Laura Sims Skatehouse, Simons, Tarken) are not: the only page found (phila.gov, Jan. 9, 2026) is last season’s, and it does not say which are open-air. Retry phila.gov in December for 2026-27 hours. Checked 2026-11-21.',
+  'PA/Pittsburgh':
+    'Schenley Park is in. Allegheny County’s North Park and South Park rinks are outside the city (Wexford/Allison Park and Bethel Park), and the county page still read "closed for the season" on 2026-11-21, so neither was added. Checked 2026-11-21.',
+  'PA/State College':
+    'No rink added. Centre Region Parks & Recreation’s Blue Spring Park rink (Boalsburg) appears only in its 2023 and 2025 Winter/Spring guides on issuu; crpr.org’s site search and its Nov. 19, 2026 winter-operations alert say nothing about skating. Pegula Ice Arena is indoor. Retry the CRPR 2026-27 winter guide when it is published. Checked 2026-11-21.',
   'OH/Columbus':
     'No rink added. Searches found only indoor ice in Columbus (OhioHealth Ice Haus, the Chiller rinks, Ohio State) and a one-season Blue Jackets Winter Park rink from 2021-22. The nearest current outdoor rink is Riverside Crossing Park in Dublin, a different city. columbus.gov search returned 403 and metroparks.net has no ice-skating page (404), so no Recreation and Parks or Metro Parks pond page was read. Checked 2026-11-21.',
   'OH/Cleveland':
