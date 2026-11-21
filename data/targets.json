@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 45,
-    "partial": 9,
-    "closed": 1,
-    "todo": 337,
-    "rinks": 116
+    "done": 47,
+    "partial": 11,
+    "closed": 3,
+    "todo": 331,
+    "rinks": 122
   },
   "targets": [
     {
@@ -540,16 +540,16 @@
       "key": "IA/Des Moines",
       "region": "IA",
       "place": "Des Moines",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 2,
+      "status": "partial",
+      "note": "Brenton Skating Plaza and Greenwood Park pond are in. Older round-ups also name MacRae Park and Witmer Park ponds, but the city’s ice-skating page now names only Greenwood and Brenton. Checked 2026-11-21."
     },
     {
       "key": "IA/Cedar Rapids",
       "region": "IA",
       "place": "Cedar Rapids",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -557,31 +557,31 @@
       "region": "IA",
       "place": "Davenport",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The city’s ice is The River’s Edge, 700 W. River Dr., which is indoor. The Vander Veer Botanical Park page mentions the lagoon only for fishing; lagoon skating appears only in 2021 radio reports, with no current city page behind it."
     },
     {
       "key": "IA/Iowa City",
       "region": "IA",
       "place": "Iowa City",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 2,
+      "status": "partial",
+      "note": "City Park ponds and Terry Trueblood lake are in. A downtown Ped Mall rink (Iowa City Downtown District) shows up only in undated listings; its thinkiowacity.com page now 404s. Checked 2026-11-21."
     },
     {
       "key": "IA/Waterloo",
       "region": "IA",
       "place": "Waterloo",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. Waterloo Leisure Services lists only Young Arena (indoor, 125 Commercial St.) for skating; no city page lists outdoor ice. Most \"Waterloo outdoor rink\" results are Waterloo, Ontario."
     },
     {
       "key": "IA/Dubuque",
       "region": "IA",
       "place": "Dubuque",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {

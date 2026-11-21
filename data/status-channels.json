@@ -529,6 +529,78 @@
       "source": "https://millriverpark.org/the-park/cohen-skating-center/"
     },
     {
+      "id": "us-ia-cedar-rapids-hughes-park",
+      "name": "Hughes Park Ice Rink",
+      "region": "IA",
+      "city": "Cedar Rapids",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://cedar-rapids.org/residents/parks_and_recreation/winter_recreation.php"
+    },
+    {
+      "id": "us-ia-des-moines-brenton-skating-plaza",
+      "name": "Brenton Skating Plaza",
+      "region": "IA",
+      "city": "Des Moines",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.dsm.city/departments/parks_recreation/brenton_skating_plaza/index.php"
+    },
+    {
+      "id": "us-ia-des-moines-greenwood-park-pond",
+      "name": "Greenwood Park Pond",
+      "region": "IA",
+      "city": "Des Moines",
+      "kind": "pond",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.dsm.city/Greenwood_Park378.php"
+    },
+    {
+      "id": "us-ia-dubuque-allison-henderson-park",
+      "name": "Allison-Henderson Park Rink",
+      "region": "IA",
+      "city": "Dubuque",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://cityofdubuque.org/2143/Winter-Outdoor-Opportunities"
+    },
+    {
+      "id": "us-ia-iowa-city-city-park-ponds",
+      "name": "City Park Ponds",
+      "region": "IA",
+      "city": "Iowa City",
+      "kind": "pond",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "The operator page could not be read (HTTP 403).",
+      "source": "https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252"
+    },
+    {
+      "id": "us-ia-iowa-city-terry-trueblood-lake",
+      "name": "Terry Trueblood Recreation Area Lake",
+      "region": "IA",
+      "city": "Iowa City",
+      "kind": "lake",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "The operator page could not be read (HTTP 403).",
+      "source": "https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/86/252?npage=2"
+    },
+    {
       "id": "us-il-chicago-gallagher",
       "name": "Gallagher Ice Rink",
       "region": "IL",

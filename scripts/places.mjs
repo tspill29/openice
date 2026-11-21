@@ -74,12 +74,20 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'IA/Davenport':
+    'Checked 2026-11-21. The city’s ice is The River’s Edge, 700 W. River Dr., which is indoor. The Vander Veer Botanical Park page mentions the lagoon only for fishing; lagoon skating appears only in 2021 radio reports, with no current city page behind it.',
+  'IA/Waterloo':
+    'Checked 2026-11-21. Waterloo Leisure Services lists only Young Arena (indoor, 125 Commercial St.) for skating; no city page lists outdoor ice. Most "Waterloo outdoor rink" results are Waterloo, Ontario.',
   'CT/Bridgeport':
     'Checked 2026-11-20. The city-owned rink, Wonderland of Ice on Glenwood Ave, is indoor. No city parks page lists outdoor ice, and the "downtown artificial rink" listing that turns up in search is on a West Virginia tourism site.',
 };
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'IA/Des Moines':
+    'Brenton Skating Plaza and Greenwood Park pond are in. Older round-ups also name MacRae Park and Witmer Park ponds, but the city’s ice-skating page now names only Greenwood and Brenton. Checked 2026-11-21.',
+  'IA/Iowa City':
+    'City Park ponds and Terry Trueblood lake are in. A downtown Ped Mall rink (Iowa City Downtown District) shows up only in undated listings; its thinkiowacity.com page now 404s. Checked 2026-11-21.',
   'CT/New Haven':
     'Ralph Walker Rink (1080 State St.) not added: skate-newhaven.com, its operator, now says Skate New Haven has moved to Wonderland of Ice in Bridgeport, and no city page says who runs the rink in 2026–27 or whether it is open. Checked 2026-11-20.',
   'CT/Stamford':

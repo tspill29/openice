@@ -1,0 +1,214 @@
+{
+  "rinks": [
+    {
+      "id": "us-ia-cedar-rapids-hughes-park",
+      "name": "Hughes Park Ice Rink",
+      "kind": "unknown",
+      "lat": 41.95728,
+      "lon": -91.70153,
+      "address": "2100 Wilson Ave. SW",
+      "city": "Cedar Rapids",
+      "region": "IA",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "Open as weather allows; the city posts openings on its Parks and Recreation Facebook page.",
+      "maintainer": "city",
+      "phone": "319-286-5566",
+      "url": "https://cedar-rapids.org/residents/parks_and_recreation/winter_recreation.php",
+      "notes": "A rink on the park basketball court, unsupervised. When it is open the city’s Rollin’ Rec program sometimes visits with loaner skates and push trainers, first come first served.",
+      "sources": [
+        {
+          "name": "City of Cedar Rapids Parks & Recreation — Winter Recreation",
+          "url": "https://cedar-rapids.org/residents/parks_and_recreation/winter_recreation.php",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ia-des-moines-brenton-skating-plaza",
+      "name": "Brenton Skating Plaza",
+      "kind": "unknown",
+      "lat": 41.59003,
+      "lon": -93.61717,
+      "city": "Des Moines",
+      "region": "IA",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Adults (13+) $12, children 6–12 and seniors 60+ $8, 5 and under $3; skate rental $6 a pair. Des Moines residents get a discount with proof of address.",
+      "hours_note": "Open November to March. Closed for the day at 60–65°F, and when the forecast is under 5°F or wind chill below 0°F for most of the open hours; opens at sundown at 55–59°F.",
+      "maintainer": "city",
+      "url": "https://www.dsm.city/departments/parks_recreation/brenton_skating_plaza/index.php",
+      "notes": "An outdoor rink on the Principal Riverwalk downtown, run by Des Moines Parks and Recreation since 2006. Private rentals are available.",
+      "sources": [
+        {
+          "name": "City of Des Moines — Brenton Skating Plaza",
+          "url": "https://www.dsm.city/departments/parks_recreation/brenton_skating_plaza/index.php",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "City of Des Moines Parks and Recreation — Ice Skating",
+          "url": "https://www.dsm.city/Ice_skating53.php",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ia-des-moines-greenwood-park-pond",
+      "name": "Greenwood Park Pond",
+      "kind": "pond",
+      "lat": 41.58107,
+      "lon": -93.68168,
+      "address": "100 45th St",
+      "city": "Des Moines",
+      "region": "IA",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "Staff check the ice thickness and post a green flag when it is safe to skate; a red flag means skating is not advised.",
+      "maintainer": "city",
+      "phone": "515-237-1386",
+      "url": "https://www.dsm.city/Greenwood_Park378.php",
+      "notes": "Skating on the park pond when the city says the ice is thick enough. The park page carries the current flag.",
+      "sources": [
+        {
+          "name": "City of Des Moines — Greenwood Park",
+          "url": "https://www.dsm.city/Greenwood_Park378.php",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "City of Des Moines Parks and Recreation — Ice Skating",
+          "url": "https://www.dsm.city/Ice_skating53.php",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ia-dubuque-allison-henderson-park",
+      "name": "Allison-Henderson Park Rink",
+      "kind": "unknown",
+      "lat": 42.49963,
+      "lon": -90.68769,
+      "address": "North Grandview Ave. and Loras Blvd.",
+      "city": "Dubuque",
+      "region": "IA",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "nets": true,
+      "lights": true,
+      "restrooms": false,
+      "cost": "unknown",
+      "hours_note": "Daily 9 am – 9:30 pm. Lights 4–9:30 pm; the switch is on a gray utility box along Nowata Street.",
+      "maintainer": "city",
+      "url": "https://cityofdubuque.org/2143/Winter-Outdoor-Opportunities",
+      "notes": "Dubuque’s lighted outdoor rink, unsupervised and first come first served. Two goals for hockey; also used for open skating. No restrooms.",
+      "sources": [
+        {
+          "name": "City of Dubuque Parks & Recreation — Winter Outdoor Opportunities",
+          "url": "https://cityofdubuque.org/2143/Winter-Outdoor-Opportunities",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ia-iowa-city-city-park-ponds",
+      "name": "City Park Ponds",
+      "kind": "pond",
+      "lat": 41.6745,
+      "lon": -91.53896,
+      "address": "200 E. Park Rd",
+      "city": "Iowa City",
+      "region": "IA",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "Ice condition updates at rainoutline.com or 319-346-7080.",
+      "maintainer": "city",
+      "phone": "319-346-7080",
+      "url": "https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252",
+      "notes": "The city lists outdoor ice skating on the City Park ponds, but the same page, undated, says the ponds are closed for the season because water flowing under the ice leaves weak spots. Check before going on.",
+      "sources": [
+        {
+          "name": "City of Iowa City Parks — City Park",
+          "url": "https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/26/252",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "us-ia-iowa-city-terry-trueblood-lake",
+      "name": "Terry Trueblood Recreation Area Lake",
+      "kind": "lake",
+      "lat": 41.62365,
+      "lon": -91.53086,
+      "address": "579 McCollister Blvd",
+      "city": "Iowa City",
+      "region": "IA",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "Ice status updates at rainoutline.com or 319-356-5100.",
+      "maintainer": "city",
+      "phone": "319-356-5100",
+      "url": "https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/86/252?npage=2",
+      "notes": "Ice skating on the lake is one of the park’s listed amenities. The page gives no hours or price.",
+      "sources": [
+        {
+          "name": "City of Iowa City Parks — Terry Trueblood Recreation Area",
+          "url": "https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/86/252?npage=2",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}
