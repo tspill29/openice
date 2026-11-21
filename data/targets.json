@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 51,
+    "done": 55,
     "partial": 12,
-    "closed": 4,
-    "todo": 325,
-    "rinks": 126
+    "closed": 6,
+    "todo": 319,
+    "rinks": 131
   },
   "targets": [
     {
@@ -860,24 +860,24 @@
       "key": "IN/Indianapolis",
       "region": "IN",
       "place": "Indianapolis",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {
       "key": "IN/Fort Wayne",
       "region": "IN",
       "place": "Fort Wayne",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "IN/South Bend",
       "region": "IN",
       "place": "South Bend",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -885,15 +885,15 @@
       "region": "IN",
       "place": "Evansville",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. City-owned Swonder Ice Arena (209 N. Boeke Rd.) is two indoor arenas. The only outdoor skating found was Franklin on Ice, a synthetic rink on the West Branch Library lawn in a 2016 radio post, with nothing current. evansvillegov.org parks returned 403."
     },
     {
       "key": "IN/Carmel",
       "region": "IN",
       "place": "Carmel",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -901,8 +901,8 @@
       "region": "IN",
       "place": "Fishers",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The only ice in Fishers is Fuel Tank at Fishers Ice Arena (12900 Fuel Way), two indoor sheets. Visit Hamilton County�s Nov. 3, 2026 skating guide and Patch�s Jan. 2026 round-up name no outdoor rink or pond in Fishers; the nearest outdoor ice is Carmel�s Carter Green. fishersin.gov returned 403, so no city parks page was read."
     },
     {
       "key": "IN/Bloomington",

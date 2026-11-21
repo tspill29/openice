@@ -74,6 +74,10 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'IN/Fishers':
+    'Checked 2026-11-21. The only ice in Fishers is Fuel Tank at Fishers Ice Arena (12900 Fuel Way), two indoor sheets. Visit Hamilton County’s Nov. 3, 2026 skating guide and Patch’s Jan. 2026 round-up name no outdoor rink or pond in Fishers; the nearest outdoor ice is Carmel’s Carter Green. fishersin.gov returned 403, so no city parks page was read.',
+  'IN/Evansville':
+    'Checked 2026-11-21. City-owned Swonder Ice Arena (209 N. Boeke Rd.) is two indoor arenas. The only outdoor skating found was Franklin on Ice, a synthetic rink on the West Branch Library lawn in a 2016 radio post, with nothing current. evansvillegov.org parks returned 403.',
   'ID/Boise':
     'Checked 2026-11-21. Boise Parks and Recreation skates only at Idaho IceWorld (7072 S. Eisenman Rd.), which is indoor. Downtownâ€™s Glide on Grove (Downtown Boise Association, Grove Plaza) is synthetic ice â€” sheeted plastic on a platform, per Boise State Public Radio 2023 and Lite 2025 â€” not ice. No city page lists outdoor ice.',
   'IA/Davenport':

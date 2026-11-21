@@ -769,6 +769,66 @@
       "source": null
     },
     {
+      "id": "us-in-carmel-ice-at-carter-green",
+      "name": "The Ice at Carter Green",
+      "region": "IN",
+      "city": "Carmel",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://theiceatcartergreen.com/"
+    },
+    {
+      "id": "us-in-fort-wayne-headwaters-park",
+      "name": "Headwaters Park Ice Rink",
+      "region": "IN",
+      "city": "Fort Wayne",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://riverfrontfw.org/event/47079/"
+    },
+    {
+      "id": "us-in-indianapolis-elevance-health-rink",
+      "name": "Elevance Health Rink on Morris Bicentennial Plaza",
+      "region": "IN",
+      "city": "Indianapolis",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://gainbridgefieldhouse.com/iceskating"
+    },
+    {
+      "id": "us-in-indianapolis-holliday-park",
+      "name": "The Ice Rink at Holliday Park",
+      "region": "IN",
+      "city": "Indianapolis",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.hollidaypark.org/rink/"
+    },
+    {
+      "id": "us-in-south-bend-howard-park-ice-trail",
+      "name": "Howard Park Ice Trail",
+      "region": "IN",
+      "city": "South Bend",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://visithowardpark.com/ice-skating/"
+    },
+    {
       "id": "us-ma-boston-frog-pond",
       "name": "Boston Common Frog Pond",
       "region": "MA",

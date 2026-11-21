@@ -1,0 +1,211 @@
+{
+  "rinks": [
+    {
+      "id": "us-in-carmel-ice-at-carter-green",
+      "name": "The Ice at Carter Green",
+      "kind": "unknown",
+      "lat": 39.9692,
+      "lon": -86.13036,
+      "address": "10 Carter Green",
+      "city": "Carmel",
+      "region": "IN",
+      "country": "US",
+      "timezone": "America/Indiana/Indianapolis",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "$11 a 90-minute session for 11 and over, $9 for 10 and under; skate rental $4.",
+      "season": {
+        "opens": "11-21",
+        "closes": "01-31"
+      },
+      "hours_note": "Wed–Thu 4–9 pm, Fri–Sat 11:30 am–9 pm, Sun 11:30 am–8 pm. Closed most Mondays and Tuesdays for private rentals, and on Thanksgiving and Christmas Day.",
+      "maintainer": "city",
+      "phone": "317-402-1309",
+      "url": "https://theiceatcartergreen.com/",
+      "notes": "The seasonal rink in the middle of the Carmel Christkindlmarkt downtown; the site names the City of Carmel and Carmel Christkindlmarkt, Inc. It does not mention hockey.",
+      "sources": [
+        {
+          "name": "The Ice at Carter Green",
+          "url": "https://theiceatcartergreen.com/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "The Ice at Carter Green — Rates and Fees",
+          "url": "https://theiceatcartergreen.com/rates-and-fees.html",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-in-fort-wayne-headwaters-park",
+      "name": "Headwaters Park Ice Rink",
+      "kind": "unknown",
+      "lat": 41.08522,
+      "lon": -85.13957,
+      "address": "333 S. Clinton St.",
+      "city": "Fort Wayne",
+      "region": "IN",
+      "country": "US",
+      "timezone": "America/Indiana/Indianapolis",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "$7 for age 3 and older, free for 2 and under; skate rental $4; 10-punch pass $60. $1 admission and rental on Dr. John Crawford Days Thursdays in late Jan–Feb.",
+      "season": {
+        "opens": "11-22",
+        "closes": "02-22"
+      },
+      "hours_note": "Wed–Fri 4–9 pm, Sat–Sun noon–9 pm.",
+      "maintainer": "city",
+      "phone": "260-427-6000",
+      "url": "https://riverfrontfw.org/event/47079/",
+      "notes": "Fort Wayne Parks and Recreation’s downtown rink, with lights, music and concessions. The page does not mention hockey.",
+      "sources": [
+        {
+          "name": "Riverfront Fort Wayne — Headwaters Park Ice Skating (Fort Wayne Parks and Recreation)",
+          "url": "https://riverfrontfw.org/event/47079/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-in-indianapolis-elevance-health-rink",
+      "name": "Elevance Health Rink on Morris Bicentennial Plaza",
+      "kind": "unknown",
+      "lat": 39.76393,
+      "lon": -86.1555,
+      "address": "125 S. Pennsylvania St.",
+      "city": "Indianapolis",
+      "region": "IN",
+      "country": "US",
+      "timezone": "America/Indiana/Indianapolis",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "$15 admission with no time limit; skate rental $4; skating aids $10 for 30 minutes.",
+      "season": {
+        "opens": "11-18",
+        "closes": "01-24"
+      },
+      "hours_note": "Closed Mon–Tue. Wed–Thu 3–7 pm, Fri 3–9 pm, Sat 11 am–9 pm, Sun 11 am–7 pm. Closed Thanksgiving and Christmas Day. Hours subject to change.",
+      "maintainer": "private",
+      "phone": "317-917-2757",
+      "url": "https://gainbridgefieldhouse.com/iceskating",
+      "notes": "A sunken rink under a covered pavilion beside Gainbridge Fieldhouse, so it is open-air but roofed. The page does not mention hockey.",
+      "sources": [
+        {
+          "name": "Gainbridge Fieldhouse — Ice Skating at Elevance Health Rink",
+          "url": "https://gainbridgefieldhouse.com/iceskating",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-in-indianapolis-holliday-park",
+      "name": "The Ice Rink at Holliday Park",
+      "kind": "unknown",
+      "lat": 39.87077,
+      "lon": -86.16117,
+      "address": "6363 Spring Mill Rd.",
+      "city": "Indianapolis",
+      "region": "IN",
+      "country": "US",
+      "timezone": "America/Indiana/Indianapolis",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "$14 a session with skate rental included; children 4 and under skate free. Skate aids rent for $14.",
+      "season": {
+        "opens": "11-27",
+        "closes": "03-01"
+      },
+      "hours_note": "Session times vary across the season and are on the rink’s ticketing calendar; an expanded holiday schedule runs Dec. 18 – Jan. 3.",
+      "maintainer": "private",
+      "phone": "463-202-3232",
+      "url": "https://www.hollidaypark.org/rink/",
+      "notes": "Run by the not-for-profit Holliday Park Foundation in an Indy Parks park. Offers open skate, lessons and a 3-on-3 hockey league; there is a rinkside fire pit.",
+      "sources": [
+        {
+          "name": "Holliday Park Foundation — The Ice Rink at Holliday Park",
+          "url": "https://www.hollidaypark.org/rink/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Indy Parks — Holliday Park",
+          "url": "https://parks.indy.gov/parks/holliday-park/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-in-south-bend-howard-park-ice-trail",
+      "name": "Howard Park Ice Trail",
+      "kind": "unknown",
+      "lat": 41.67378,
+      "lon": -86.24251,
+      "address": "219 S. St. Louis Blvd.",
+      "city": "South Bend",
+      "region": "IN",
+      "country": "US",
+      "timezone": "America/Indiana/Indianapolis",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Admission with skate rental: $8 ages 3–17, $11 ages 18+, $4 Skate-it-Forward. Tuesday $5 Skate Night (not Dec. 19 – Jan. 2).",
+      "hours_note": "Season Nov. 27, 2026 to March 2027. 80-minute sessions: Mon–Thu 4 and 6 pm; Fri 4, 6 and 8 pm; Sat every two hours 10 am–8 pm; Sun noon–6 pm. Reserve online; walk-ups only if a session is not sold out.",
+      "maintainer": "city",
+      "phone": "574-299-4765",
+      "url": "https://visithowardpark.com/ice-skating/",
+      "notes": "A 16,000-square-foot ice trail with rolling hills and an attached pond for learning to skate or broomball, run by South Bend Venues, Parks & Arts. Fire pits and heaters around the park.",
+      "sources": [
+        {
+          "name": "Howard Park (South Bend Venues, Parks & Arts) — Ice Skating",
+          "url": "https://visithowardpark.com/ice-skating/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "City of South Bend 311 — Howard Park Ice Trail",
+          "url": "https://311.southbendin.gov/knowledgecenter/article-old/KA-04777",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}
