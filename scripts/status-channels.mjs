@@ -16,7 +16,7 @@
 // Verdicts are 'yes', 'no' or 'unknown', and 'unknown' is used freely. A page
 // that renders its status in JavaScript looks empty to a fetch, so absence of
 // evidence here is not evidence of absence — those come back 'unknown'.
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -46,6 +46,14 @@ const SEEN = {
   'chicagoparkdistrict.com': {
     verdict: 'yes',
     why: 'The ice rink facility list shows an open/closed state against each rink.',
+  },
+  'muni.org': {
+    verdict: 'yes',
+    why: 'Anchorage publishes a dated rink and lake table with an ice-depth column against each one — the most detailed status channel in the dataset.',
+  },
+  'bisparks.org': {
+    verdict: 'seasonal',
+    why: 'The outdoor rink page carries a Season Status line ("Closed for the 2025-2026 season"), but nothing per rink or per day.',
   },
 };
 
@@ -137,11 +145,12 @@ const RECORD_HINTS = [
   /status (app|page|line)[^.]*/i,
 ];
 
+// Read the directory rather than a list: a hardcoded list silently skipped the
+// first two states added after it was written.
 const rinks = [];
-for (const file of ['us-co', 'us-il', 'us-ma', 'us-mi', 'us-mn', 'us-ny', 'us-wi']) {
-  const path = resolve(root, `data/rinks/${file}.json`);
-  if (!existsSync(path)) continue;
-  rinks.push(...JSON.parse(readFileSync(path, 'utf8')).rinks);
+for (const file of readdirSync(resolve(root, 'data/rinks'))) {
+  if (!file.endsWith('.json') || file.startsWith('_')) continue;
+  rinks.push(...JSON.parse(readFileSync(resolve(root, 'data/rinks', file), 'utf8')).rinks);
 }
 
 const cache = existsSync(CACHE) && !refresh ? JSON.parse(readFileSync(CACHE, 'utf8')) : {};
