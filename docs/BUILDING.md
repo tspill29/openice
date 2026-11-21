@@ -7,6 +7,27 @@ Read `AGENTS.md` first. The seven rules there are not negotiable, and the two
 that matter most here are: **every rink cites a published source**, and **a
 rink that cannot be geocoded is parked, not guessed**.
 
+## Take the lock first
+
+The builder runs hourly and a run can outlast the hour. Two runs in this
+repository would both edit `scripts/regions/index.mjs`, `scripts/boxes.mjs` and
+the snapshot, then both try to commit, and the loser's work is lost or half
+applied.
+
+```powershell
+npm run lock -- take
+```
+
+**If that exits non-zero, stop.** Another run is working; the next hour picks it
+up. Release it when you finish, whatever happened:
+
+```powershell
+npm run lock -- drop
+```
+
+A lock older than 90 minutes is treated as abandoned and broken automatically,
+so a crashed run cannot block the queue forever.
+
 ## One run = one state
 
 ```powershell

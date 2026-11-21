@@ -14,3 +14,6 @@ research_notes/
 
 # Fetched operator pages; the verdicts in data/status-channels.json are kept.
 data/.statuscache.json
+
+# Held while a builder run is working; never committed.
+data/.builder-lock
