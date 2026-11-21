@@ -1993,6 +1993,30 @@
       "source": "https://www.sprucepeak.com/play/winter-activities-iceskating"
     },
     {
+      "id": "us-wa-seattle-occidental-square",
+      "name": "Holiday Ice Skating Rink in Occidental Square",
+      "region": "WA",
+      "city": "Seattle",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://downtownseattle.org/event/holiday-ice-skating-rink-in-occidental-square/"
+    },
+    {
+      "id": "us-wa-spokane-numerica-skate-ribbon",
+      "name": "Numerica Skate Ribbon",
+      "region": "WA",
+      "city": "Spokane",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "The operator page could not be read (HTTP 403).",
+      "source": "https://my.spokanecity.org/riverfrontspokane/attractions/skate-ribbon/"
+    },
+    {
       "id": "us-wi-madison-door-creek",
       "name": "Door Creek Park",
       "region": "WI",

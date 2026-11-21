@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 77,
+    "done": 79,
     "partial": 32,
-    "closed": 28,
-    "todo": 255,
-    "rinks": 181
+    "closed": 32,
+    "todo": 249,
+    "rinks": 183
   },
   "targets": [
     {
@@ -2812,16 +2812,16 @@
       "key": "WA/Seattle",
       "region": "WA",
       "place": "Seattle",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "WA/Spokane",
       "region": "WA",
       "place": "Spokane",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -2829,32 +2829,32 @@
       "region": "WA",
       "place": "Tacoma",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The only current Tacoma ice found is Pierce County's Sprinker Recreation Center, an indoor arena (ice bumper cars, Enchanted Ice exhibition Dec. 5, 2026). The outdoor Frozen Fountain at Point Ruston and CHI Franciscan Polar Plaza downtown appear only in 2019 and undated listings, with nothing current. No operator page listing outdoor ice was found (none was read)."
     },
     {
       "key": "WA/Bellingham",
       "region": "WA",
       "place": "Bellingham",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. Search results put Bellingham's only ice at the Bellingham Sportsplex (indoor, Civic Field Way). City of Bellingham Parks (cob.org) events found are open roller skating at Depot Market Square, not ice. No outdoor ice found; no operator page was read."
     },
     {
       "key": "WA/Wenatchee",
       "region": "WA",
       "place": "Wenatchee",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The only Wenatchee ice found is at the Town Toyota Center (1300 Walla Walla Ave.): its arena and the Weinstein Beverage Community Rink, which listings describe as open all year and part of the center. towntoyotacenter.com/public-skate loaded with no text, so nothing confirms the community rink is outdoor. No city park with outdoor ice was found."
     },
     {
       "key": "WA/Leavenworth",
       "region": "WA",
       "place": "Leavenworth",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. Search found no outdoor ice in Leavenworth. leavenworth.org winter listings show Winter Karneval ice carvings at Front Street Park, not skating; the Festhalle has roller skating nights; the Leavenworth Winter Sports Club Community Winter Festival was cancelled for 2026. No operator page listing a rink was found (none was read)."
     },
     {
       "key": "WA/Yakima",

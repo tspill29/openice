@@ -74,6 +74,14 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'WA/Tacoma':
+    'Checked 2026-11-21. The only current Tacoma ice found is Pierce County\'s Sprinker Recreation Center, an indoor arena (ice bumper cars, Enchanted Ice exhibition Dec. 5, 2026). The outdoor Frozen Fountain at Point Ruston and CHI Franciscan Polar Plaza downtown appear only in 2019 and undated listings, with nothing current. No operator page listing outdoor ice was found (none was read).',
+  'WA/Bellingham':
+    'Checked 2026-11-21. Search results put Bellingham\'s only ice at the Bellingham Sportsplex (indoor, Civic Field Way). City of Bellingham Parks (cob.org) events found are open roller skating at Depot Market Square, not ice. No outdoor ice found; no operator page was read.',
+  'WA/Wenatchee':
+    'Checked 2026-11-21. The only Wenatchee ice found is at the Town Toyota Center (1300 Walla Walla Ave.): its arena and the Weinstein Beverage Community Rink, which listings describe as open all year and part of the center. towntoyotacenter.com/public-skate loaded with no text, so nothing confirms the community rink is outdoor. No city park with outdoor ice was found.',
+  'WA/Leavenworth':
+    'Checked 2026-11-21. Search found no outdoor ice in Leavenworth. leavenworth.org winter listings show Winter Karneval ice carvings at Front Street Park, not skating; the Festhalle has roller skating nights; the Leavenworth Winter Sports Club Community Winter Festival was cancelled for 2026. No operator page listing a rink was found (none was read).',
   'VT/Rutland':
     'Checked 2026-11-21. Rutland Recreation and Parks (rutlandcity.org/departments/recreation-department, rutland-recreation.squarespace.com and its Parks & Facilities page) lists only Giorgetti Arena (2 Oak Street Ext.), an indoor ice arena open November through February. White Memorial Park lists a pool, tennis and basketball courts, no rink. A "Rutland rink" news item found in search is from The Landmark, a Massachusetts paper.',
   'UT/Provo':
