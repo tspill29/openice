@@ -1933,6 +1933,54 @@
       "source": "https://www.explorethefalls.org/parks-paths/jacobson-plaza/ribbon"
     },
     {
+      "id": "us-ut-logan-laub-plaza",
+      "name": "Laub Plaza Ice Skating Rink",
+      "region": "UT",
+      "city": "Logan",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.loganutah.gov/government/departments/parks_and_recreation/carol_and_jim_laub_plaza/ice_skating_rink.php"
+    },
+    {
+      "id": "us-ut-park-city-resort-center",
+      "name": "Resort Center Ice Skating Rink",
+      "region": "UT",
+      "city": "Park City",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://resortcentericeskatingrink.squarespace.com/"
+    },
+    {
+      "id": "us-ut-park-city-willow-creek-pond",
+      "name": "Willow Creek Park Pond",
+      "region": "UT",
+      "city": "Park City",
+      "kind": "pond",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"closed for the season\".",
+      "source": "https://basinrecreationutah.gov/location-details/willow-creek-park/"
+    },
+    {
+      "id": "us-ut-salt-lake-city-gallivan-center",
+      "name": "Gallivan Center Ice Rink",
+      "region": "UT",
+      "city": "Salt Lake City",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://thegallivancenter.com/ice-rink/"
+    },
+    {
       "id": "us-wi-madison-door-creek",
       "name": "Door Creek Park",
       "region": "WI",

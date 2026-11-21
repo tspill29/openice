@@ -74,6 +74,12 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'UT/Provo':
+    'Checked 2026-11-21. The only ice on Provo City pages found (provo.gov, provo.org) is Peaks Ice Arena, 100 N. Seven Peaks Blvd., two indoor sheets. provo.gov returned 403 to a direct fetch, so no parks page was read beyond search listings. Outdoor skating in Provo turned up only as history (a 1930s North Park rink marker, an old Utah Lake State Park newspaper item).',
+  'UT/Ogden':
+    'Checked 2026-11-21. An ogdencity.gov site search for "ice skating" lists nothing, and Visit Ogden’s directory has only the indoor Weber County Ice Sheet (4390 Harrison Blvd.) and Neptune, a roller rink. Pineview Reservoir skating appears only in an undated Visit Ogden blog, with no operator clearing it.',
+  'UT/West Valley City':
+    'Checked 2026-11-21. The only ice found is Salt Lake County’s Acord Ice Center (5353 W. 3100 S.), indoor, per search listings of the county page. wvc-ut.gov search returned 404, and no city page listing outdoor ice was found. Nearest outdoor ice is the Gallivan Center in Salt Lake City.',
   'PA/Scranton':
     'Checked 2026-11-21. A scrantonpa.gov site search for "ice skating" returns no results, and the Nay Aug Park listings found cover its pool, not ice. Downtown on Ice (Jan. 2026) is an ice-sculpture festival, and the Courthouse Square rink that county officials sought proposals for was synthetic, in an undated radio report. No outdoor ice found.',
   'PA/Allentown':
@@ -126,6 +132,8 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'UT/Park City':
+    'The Resort Center rink and Basin Recreation’s Willow Creek pond are in. Park City Municipal’s two outdoor rinks on the City Park softball field are not: the only mentions found are the city’s 2024 Year in Review PDF and a KPCW story from Jan. 22, 2026, both prior seasons, and no parkcity.gov page lists them for 2026-27. Retry parkcity.gov recreation or the Ice Arena (600 Gillmor Way) in December. Checked 2026-11-21.',
   'SD/Watertown':
     'No rink added. The city Parks & Athletic Complexes and Recreation Programs & Facilities pages (watertownsd.gov) list no outdoor rink; search summaries say the city 2025-29 capital book lists an outdoor ice rink among park assets, with no location. Casey Park rink appears only in a 2015 news story. Prairie Lakes Ice Arena is indoor. Retry the Park and Rec program catalog or call Parks & Rec (605-882-6260). Checked 2026-11-21.',
   'RI/Newport':

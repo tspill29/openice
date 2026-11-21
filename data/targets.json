@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 74,
-    "partial": 29,
-    "closed": 24,
-    "todo": 265,
-    "rinks": 176
+    "done": 76,
+    "partial": 30,
+    "closed": 27,
+    "todo": 259,
+    "rinks": 180
   },
   "targets": [
     {
@@ -2636,8 +2636,8 @@
       "key": "UT/Salt Lake City",
       "region": "UT",
       "place": "Salt Lake City",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -2645,39 +2645,39 @@
       "region": "UT",
       "place": "Provo",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The only ice on Provo City pages found (provo.gov, provo.org) is Peaks Ice Arena, 100 N. Seven Peaks Blvd., two indoor sheets. provo.gov returned 403 to a direct fetch, so no parks page was read beyond search listings. Outdoor skating in Provo turned up only as history (a 1930s North Park rink marker, an old Utah Lake State Park newspaper item)."
     },
     {
       "key": "UT/Ogden",
       "region": "UT",
       "place": "Ogden",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. An ogdencity.gov site search for \"ice skating\" lists nothing, and Visit Ogden’s directory has only the indoor Weber County Ice Sheet (4390 Harrison Blvd.) and Neptune, a roller rink. Pineview Reservoir skating appears only in an undated Visit Ogden blog, with no operator clearing it."
     },
     {
       "key": "UT/Park City",
       "region": "UT",
       "place": "Park City",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 2,
+      "status": "partial",
+      "note": "The Resort Center rink and Basin Recreation’s Willow Creek pond are in. Park City Municipal’s two outdoor rinks on the City Park softball field are not: the only mentions found are the city’s 2024 Year in Review PDF and a KPCW story from Jan. 22, 2026, both prior seasons, and no parkcity.gov page lists them for 2026-27. Retry parkcity.gov recreation or the Ice Arena (600 Gillmor Way) in December. Checked 2026-11-21."
     },
     {
       "key": "UT/West Valley City",
       "region": "UT",
       "place": "West Valley City",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The only ice found is Salt Lake County’s Acord Ice Center (5353 W. 3100 S.), indoor, per search listings of the county page. wvc-ut.gov search returned 404, and no city page listing outdoor ice was found. Nearest outdoor ice is the Gallivan Center in Salt Lake City."
     },
     {
       "key": "UT/Logan",
       "region": "UT",
       "place": "Logan",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
