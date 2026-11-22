@@ -249,6 +249,79 @@
       "blocked_on": "Geocoder returned nothing for \"Sesame Street Park, Butte, Montana\"."
     },
     {
+      "id": "us-nd-fargo-horace-mann",
+      "name": "Horace Mann Park",
+      "city": "Fargo",
+      "q": "Horace Mann Park, Fargo, North Dakota",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "district",
+      "url": "https://fargoparks.com/outdoor-rink-warming-house",
+      "sources": [
+        {
+          "name": "Fargo Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://fargoparks.com/outdoor-rink-warming-house",
+          "retrieved": "2026-11-22"
+        }
+      ],
+      "status": "seasonal",
+      "phone": "701-499-6060",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
+      "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink.",
+      "blocked_on": "Geocoder returned nothing for \"Horace Mann Park, Fargo, North Dakota\"."
+    },
+    {
+      "id": "us-nd-fargo-kennedy",
+      "name": "Kennedy Park",
+      "city": "Fargo",
+      "q": "Kennedy Park, Fargo, North Dakota",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "district",
+      "url": "https://fargoparks.com/outdoor-rink-warming-house",
+      "sources": [
+        {
+          "name": "Fargo Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://fargoparks.com/outdoor-rink-warming-house",
+          "retrieved": "2026-11-22"
+        }
+      ],
+      "status": "seasonal",
+      "phone": "701-499-6060",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
+      "warming_house": true,
+      "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink. Staffed warming house.",
+      "blocked_on": "Geocoder returned nothing for \"Kennedy Park, Fargo, North Dakota\"."
+    },
+    {
+      "id": "us-nd-fargo-lemke",
+      "name": "Lemke Park",
+      "city": "Fargo",
+      "q": "Lemke Park, Fargo, North Dakota",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "district",
+      "url": "https://fargoparks.com/outdoor-rink-warming-house",
+      "sources": [
+        {
+          "name": "Fargo Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://fargoparks.com/outdoor-rink-warming-house",
+          "retrieved": "2026-11-22"
+        }
+      ],
+      "status": "seasonal",
+      "phone": "701-499-6060",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
+      "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink.",
+      "blocked_on": "Geocoder returned nothing for \"Lemke Park, Fargo, North Dakota\"."
+    },
+    {
       "id": "us-or-klamath-falls-bill-collier",
       "name": "Bill Collier Ice Arena",
       "city": "Klamath Falls",

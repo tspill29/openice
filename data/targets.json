@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 122,
+    "done": 127,
     "partial": 54,
-    "closed": 81,
-    "todo": 135,
-    "rinks": 246
+    "closed": 82,
+    "todo": 129,
+    "rinks": 278
   },
   "targets": [
     {
@@ -1700,32 +1700,32 @@
       "key": "ND/Fargo",
       "region": "ND",
       "place": "Fargo",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 13,
+      "status": "done",
       "note": null
     },
     {
       "key": "ND/Grand Forks",
       "region": "ND",
       "place": "Grand Forks",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 10,
+      "status": "done",
       "note": null
     },
     {
       "key": "ND/Minot",
       "region": "ND",
       "place": "Minot",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 4,
+      "status": "done",
       "note": null
     },
     {
       "key": "ND/West Fargo",
       "region": "ND",
       "place": "West Fargo",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 4,
+      "status": "done",
       "note": null
     },
     {
@@ -1733,15 +1733,15 @@
       "region": "ND",
       "place": "Williston",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The Williston Parks & Recreation District site (wpdis.specialdistrict.org) lists no outdoor rink or warming house: the homepage, Parks page, and the Spring Lake, Recreation and Railroad park pages mention no skating. Public ice is indoor, in the Pete Conlin Arena at the Raymond Family Community Center (1002 11th St W). The Evolution Sports Complex (three sheets) is an indoor build, under construction since July 27, 2026, projected to open summer 2028."
     },
     {
       "key": "ND/Dickinson",
       "region": "ND",
       "place": "Dickinson",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {

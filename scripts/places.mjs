@@ -74,6 +74,8 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'ND/Williston':
+    'Checked 2026-11-22. The Williston Parks & Recreation District site (wpdis.specialdistrict.org) lists no outdoor rink or warming house: the homepage, Parks page, and the Spring Lake, Recreation and Railroad park pages mention no skating. Public ice is indoor, in the Pete Conlin Arena at the Raymond Family Community Center (1002 11th St W). The Evolution Sports Complex (three sheets) is an indoor build, under construction since July 27, 2026, projected to open summer 2028.',
   'SD/Pierre':
     'Checked 2026-11-22. A search of cityofpierre.org for skating, ice rink, outdoor rink and warming house finds no outdoor rink: only the PAYSA indoor rink (1610 N. Lowell Ave.) in the recreation directory and a 2013 park board item about outdoor ice. The Griffin Park page lists no rink. The Fort Pierre Expo Center rinks are indoor; visitor guides mention only skating on ponds when conditions allow.',
   'SD/Watertown':

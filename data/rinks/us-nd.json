@@ -251,6 +251,1118 @@
         }
       ],
       "status": "seasonal"
+    },
+    {
+      "id": "us-nd-dickinson-eastside-complex",
+      "name": "Eastside Complex Park",
+      "kind": "unknown",
+      "lat": 46.8812,
+      "lon": -102.77138,
+      "address": "245 9th Ave E",
+      "city": "Dickinson",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "district",
+      "url": "https://dickinsonparks.org/groups/eastside-complex-park/",
+      "notes": "\"The complex offers an outdoor skating rink for those cold winter months.\" Nothing more is published: no hours, price, or whether it has boards.",
+      "sources": [
+        {
+          "name": "Dickinson Parks & Recreation — Eastside Complex Park",
+          "url": "https://dickinsonparks.org/groups/eastside-complex-park/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-fargo-bennett",
+      "name": "Bennett Park",
+      "kind": "unknown",
+      "lat": 46.79584,
+      "lon": -96.80934,
+      "city": "Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
+      "maintainer": "district",
+      "phone": "701-499-6060",
+      "url": "https://fargoparks.com/outdoor-rink-warming-house",
+      "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink.",
+      "sources": [
+        {
+          "name": "Fargo Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://fargoparks.com/outdoor-rink-warming-house",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-fargo-broadway-square",
+      "name": "Broadway Square",
+      "kind": "unknown",
+      "lat": 46.87825,
+      "lon": -96.78723,
+      "city": "Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
+      "maintainer": "district",
+      "phone": "701-499-6060",
+      "url": "https://www.fargoparks.com/broadway-square",
+      "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink.",
+      "sources": [
+        {
+          "name": "Fargo Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://fargoparks.com/outdoor-rink-warming-house",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-fargo-centennial",
+      "name": "Centennial Park",
+      "kind": "unknown",
+      "lat": 46.81663,
+      "lon": -96.82263,
+      "city": "Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
+      "maintainer": "district",
+      "phone": "701-499-6060",
+      "url": "https://fargoparks.com/outdoor-rink-warming-house",
+      "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink. Staffed warming house.",
+      "sources": [
+        {
+          "name": "Fargo Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://fargoparks.com/outdoor-rink-warming-house",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-fargo-clara-barton",
+      "name": "Clara Barton Park",
+      "kind": "unknown",
+      "lat": 46.85802,
+      "lon": -96.78974,
+      "city": "Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
+      "maintainer": "district",
+      "phone": "701-499-6060",
+      "url": "https://fargoparks.com/outdoor-rink-warming-house",
+      "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink. Staffed warming house.",
+      "sources": [
+        {
+          "name": "Fargo Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://fargoparks.com/outdoor-rink-warming-house",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-fargo-jefferson",
+      "name": "Jefferson Park",
+      "kind": "unknown",
+      "lat": 46.87157,
+      "lon": -96.81248,
+      "city": "Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
+      "maintainer": "district",
+      "phone": "701-499-6060",
+      "url": "https://fargoparks.com/outdoor-rink-warming-house",
+      "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink.",
+      "sources": [
+        {
+          "name": "Fargo Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://fargoparks.com/outdoor-rink-warming-house",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-fargo-lewis-clark",
+      "name": "Lewis & Clark Park",
+      "kind": "unknown",
+      "lat": 46.85249,
+      "lon": -96.80833,
+      "city": "Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
+      "maintainer": "district",
+      "phone": "701-499-6060",
+      "url": "https://fargoparks.com/outdoor-rink-warming-house",
+      "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink.",
+      "sources": [
+        {
+          "name": "Fargo Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://fargoparks.com/outdoor-rink-warming-house",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-fargo-lincoln",
+      "name": "Lincoln Park",
+      "kind": "unknown",
+      "lat": 46.84517,
+      "lon": -96.79193,
+      "city": "Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
+      "maintainer": "district",
+      "phone": "701-499-6060",
+      "url": "https://fargoparks.com/outdoor-rink-warming-house",
+      "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink.",
+      "sources": [
+        {
+          "name": "Fargo Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://fargoparks.com/outdoor-rink-warming-house",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-fargo-longfellow",
+      "name": "Longfellow Park",
+      "kind": "unknown",
+      "lat": 46.91727,
+      "lon": -96.77456,
+      "city": "Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
+      "maintainer": "district",
+      "phone": "701-499-6060",
+      "url": "https://fargoparks.com/outdoor-rink-warming-house",
+      "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink. Staffed warming house.",
+      "sources": [
+        {
+          "name": "Fargo Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://fargoparks.com/outdoor-rink-warming-house",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-fargo-madison",
+      "name": "Madison Park & Bicycle Playground",
+      "kind": "unknown",
+      "lat": 46.88434,
+      "lon": -96.81433,
+      "city": "Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
+      "maintainer": "district",
+      "phone": "701-499-6060",
+      "url": "https://fargoparks.com/outdoor-rink-warming-house",
+      "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink.",
+      "sources": [
+        {
+          "name": "Fargo Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://fargoparks.com/outdoor-rink-warming-house",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-fargo-mckinley",
+      "name": "McKinley Park",
+      "kind": "unknown",
+      "lat": 46.91457,
+      "lon": -96.79211,
+      "city": "Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
+      "maintainer": "district",
+      "phone": "701-499-6060",
+      "url": "https://fargoparks.com/outdoor-rink-warming-house",
+      "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink.",
+      "sources": [
+        {
+          "name": "Fargo Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://fargoparks.com/outdoor-rink-warming-house",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-fargo-roosevelt",
+      "name": "Roosevelt Park",
+      "kind": "unknown",
+      "lat": 46.89117,
+      "lon": -96.79302,
+      "city": "Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
+      "maintainer": "district",
+      "phone": "701-499-6060",
+      "url": "https://fargoparks.com/outdoor-rink-warming-house",
+      "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink. Staffed warming house.",
+      "sources": [
+        {
+          "name": "Fargo Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://fargoparks.com/outdoor-rink-warming-house",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-fargo-washington",
+      "name": "Washington Park",
+      "kind": "unknown",
+      "lat": 46.90206,
+      "lon": -96.78575,
+      "city": "Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
+      "maintainer": "district",
+      "phone": "701-499-6060",
+      "url": "https://fargoparks.com/outdoor-rink-warming-house",
+      "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink.",
+      "sources": [
+        {
+          "name": "Fargo Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://fargoparks.com/outdoor-rink-warming-house",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-fargo-westgate",
+      "name": "Westgate Park",
+      "kind": "unknown",
+      "lat": 46.85646,
+      "lon": -96.82455,
+      "city": "Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
+      "maintainer": "district",
+      "phone": "701-499-6060",
+      "url": "https://fargoparks.com/outdoor-rink-warming-house",
+      "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink.",
+      "sources": [
+        {
+          "name": "Fargo Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://fargoparks.com/outdoor-rink-warming-house",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-grand-forks-ben-franklin",
+      "name": "Ben Franklin Park",
+      "kind": "unknown",
+      "lat": 47.91314,
+      "lon": -97.05718,
+      "address": "2111 Westward Drive",
+      "city": "Grand Forks",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm (weather permitting). Holiday hours Dec 21–Jan 3 12–8 pm daily; closed Dec 24–25. May close early at -10°F or wind chill -20. Weather line 701-787-3499.",
+      "maintainer": "district",
+      "phone": "701-746-2771",
+      "url": "https://www.gfparks.org/parks-facilities/parks/ben-franklin/",
+      "notes": "Outdoor hockey rinks and a skating rink.",
+      "sources": [
+        {
+          "name": "Grand Forks Park District — Public Indoor Skating & Outdoor Rinks",
+          "url": "https://www.gfparks.org/programs-activities/youth/public-skating/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "Grand Forks Park District — Ben Franklin Park",
+          "url": "https://www.gfparks.org/parks-facilities/parks/ben-franklin/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-grand-forks-cox",
+      "name": "Cox Park",
+      "kind": "unknown",
+      "lat": 47.8973,
+      "lon": -97.03892,
+      "address": "800 24th Avenue South",
+      "city": "Grand Forks",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm (weather permitting). Holiday hours Dec 21–Jan 3 12–8 pm daily; closed Dec 24–25. May close early at -10°F or wind chill -20. Weather line 701-787-3499.",
+      "maintainer": "district",
+      "phone": "701-746-2773",
+      "url": "https://www.gfparks.org/parks-facilities/parks/cox/",
+      "notes": "Outdoor hockey and pleasure rinks.",
+      "sources": [
+        {
+          "name": "Grand Forks Park District — Public Indoor Skating & Outdoor Rinks",
+          "url": "https://www.gfparks.org/programs-activities/youth/public-skating/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "Grand Forks Park District — Cox Park",
+          "url": "https://www.gfparks.org/parks-facilities/parks/cox/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-grand-forks-icon-pond-hockey",
+      "name": "ICON Sports Center (pond hockey)",
+      "kind": "unknown",
+      "lat": 47.87618,
+      "lon": -97.04157,
+      "address": "1060 47th Avenue South",
+      "city": "Grand Forks",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm (weather permitting). Holiday hours Dec 21–Jan 3 12–8 pm daily; closed Dec 24–25. May close early at -10°F or wind chill -20. Weather line 701-787-3499.",
+      "maintainer": "district",
+      "phone": "701-746-2750",
+      "url": "https://www.gfparks.org/programs-activities/youth/public-skating/",
+      "notes": "The district lists ICON as a warming-house location \"(pond hockey)\". ICON’s own page describes only its two indoor sheets, so the outdoor surface is not described anywhere.",
+      "sources": [
+        {
+          "name": "Grand Forks Park District — Public Indoor Skating & Outdoor Rinks",
+          "url": "https://www.gfparks.org/programs-activities/youth/public-skating/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-grand-forks-jaycees",
+      "name": "Jaycees Park",
+      "kind": "unknown",
+      "lat": 47.92181,
+      "lon": -97.09908,
+      "address": "4790 Technology Circle",
+      "city": "Grand Forks",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm (weather permitting). Holiday hours Dec 21–Jan 3 12–8 pm daily; closed Dec 24–25. May close early at -10°F or wind chill -20. Weather line 701-787-3499.",
+      "maintainer": "district",
+      "phone": "701-787-2229",
+      "url": "https://www.gfparks.org/parks-facilities/parks/jaycees/",
+      "notes": "Outdoor hockey and pleasure rinks.",
+      "sources": [
+        {
+          "name": "Grand Forks Park District — Public Indoor Skating & Outdoor Rinks",
+          "url": "https://www.gfparks.org/programs-activities/youth/public-skating/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "Grand Forks Park District — Jaycees Park",
+          "url": "https://www.gfparks.org/parks-facilities/parks/jaycees/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-grand-forks-kelly",
+      "name": "Kelly Park",
+      "kind": "unknown",
+      "lat": 47.88987,
+      "lon": -97.03681,
+      "address": "904 32nd Avenue South",
+      "city": "Grand Forks",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm (weather permitting). Holiday hours Dec 21–Jan 3 12–8 pm daily; closed Dec 24–25. May close early at -10°F or wind chill -20. Weather line 701-787-3499.",
+      "maintainer": "district",
+      "phone": "701-746-2774",
+      "url": "https://www.gfparks.org/parks-facilities/parks/kelly/",
+      "notes": "Outdoor hockey and pleasure rinks.",
+      "sources": [
+        {
+          "name": "Grand Forks Park District — Public Indoor Skating & Outdoor Rinks",
+          "url": "https://www.gfparks.org/programs-activities/youth/public-skating/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "Grand Forks Park District — Kelly Park",
+          "url": "https://www.gfparks.org/parks-facilities/parks/kelly/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-grand-forks-lincoln-drive",
+      "name": "Lincoln Drive Park",
+      "kind": "unknown",
+      "lat": 47.91039,
+      "lon": -97.02031,
+      "address": "120 Euclid Ave.",
+      "city": "Grand Forks",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm (weather permitting). Holiday hours Dec 21–Jan 3 12–8 pm daily; closed Dec 24–25. May close early at -10°F or wind chill -20. Weather line 701-787-3499.",
+      "maintainer": "district",
+      "phone": "701-740-1826",
+      "url": "https://www.gfparks.org/parks-facilities/parks/lincoln-drive/",
+      "notes": "A skating rink; the park page lists no hockey rink.",
+      "sources": [
+        {
+          "name": "Grand Forks Park District — Public Indoor Skating & Outdoor Rinks",
+          "url": "https://www.gfparks.org/programs-activities/youth/public-skating/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "Grand Forks Park District — Lincoln Drive Park",
+          "url": "https://www.gfparks.org/parks-facilities/parks/lincoln-drive/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-grand-forks-lions",
+      "name": "Lions Park",
+      "kind": "unknown",
+      "lat": 47.90263,
+      "lon": -97.07327,
+      "address": "3211 17th Avenue South",
+      "city": "Grand Forks",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm (weather permitting). Holiday hours Dec 21–Jan 3 12–8 pm daily; closed Dec 24–25. May close early at -10°F or wind chill -20. Weather line 701-787-3499.",
+      "maintainer": "district",
+      "phone": "701-746-2782",
+      "url": "https://www.gfparks.org/parks-facilities/parks/lions/",
+      "notes": "An outdoor hockey rink and a skating rink.",
+      "sources": [
+        {
+          "name": "Grand Forks Park District — Public Indoor Skating & Outdoor Rinks",
+          "url": "https://www.gfparks.org/programs-activities/youth/public-skating/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "Grand Forks Park District — Lions Park",
+          "url": "https://www.gfparks.org/parks-facilities/parks/lions/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-grand-forks-optimist",
+      "name": "Optimist Park",
+      "kind": "unknown",
+      "lat": 47.87637,
+      "lon": -97.03562,
+      "address": "4600 Cherry Street",
+      "city": "Grand Forks",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm (weather permitting). Holiday hours Dec 21–Jan 3 12–8 pm daily; closed Dec 24–25. May close early at -10°F or wind chill -20. Weather line 701-787-3499.",
+      "maintainer": "district",
+      "phone": "701-746-2784",
+      "url": "https://www.gfparks.org/parks-facilities/parks/optimist/",
+      "notes": "An outdoor hockey rink and a skating rink.",
+      "sources": [
+        {
+          "name": "Grand Forks Park District — Public Indoor Skating & Outdoor Rinks",
+          "url": "https://www.gfparks.org/programs-activities/youth/public-skating/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "Grand Forks Park District — Optimist Park",
+          "url": "https://www.gfparks.org/parks-facilities/parks/optimist/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-grand-forks-riverside",
+      "name": "Riverside Park",
+      "kind": "unknown",
+      "lat": 47.93894,
+      "lon": -97.04071,
+      "address": "1811 N. 1st Street",
+      "city": "Grand Forks",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm (weather permitting). Holiday hours Dec 21–Jan 3 12–8 pm daily; closed Dec 24–25. May close early at -10°F or wind chill -20. Weather line 701-787-3499.",
+      "maintainer": "district",
+      "phone": "701-215-9469",
+      "url": "https://www.gfparks.org/parks-facilities/parks/riverside/",
+      "notes": "Outdoor hockey rinks and a skating rink. The hockey rink doubles as an asphalt roller-blade rink in summer; the community room is the warming house.",
+      "sources": [
+        {
+          "name": "Grand Forks Park District — Public Indoor Skating & Outdoor Rinks",
+          "url": "https://www.gfparks.org/programs-activities/youth/public-skating/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "Grand Forks Park District — Riverside Park",
+          "url": "https://www.gfparks.org/parks-facilities/parks/riverside/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-grand-forks-university",
+      "name": "University Park",
+      "kind": "unknown",
+      "lat": 47.92337,
+      "lon": -97.06111,
+      "address": "320 North 25th Street",
+      "city": "Grand Forks",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm (weather permitting). Holiday hours Dec 21–Jan 3 12–8 pm daily; closed Dec 24–25. May close early at -10°F or wind chill -20. Weather line 701-787-3499.",
+      "maintainer": "district",
+      "phone": "701-746-2778",
+      "url": "https://www.gfparks.org/parks-facilities/parks/university/",
+      "notes": "Outdoor hockey rinks and a skating rink; the community room is the warming house.",
+      "sources": [
+        {
+          "name": "Grand Forks Park District — Public Indoor Skating & Outdoor Rinks",
+          "url": "https://www.gfparks.org/programs-activities/youth/public-skating/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "Grand Forks Park District — University Park",
+          "url": "https://www.gfparks.org/parks-facilities/parks/university/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-minot-corbett",
+      "name": "Corbett Ballpark",
+      "kind": "unknown",
+      "lat": 48.23494,
+      "lon": -101.27363,
+      "address": "600 13th St SE",
+      "city": "Minot",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "district",
+      "phone": "701-857-4136",
+      "url": "https://minotparks.com/programs-activities/outdoor-rinks/",
+      "notes": "Leisure rink only.",
+      "sources": [
+        {
+          "name": "Minot Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://minotparks.com/programs-activities/outdoor-rinks/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-minot-perkett-school",
+      "name": "Perkett School",
+      "kind": "unknown",
+      "lat": 48.23123,
+      "lon": -101.32158,
+      "address": "2000 5th Ave SW",
+      "city": "Minot",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "district",
+      "phone": "701-857-4136",
+      "url": "https://minotparks.com/programs-activities/outdoor-rinks/",
+      "notes": "Hockey rink only.",
+      "sources": [
+        {
+          "name": "Minot Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://minotparks.com/programs-activities/outdoor-rinks/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-minot-polaris",
+      "name": "Polaris Park",
+      "kind": "unknown",
+      "lat": 48.26511,
+      "lon": -101.30495,
+      "address": "712 26th Ave NW",
+      "city": "Minot",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "district",
+      "phone": "701-857-4136",
+      "url": "https://minotparks.com/programs-activities/outdoor-rinks/",
+      "notes": "Hockey and leisure rinks.",
+      "sources": [
+        {
+          "name": "Minot Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://minotparks.com/programs-activities/outdoor-rinks/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-minot-roosevelt-school",
+      "name": "Roosevelt School",
+      "kind": "unknown",
+      "lat": 48.24391,
+      "lon": -101.28217,
+      "address": "619 9th St NE",
+      "city": "Minot",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "district",
+      "phone": "701-857-4136",
+      "url": "https://minotparks.com/programs-activities/outdoor-rinks/",
+      "notes": "Hockey and leisure rinks.",
+      "sources": [
+        {
+          "name": "Minot Park District — Outdoor Rinks & Warming Houses",
+          "url": "https://minotparks.com/programs-activities/outdoor-rinks/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-west-fargo-dakota",
+      "name": "Dakota Park",
+      "kind": "flooded",
+      "lat": 46.84702,
+      "lon": -96.91495,
+      "address": "5600 9th St W",
+      "city": "West Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Warming houses weekdays 4–8 pm, weekends and holiday break 12–8 pm, Dec 24 and Dec 31 12–6 pm. Info line 701-551-7138.",
+      "maintainer": "district",
+      "phone": "701-433-5360",
+      "url": "https://wfparks.org/rinks-warming-houses/",
+      "notes": "Listed under \"Rinks\". The district does not say whether it is a hockey rink.",
+      "sources": [
+        {
+          "name": "West Fargo Park District — Rinks & Warming Houses",
+          "url": "https://wfparks.org/rinks-warming-houses/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-west-fargo-maplewood",
+      "name": "Maplewood Park",
+      "kind": "flooded",
+      "lat": 46.85485,
+      "lon": -96.87632,
+      "address": "1504 17th Ave E",
+      "city": "West Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Warming houses weekdays 4–8 pm, weekends and holiday break 12–8 pm, Dec 24 and Dec 31 12–6 pm. Info line 701-551-7138.",
+      "maintainer": "district",
+      "phone": "701-433-5360",
+      "url": "https://wfparks.org/rinks-warming-houses/",
+      "notes": "Listed under both \"Rinks\" and \"Pleasure Rinks\". The district does not say whether the first is a hockey rink.",
+      "sources": [
+        {
+          "name": "West Fargo Park District — Rinks & Warming Houses",
+          "url": "https://wfparks.org/rinks-warming-houses/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-west-fargo-rendezvous",
+      "name": "Rendezvous Park",
+      "kind": "flooded",
+      "lat": 46.82894,
+      "lon": -96.92038,
+      "address": "1055 32nd Ave W",
+      "city": "West Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Warming houses weekdays 4–8 pm, weekends and holiday break 12–8 pm, Dec 24 and Dec 31 12–6 pm. Info line 701-551-7138.",
+      "maintainer": "district",
+      "phone": "701-433-5360",
+      "url": "https://wfparks.org/rinks-warming-houses/",
+      "notes": "Listed under \"Rinks\". The district does not say whether it is a hockey rink.",
+      "sources": [
+        {
+          "name": "West Fargo Park District — Rinks & Warming Houses",
+          "url": "https://wfparks.org/rinks-warming-houses/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-west-fargo-tintes",
+      "name": "Tintes Park",
+      "kind": "flooded",
+      "lat": 46.87014,
+      "lon": -96.89893,
+      "address": "131 6th Ave E",
+      "city": "West Fargo",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Warming houses weekdays 4–8 pm, weekends and holiday break 12–8 pm, Dec 24 and Dec 31 12–6 pm. Info line 701-551-7138.",
+      "maintainer": "district",
+      "phone": "701-433-5360",
+      "url": "https://wfparks.org/rinks-warming-houses/",
+      "notes": "Listed under both \"Rinks\" and \"Pleasure Rinks\". The district does not say whether the first is a hockey rink.",
+      "sources": [
+        {
+          "name": "West Fargo Park District — Rinks & Warming Houses",
+          "url": "https://wfparks.org/rinks-warming-houses/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
     }
   ]
 }
