@@ -150,6 +150,10 @@ export const CLOSED = {
     'Checked 2026-11-21. The Cranston Parks and Recreation page (cranstonri.gov) lists no ice, and the city rink (Cranston Veterans Memorial Ice Rink) is indoor. Meshanticut pond skating appears only in an undated state release; the current RI State Parks winter-safety page names no monitored skating ponds.',
   'RI/Warwick':
     'Checked 2026-11-21. Thayer Arena (975 Sandy Lane) is indoor. Goddard Memorial State Park pond skating appears only in a 2009 DEM release; the current RI State Parks winter-safety page (riparks.ri.gov) lists Goddard for sledding and snow activities, not skating, and names no monitored ponds. warwickri.gov parks returned 404.',
+  'RI/Smithfield':
+    'Checked 2026-11-21. The town ice is the Smithfield Municipal Ice Rink (109 Pleasant View Ave.); its page (smithfieldri.gov/departments/ice-rink) describes the town hockey and figure-skating arena with public sessions and never says outdoor. The Parks, Recreation Facilities & Beaches page lists fields, courts and two summer beaches, with no outdoor skating rink or monitored pond.',
+  'RI/South Kingstown':
+    'Checked 2026-11-21. The Parks & Recreation Locations & Directions page (southkingstownri.gov/254) lists 18 parks with no rink, and a southkingstownri.gov site search for "skating" returns no results. The only local ice found is the indoor URI Boss Ice Arena. A Patch listing places the Washington Trust Community Skating Center (61 Main St.) in South Kingstown; not confirmed against an operator page.',
   'CT/Bridgeport':
     'Checked 2026-11-20. The city-owned rink, Wonderland of Ice on Glenwood Ave, is indoor. No city parks page lists outdoor ice, and the "downtown artificial rink" listing that turns up in search is on a West Virginia tourism site.',
 };

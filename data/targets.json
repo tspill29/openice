@@ -3,8 +3,8 @@
     "places": 392,
     "done": 87,
     "partial": 39,
-    "closed": 39,
-    "todo": 227,
+    "closed": 41,
+    "todo": 225,
     "rinks": 200
   },
   "targets": [
@@ -2541,16 +2541,16 @@
       "region": "RI",
       "place": "South Kingstown",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The Parks & Recreation Locations & Directions page (southkingstownri.gov/254) lists 18 parks with no rink, and a southkingstownri.gov site search for \"skating\" returns no results. The only local ice found is the indoor URI Boss Ice Arena. A Patch listing places the Washington Trust Community Skating Center (61 Main St.) in South Kingstown; not confirmed against an operator page."
     },
     {
       "key": "RI/Smithfield",
       "region": "RI",
       "place": "Smithfield",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The town ice is the Smithfield Municipal Ice Rink (109 Pleasant View Ave.); its page (smithfieldri.gov/departments/ice-rink) describes the town hockey and figure-skating arena with public sessions and never says outdoor. The Parks, Recreation Facilities & Beaches page lists fields, courts and two summer beaches, with no outdoor skating rink or monitored pond."
     },
     {
       "key": "SD/Sioux Falls",
