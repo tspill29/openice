@@ -10,9 +10,33 @@
 // `maintainer` for Kelly is 'district' only because the schema has no value
 // for a state agency. DCR runs it; the schedule page says some DCR rinks are
 // leased to other operators and does not say which.
+// The 2026-11-22 run added Newton's Auburndale Cove, Quincy's city rink on
+// Hancock Street and Pittsfield's Wahconah Park rink, each from the city's own
+// page. Pittsfield's page still carries last season's closing notice, so that
+// rink is 'unverified' until the city posts 2026–27 dates.
 import { RETRIEVED } from '../sources.mjs';
 
 const READ = '2026-11-21';
+
+const READ2 = '2026-11-22';
+
+const NEWTON = {
+  name: 'City of Newton Parks & Recreation — Public Outdoor Skating',
+  url: 'https://www.newtonma.gov/government/parks-recreation-culture/recreation-programs/public-outdoor-skating',
+  retrieved: READ2,
+};
+
+const QUINCY = {
+  name: 'City of Quincy — Ice Skating Rink',
+  url: 'https://www.quincyma.gov/specialevents/outdoor_skating_rink.php',
+  retrieved: READ2,
+};
+
+const PITTSFIELD = {
+  name: 'City of Pittsfield Parks & Recreation — Ice Rink',
+  url: 'https://www.pittsfieldma.gov/862/Ice-Rink',
+  retrieved: READ2,
+};
 
 const BOSTON = {
   name: 'City of Boston Parks and Recreation — Skating on Frog Pond',
@@ -168,6 +192,68 @@ export const region = {
         'The city’s park page says the eastern side of Elm Park, around Lincoln Pond, has ponds for ice skating in winter. It says nothing about ice checks or who decides when it is safe. Natural ice: check it yourself.',
       url: WORCESTER_ELM.url,
       sources: [WORCESTER_ELM],
+      status: 'unverified',
+    },
+    {
+      id: 'us-ma-newton-auburndale-cove',
+      name: 'Auburndale Cove',
+      address: 'West Pine Street',
+      city: 'Newton',
+      q: 'Auburndale Cove, Newton, MA',
+      kind: 'natural',
+      sheets: 1,
+      boards: 'none',
+      cost: 'unknown',
+      hours_note:
+        'When the city calls the ice safe: Sat and Sun 9 am–4:30 pm, Mon–Fri 2–4:30 pm. Call the ice-status line daily; the page gives no season dates.',
+      maintainer: 'city',
+      phone: '617-796-1536',
+      notes:
+        'The city’s public outdoor skating spot, on open water by West Pine Street in Auburndale. Parks & Recreation checks the ice regularly against its own thickness standard (9 inches of black ice or 12 of snow ice) and posts the current status on its page and hotline. Skate at your own risk.',
+      url: NEWTON.url,
+      sources: [NEWTON],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-ma-quincy-hancock-street',
+      name: 'Quincy Ice Skating Rink',
+      address: '1485 Hancock Street',
+      city: 'Quincy',
+      q: '1485 Hancock Street, Quincy, MA',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      cost: 'unknown',
+      hours_note:
+        'Opens Tuesday, Dec. 1, 2026. The city points to its Recreation Division for the season schedule and gives no closing date.',
+      maintainer: 'city',
+      phone: '617-376-1394',
+      notes:
+        'A seasonal city rink listed under Quincy’s Special Events, at 1485 Hancock St. in Quincy Center. The page’s address calls it the outdoor skating rink; it gives no price, surface, rental or hours. The phone is the Recreation Department’s.',
+      url: QUINCY.url,
+      sources: [QUINCY],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-ma-pittsfield-wahconah-park',
+      name: 'Pittsfield Ice Rink at Wahconah Park',
+      address: '105 Wahconah Street',
+      city: 'Pittsfield',
+      q: 'Wahconah Park, Pittsfield, MA',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      lights: true,
+      skate_rental: false,
+      cost: 'unknown',
+      hours_note:
+        'Dawn to dusk when open, sometimes closed for ice maintenance. As read on 2026-11-22 the page still says the rink is closed for the season, with no 2026–27 dates.',
+      maintainer: 'city',
+      phone: '413-499-9371',
+      notes:
+        'The city calls it an outdoor, lighted ice rink, run by Parks & Recreation at Wahconah Park. Bring your own skates — the city has none to lend. No hockey sticks or pucks during open skate. Check the city page before going.',
+      url: PITTSFIELD.url,
+      sources: [PITTSFIELD],
       status: 'unverified',
     },
   ],

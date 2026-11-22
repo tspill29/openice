@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 108,
+    "done": 111,
     "partial": 50,
-    "closed": 66,
-    "todo": 168,
-    "rinks": 228
+    "closed": 69,
+    "todo": 162,
+    "rinks": 231
   },
   "targets": [
     {
@@ -1005,15 +1005,15 @@
       "region": "MA",
       "place": "Lowell",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The DCR rink list (mass.gov/ice-skating/locations) has one Lowell entry, the John J. Janas Memorial Rink (382 Douglas Rd.), a DCR rink with a party room and skate rentals generally known to be enclosed; its page does not say outdoor. Lowell Recreation (lowellma.myrec.com) lists no skating, and the Jan. 28, 2026 Board of Parks minutes mention only a deck-hockey rink at Highland Park. No city outdoor ice or pond page found. Recreation: 978-674-4175."
     },
     {
       "key": "MA/Newton",
       "region": "MA",
       "place": "Newton",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -1021,23 +1021,23 @@
       "region": "MA",
       "place": "Framingham",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The city’s ice is Loring Arena (165 Fountain St., framinghamma.gov/678), which the city facilities page (/964) lists as its indoor skating arena. The Winter Passive Recreation page (/3215) lists Farm Pond Park for skiing and snowshoeing, not skating, and the Recreation page (/1051) and Choose Framingham’s Playing page name no outdoor ice. The Framingham State rink at the Warren Conference Center is in Ashland."
     },
     {
       "key": "MA/Pittsfield",
       "region": "MA",
       "place": "Pittsfield",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "MA/Quincy",
       "region": "MA",
       "place": "Quincy",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -1045,8 +1045,8 @@
       "region": "MA",
       "place": "Medford",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. Medford Recreation’s facility list (medfordma.myrec.com/info/facilities) has 45 facilities and one ice venue, the LoConte rink (97 Locust St.), a full-size hockey arena with locker rooms leased from DCR, public skating October–March. Wright’s Pond is summer swimming only. The city Recreation and Parks and Playgrounds pages list no skating, and DCR’s 2026–27 schedule shows no outdoor rink in Medford."
     },
     {
       "key": "MA/Arlington",

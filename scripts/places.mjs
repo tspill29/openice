@@ -74,6 +74,12 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'MA/Lowell':
+    'Checked 2026-11-22. The DCR rink list (mass.gov/ice-skating/locations) has one Lowell entry, the John J. Janas Memorial Rink (382 Douglas Rd.), a DCR rink with a party room and skate rentals generally known to be enclosed; its page does not say outdoor. Lowell Recreation (lowellma.myrec.com) lists no skating, and the Jan. 28, 2026 Board of Parks minutes mention only a deck-hockey rink at Highland Park. No city outdoor ice or pond page found. Recreation: 978-674-4175.',
+  'MA/Framingham':
+    'Checked 2026-11-22. The city’s ice is Loring Arena (165 Fountain St., framinghamma.gov/678), which the city facilities page (/964) lists as its indoor skating arena. The Winter Passive Recreation page (/3215) lists Farm Pond Park for skiing and snowshoeing, not skating, and the Recreation page (/1051) and Choose Framingham’s Playing page name no outdoor ice. The Framingham State rink at the Warren Conference Center is in Ashland.',
+  'MA/Medford':
+    'Checked 2026-11-22. Medford Recreation’s facility list (medfordma.myrec.com/info/facilities) has 45 facilities and one ice venue, the LoConte rink (97 Locust St.), a full-size hockey arena with locker rooms leased from DCR, public skating October–March. Wright’s Pond is summer swimming only. The city Recreation and Parks and Playgrounds pages list no skating, and DCR’s 2026–27 schedule shows no outdoor rink in Medford.',
   'IN/Bloomington':
     'Checked 2026-11-22. The city ice page (bloomington.in.gov/ice, updated Nov. 5, 2026) covers only the Frank Southern Ice Arena (2100 S. Henderson St.), which city history pages say was enclosed in 1987 and is now a seasonal indoor arena. No pond or outdoor rink is listed. The recreation skating page (bloomington.in.gov/recreation/sports/skating) returned 403 and was not read.',
   'IN/Michigan City':

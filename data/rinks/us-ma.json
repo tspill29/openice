@@ -117,6 +117,107 @@
       "status": "seasonal"
     },
     {
+      "id": "us-ma-newton-auburndale-cove",
+      "name": "Auburndale Cove",
+      "kind": "natural",
+      "lat": 42.35167,
+      "lon": -71.25272,
+      "address": "West Pine Street",
+      "city": "Newton",
+      "region": "MA",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "When the city calls the ice safe: Sat and Sun 9 am–4:30 pm, Mon–Fri 2–4:30 pm. Call the ice-status line daily; the page gives no season dates.",
+      "maintainer": "city",
+      "phone": "617-796-1536",
+      "url": "https://www.newtonma.gov/government/parks-recreation-culture/recreation-programs/public-outdoor-skating",
+      "notes": "The city’s public outdoor skating spot, on open water by West Pine Street in Auburndale. Parks & Recreation checks the ice regularly against its own thickness standard (9 inches of black ice or 12 of snow ice) and posts the current status on its page and hotline. Skate at your own risk.",
+      "sources": [
+        {
+          "name": "City of Newton Parks & Recreation — Public Outdoor Skating",
+          "url": "https://www.newtonma.gov/government/parks-recreation-culture/recreation-programs/public-outdoor-skating",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ma-pittsfield-wahconah-park",
+      "name": "Pittsfield Ice Rink at Wahconah Park",
+      "kind": "unknown",
+      "lat": 42.4626,
+      "lon": -73.25319,
+      "address": "105 Wahconah Street",
+      "city": "Pittsfield",
+      "region": "MA",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "skate_rental": false,
+      "cost": "unknown",
+      "hours_note": "Dawn to dusk when open, sometimes closed for ice maintenance. As read on 2026-11-22 the page still says the rink is closed for the season, with no 2026–27 dates.",
+      "maintainer": "city",
+      "phone": "413-499-9371",
+      "url": "https://www.pittsfieldma.gov/862/Ice-Rink",
+      "notes": "The city calls it an outdoor, lighted ice rink, run by Parks & Recreation at Wahconah Park. Bring your own skates — the city has none to lend. No hockey sticks or pucks during open skate. Check the city page before going.",
+      "sources": [
+        {
+          "name": "City of Pittsfield Parks & Recreation — Ice Rink",
+          "url": "https://www.pittsfieldma.gov/862/Ice-Rink",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "us-ma-quincy-hancock-street",
+      "name": "Quincy Ice Skating Rink",
+      "kind": "unknown",
+      "lat": 42.24841,
+      "lon": -71.00193,
+      "address": "1485 Hancock Street",
+      "city": "Quincy",
+      "region": "MA",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Opens Tuesday, Dec. 1, 2026. The city points to its Recreation Division for the season schedule and gives no closing date.",
+      "maintainer": "city",
+      "phone": "617-376-1394",
+      "url": "https://www.quincyma.gov/specialevents/outdoor_skating_rink.php",
+      "notes": "A seasonal city rink listed under Quincy’s Special Events, at 1485 Hancock St. in Quincy Center. The page’s address calls it the outdoor skating rink; it gives no price, surface, rental or hours. The phone is the Recreation Department’s.",
+      "sources": [
+        {
+          "name": "City of Quincy — Ice Skating Rink",
+          "url": "https://www.quincyma.gov/specialevents/outdoor_skating_rink.php",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-ma-worcester-common-oval",
       "name": "Oval Ice Skating Rink, Worcester Common",
       "kind": "unknown",

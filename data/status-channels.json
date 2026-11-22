@@ -949,6 +949,42 @@
       "source": "https://www.skatekendall.com/"
     },
     {
+      "id": "us-ma-newton-auburndale-cove",
+      "name": "Auburndale Cove",
+      "region": "MA",
+      "city": "Newton",
+      "kind": "natural",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "The rink's own record records a channel: \"hotline\".",
+      "source": "https://www.newtonma.gov/government/parks-recreation-culture/recreation-programs/public-outdoor-skating"
+    },
+    {
+      "id": "us-ma-pittsfield-wahconah-park",
+      "name": "Pittsfield Ice Rink at Wahconah Park",
+      "region": "MA",
+      "city": "Pittsfield",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"closed for the season\".",
+      "source": "https://www.pittsfieldma.gov/862/Ice-Rink"
+    },
+    {
+      "id": "us-ma-quincy-hancock-street",
+      "name": "Quincy Ice Skating Rink",
+      "region": "MA",
+      "city": "Quincy",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.quincyma.gov/specialevents/outdoor_skating_rink.php"
+    },
+    {
       "id": "us-ma-worcester-common-oval",
       "name": "Oval Ice Skating Rink, Worcester Common",
       "region": "MA",
