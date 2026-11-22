@@ -158,6 +158,10 @@ export const CLOSED = {
     'Checked 2026-11-22. A summitcommunityprograms.com site search for "skating" finds only one-day events in the Elm Street parking lot (Miracle on Elm Street, Nov. 28, 2025; skating days in 2016 that Patch described as a rented synthetic rink) and roller skating at the Rec. cityofsummit.org lists Memorial Field with a playground and field house, no ice. No standing outdoor ice found.',
   'NJ/Mahwah':
     'Checked 2026-11-22. A mahwahtwp.org site search for "ice skating" returns senior-trip flyers (Rockefeller Center) and a hockey association listing, no township rink. The DARE rink behind the municipal pool and the MMA rink appear only in undated Patch items, the latter reported closed over council safety concerns. No outdoor ice found.',
+  'NE/Columbus':
+    'Checked 2026-11-22. A columbusne.us site search for "ice skating" returned no results, and the Parks & Recreation page and its Nov. 2026 Park Bench newsletters mention no rink. Centennial Park has new multi-use courts, not ice. Most "Columbus ice rink" results are Columbus, Georgia (indoor).',
+  'NE/Scottsbluff':
+    'Checked 2026-11-22. The scottsbluff.org Parks & Recreation pages (index, parks directory, recreation, 18th Street Plaza) list a skate park but no ice, and a site search for "skating" returns nothing. A third-party Scottsbluff-Gering recreation listing names an outdoor rink with no location or operator; nothing on a city page backs it.',
   'NE/Kearney':
     'Checked 2026-11-21. A search of cityofkearney.org for "ice skating" returned no results, and the Apollo Park page lists only an inline (roller) hockey rink. The only Kearney skating listing found was a Visit Kearney holiday event from Jan. 2019. Most "Kearney outdoor rink" results are Kearney, Ontario.',
   'NE/Bellevue':
@@ -282,6 +286,8 @@ export const PARTIAL = {
     'No rink added. Newark Winter Village (Mulberry Commons Park) has an outdoor rink, but the only dated page found is a Newark City Parks Foundation release for the 2025-26 season (Dec. 13, 2025, open through Jan. 4, 2026); newarkwintervillage.com gives no 2026-27 dates or address. Branch Brook Park\'s rink is roller skating. Retry in December. Checked 2026-11-21.',
   'NJ/Jersey City':
     'Newport Skates is in. The city\'s Charlie Heger Ice Skating Rink at Pershing Field (800 Summit Ave.) is not: jerseycitynj.gov/iceskating still shows the 2021-22 season, and news reports describe closures since. Retry the city page or call Recreation (201-547-4392). Checked 2026-11-21.',
+  'NE/Hastings':
+    'No rink added. Search results point to a city page for a temporary outdoor rink at Lib\'s Park (cityofhastings.org/departments/parks-and-recreation/parks/ice-skating-rink.html), but the site serves a bot-check page (HTTP 403) to both the browser and a plain fetch, so it could not be read. Retry, or call Parks & Rec (402-461-2324). Checked 2026-11-22.',
   'NE/Lincoln':
     'No rink added. The Railyard Ice Rink (350 Canopy St., presented by the Lincoln Stars) is the only outdoor ice found, but its Downtown Lincoln Association listing now redirects to the DLA home page and the Lincoln Stars page is dated 2023 with no 2026-27 dates. lincoln.ne.gov has no ice-skating page. Retry in December, when the rink usually opens. Checked 2026-11-21.',
   'NE/Omaha':

@@ -75,6 +75,51 @@
       "status": "seasonal"
     },
     {
+      "id": "us-ne-north-platte-npice",
+      "name": "NPIce Outdoor Rink",
+      "kind": "refrigerated",
+      "lat": 41.12059,
+      "lon": -100.77731,
+      "address": "Centennial Park, near Union Ave. and Francis St.",
+      "city": "North Platte",
+      "region": "NE",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "skate_rental": true,
+      "pickup": true,
+      "cost": "fee",
+      "cost_note": "$8 admission; skate rental $3, pusher $5, sharpening $5. Season pass $150 (skate rental included); 5-visit punch card $35. Drop-in hockey $10, or $100 for the season. Private ice $150/hour.",
+      "hours_note": "No 2026-27 schedule was posted when read; the events calendar still showed 2025-26 sessions. Learn to Skate runs Saturdays; adult drop-in hockey is weekly in the mornings.",
+      "maintainer": "private",
+      "url": "https://npice.com/rink-fees/",
+      "notes": "A portable refrigerated rink, 90 by 70 feet, with dasher boards, acrylic glass and an ice resurfacer, run by the nonprofit NPIce, Inc. Home of the North Platte Ice Breakers youth hockey program; adult broomball too. Full hockey gear and a caged helmet are recommended for hockey sessions. Contact NPIcerink@gmail.com.",
+      "sources": [
+        {
+          "name": "NPIce, Inc — Rink & Fees",
+          "url": "https://npice.com/rink-fees/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "NPIce, Inc — About Us",
+          "url": "https://npice.com/about-us/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "NPIce, Inc — Classes & Leagues",
+          "url": "https://npice.com/classes-leagues/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-ne-omaha-heartwood-winterland",
       "name": "Winterland at Heartwood Preserve",
       "kind": "unknown",

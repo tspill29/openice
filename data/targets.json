@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 114,
-    "partial": 52,
-    "closed": 70,
-    "todo": 156,
-    "rinks": 235
+    "done": 115,
+    "partial": 53,
+    "closed": 72,
+    "todo": 152,
+    "rinks": 236
   },
   "targets": [
     {
@@ -1821,15 +1821,15 @@
       "region": "NE",
       "place": "Hastings",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Search results point to a city page for a temporary outdoor rink at Lib's Park (cityofhastings.org/departments/parks-and-recreation/parks/ice-skating-rink.html), but the site serves a bot-check page (HTTP 403) to both the browser and a plain fetch, so it could not be read. Retry, or call Parks & Rec (402-461-2324). Checked 2026-11-22."
     },
     {
       "key": "NE/North Platte",
       "region": "NE",
       "place": "North Platte",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -1837,16 +1837,16 @@
       "region": "NE",
       "place": "Columbus",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. A columbusne.us site search for \"ice skating\" returned no results, and the Parks & Recreation page and its Nov. 2026 Park Bench newsletters mention no rink. Centennial Park has new multi-use courts, not ice. Most \"Columbus ice rink\" results are Columbus, Georgia (indoor)."
     },
     {
       "key": "NE/Scottsbluff",
       "region": "NE",
       "place": "Scottsbluff",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The scottsbluff.org Parks & Recreation pages (index, parks directory, recreation, 18th Street Plaza) list a skate park but no ice, and a site search for \"skating\" returns nothing. A third-party Scottsbluff-Gering recreation listing names an outdoor rink with no location or operator; nothing on a city page backs it."
     },
     {
       "key": "NH/Manchester",

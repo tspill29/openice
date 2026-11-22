@@ -1,4 +1,4 @@
-// Nebraska. Three cities have outdoor ice with a page behind it: Omaha (three
+// Nebraska. Four cities have outdoor ice with a page behind it: Omaha (three
 // rinks, none of them city-run — Omaha Parks lists only the indoor Motto McLean
 // arena), Norfolk (the refrigerated Johnson Park rink) and Grand Island (a
 // flooded detention cell at Suck's Lake Park).
@@ -10,6 +10,7 @@
 // UNMC is a public university; the schema has no university maintainer, so it
 // is recorded as 'private' (not the city, county or a park district).
 const READ = '2026-11-21';
+const READ2 = '2026-11-22';
 
 const NORFOLK = {
   name: 'City of Norfolk Parks and Recreation — Johnson Park Ice Rink',
@@ -45,6 +46,24 @@ const GIPARKS = {
   name: "Grand Island Parks and Recreation — Suck's Lake/Park",
   url: 'https://www.giparks.com/o/gipr/page/sucks-lakepark',
   retrieved: READ,
+};
+
+const NPICE_FEES = {
+  name: 'NPIce, Inc — Rink & Fees',
+  url: 'https://npice.com/rink-fees/',
+  retrieved: READ2,
+};
+
+const NPICE_ABOUT = {
+  name: 'NPIce, Inc — About Us',
+  url: 'https://npice.com/about-us/',
+  retrieved: READ2,
+};
+
+const NPICE_CLASSES = {
+  name: 'NPIce, Inc — Classes & Leagues',
+  url: 'https://npice.com/classes-leagues/',
+  retrieved: READ2,
 };
 
 export const region = {
@@ -160,6 +179,29 @@ export const region = {
         'Weather permitting, Parks floods a detention cell beside the lake for skating. Skating on the lake itself is not allowed. Southeast corner of Harrison Rd. and W. Oklahoma Ave.',
       url: GIPARKS.url,
       sources: [GIPARKS],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-ne-north-platte-npice',
+      name: 'NPIce Outdoor Rink',
+      address: 'Centennial Park, near Union Ave. and Francis St.',
+      city: 'North Platte',
+      q: 'Centennial Park, North Platte, Nebraska',
+      kind: 'refrigerated',
+      sheets: 1,
+      boards: 'full',
+      skate_rental: true,
+      pickup: true,
+      cost: 'fee',
+      cost_note:
+        '$8 admission; skate rental $3, pusher $5, sharpening $5. Season pass $150 (skate rental included); 5-visit punch card $35. Drop-in hockey $10, or $100 for the season. Private ice $150/hour.',
+      hours_note:
+        'No 2026-27 schedule was posted when read; the events calendar still showed 2025-26 sessions. Learn to Skate runs Saturdays; adult drop-in hockey is weekly in the mornings.',
+      maintainer: 'private',
+      notes:
+        'A portable refrigerated rink, 90 by 70 feet, with dasher boards, acrylic glass and an ice resurfacer, run by the nonprofit NPIce, Inc. Home of the North Platte Ice Breakers youth hockey program; adult broomball too. Full hockey gear and a caged helmet are recommended for hockey sessions. Contact NPIcerink@gmail.com.',
+      url: NPICE_FEES.url,
+      sources: [NPICE_FEES, NPICE_ABOUT, NPICE_CLASSES],
       status: 'seasonal',
     },
   ],

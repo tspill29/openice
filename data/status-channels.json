@@ -1813,6 +1813,18 @@
       "source": "https://norfolkne.gov/government/departments/parks-and-recreation/parks/johnson-park/johnson-park-ice-rink.html"
     },
     {
+      "id": "us-ne-north-platte-npice",
+      "name": "NPIce Outdoor Rink",
+      "region": "NE",
+      "city": "North Platte",
+      "kind": "refrigerated",
+      "maintainer": "private",
+      "weather_dependent": false,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://npice.com/rink-fees/"
+    },
+    {
       "id": "us-ne-omaha-heartwood-winterland",
       "name": "Winterland at Heartwood Preserve",
       "region": "NE",
