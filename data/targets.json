@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 83,
-    "partial": 35,
+    "done": 85,
+    "partial": 38,
     "closed": 36,
-    "todo": 238,
-    "rinks": 188
+    "todo": 233,
+    "rinks": 198
   },
   "targets": [
     {
@@ -2044,49 +2044,49 @@
       "key": "NY/Buffalo",
       "region": "NY",
       "place": "Buffalo",
-      "rinks": 1,
+      "rinks": 2,
       "status": "partial",
-      "note": "Canalside only. Buffalo city parks have not been checked."
+      "note": "Canalside and Rotary Rink are in. The Riverside (Bud Bakewell) and Cazenovia rinks look like indoor arenas from listings, and the Olmsted Parks Conservancy FAQ names a Hasek's Heroes rink, but no city or Conservancy page read says what is outdoor. The MLK Jr. Park rink was closed in 2023-24 per an old Conservancy note; nothing current was read. Checked 2026-11-21."
     },
     {
       "key": "NY/Rochester",
       "region": "NY",
       "place": "Rochester",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "NY/Syracuse",
       "region": "NY",
       "place": "Syracuse",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "NY/Albany",
       "region": "NY",
       "place": "Albany",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "Empire State Plaza (state-run) is in. City of Albany parks (e.g. Washington Park) were not checked. Checked 2026-11-21."
     },
     {
       "key": "NY/New York",
       "region": "NY",
       "place": "New York",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 5,
+      "status": "partial",
+      "note": "Five outdoor rinks are in (Wollman, Gottesman, Bryant Park, LeFrak outdoor, Clove Lakes). NYC Parks also lists Abe Stark Rink (Coney Island) and World Ice Arena (Flushing Meadows); neither page was read and both are believed indoor. Rockefeller Center and other private rinks were not checked. Checked 2026-11-21."
     },
     {
       "key": "NY/Lake Placid",
       "region": "NY",
       "place": "Lake Placid",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "The Olympic speed skating oval is in. Mirror Lake skating and any village rinks were not checked. Checked 2026-11-21."
     },
     {
       "key": "NY/Saranac Lake",

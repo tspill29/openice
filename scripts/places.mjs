@@ -215,5 +215,12 @@ export const PARTIAL = {
   'WI/Milwaukee': 'Only the downtown Slice of Ice rink. Milwaukee County Parks runs others that have not been checked.',
   'IL/Chicago': 'The six Park District outdoor rinks are in. Private and suburban rinks around the city are not.',
   'MI/Detroit': 'Campus Martius only. Detroit Parks & Recreation has not been checked.',
-  'NY/Buffalo': 'Canalside only. Buffalo city parks have not been checked.',
+  'NY/Buffalo':
+    'Canalside and Rotary Rink are in. The Riverside (Bud Bakewell) and Cazenovia rinks look like indoor arenas from listings, and the Olmsted Parks Conservancy FAQ names a Hasek\'s Heroes rink, but no city or Conservancy page read says what is outdoor. The MLK Jr. Park rink was closed in 2023-24 per an old Conservancy note; nothing current was read. Checked 2026-11-21.',
+  'NY/New York':
+    'Five outdoor rinks are in (Wollman, Gottesman, Bryant Park, LeFrak outdoor, Clove Lakes). NYC Parks also lists Abe Stark Rink (Coney Island) and World Ice Arena (Flushing Meadows); neither page was read and both are believed indoor. Rockefeller Center and other private rinks were not checked. Checked 2026-11-21.',
+  'NY/Lake Placid':
+    'The Olympic speed skating oval is in. Mirror Lake skating and any village rinks were not checked. Checked 2026-11-21.',
+  'NY/Albany':
+    'Empire State Plaza (state-run) is in. City of Albany parks (e.g. Washington Park) were not checked. Checked 2026-11-21.',
 };

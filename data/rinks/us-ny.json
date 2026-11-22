@@ -1,6 +1,43 @@
 {
   "rinks": [
     {
+      "id": "us-ny-albany-empire-state-plaza",
+      "name": "Empire State Plaza Ice Rink",
+      "kind": "unknown",
+      "lat": 42.65092,
+      "lon": -73.75978,
+      "city": "Albany",
+      "region": "NY",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "Skating is free. Skate rental $5 with photo ID; lockers 25¢.",
+      "season": {
+        "opens": "12-04"
+      },
+      "hours_note": "Tue–Fri 10 am–1:30 pm and 2:30–6 pm; Sat–Sun 10–12, 1–3 and 4–6 pm; closed Mondays. Holiday hours differ Dec. 24–Jan. 1.",
+      "maintainer": "district",
+      "phone": "518-473-6299",
+      "url": "https://empirestateplaza.ny.gov/ice-rink",
+      "notes": "Run by New York State on the plaza below the Capitol; rentals and lockers are in the glass pavilion beside the rink. No hockey equipment, speed or figure skating on the ice. For closures text ESPICE to 888777.",
+      "sources": [
+        {
+          "name": "Empire State Plaza — Ice Rink (2026-2027 season)",
+          "url": "https://empirestateplaza.ny.gov/ice-rink",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-ny-buffalo-canalside",
       "name": "Ice at Canalside",
       "kind": "unknown",
@@ -34,6 +71,369 @@
           "name": "Buffalo Waterfront — Canal Ice Rink",
           "url": "https://buffalowaterfront.com/venue/canal-ice-rink",
           "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ny-buffalo-rotary-rink",
+      "name": "Rotary Rink at Fountain Plaza",
+      "kind": "unknown",
+      "lat": 42.88902,
+      "lon": -78.87333,
+      "city": "Buffalo",
+      "region": "NY",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "Skating is free. Skate rental $2 for children, $3 for adults.",
+      "season": {
+        "opens": "12-05"
+      },
+      "maintainer": "district",
+      "phone": "716-854-7465",
+      "url": "https://www.buffaloplace.com/play/our-events/",
+      "notes": "Run by Buffalo Place with the City of Buffalo. The season opens with the Downtown Christmas Tree Lighting on Saturday, Dec. 5, 2026 (skating from 5 pm). The rink is weather dependent: if the air reaches 45°F, call (716) 854-RINK or (716) 856-3150 before going.",
+      "sources": [
+        {
+          "name": "Buffalo Place — Our Events (2026-27 free ice-skating season, Rotary Rink)",
+          "url": "https://www.buffaloplace.com/play/our-events/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ny-lake-placid-speed-skating-oval",
+      "name": "James C. Sheffield Speed Skating Oval",
+      "kind": "refrigerated",
+      "lat": 44.2824,
+      "lon": -73.98433,
+      "city": "Lake Placid",
+      "region": "NY",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Adults (20–64) $15; ages 7–19, 65+ and military $12; 6 and under free. Skate rental $10, skate assister $5, gear $5. Public-session season pass $50 (ages 7+), not sold Dec. 25–Jan. 4.",
+      "season": {
+        "opens": "11-27"
+      },
+      "hours_note": "Public sessions are 90 minutes, mostly 7–8:30 pm, with 11 am and 1:30 pm sessions on weekends.",
+      "maintainer": "district",
+      "url": "https://lakeplacidolympiccenter.com/skating/",
+      "notes": "The outdoor oval beside the Olympic Center where Eric Heiden won five golds in 1980, run by the Olympic Regional Development Authority. Its refrigeration system was recently updated for a longer, steadier season. The schedule read starts Friday, Nov. 27.",
+      "sources": [
+        {
+          "name": "Lake Placid Olympic Center — Skate at the Olympic Center (Outdoor Public Skating)",
+          "url": "https://lakeplacidolympiccenter.com/skating/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ny-new-york-bryant-park",
+      "name": "The Rink at Bryant Park",
+      "kind": "unknown",
+      "lat": 40.75375,
+      "lon": -73.98354,
+      "city": "New York",
+      "region": "NY",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "Free if you bring your own skates; advance online booking is required for everyone. Skate rental $18.72–$60.32 depending on the date. Helmets free.",
+      "season": {
+        "opens": "10-28"
+      },
+      "hours_note": "Daily 8 am–10 pm; 8 am–midnight Nov. 19–Jan. 3.",
+      "maintainer": "private",
+      "phone": "917-438-5166",
+      "url": "https://www.nycgovparks.org/facilities/iceskating/3",
+      "notes": "Between 40th and 42nd Streets, open rain or shine. NYC Parks gives the closing date as \"February 28, 2026\", which cannot be right for a season opening Oct. 28, 2026, so no closing date is recorded.",
+      "sources": [
+        {
+          "name": "NYC Parks — Ice Skating Rinks: The Rink at Bryant Park",
+          "url": "https://www.nycgovparks.org/facilities/iceskating/3",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "NYC Parks — Ice Skating Rinks",
+          "url": "https://www.nycgovparks.org/facilities/iceskating",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ny-new-york-clove-lakes",
+      "name": "WWII Veterans War Memorial Ice Skating Rink",
+      "kind": "unknown",
+      "lat": 40.61871,
+      "lon": -74.11275,
+      "city": "New York",
+      "region": "NY",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Admission $15 for all ages; skate rental $7.",
+      "season": {
+        "opens": "11-07",
+        "closes": "03-28"
+      },
+      "hours_note": "Fri 4–10 pm; Sat noon–4 and 6–10 pm; Sun noon–6 pm; also open on public-school holidays. Closed Dec. 24 and 25.",
+      "maintainer": "city",
+      "phone": "718-720-1010",
+      "url": "https://www.nycgovparks.org/facilities/iceskating/6",
+      "notes": "An outdoor rink in Clove Lakes Park, Staten Island, on Victory Boulevard west of Clove Road. Snack bar and a skating school (718-390-7245).",
+      "sources": [
+        {
+          "name": "NYC Parks — Ice Skating Rinks: WWII Veterans War Memorial Ice Skating Rink",
+          "url": "https://www.nycgovparks.org/facilities/iceskating/6",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "NYC Parks — Clove Lakes Park",
+          "url": "https://www.nycgovparks.org/parks/clove-lakes-park",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ny-new-york-gottesman-rink",
+      "name": "Gottesman Rink at the Davis Center",
+      "kind": "unknown",
+      "lat": 40.79613,
+      "lon": -73.95454,
+      "city": "New York",
+      "region": "NY",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "private",
+      "phone": "212-310-6650",
+      "url": "https://daviscenter.centralparknyc.org/visit",
+      "notes": "Central Park’s north-end rink on the Harlem Meer, entered just south of 110th Street and Lenox Avenue. The Conservancy runs community skating, learn-to-skate, hockey and figure skating, and says the rink opens early November and runs through March. Entry to the Davis Center is free; program fees vary and were not published for this season.",
+      "sources": [
+        {
+          "name": "Davis Center at the Harlem Meer — Plan Your Visit",
+          "url": "https://daviscenter.centralparknyc.org/visit",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Central Park Conservancy — Outdoor ice skating in Central Park",
+          "url": "https://www.centralparknyc.org/activities/guides/outdoor-ice-skating-in-central-park",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "NYC Parks — Ice Skating Rinks: Gottesman Rink at the Davis Center",
+          "url": "https://www.nycgovparks.org/facilities/iceskating/4",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ny-new-york-lefrak-lakeside",
+      "name": "LeFrak Center at Lakeside (outdoor rink)",
+      "kind": "unknown",
+      "lat": 40.65702,
+      "lon": -73.9642,
+      "city": "New York",
+      "region": "NY",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "season": {
+        "opens": "11-11"
+      },
+      "maintainer": "private",
+      "phone": "718-340-3312",
+      "url": "https://www.nycgovparks.org/facilities/iceskating/2",
+      "notes": "In Prospect Park, Brooklyn, near Lincoln Road and Parkside/Ocean Avenue. Two rinks: the covered one opened Oct. 31, 2026, and the outdoor one starts on Veterans Day, Nov. 11, weather permitting. Skating is in reserved 90-minute sessions; rates are on prospectpark.org/lakeside, which was not read.",
+      "sources": [
+        {
+          "name": "NYC Parks — Ice Skating Rinks: LeFrak Center at Lakeside",
+          "url": "https://www.nycgovparks.org/facilities/iceskating/2",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ny-new-york-wollman-rink",
+      "name": "Wollman Rink",
+      "kind": "unknown",
+      "lat": 40.76772,
+      "lon": -73.97447,
+      "city": "New York",
+      "region": "NY",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "NYC Parks lists adults at $16 off-peak, $28 peak and $40 prime; seniors and ages 4–12 $11; skate rental $12; lockers $8. Season passes for 2026–27 are on sale.",
+      "season": {
+        "opens": "10-28",
+        "closes": "03-16"
+      },
+      "maintainer": "private",
+      "phone": "833-615-3500",
+      "url": "https://wollmanrinknyc.com/plan/",
+      "notes": "In Central Park at 63rd Street, open daily Oct. 28, 2026 through March 16, 2027. Tickets are priced by day (off-peak, peak, prime), with community days on Veterans Day, MLK Day, Presidents’ Day and the last weekend. Unsafe weather can cancel sessions.",
+      "sources": [
+        {
+          "name": "Wollman Rink NYC — Plan Your Visit",
+          "url": "https://wollmanrinknyc.com/plan/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "NYC Parks — Ice Skating Rinks: Wollman Rink",
+          "url": "https://www.nycgovparks.org/facilities/iceskating/5",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Central Park Conservancy — Outdoor ice skating in Central Park",
+          "url": "https://www.centralparknyc.org/activities/guides/outdoor-ice-skating-in-central-park",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ny-rochester-mlk-park",
+      "name": "Dr. Martin Luther King Jr. Park Ice Rink",
+      "kind": "unknown",
+      "lat": 43.15386,
+      "lon": -77.60202,
+      "address": "353 Court St.",
+      "city": "Rochester",
+      "region": "NY",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Adults $5, youth $2, family $14 (2 adults, 4 youth), college students with ID $3, skate rental $3, season pass $60, value pass $20.",
+      "season": {
+        "opens": "11-27"
+      },
+      "hours_note": "Open skates Mon–Fri 12–1:30, 3:40–5:10, 5:30–7 and 7:20–8:50 pm; Sat 12–8:50 pm in five sessions; Sun 12–7 pm. Adult open skate Mon–Fri 1:50–3:20 pm outside school recess. Closed Thanksgiving, Christmas and New Year’s Day.",
+      "maintainer": "city",
+      "phone": "585-428-7541",
+      "url": "https://www.cityofrochester.gov/locations/dr-martin-luther-king-jr-park-ice-rink",
+      "notes": "The city’s one outdoor rink: a kidney-shaped surface with a warming shelter that has a heated floor and a fireplace. Reopens Friday, Nov. 27, 2026, weather permitting — call the rink for daily weather updates. Genesee Valley Sports Complex, the city’s other rink, is indoor.",
+      "sources": [
+        {
+          "name": "City of Rochester — Dr. Martin Luther King Jr. Park & Ice Rink",
+          "url": "https://www.cityofrochester.gov/locations/dr-martin-luther-king-jr-park-ice-rink",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "City of Rochester — Ice skating in Rochester",
+          "url": "https://www.cityofrochester.gov/departments/department-recreation-and-human-services-drhs/ice-skating-rochester",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ny-syracuse-clinton-square",
+      "name": "Clinton Square Ice Rink",
+      "kind": "unknown",
+      "lat": 43.0509,
+      "lon": -76.15239,
+      "address": "2 Clinton Square",
+      "city": "Syracuse",
+      "region": "NY",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Adults $5, 12 and under $3, 55 and over $3, skate rental $5.",
+      "maintainer": "city",
+      "phone": "315-423-0129",
+      "url": "https://www.syr.gov/Venues/Parks-Recreation-Community-Centers/Clinton-Square-Ice-Rink",
+      "notes": "An open-air rink downtown, opened in 2001. The season starts after the tree lighting the day after Thanksgiving; the city’s two pages disagree on the last day (March 1 or March 2). Open weather permitting — call ahead. Under-12s need a parent or guardian, under-18s after dark, and photo ID is required.",
+      "sources": [
+        {
+          "name": "City of Syracuse — Clinton Square Ice Rink",
+          "url": "https://www.syr.gov/Venues/Parks-Recreation-Community-Centers/Clinton-Square-Ice-Rink",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "City of Syracuse Parks, Recreation & Youth Programs — Ice Skate",
+          "url": "https://www.syr.gov/Living/Our-Community/Parks-Recreation-Youth-Services/Parks-Activities-and-Programs/Ice-Skate",
+          "retrieved": "2026-11-21"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",

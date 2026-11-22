@@ -1765,6 +1765,18 @@
       "source": "https://www.montclairnjusa.org/Government/Departments/Recreation-Cultural-Affairs/Parks-and-Park-Facilities"
     },
     {
+      "id": "us-ny-albany-empire-state-plaza",
+      "name": "Empire State Plaza Ice Rink",
+      "region": "NY",
+      "city": "Albany",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"rink status\".",
+      "source": "https://empirestateplaza.ny.gov/ice-rink"
+    },
+    {
       "id": "us-ny-buffalo-canalside",
       "name": "Ice at Canalside",
       "region": "NY",
@@ -1775,6 +1787,114 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://buffalowaterfront.com/venue/canal-ice-rink"
+    },
+    {
+      "id": "us-ny-buffalo-rotary-rink",
+      "name": "Rotary Rink at Fountain Plaza",
+      "region": "NY",
+      "city": "Buffalo",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.buffaloplace.com/play/our-events/"
+    },
+    {
+      "id": "us-ny-lake-placid-speed-skating-oval",
+      "name": "James C. Sheffield Speed Skating Oval",
+      "region": "NY",
+      "city": "Lake Placid",
+      "kind": "refrigerated",
+      "maintainer": "district",
+      "weather_dependent": false,
+      "verdict": "unknown",
+      "why": "The operator page could not be read (HTTP 403).",
+      "source": "https://lakeplacidolympiccenter.com/skating/"
+    },
+    {
+      "id": "us-ny-new-york-bryant-park",
+      "name": "The Rink at Bryant Park",
+      "region": "NY",
+      "city": "New York",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "The operator page could not be read (HTTP 403).",
+      "source": "https://www.nycgovparks.org/facilities/iceskating/3"
+    },
+    {
+      "id": "us-ny-new-york-clove-lakes",
+      "name": "WWII Veterans War Memorial Ice Skating Rink",
+      "region": "NY",
+      "city": "New York",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "The operator page could not be read (HTTP 403).",
+      "source": "https://www.nycgovparks.org/facilities/iceskating/6"
+    },
+    {
+      "id": "us-ny-new-york-gottesman-rink",
+      "name": "Gottesman Rink at the Davis Center",
+      "region": "NY",
+      "city": "New York",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://daviscenter.centralparknyc.org/visit"
+    },
+    {
+      "id": "us-ny-new-york-lefrak-lakeside",
+      "name": "LeFrak Center at Lakeside (outdoor rink)",
+      "region": "NY",
+      "city": "New York",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "The operator page could not be read (HTTP 403).",
+      "source": "https://www.nycgovparks.org/facilities/iceskating/2"
+    },
+    {
+      "id": "us-ny-new-york-wollman-rink",
+      "name": "Wollman Rink",
+      "region": "NY",
+      "city": "New York",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://wollmanrinknyc.com/plan/"
+    },
+    {
+      "id": "us-ny-rochester-mlk-park",
+      "name": "Dr. Martin Luther King Jr. Park Ice Rink",
+      "region": "NY",
+      "city": "Rochester",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cityofrochester.gov/locations/dr-martin-luther-king-jr-park-ice-rink"
+    },
+    {
+      "id": "us-ny-syracuse-clinton-square",
+      "name": "Clinton Square Ice Rink",
+      "region": "NY",
+      "city": "Syracuse",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.syr.gov/Venues/Parks-Recreation-Community-Centers/Clinton-Square-Ice-Rink"
     },
     {
       "id": "us-oh-akron-lock-3",

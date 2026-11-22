@@ -174,23 +174,6 @@
       ],
       "status": "seasonal",
       "blocked_on": "Geocoder returned nothing for \"Sesame Street Park, Butte, Montana\"."
-    },
-    {
-      "id": "us-ny-rochester-city-rinks",
-      "name": "City of Rochester outdoor rinks",
-      "city": "Rochester",
-      "region": "NY",
-      "country": "US",
-      "kind": "flooded",
-      "blocked_on": "Rochester had not published its 2026-27 outdoor rink list when this was built — cityofrochester.gov/winter-activities redirects to the autumn programme guide. Nets go up only at the rinks where hockey is allowed, so which rinks those are matters and cannot be guessed.",
-      "notes": "Genesee Valley Sports Complex, 131 Elmwood Ave., appeared on earlier seasons’ lists. Worth revisiting in December.",
-      "sources": [
-        {
-          "name": "City of Rochester — Winter activities",
-          "url": "https://cityofrochester.gov/winter-activities",
-          "retrieved": "2026-11-20"
-        }
-      ]
     }
   ]
 }
