@@ -517,6 +517,54 @@
       "source": "https://www.winterfesthartford.com/"
     },
     {
+      "id": "us-ct-litchfield-town-hall-rink",
+      "name": "Litchfield Town Skating Rink",
+      "region": "CT",
+      "city": "Litchfield",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.townoflitchfieldct.gov/articles/skating-rink-open"
+    },
+    {
+      "id": "us-ct-new-britain-martha-hart-park",
+      "name": "Martha Hart Park",
+      "region": "CT",
+      "city": "New Britain",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.newbritainct.gov/visit-nb/parkshtm"
+    },
+    {
+      "id": "us-ct-new-britain-stanley-quarter-park",
+      "name": "Stanley Quarter Park",
+      "region": "CT",
+      "city": "New Britain",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.newbritainct.gov/visit-nb/parkshtm"
+    },
+    {
+      "id": "us-ct-simsbury-farms-ice-rink",
+      "name": "Simsbury Farms Ice Rink",
+      "region": "CT",
+      "city": "Simsbury",
+      "kind": "refrigerated",
+      "maintainer": "city",
+      "weather_dependent": false,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://simsburyct.myrec.com/info/facilities/details.aspx?ActivityID=140125"
+    },
+    {
       "id": "us-ct-stamford-cohen-skating-center",
       "name": "Cohen Skating Center at Mill River Park",
       "region": "CT",

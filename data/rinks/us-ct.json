@@ -44,6 +44,156 @@
       "status": "seasonal"
     },
     {
+      "id": "us-ct-litchfield-town-hall-rink",
+      "name": "Litchfield Town Skating Rink",
+      "kind": "unknown",
+      "lat": 41.74733,
+      "lon": -73.19274,
+      "address": "Behind Litchfield Town Hall",
+      "city": "Litchfield",
+      "region": "CT",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Opens when the weather allows; in 2025 Park & Rec announced it open on January 16. No 2026–27 opening had been posted when the pages were read.",
+      "maintainer": "city",
+      "url": "https://www.townoflitchfieldct.gov/articles/skating-rink-open",
+      "notes": "A town skating rink \"located behind Litchfield Town Hall\", announced by Litchfield Park & Recreation. Park & Rec also held a kids’ ice-skating morning at Community Field on Feb. 16, 2026; the flyer does not say whether that is the same rink.",
+      "sources": [
+        {
+          "name": "Town of Litchfield Park & Recreation — Skating Rink Open! (Jan. 16, 2025)",
+          "url": "https://www.townoflitchfieldct.gov/articles/skating-rink-open",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Town of Litchfield Park & Recreation — Kids Ice Skating, Monday, February 16th (2026)",
+          "url": "https://www.townoflitchfieldct.gov/articles/kids-ice-skating---monday-february-16th",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ct-new-britain-martha-hart-park",
+      "name": "Martha Hart Park",
+      "kind": "unknown",
+      "lat": 41.65084,
+      "lon": -72.792,
+      "address": "135 Corbin Ave.",
+      "city": "New Britain",
+      "region": "CT",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.newbritainct.gov/visit-nb/parkshtm",
+      "notes": "The city lists \"Ice skating (seasonal)\" among this park’s features, with a fishing pond, ball diamonds and a basketball court. It does not say where on the park the ice is or how it is made.",
+      "sources": [
+        {
+          "name": "City of New Britain — Parks",
+          "url": "https://www.newbritainct.gov/visit-nb/parkshtm",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ct-new-britain-stanley-quarter-park",
+      "name": "Stanley Quarter Park",
+      "kind": "unknown",
+      "lat": 41.69361,
+      "lon": -72.77813,
+      "address": "451 Blake Rd.",
+      "city": "New Britain",
+      "region": "CT",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.newbritainct.gov/visit-nb/parkshtm",
+      "notes": "The city lists \"Ice skating (seasonal)\" among this park’s features, with a children’s fishing pond, a skate park and a walking path. It does not say where on the park the ice is or how it is made.",
+      "sources": [
+        {
+          "name": "City of New Britain — Parks",
+          "url": "https://www.newbritainct.gov/visit-nb/parkshtm",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ct-simsbury-farms-ice-rink",
+      "name": "Simsbury Farms Ice Rink",
+      "kind": "refrigerated",
+      "lat": 41.88065,
+      "lon": -72.84254,
+      "address": "100 Old Farms Rd., West Simsbury",
+      "city": "Simsbury",
+      "region": "CT",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "pickup": true,
+      "cost": "fee",
+      "cost_note": "Public skating $6 residents, $8 non-residents; skate rental $5, sharpening $5. Season passes from $55 (individual, resident). Rink rental from $310 an hour.",
+      "hours_note": "Opened for the 2026–27 season on November 2. Public skating Monday–Friday 10 am–noon and Sunday 2:15–4:15 pm. Closed for public activities on November 11.",
+      "maintainer": "city",
+      "phone": "860-658-3836",
+      "url": "https://simsburyct.myrec.com/info/facilities/details.aspx?ActivityID=140125",
+      "notes": "A roofed, open-air town rink at Simsbury Farms, run by Simsbury Culture, Parks and Recreation. Adult pick-up hockey (18+) is one of its programs; no hockey sticks during public skating. Learn-to-skate classes on Sundays.",
+      "sources": [
+        {
+          "name": "Simsbury Culture, Parks and Recreation — Simsbury Farms Ice Rink",
+          "url": "https://simsburyct.myrec.com/info/facilities/details.aspx?ActivityID=140125",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Simsbury Farms Ice Rink brochure 2026–2027 (PDF)",
+          "url": "https://simsburyct.myrec.com/documents/simsbury_farms_ice_rink_brochure_20262027.pdf",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Town of Simsbury — Invitation to Bid, Simsbury Farms Ice Rink Shelter Construction",
+          "url": "https://www.simsbury-ct.gov/DocumentCenter/View/1737",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Town of Simsbury — Invitation to Bid, Ice Rink Refrigeration Condensing Unit Replacement",
+          "url": "https://www.simsbury-ct.gov/DocumentCenter/View/1954",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-ct-stamford-cohen-skating-center",
       "name": "Cohen Skating Center at Mill River Park",
       "kind": "unknown",

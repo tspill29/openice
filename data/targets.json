@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 90,
+    "done": 93,
     "partial": 45,
-    "closed": 43,
-    "todo": 214,
-    "rinks": 205
+    "closed": 46,
+    "todo": 208,
+    "rinks": 209
   },
   "targets": [
     {
@@ -493,47 +493,47 @@
       "region": "CT",
       "place": "Greenwich",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The town rink, Dorothy Hamill Ice Rink (1 Sue Merz Way), is listed on its Parks & Rec page (greenwichct.gov/2166) as an \"Indoor Ice Rink\", open mid-September to mid-March; a replacement building is being planned. A greenwichct.gov site search for \"ice skating\" turns up only Hamill pages, lessons and the replacement project, with no outdoor rink or monitored pond."
     },
     {
       "key": "CT/Norwalk",
       "region": "CT",
       "place": "Norwalk",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. A norwalkct.gov site search for \"ice skating\" returns no rink page; the only rink item is a 2015 Recreation & Parks request for proposals for a seasonal refrigerated rink. Patch reported the tented Veterans Park rinks would not return, and SoNo Ice House is indoor. No current outdoor ice found."
     },
     {
       "key": "CT/Danbury",
       "region": "CT",
       "place": "Danbury",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. A danbury-ct.gov site search for \"skating\" returns only zoning and capital-budget documents, no rink or pond page. The Danbury Ice Arena (1 Independence Way) is indoor. No outdoor ice found."
     },
     {
       "key": "CT/Simsbury",
       "region": "CT",
       "place": "Simsbury",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "CT/Litchfield",
       "region": "CT",
       "place": "Litchfield",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "CT/New Britain",
       "region": "CT",
       "place": "New Britain",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {

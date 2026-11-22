@@ -158,6 +158,12 @@ export const CLOSED = {
     'Checked 2026-11-21. The Parks & Recreation Locations & Directions page (southkingstownri.gov/254) lists 18 parks with no rink, and a southkingstownri.gov site search for "skating" returns no results. The only local ice found is the indoor URI Boss Ice Arena. A Patch listing places the Washington Trust Community Skating Center (61 Main St.) in South Kingstown; not confirmed against an operator page.',
   'CT/Bridgeport':
     'Checked 2026-11-20. The city-owned rink, Wonderland of Ice on Glenwood Ave, is indoor. No city parks page lists outdoor ice, and the "downtown artificial rink" listing that turns up in search is on a West Virginia tourism site.',
+  'CT/Greenwich':
+    'Checked 2026-11-21. The town rink, Dorothy Hamill Ice Rink (1 Sue Merz Way), is listed on its Parks & Rec page (greenwichct.gov/2166) as an "Indoor Ice Rink", open mid-September to mid-March; a replacement building is being planned. A greenwichct.gov site search for "ice skating" turns up only Hamill pages, lessons and the replacement project, with no outdoor rink or monitored pond.',
+  'CT/Norwalk':
+    'Checked 2026-11-21. A norwalkct.gov site search for "ice skating" returns no rink page; the only rink item is a 2015 Recreation & Parks request for proposals for a seasonal refrigerated rink. Patch reported the tented Veterans Park rinks would not return, and SoNo Ice House is indoor. No current outdoor ice found.',
+  'CT/Danbury':
+    'Checked 2026-11-21. A danbury-ct.gov site search for "skating" returns only zoning and capital-budget documents, no rink or pond page. The Danbury Ice Arena (1 Independence Way) is indoor. No outdoor ice found.',
   'VT/Brattleboro':
     'Checked 2026-11-21. The town rink is the Nelson Withington Skating Facility in Living Memorial Park (61 Memorial Park Dr.); its page (brattleboro.gov/skating-facility) gives the 2026-27 season (Oct. 24 to Mar. 7), hours and prices but never says outdoor, and the town’s roof-replacement project and bid notices describe a roofed metal building. No other town page lists outdoor skating.',
 };
