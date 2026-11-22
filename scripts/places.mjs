@@ -74,6 +74,10 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'SD/Pierre':
+    'Checked 2026-11-22. A search of cityofpierre.org for skating, ice rink, outdoor rink and warming house finds no outdoor rink: only the PAYSA indoor rink (1610 N. Lowell Ave.) in the recreation directory and a 2013 park board item about outdoor ice. The Griffin Park page lists no rink. The Fort Pierre Expo Center rinks are indoor; visitor guides mention only skating on ponds when conditions allow.',
+  'SD/Watertown':
+    'Checked 2026-11-22. The city 2026-27 Programs catalog (watertownsd.gov/DocumentCenter/View/2254) lists only Prairie Lakes Ice Arena, which is indoor, and a site search for "ice rink" finds no outdoor rink. Earlier (2026-11-21): the Parks & Athletic Complexes and Recreation Programs & Facilities pages list none; a Casey Park rink appears only in a 2015 news story.',
   'OH/Youngstown':
     'Checked 2026-11-22. The only outdoor skating found is the City of Youngstown Parks and Recreation rink at Northside Pool (2160 Belmont Ave.), and Mahoning Matters (Dec. 20, 2025) says it is a synthetic rink donated by the JCC — not ice. The JCC Winter Campus rink is the same synthetic surface. Deep Freeze Ice Arena (360 McClurg Rd.) is indoor, and the Southern Park Mall rink is in Boardman and only in 2022 coverage. No city page for 2026-27 found.',
   'OH/Kent':
@@ -236,6 +240,8 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'SD/Mitchell':
+    'No rink added. The only mention of outdoor ice on cityofmitchellsd.gov is a "Munroe Park Outdoor Rink" line in the 2026 Budget Changes (DocumentCenter/View/5727); the Monroe Park facility page (1101 N. Edmonds) lists no rink, and the city ice is the indoor Ice Arena (/439/Ice-Arena). Retry the Parks page in December or call Parks & Rec (605-995-8450). Checked 2026-11-22.',
   'MI/Lansing':
     'No rink added. The only reports of a city-flooded rink at Washington Park (2516 S. Washington Ave., 55 x 90 ft, free, no hockey) are undated Fox47/WILX stories, now 404; no lansingmi.gov page was found (its site search returns 404). The downtown Reutter Park rink is synthetic ice per a Downtown Lansing Inc. repost of a Lansing State Journal story, so it does not belong in an ice dataset. Choose Lansing lists only indoor rinks and Meridian Township / DeWitt ponds outside the city. Checked 2026-11-22.',
   'MI/Marquette':
@@ -276,8 +282,6 @@ export const PARTIAL = {
     'No rink added. The city parks page (barrecity.org/city-parks-and-playgrounds.html) lists no outdoor skating. The only outdoor rink found, North Barre on Treatment Plant Dr., is in a 2017 Kids VT guide, too old to cite. BOR Ice and Turf Arena (barrecity.org/bor.html) is an enclosed arena. Retry by asking Barre Recreation. Checked 2026-11-21.',
   'UT/Park City':
     'The Resort Center rink and Basin Recreation’s Willow Creek pond are in. Park City Municipal’s two outdoor rinks on the City Park softball field are not: the only mentions found are the city’s 2024 Year in Review PDF and a KPCW story from Jan. 22, 2026, both prior seasons, and no parkcity.gov page lists them for 2026-27. Retry parkcity.gov recreation or the Ice Arena (600 Gillmor Way) in December. Checked 2026-11-21; rechecked 2026-11-22, the Ice Arena page (parkcity.gov/explore/ice_arena) still mentions no outdoor rinks.',
-  'SD/Watertown':
-    'No rink added. The city Parks & Athletic Complexes and Recreation Programs & Facilities pages (watertownsd.gov) list no outdoor rink; search summaries say the city 2025-29 capital book lists an outdoor ice rink among park assets, with no location. Casey Park rink appears only in a 2015 news story. Prairie Lakes Ice Arena is indoor. Retry the Park and Rec program catalog or call Parks & Rec (605-882-6260). Checked 2026-11-21.',
   'RI/Newport':
     'No rink added. Newport Harbor Island Resort (1 Goat Island, formerly Gurneys Newport) says only "skating on a charming ice rink" on its home page; the site has no rink page, address, season or price, and the recent rink dates found are in local news. The downtown Newport Skating Center domain (newportskatingcenter.com) is parked. Retry the resort site in December. Checked 2026-11-21; rechecked the same day: the resort site refused the connection, and newportri.gov has no skating page. Retry in December.',
   'RI/Woonsocket':

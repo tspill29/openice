@@ -2569,6 +2569,30 @@
       "source": "https://www.explorethefalls.org/parks-paths/jacobson-plaza/ribbon"
     },
     {
+      "id": "us-sd-spearfish-madison-ice-rink",
+      "name": "Madison Ice Rink",
+      "region": "SD",
+      "city": "Spearfish",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.spearfish.gov/305/Sports-Venue-Locations"
+    },
+    {
+      "id": "us-sd-yankton-tripp-park",
+      "name": "Tripp Park Outdoor Skating Area",
+      "region": "SD",
+      "city": "Yankton",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "The operator page could not be read (HTTP 403).",
+      "source": "https://www.cityofyankton.org/departments/parks-recreation-city-events/yankton-parks"
+    },
+    {
       "id": "us-ut-logan-laub-plaza",
       "name": "Laub Plaza Ice Skating Rink",
       "region": "UT",

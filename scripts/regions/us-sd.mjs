@@ -1,4 +1,4 @@
-// South Dakota. Five rinks in five cities, each from a page read on the day.
+// South Dakota. Nine rinks in seven cities, each from a page read on the day.
 //
 // Sioux Falls is the surprise: the city's outdoor-rink page now says Memorial
 // and Tuthill parks will not be operating this season, and that city skating is
@@ -11,6 +11,14 @@
 // Rapid City says "real ice" and resurfacing, which is not the same as saying
 // refrigerated.
 const READ = '2026-11-21';
+const READ2 = '2026-11-22';
+
+// Batch 2 (2026-11-22): Yankton and Spearfish. Yankton's parks list names an
+// outdoor rink at Sertoma Park and an ice area at Tripp Park, both "weather
+// permitting", with nothing on kind, boards or price. Spearfish's city page lists
+// Madison Ice Rink under hockey and skating; where it is and how the ice is made
+// come from a Jan. 2025 KDSJ story (flooded by pump, no mechanical cooling), so
+// its hours are last season's and say so.
 
 const SF_CITY = {
   name: 'City of Sioux Falls — Outdoor Ice Skating Rinks',
@@ -46,6 +54,24 @@ const HURON = {
   name: 'Huron Chamber & Visitors Bureau — Parks & Trails',
   url: 'https://www.huronsd.com/visiting-huron/recreation-entertainment/parks-and-trails/',
   retrieved: READ,
+};
+
+const YANKTON = {
+  name: 'City of Yankton — Yankton Parks and Greenspaces',
+  url: 'https://www.cityofyankton.org/departments/parks-recreation-city-events/yankton-parks',
+  retrieved: READ2,
+};
+
+const SPEARFISH_CITY = {
+  name: 'City of Spearfish Parks, Recreation & Forestry — Sports Venue Locations',
+  url: 'https://www.spearfish.gov/305/Sports-Venue-Locations',
+  retrieved: READ2,
+};
+
+const SPEARFISH_KDSJ = {
+  name: 'KDSJ — Ice Rink In Spearfish City Campground Open (Jan. 9, 2025)',
+  url: 'https://www.kdsj980.com/2025/01/09/ice-rink-in-spearfish-city-campground-open/',
+  retrieved: READ2,
 };
 
 const ABERDEEN_HOURS =
@@ -181,6 +207,62 @@ export const region = {
       url: HURON.url,
       sources: [HURON],
       status: 'unverified',
+    },
+    {
+      id: 'us-sd-yankton-sertoma-park',
+      name: 'Sertoma Park Outdoor Ice Rink',
+      address: 'E 19th St & Ferdig St',
+      city: 'Yankton',
+      q: 'Sertoma Park, Yankton, South Dakota',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      cost: 'unknown',
+      hours_note: 'Weather permitting; the city gives no season or hours.',
+      maintainer: 'city',
+      notes:
+        'The city’s parks list includes an outdoor ice rink, weather permitting, at this 28-acre park between 15th and 19th streets. The park has public restrooms; the page does not say whether they are open in winter.',
+      url: YANKTON.url,
+      sources: [YANKTON],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-sd-yankton-tripp-park',
+      name: 'Tripp Park Outdoor Skating Area',
+      address: 'W 8th St & Broadway Ave',
+      city: 'Yankton',
+      q: 'Tripp Park, Yankton, South Dakota',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      cost: 'unknown',
+      hours_note: 'Weather permitting; the city gives no season or hours.',
+      maintainer: 'city',
+      notes:
+        'The city lists an outdoor ice area for skating, weather permitting, in this 2-acre park on Broadway south of 8th Street. Parking is along the north side of the park in the alley.',
+      url: YANKTON.url,
+      sources: [YANKTON],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-sd-spearfish-madison-ice-rink',
+      name: 'Madison Ice Rink',
+      city: 'Spearfish',
+      // Neither source gives a street address; KDSJ puts it on the south side of the city campground.
+      q: 'Spearfish City Campground, Spearfish, South Dakota',
+      kind: 'flooded',
+      sheets: 1,
+      // The city lists it under "Skating (hockey and ice)" and the rink rules mention side boards.
+      boards: 'full',
+      cost: 'unknown',
+      hours_note:
+        'Last published hours (Jan. 2025): daily 6 am–10 pm as conditions allow, except Saturdays 8–10 am, reserved for Northern Hills Chinook youth hockey. Signs at the rink say whether it is open.',
+      maintainer: 'city',
+      notes:
+        'A natural-ice rink on the south side of the Spearfish City Campground, flooded by pump from the diversion channel with no mechanical cooling. Hockey and pleasure skating share it, one use at each end. Skaters are asked to clear snow themselves and bring their own firewood for the fire ring.',
+      url: SPEARFISH_CITY.url,
+      sources: [SPEARFISH_CITY, SPEARFISH_KDSJ],
+      status: 'seasonal',
     },
   ],
   pending: [],

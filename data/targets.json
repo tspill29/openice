@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 120,
+    "done": 122,
     "partial": 54,
-    "closed": 79,
-    "todo": 139,
-    "rinks": 244
+    "closed": 81,
+    "todo": 135,
+    "rinks": 246
   },
   "targets": [
     {
@@ -2589,8 +2589,8 @@
       "region": "SD",
       "place": "Watertown",
       "rinks": 0,
-      "status": "partial",
-      "note": "No rink added. The city Parks & Athletic Complexes and Recreation Programs & Facilities pages (watertownsd.gov) list no outdoor rink; search summaries say the city 2025-29 capital book lists an outdoor ice rink among park assets, with no location. Casey Park rink appears only in a 2015 news story. Prairie Lakes Ice Arena is indoor. Retry the Park and Rec program catalog or call Parks & Rec (605-882-6260). Checked 2026-11-21."
+      "status": "closed",
+      "note": "Checked 2026-11-22. The city 2026-27 Programs catalog (watertownsd.gov/DocumentCenter/View/2254) lists only Prairie Lakes Ice Arena, which is indoor, and a site search for \"ice rink\" finds no outdoor rink. Earlier (2026-11-21): the Parks & Athletic Complexes and Recreation Programs & Facilities pages list none; a Casey Park rink appears only in a 2015 news story."
     },
     {
       "key": "SD/Huron",
@@ -2605,31 +2605,31 @@
       "region": "SD",
       "place": "Mitchell",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The only mention of outdoor ice on cityofmitchellsd.gov is a \"Munroe Park Outdoor Rink\" line in the 2026 Budget Changes (DocumentCenter/View/5727); the Monroe Park facility page (1101 N. Edmonds) lists no rink, and the city ice is the indoor Ice Arena (/439/Ice-Arena). Retry the Parks page in December or call Parks & Rec (605-995-8450). Checked 2026-11-22."
     },
     {
       "key": "SD/Pierre",
       "region": "SD",
       "place": "Pierre",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. A search of cityofpierre.org for skating, ice rink, outdoor rink and warming house finds no outdoor rink: only the PAYSA indoor rink (1610 N. Lowell Ave.) in the recreation directory and a 2013 park board item about outdoor ice. The Griffin Park page lists no rink. The Fort Pierre Expo Center rinks are indoor; visitor guides mention only skating on ponds when conditions allow."
     },
     {
       "key": "SD/Yankton",
       "region": "SD",
       "place": "Yankton",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "SD/Spearfish",
       "region": "SD",
       "place": "Spearfish",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {

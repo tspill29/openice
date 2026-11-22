@@ -210,6 +210,74 @@
         }
       ],
       "status": "seasonal"
+    },
+    {
+      "id": "us-sd-spearfish-madison-ice-rink",
+      "name": "Madison Ice Rink",
+      "kind": "flooded",
+      "lat": 44.47981,
+      "lon": -103.85777,
+      "city": "Spearfish",
+      "region": "SD",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Last published hours (Jan. 2025): daily 6 am–10 pm as conditions allow, except Saturdays 8–10 am, reserved for Northern Hills Chinook youth hockey. Signs at the rink say whether it is open.",
+      "maintainer": "city",
+      "url": "https://www.spearfish.gov/305/Sports-Venue-Locations",
+      "notes": "A natural-ice rink on the south side of the Spearfish City Campground, flooded by pump from the diversion channel with no mechanical cooling. Hockey and pleasure skating share it, one use at each end. Skaters are asked to clear snow themselves and bring their own firewood for the fire ring.",
+      "sources": [
+        {
+          "name": "City of Spearfish Parks, Recreation & Forestry — Sports Venue Locations",
+          "url": "https://www.spearfish.gov/305/Sports-Venue-Locations",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "KDSJ — Ice Rink In Spearfish City Campground Open (Jan. 9, 2025)",
+          "url": "https://www.kdsj980.com/2025/01/09/ice-rink-in-spearfish-city-campground-open/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-sd-yankton-tripp-park",
+      "name": "Tripp Park Outdoor Skating Area",
+      "kind": "unknown",
+      "lat": 42.87722,
+      "lon": -97.39645,
+      "address": "W 8th St & Broadway Ave",
+      "city": "Yankton",
+      "region": "SD",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Weather permitting; the city gives no season or hours.",
+      "maintainer": "city",
+      "url": "https://www.cityofyankton.org/departments/parks-recreation-city-events/yankton-parks",
+      "notes": "The city lists an outdoor ice area for skating, weather permitting, in this 2-acre park on Broadway south of 8th Street. Parking is along the north side of the park in the alley.",
+      "sources": [
+        {
+          "name": "City of Yankton — Yankton Parks and Greenspaces",
+          "url": "https://www.cityofyankton.org/departments/parks-recreation-city-events/yankton-parks",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
     }
   ]
 }

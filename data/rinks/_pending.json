@@ -271,6 +271,30 @@
       ]
     },
     {
+      "id": "us-sd-yankton-sertoma-park",
+      "name": "Sertoma Park Outdoor Ice Rink",
+      "address": "E 19th St & Ferdig St",
+      "city": "Yankton",
+      "q": "Sertoma Park, Yankton, South Dakota",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Weather permitting; the city gives no season or hours.",
+      "maintainer": "city",
+      "notes": "The city’s parks list includes an outdoor ice rink, weather permitting, at this 28-acre park between 15th and 19th streets. The park has public restrooms; the page does not say whether they are open in winter.",
+      "url": "https://www.cityofyankton.org/departments/parks-recreation-city-events/yankton-parks",
+      "sources": [
+        {
+          "name": "City of Yankton — Yankton Parks and Greenspaces",
+          "url": "https://www.cityofyankton.org/departments/parks-recreation-city-events/yankton-parks",
+          "retrieved": "2026-11-22"
+        }
+      ],
+      "status": "seasonal",
+      "blocked_on": "Geocoder returned nothing for \"Sertoma Park, Yankton, South Dakota\"."
+    },
+    {
       "id": "us-wy-green-river-stratton-myers",
       "name": "Stratton Myers Park ice skating area",
       "city": "Green River",
