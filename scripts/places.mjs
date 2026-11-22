@@ -74,6 +74,8 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'WY/Sheridan':
+    'Checked 2026-11-22. The Sheridan Recreation District’s 2026/27 Winter Program Guide (sheridanrecreation.com/files/c6940b797, read in full as text) lists skiing, running and indoor programs and no ice rink or skating; its Thorne-Rider Park and Facilities pages list no rink either. The "West Thorne-Rider Ice Rink" appears only in a 2014 visitor listing. The town’s ice is Whitney Rink at the M&M’s Center, indoor, already covered.',
   'MA/Springfield':
     'Checked 2026-11-21. The Parks & Recreation page (springfield-ma.gov/park) lists one city ice facility, Cyr Arena in Forest Park (200 Trafton Rd.), an indoor arena with locker rooms whose public skating began Oct. 11, 2026. No outdoor ice is listed.',
   'WY/Cheyenne':
@@ -178,6 +180,12 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'WY/Green River':
+    'Stratton Myers Park "ice skating area" (City of Green River amenity list, 1795 Bridger Dr.) is parked in _pending.json: rechecked 2026-11-22, Nominatim still has no Stratton Myers Park under any spelling and the address resolves only to the Bridger Drive midpoint. The city page gives no season, surface or price. Needs a geocodable venue or a city page that places the ice.',
+  'WY/Gillette':
+    'No rink added. Rechecked 2026-11-22: Campbell County Parks & Rec (ccprd.com now redirects to campbellcountywy.gov/2353) lists only two ice venues on its Ice Arenas page (/1795), Campbell County Ice Arena and Spirit Hall, both indoor, and its site search finds nothing for skating. The city GIS layer that showed an "Ice Rink" polygon (gisportal.gillettewy.gov PWParksPathsRecMS) now returns 404 on every REST path tried. Ask City Parks (307-686-5275) whether that polygon is a flooded rink.',
+  'WY/Riverton':
+    'No rink added. Rechecked 2026-11-22: the city Parks page (rivertonwy.gov/departments/public_works/operations_division/parks.php) lists park amenities with no ice rink (Jaycee Park has a pond). The only rink reports are County 10 (Dec. 2022, Tonkinfellar Plaza, R Recreation) and a June 2025 city feasibility study saying volunteers run a seasonal outdoor hockey rink; neither gives a current season or address. R Recreation posts only on Facebook (not read). Call the city (307-856-2227).',
   'WA/Everett':
     'No rink added. The Port of Everett’s seasonal Pacific Ice rink at Pacific Rim Plaza, Waterfront Place (1028 13th St.) is the only outdoor ice found, but its page (portofeverett.com/pacificice) now redirects to the TicketSpice home page, and the newest Port notice found is for 2023-24. An April 2026 grant agreement titled "2026 Waterfront Place Winter" names no rink. Angel of the Winds Arena’s Everett Community Ice Rink is indoor. Retry the Port’s news page in late November or call the Port. Checked 2026-11-22.',
   'OR/Klamath Falls':
@@ -186,12 +194,6 @@ export const PARTIAL = {
     'Kirrane Rink at Larz Anderson Park is parked in _pending.json: the town facility page gives the address but no town page says whether it opens for 2026–27, and design RFQs for a replacement rink went out in October 2025. brooklinerec.com site search returned nothing for skating or Kirrane. Checked 2026-11-21.',
   'MA/Somerville':
     'No rink added. The city site search (somervillema.gov) finds only 2012–13 notices for the Veterans Memorial rink and a second rink at 570 Somerville Ave., plus an undated RFP for operating the Founders Memorial rink. Nothing says whether either is outdoor or open in 2026–27. Checked 2026-11-21.',
-  'WY/Riverton':
-    'No rink added. County 10 (Dec. 2022) reports a seasonal outdoor rink at Tonkinfellar Plaza run by R Recreation, and a June 2025 city feasibility study says the outdoor hockey rink is run by association volunteers. No operator page was found: rivertonwy.gov site search returns nothing and its parks URL 404s, and R Recreation posts on Facebook (not read). Retry R Recreation or call the city (307-856-2227). Checked 2026-11-21.',
-  'WY/Gillette':
-    'No rink added. The city GIS layer of courts and fields (gisportal.gillettewy.gov, PWParksPathsRecMS/MapServer/3) has one polygon typed "Ice Rink" (OBJECTID 1889, ParkID 201110170940000000019), with no park name; the Parks layer query for that ParkID returned a server error. The city Parks page names no rink, the Campbell County Parks & Rec 2025-26 brochure on issuu did not render as text, and ccprd.com reset the connection. Spirit Hall and the Campbell County Ice Arena are indoor. Retry the brochure PDF or ask Parks (307-686-5275). Checked 2026-11-21.',
-  'WY/Sheridan':
-    'No rink added. Whitney Rink at the M&M’s Center (sheridanice.org) is the only rink found and is covered. An older Sheridan visitor listing names a Thorne-Rider Ice Rink, but the Sheridan Recreation District’s Thorne-Rider Park page lists no ice rink. Its 2026-27 Winter Program Guide PDF is over 10 MB and could not be read. Retry that guide or call the district (307-674-6421). Checked 2026-11-21.',
   'VT/Montpelier':
     'No rink added. Search results and Vermont Public stories describe The Rink at State Street on the Statehouse lawn (city with Montpelier Alive and volunteers), but neither montpelieralive.com/winter nor the city Recreation page (montpelier-vt.org/838) or Facilities list mentions it. Retry in December or call Recreation (802-225-8699). Checked 2026-11-21; rechecked the same day: montpelier-vt.org/1184/Rec-Facilities and /915/Rec-Center (open gym and pickleball at 55 Barre St.) mention no skating either.',
   'VT/Burlington':

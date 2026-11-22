@@ -3,8 +3,8 @@
     "places": 392,
     "done": 94,
     "partial": 46,
-    "closed": 50,
-    "todo": 202,
+    "closed": 51,
+    "todo": 201,
     "rinks": 210
   },
   "targets": [
@@ -3094,7 +3094,7 @@
       "place": "Gillette",
       "rinks": 0,
       "status": "partial",
-      "note": "No rink added. The city GIS layer of courts and fields (gisportal.gillettewy.gov, PWParksPathsRecMS/MapServer/3) has one polygon typed \"Ice Rink\" (OBJECTID 1889, ParkID 201110170940000000019), with no park name; the Parks layer query for that ParkID returned a server error. The city Parks page names no rink, the Campbell County Parks & Rec 2025-26 brochure on issuu did not render as text, and ccprd.com reset the connection. Spirit Hall and the Campbell County Ice Arena are indoor. Retry the brochure PDF or ask Parks (307-686-5275). Checked 2026-11-21."
+      "note": "No rink added. Rechecked 2026-11-22: Campbell County Parks & Rec (ccprd.com now redirects to campbellcountywy.gov/2353) lists only two ice venues on its Ice Arenas page (/1795), Campbell County Ice Arena and Spirit Hall, both indoor, and its site search finds nothing for skating. The city GIS layer that showed an \"Ice Rink\" polygon (gisportal.gillettewy.gov PWParksPathsRecMS) now returns 404 on every REST path tried. Ask City Parks (307-686-5275) whether that polygon is a flooded rink."
     },
     {
       "key": "WY/Rock Springs",
@@ -3109,8 +3109,8 @@
       "region": "WY",
       "place": "Sheridan",
       "rinks": 0,
-      "status": "partial",
-      "note": "No rink added. Whitney Rink at the M&M’s Center (sheridanice.org) is the only rink found and is covered. An older Sheridan visitor listing names a Thorne-Rider Ice Rink, but the Sheridan Recreation District’s Thorne-Rider Park page lists no ice rink. Its 2026-27 Winter Program Guide PDF is over 10 MB and could not be read. Retry that guide or call the district (307-674-6421). Checked 2026-11-21."
+      "status": "closed",
+      "note": "Checked 2026-11-22. The Sheridan Recreation District’s 2026/27 Winter Program Guide (sheridanrecreation.com/files/c6940b797, read in full as text) lists skiing, running and indoor programs and no ice rink or skating; its Thorne-Rider Park and Facilities pages list no rink either. The \"West Thorne-Rider Ice Rink\" appears only in a 2014 visitor listing. The town’s ice is Whitney Rink at the M&M’s Center, indoor, already covered."
     },
     {
       "key": "WY/Jackson",
@@ -3134,15 +3134,15 @@
       "place": "Riverton",
       "rinks": 0,
       "status": "partial",
-      "note": "No rink added. County 10 (Dec. 2022) reports a seasonal outdoor rink at Tonkinfellar Plaza run by R Recreation, and a June 2025 city feasibility study says the outdoor hockey rink is run by association volunteers. No operator page was found: rivertonwy.gov site search returns nothing and its parks URL 404s, and R Recreation posts on Facebook (not read). Retry R Recreation or call the city (307-856-2227). Checked 2026-11-21."
+      "note": "No rink added. Rechecked 2026-11-22: the city Parks page (rivertonwy.gov/departments/public_works/operations_division/parks.php) lists park amenities with no ice rink (Jaycee Park has a pond). The only rink reports are County 10 (Dec. 2022, Tonkinfellar Plaza, R Recreation) and a June 2025 city feasibility study saying volunteers run a seasonal outdoor hockey rink; neither gives a current season or address. R Recreation posts only on Facebook (not read). Call the city (307-856-2227)."
     },
     {
       "key": "WY/Green River",
       "region": "WY",
       "place": "Green River",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "Stratton Myers Park \"ice skating area\" (City of Green River amenity list, 1795 Bridger Dr.) is parked in _pending.json: rechecked 2026-11-22, Nominatim still has no Stratton Myers Park under any spelling and the address resolves only to the Bridger Drive midpoint. The city page gives no season, surface or price. Needs a geocodable venue or a city page that places the ice."
     }
   ]
 }
