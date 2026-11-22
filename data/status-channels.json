@@ -577,6 +577,30 @@
       "source": "https://millriverpark.org/the-park/cohen-skating-center/"
     },
     {
+      "id": "us-ia-ames-river-valley-park-figure",
+      "name": "River Valley Park Skating Rink",
+      "region": "IA",
+      "city": "Ames",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cityofames.org/My-Government/Departments/Parks-and-Recreation/Parks/River-Valley-Park"
+    },
+    {
+      "id": "us-ia-ames-river-valley-park-hockey",
+      "name": "River Valley Park Hockey Rink",
+      "region": "IA",
+      "city": "Ames",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cityofames.org/My-Government/Departments/Parks-and-Recreation/Parks/River-Valley-Park"
+    },
+    {
       "id": "us-ia-cedar-rapids-hughes-park",
       "name": "Hughes Park Ice Rink",
       "region": "IA",
@@ -647,6 +671,54 @@
       "verdict": "unknown",
       "why": "The operator page could not be read (HTTP 403).",
       "source": "https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/86/252?npage=2"
+    },
+    {
+      "id": "us-ia-marion-ice-loop",
+      "name": "Central Plaza Ice Loop",
+      "region": "IA",
+      "city": "Marion",
+      "kind": "refrigerated",
+      "maintainer": "city",
+      "weather_dependent": false,
+      "verdict": "yes",
+      "why": "The rink's own record records a channel: \"Weather hotline 319-200-1274\".",
+      "source": "https://www.cityofmarion.org/recreation/parks-recreation/ice-loop"
+    },
+    {
+      "id": "us-ia-marion-thomas-legion-park",
+      "name": "Thomas/Legion Park Ice Rink",
+      "region": "IA",
+      "city": "Marion",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "The operator page could not be read (HTTP 403).",
+      "source": "https://www.cityofmarion.org/recreation/parks-recreation/parks/park-amenities"
+    },
+    {
+      "id": "us-ia-mason-city-ray-rorick-park",
+      "name": "Ray Rorick Park Skating Rink",
+      "region": "IA",
+      "city": "Mason City",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"ice Report\".",
+      "source": "https://www.masoncity.net/48681/ray-rorick-park"
+    },
+    {
+      "id": "us-ia-sioux-city-cone-park",
+      "name": "Cone Park Ice Rink",
+      "region": "IA",
+      "city": "Sioux City",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.sioux-city.org/Facilities/Facility/Details/Cone-Park-39"
     },
     {
       "id": "us-id-coeur-d-alene-cda-on-ice",

@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 116,
-    "partial": 53,
-    "closed": 78,
-    "todo": 145,
-    "rinks": 238
+    "done": 120,
+    "partial": 54,
+    "closed": 79,
+    "todo": 139,
+    "rinks": 244
   },
   "targets": [
     {
@@ -588,16 +588,16 @@
       "key": "IA/Ames",
       "region": "IA",
       "place": "Ames",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {
       "key": "IA/Sioux City",
       "region": "IA",
       "place": "Sioux City",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -605,15 +605,15 @@
       "region": "IA",
       "place": "Council Bluffs",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. A search of councilbluffs-ia.gov for \"ice skating\" and \"rink\" finds only skate parks (Broadway, Cochran, Manawa City Park skate elements) and no ice rink. The CVB's winter-activities page (unleashcb.com) sends skaters across the river to the Skate Ribbon in Omaha and names no rink in Council Bluffs."
     },
     {
       "key": "IA/Mason City",
       "region": "IA",
       "place": "Mason City",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -621,15 +621,15 @@
       "region": "IA",
       "place": "Cedar Falls",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The only city source is the Jan–Mar 2023 Currents newsletter (cedarfalls.com Archive ADID=12691), which says parks staff build an outdoor rink in Gateway Park (Lincoln St & Main St). The Sept. 2025 city Park Book lists no rink at Gateway Park, and no current city page confirms one for 2026–27. Retry the Recreation pages or ask the Rec Center. Checked 2026-11-22."
     },
     {
       "key": "IA/Marion",
       "region": "IA",
       "place": "Marion",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {

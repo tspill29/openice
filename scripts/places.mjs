@@ -194,6 +194,8 @@ export const CLOSED = {
     'Checked 2026-11-21. The city’s ice is The River’s Edge, 700 W. River Dr., which is indoor. The Vander Veer Botanical Park page mentions the lagoon only for fishing; lagoon skating appears only in 2021 radio reports, with no current city page behind it.',
   'IA/Waterloo':
     'Checked 2026-11-21. Waterloo Leisure Services lists only Young Arena (indoor, 125 Commercial St.) for skating; no city page lists outdoor ice. Most "Waterloo outdoor rink" results are Waterloo, Ontario.',
+  'IA/Council Bluffs':
+    'Checked 2026-11-22. A search of councilbluffs-ia.gov for "ice skating" and "rink" finds only skate parks (Broadway, Cochran, Manawa City Park skate elements) and no ice rink. The CVB\'s winter-activities page (unleashcb.com) sends skaters across the river to the Skate Ribbon in Omaha and names no rink in Council Bluffs.',
   'OR/Portland':
     'Checked 2026-11-21. Lloyd Center, the only permanent rink in the city (indoor), closed in Aug. 2026 (KPTV, Aug. 8, 2026). The seasonal downtown Portland Winter Ice Rink on Naito Parkway ran in 2023-24 and 2024-25, but its site, wintericerinkpdx.com, is now a parked domain and no 2026-27 season was found. OMSI On Ice (Nov. 14, 2026 to Jan. 3, 2027) is indoor synthetic ice. No Portland Parks page listing outdoor ice was found.',
   'OR/Eugene':
@@ -316,6 +318,8 @@ export const PARTIAL = {
     'No rink added yet. Search summaries say the city’s Parks & Recreation Facilities PDF (pocatello.gov/DocumentCenter/View/3275) lists a winter-only ice rink at Oak St. and Yellowstone Ave. (Westello), but the PDF returns the city’s 404 page, so the listing could not be read. Retry that PDF or ask Parks & Rec (208-234-6232). The nearby Chubbuck rink is a different city. Checked 2026-11-21.',
   'IA/Des Moines':
     'Brenton Skating Plaza and Greenwood Park pond are in. Older round-ups also name MacRae Park and Witmer Park ponds, but the city’s ice-skating page now names only Greenwood and Brenton. Checked 2026-11-21.',
+  'IA/Cedar Falls':
+    'No rink added. The only city source is the Jan–Mar 2023 Currents newsletter (cedarfalls.com Archive ADID=12691), which says parks staff build an outdoor rink in Gateway Park (Lincoln St & Main St). The Sept. 2025 city Park Book lists no rink at Gateway Park, and no current city page confirms one for 2026–27. Retry the Recreation pages or ask the Rec Center. Checked 2026-11-22.',
   'IA/Iowa City':
     'City Park ponds and Terry Trueblood lake are in. A downtown Ped Mall rink (Iowa City Downtown District) shows up only in undated listings; its thinkiowacity.com page now 404s. Checked 2026-11-21.',
   'CT/New Haven':

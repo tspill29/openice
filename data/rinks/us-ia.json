@@ -1,6 +1,74 @@
 {
   "rinks": [
     {
+      "id": "us-ia-ames-river-valley-park-figure",
+      "name": "River Valley Park Skating Rink",
+      "kind": "unknown",
+      "lat": 42.03224,
+      "lon": -93.59455,
+      "address": "725 E 13th St",
+      "city": "Ames",
+      "region": "IA",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "skate_rental": false,
+      "cost": "unknown",
+      "hours_note": "Park hours 6 am – 10:30 pm daily; the rink is open weather permitting.",
+      "maintainer": "city",
+      "phone": "515-239-5350",
+      "url": "https://www.cityofames.org/My-Government/Departments/Parks-and-Recreation/Parks/River-Valley-Park",
+      "notes": "The figure-skating one of the park’s two portable rinks. Portable rink set up in winter on the south side of 13th Street, open weather permitting. No skate rentals or concessions.",
+      "sources": [
+        {
+          "name": "City of Ames Parks and Recreation — River Valley Park",
+          "url": "https://www.cityofames.org/My-Government/Departments/Parks-and-Recreation/Parks/River-Valley-Park",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ia-ames-river-valley-park-hockey",
+      "name": "River Valley Park Hockey Rink",
+      "kind": "unknown",
+      "lat": 42.03224,
+      "lon": -93.59455,
+      "address": "725 E 13th St",
+      "city": "Ames",
+      "region": "IA",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "skate_rental": false,
+      "cost": "unknown",
+      "hours_note": "Park hours 6 am – 10:30 pm daily; the rink is open weather permitting.",
+      "maintainer": "city",
+      "phone": "515-239-5350",
+      "url": "https://www.cityofames.org/My-Government/Departments/Parks-and-Recreation/Parks/River-Valley-Park",
+      "notes": "The hockey one of the park’s two portable rinks. Portable rink set up in winter on the south side of 13th Street, open weather permitting. No skate rentals or concessions.",
+      "sources": [
+        {
+          "name": "City of Ames Parks and Recreation — River Valley Park",
+          "url": "https://www.cityofames.org/My-Government/Departments/Parks-and-Recreation/Parks/River-Valley-Park",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-ia-cedar-rapids-hughes-park",
       "name": "Hughes Park Ice Rink",
       "kind": "unknown",
@@ -201,6 +269,141 @@
           "name": "City of Iowa City Parks — Terry Trueblood Recreation Area",
           "url": "https://www.icgov.org/Home/Components/FacilityDirectory/FacilityDirectory/86/252?npage=2",
           "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ia-marion-ice-loop",
+      "name": "Central Plaza Ice Loop",
+      "kind": "refrigerated",
+      "lat": 42.03321,
+      "lon": -91.59915,
+      "address": "1001 7th Avenue",
+      "city": "Marion",
+      "region": "IA",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "skate_rental": true,
+      "cost": "unknown",
+      "cost_note": "The page prices skate rental only: $8 a pair for ages 5 and up, free for 4 and under. It gives no price for skating itself.",
+      "hours_note": "Season Nov. 28, 2026 to February 2027. Open daily for skating, ice permitting. The Skate Shack (rentals, warming house) is staffed Wed–Thu 5–8 pm, Fri 5–9 pm, Sat noon–9 pm and Sun noon–6 pm, and is closed Mon–Tue. Closes at 60–65°F, and when it is under 5°F or the wind chill is below 0°F; opens at sundown at 55–59°F. Weather hotline 319-200-1274.",
+      "maintainer": "city",
+      "phone": "319-447-3590",
+      "url": "https://www.cityofmarion.org/recreation/parks-recreation/ice-loop",
+      "notes": "A refrigerated skating loop in the Central Plaza in Uptown Marion. Concessions, a warming house in the Depot and fire pits are available when the Skate Shack is open.",
+      "sources": [
+        {
+          "name": "City of Marion Parks & Recreation — Ice Loop",
+          "url": "https://www.cityofmarion.org/recreation/parks-recreation/ice-loop",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ia-marion-thomas-legion-park",
+      "name": "Thomas/Legion Park Ice Rink",
+      "kind": "unknown",
+      "lat": 42.02924,
+      "lon": -91.61173,
+      "address": "343 Marion Blvd",
+      "city": "Marion",
+      "region": "IA",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.cityofmarion.org/recreation/parks-recreation/parks/park-amenities",
+      "notes": "The city’s park list names an ice rink among Thomas/Legion Park’s amenities, along with a sledding hill and restrooms. It gives no hours or other details.",
+      "sources": [
+        {
+          "name": "City of Marion Parks & Recreation — Park Amenities",
+          "url": "https://www.cityofmarion.org/recreation/parks-recreation/parks/park-amenities",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ia-mason-city-ray-rorick-park",
+      "name": "Ray Rorick Park Skating Rink",
+      "kind": "unknown",
+      "lat": 43.1395,
+      "lon": -93.22199,
+      "address": "1090 15th St SW",
+      "city": "Mason City",
+      "region": "IA",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "Park hours 6 am – 11 pm.",
+      "maintainer": "city",
+      "url": "https://www.masoncity.net/48681/ray-rorick-park",
+      "notes": "The city lists Ray Rorick Park under hockey and ice skating, and the park page says it has a skating rink. It says nothing more about the rink.",
+      "sources": [
+        {
+          "name": "City of Mason City Parks — Ray Rorick Park",
+          "url": "https://www.masoncity.net/48681/ray-rorick-park",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "City of Mason City Recreation — Hockey/Ice Skating",
+          "url": "https://www.masoncity.net/48945/hockeyice-skating",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ia-sioux-city-cone-park",
+      "name": "Cone Park Ice Rink",
+      "kind": "unknown",
+      "lat": 42.44168,
+      "lon": -96.35985,
+      "address": "3800 Line Drive",
+      "city": "Sioux City",
+      "region": "IA",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "712-279-6126",
+      "url": "https://www.sioux-city.org/Facilities/Facility/Details/Cone-Park-39",
+      "notes": "A 5,400 sq ft winter skating rink beside the Cone Park tubing hill, with a lodge, concessions and an outdoor fire pit. In summer the same pad is a splash pad.",
+      "sources": [
+        {
+          "name": "City of Sioux City — Cone Park",
+          "url": "https://www.sioux-city.org/Facilities/Facility/Details/Cone-Park-39",
+          "retrieved": "2026-11-22"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",
