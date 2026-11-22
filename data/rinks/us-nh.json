@@ -124,6 +124,275 @@
         }
       ],
       "status": "seasonal"
+    },
+    {
+      "id": "us-nh-keene-robin-hood-park-pond",
+      "name": "Robin Hood Park Pond",
+      "kind": "pond",
+      "lat": 42.93988,
+      "lon": -72.26342,
+      "address": "55 Reservoir Street",
+      "city": "Keene",
+      "region": "NH",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://keenenh.gov/wp-content/uploads/2025/03/2025_01_16_City_Council_Minutes_Adopted.pdf",
+      "notes": "The city opens the pond when it is cold enough and drills it daily to measure the ice; \"thin ice\" signs mean it is not safe. The newest city record of an opening is January 2025.",
+      "sources": [
+        {
+          "name": "City of Keene — City Council minutes, Jan. 16, 2025",
+          "url": "https://keenenh.gov/wp-content/uploads/2025/03/2025_01_16_City_Council_Minutes_Adopted.pdf",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "Visit NH (NH Division of Travel & Tourism) — Ice Skating",
+          "url": "https://www.visitnh.gov/things-to-do/winter-activities/ice-skating",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nh-laconia-memorial-park",
+      "name": "Memorial Park Ice Skating Rink",
+      "kind": "unknown",
+      "lat": 43.51922,
+      "lon": -71.47392,
+      "city": "Laconia",
+      "region": "NH",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "603-524-5046",
+      "url": "https://www.laconianh.gov/1041/Memorial-Park",
+      "notes": "A city rink in Memorial Park on Laconia’s South End, beside a sledding hill. Read on 2026-11-22, the city page still said the rink was closed for the season, carried over from last winter; call Parks & Rec for ice conditions.",
+      "sources": [
+        {
+          "name": "City of Laconia Parks & Recreation — Memorial Park",
+          "url": "https://www.laconianh.gov/1041/Memorial-Park",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nh-manchester-dorrs-pond",
+      "name": "Dorrs Pond",
+      "kind": "pond",
+      "lat": 43.01532,
+      "lon": -71.45483,
+      "address": "156 Hooksett Rd",
+      "city": "Manchester",
+      "region": "NH",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "warming_house": true,
+      "restrooms": true,
+      "cost": "free",
+      "cost_note": "The city says the pond is cleared for skating free of charge.",
+      "hours_note": "Sunrise to sunset; the warming hut keeps seasonal hours.",
+      "maintainer": "city",
+      "phone": "603-624-6444",
+      "url": "https://www.manchesternh.gov/Mobile-App/Activities-Amenities/Item/16167",
+      "notes": "In Livingston Park. Weather permitting, the city clears the snow off the pond; call Parks & Rec to ask whether the ice is \"safe to skate on.\" Parking off Red Coat Lane; the warming hut has a wood stove.",
+      "sources": [
+        {
+          "name": "City of Manchester Parks, Recreation & Cemetery — Ice Skating",
+          "url": "https://www.manchesternh.gov/Mobile-App/Activities-Amenities/Item/16167",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "City of Manchester — Dorrs Pond",
+          "url": "https://www.manchesternh.gov/Mobile-App/City-Places/Item/16223",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nh-nashua-four-corners",
+      "name": "Four Corners Rink",
+      "kind": "unknown",
+      "lat": 42.7687,
+      "lon": -71.47302,
+      "address": "Sargent Avenue (behind Holman Stadium)",
+      "city": "Nashua",
+      "region": "NH",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "General skate 11 am–4:30 pm and 6–10 pm, no hockey. Hockey before 11 am and 4:30–6 pm.",
+      "maintainer": "city",
+      "phone": "603-589-3370",
+      "url": "https://www.nashuanh.gov/1464/Ice-Skating-Rink--Seasonal",
+      "notes": "Shared between general skating and hockey by posted hours; the city asks skaters to keep to them. Nashua says all its rinks are outdoor, no rentals are provided, and an open rink may close for a while in warm weather.",
+      "sources": [
+        {
+          "name": "City of Nashua Parks & Recreation — Ice Skating Rink (Seasonal)",
+          "url": "https://www.nashuanh.gov/1464/Ice-Skating-Rink--Seasonal",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "City of Nashua Facilities — Four Corners",
+          "url": "https://nashuanh.gov/facilities/facility/details/Four-Corners-11",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nh-nashua-labine-park",
+      "name": "Labine Park Rink",
+      "kind": "unknown",
+      "lat": 42.74357,
+      "lon": -71.47829,
+      "address": "Cleveland Street",
+      "city": "Nashua",
+      "region": "NH",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "11 am–10 pm.",
+      "maintainer": "city",
+      "phone": "603-589-3370",
+      "url": "https://www.nashuanh.gov/1464/Ice-Skating-Rink--Seasonal",
+      "notes": "Ice hockey only at this rink, per the city. Nashua says all its rinks are outdoor, no rentals are provided, and an open rink may close for a while in warm weather.",
+      "sources": [
+        {
+          "name": "City of Nashua Parks & Recreation — Ice Skating Rink (Seasonal)",
+          "url": "https://www.nashuanh.gov/1464/Ice-Skating-Rink--Seasonal",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "City of Nashua — New Rules for Outdoor Ice Rinks (Jan. 14, 2025 notice)",
+          "url": "https://www.nashuanh.gov/CivicAlerts.aspx?AID=2393&ARC=3475",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nh-nashua-roby-park",
+      "name": "Roby Park Rink",
+      "kind": "unknown",
+      "lat": 42.70469,
+      "lon": -71.46487,
+      "address": "Spit Brook Road",
+      "city": "Nashua",
+      "region": "NH",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "pickup": false,
+      "cost": "unknown",
+      "hours_note": "General skate 10 am–8 pm.",
+      "maintainer": "city",
+      "phone": "603-589-3370",
+      "url": "https://www.nashuanh.gov/1464/Ice-Skating-Rink--Seasonal",
+      "notes": "No ice hockey at this rink at any time, a rule the city brought in in January 2025 over hockey played outside posted hours. Nashua says all its rinks are outdoor, no rentals are provided, and an open rink may close for a while in warm weather.",
+      "sources": [
+        {
+          "name": "City of Nashua Parks & Recreation — Ice Skating Rink (Seasonal)",
+          "url": "https://www.nashuanh.gov/1464/Ice-Skating-Rink--Seasonal",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "City of Nashua — New Rules for Outdoor Ice Rinks (Jan. 14, 2025 notice)",
+          "url": "https://www.nashuanh.gov/CivicAlerts.aspx?AID=2393&ARC=3475",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nh-portsmouth-puddle-dock-pond",
+      "name": "Labrie Family Skate at Puddle Dock Pond",
+      "kind": "refrigerated",
+      "lat": 43.07596,
+      "lon": -70.75338,
+      "address": "14 Hancock Street",
+      "city": "Portsmouth",
+      "region": "NH",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "skate_rental": true,
+      "pickup": true,
+      "cost": "fee",
+      "cost_note": "Public skating $16 for nonmembers 5 and up, $8 for members and active-duty military, under 5 free. Pick-up pond hockey $16 (16 and up, 20 players, 5-on-5). Skate rental $6. Tickets for the week go on sale Sundays at 5 pm.",
+      "hours_note": "Public sessions run 1.5–2 hours on the weekly schedule. Target opening Nov. 27, 2026, weather permitting.",
+      "maintainer": "private",
+      "phone": "603-422-0600",
+      "url": "https://www.strawberybanke.org/skate",
+      "notes": "An outdoor rink on the grounds of Strawbery Banke Museum; check in at the Yerdon Visitors Center. Daily public skating, adaptive ice time, lessons and pick-up pond hockey.",
+      "sources": [
+        {
+          "name": "Strawbery Banke Museum — Labrie Family Skate at Puddle Dock Pond",
+          "url": "https://www.strawberybanke.org/skate",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "Strawbery Banke Museum — Skating Rates",
+          "url": "https://www.strawberybanke.org/skating-rates",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "Strawbery Banke Museum — Ice Schedule",
+          "url": "https://www.strawberybanke.org/ice-schedule",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
     }
   ]
 }

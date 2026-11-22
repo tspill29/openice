@@ -74,6 +74,8 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'NH/Dover':
+    'Checked 2026-11-22. The Recreation pages (dover.nh.gov/government/city-operations/recreation and /arena) list one ice facility, the Dover Ice Arena (110 Portland Ave.), a year-round indoor twin-sheet arena with public skate. No outdoor rink is listed. A dover.nh.gov search for outdoor skating found only master-plan ideas (a temporary rink at Guppey Park, Willand Pond in the 2000 plan), nothing the city runs.',
   'ID/Moscow':
     'Checked 2026-11-22. The City of Moscow homepage and Recreation page (ci.moscow.id.us/1081/Recreation) list the Hamilton Indoor Recreation Center and field schedules, with no ice rink or skating. The only ice found is the Palouse Ice Rink, which tourism and county listings (not read in full) describe as indoor and a roller rink in summer.',
   'ID/Twin Falls':

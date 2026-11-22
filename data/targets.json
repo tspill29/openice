@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 99,
+    "done": 104,
     "partial": 48,
-    "closed": 56,
-    "todo": 189,
-    "rinks": 217
+    "closed": 57,
+    "todo": 183,
+    "rinks": 224
   },
   "targets": [
     {
@@ -1852,16 +1852,16 @@
       "key": "NH/Manchester",
       "region": "NH",
       "place": "Manchester",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "NH/Nashua",
       "region": "NH",
       "place": "Nashua",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 3,
+      "status": "done",
       "note": null
     },
     {
@@ -1876,16 +1876,16 @@
       "key": "NH/Keene",
       "region": "NH",
       "place": "Keene",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "NH/Portsmouth",
       "region": "NH",
       "place": "Portsmouth",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -1893,15 +1893,15 @@
       "region": "NH",
       "place": "Dover",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The Recreation pages (dover.nh.gov/government/city-operations/recreation and /arena) list one ice facility, the Dover Ice Arena (110 Portland Ave.), a year-round indoor twin-sheet arena with public skate. No outdoor rink is listed. A dover.nh.gov search for outdoor skating found only master-plan ideas (a temporary rink at Guppey Park, Willand Pond in the 2000 plan), nothing the city runs."
     },
     {
       "key": "NH/Laconia",
       "region": "NH",
       "place": "Laconia",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
