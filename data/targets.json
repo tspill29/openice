@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 111,
-    "partial": 50,
-    "closed": 69,
-    "todo": 162,
-    "rinks": 231
+    "done": 114,
+    "partial": 52,
+    "closed": 70,
+    "todo": 156,
+    "rinks": 235
   },
   "targets": [
     {
@@ -1188,16 +1188,16 @@
       "key": "MI/Grand Rapids",
       "region": "MI",
       "place": "Grand Rapids",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "MI/Ann Arbor",
       "region": "MI",
       "place": "Ann Arbor",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -1205,15 +1205,15 @@
       "region": "MI",
       "place": "Lansing",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The only reports of a city-flooded rink at Washington Park (2516 S. Washington Ave., 55 x 90 ft, free, no hockey) are undated Fox47/WILX stories, now 404; no lansingmi.gov page was found (its site search returns 404). The downtown Reutter Park rink is synthetic ice per a Downtown Lansing Inc. repost of a Lansing State Journal story, so it does not belong in an ice dataset. Choose Lansing lists only indoor rinks and Meridian Township / DeWitt ponds outside the city. Checked 2026-11-22."
     },
     {
       "key": "MI/Traverse City",
       "region": "MI",
       "place": "Traverse City",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {
@@ -1221,16 +1221,16 @@
       "region": "MI",
       "place": "Marquette",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "Reynolds Athletic Field rink is written up from the city Parks page but parked in _pending.json: no geocode under any name tried. Search results describe a Dec. 2025 city notice naming two more rinks (NE corner of Spring and 7th St., and Tourist Park Campground), but that notice and every other marquettemi.gov rink post tried now 404, so neither was added. Ask Parks & Rec (906-228-0460). Checked 2026-11-22."
     },
     {
       "key": "MI/Kalamazoo",
       "region": "MI",
       "place": "Kalamazoo",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. No City of Kalamazoo page lists outdoor ice. Arcadia Creek Festival Place, the downtown plaza, is fenced and closed to the public for a renovation starting after Labor Day 2026 (city news release, Mar. 9, 2026). The BIGGBY COFFEE Ice Cube (5076 Sports Dr.) and Lawson Ice Arena are indoor. Discover Kalamazoo’s ice-skating pages now 404, and kalamazoocity.org site search returned its 404 page. The Millennium Park rink is in Portage, a different city. Call 311 / 269-337-8000 to confirm."
     },
     {
       "key": "MI/Flint",

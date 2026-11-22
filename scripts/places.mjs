@@ -74,6 +74,8 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'MI/Kalamazoo':
+    'Checked 2026-11-22. No City of Kalamazoo page lists outdoor ice. Arcadia Creek Festival Place, the downtown plaza, is fenced and closed to the public for a renovation starting after Labor Day 2026 (city news release, Mar. 9, 2026). The BIGGBY COFFEE Ice Cube (5076 Sports Dr.) and Lawson Ice Arena are indoor. Discover Kalamazoo’s ice-skating pages now 404, and kalamazoocity.org site search returned its 404 page. The Millennium Park rink is in Portage, a different city. Call 311 / 269-337-8000 to confirm.',
   'MA/Lowell':
     'Checked 2026-11-22. The DCR rink list (mass.gov/ice-skating/locations) has one Lowell entry, the John J. Janas Memorial Rink (382 Douglas Rd.), a DCR rink with a party room and skate rentals generally known to be enclosed; its page does not say outdoor. Lowell Recreation (lowellma.myrec.com) lists no skating, and the Jan. 28, 2026 Board of Parks minutes mention only a deck-hockey rink at Highland Park. No city outdoor ice or pond page found. Recreation: 978-674-4175.',
   'MA/Framingham':
@@ -216,6 +218,10 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'MI/Lansing':
+    'No rink added. The only reports of a city-flooded rink at Washington Park (2516 S. Washington Ave., 55 x 90 ft, free, no hockey) are undated Fox47/WILX stories, now 404; no lansingmi.gov page was found (its site search returns 404). The downtown Reutter Park rink is synthetic ice per a Downtown Lansing Inc. repost of a Lansing State Journal story, so it does not belong in an ice dataset. Choose Lansing lists only indoor rinks and Meridian Township / DeWitt ponds outside the city. Checked 2026-11-22.',
+  'MI/Marquette':
+    'Reynolds Athletic Field rink is written up from the city Parks page but parked in _pending.json: no geocode under any name tried. Search results describe a Dec. 2025 city notice naming two more rinks (NE corner of Spring and 7th St., and Tourist Park Campground), but that notice and every other marquettemi.gov rink post tried now 404, so neither was added. Ask Parks & Rec (906-228-0460). Checked 2026-11-22.',
   'IN/Hammond':
     'No rink added. The city parks page (gohammond.com/parks, read 2026-11-22) lists "Ice Skating" and a warming house among Pulaski Park’s amenities (139th St. & Sheffield Ave.), with no season, hours or price. The city’s "Pulaski Park Ice Rink Now Open" post is undated in search and now 404s. A ConstructConnect listing for Pulaski Park Site Improvements (bid June 11, 2026, awarded) says the project redevelops "the existing ice rink and pool area into a skate park and mini pitch soccer fields". Ask Hammond Parks (219-853-6378) whether the rink survives this winter.',
   'ID/Hailey':

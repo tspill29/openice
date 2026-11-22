@@ -1129,6 +1129,18 @@
       "source": "https://portlandmaine.gov/ice-skating"
     },
     {
+      "id": "us-mi-ann-arbor-buhr-park",
+      "name": "Buhr Park Outdoor Ice Arena",
+      "region": "MI",
+      "city": "Ann Arbor",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-pool-and-ice-arena/"
+    },
+    {
       "id": "us-mi-detroit-campus-martius",
       "name": "The Rink at Campus Martius Park",
       "region": "MI",
@@ -1151,6 +1163,18 @@
       "verdict": "unknown",
       "why": "No operator page in the dataset, so nothing was checked. Not a finding either way.",
       "source": null
+    },
+    {
+      "id": "us-mi-grand-rapids-rosa-parks-circle",
+      "name": "Rosa Parks Circle Ice Rink",
+      "region": "MI",
+      "city": "Grand Rapids",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "The rink's own record records a channel: \"hotline 616-456-3699\".",
+      "source": "https://www.grandrapidsmi.gov/departments/parks-recreation/recreation/rosa-parks-circle-ice-rink/"
     },
     {
       "id": "us-mi-harrison-township-lake-st-clair",
@@ -1187,6 +1211,30 @@
       "verdict": "unknown",
       "why": "No operator page in the dataset, so nothing was checked. Not a finding either way.",
       "source": null
+    },
+    {
+      "id": "us-mi-traverse-city-fm-park",
+      "name": "F&M Park Ice Rink",
+      "region": "MI",
+      "city": "Traverse City",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.traversecitymi.gov/community/recreation-directory/ice-skating-rinks/"
+    },
+    {
+      "id": "us-mi-traverse-city-thirlby-field",
+      "name": "Thirlby Field Ice Rink",
+      "region": "MI",
+      "city": "Traverse City",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.traversecitymi.gov/community/recreation-directory/ice-skating-rinks/"
     },
     {
       "id": "us-mn-minneapolis-40th-street",

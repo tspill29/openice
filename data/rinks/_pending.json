@@ -123,6 +123,34 @@
       ]
     },
     {
+      "id": "us-mi-marquette-reynolds-field",
+      "name": "Reynolds Athletic Field Ice Rink",
+      "address": "Presque Isle Ave and Wright Street",
+      "city": "Marquette",
+      "region": "MI",
+      "country": "US",
+      "blocked_on": "Not in OpenStreetMap as \"Reynolds Athletic Field\", \"Reynolds Athletic Fields\", \"Reynolds Field\" or \"Reynolds Park\" in Marquette, and \"Presque Isle Avenue & Wright Street, Marquette\" returns nothing. The city gives no street address; needs a geocodable venue or address.",
+      "timezone": "America/Detroit",
+      "q": "Reynolds Athletic Field, Marquette, Michigan",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "906-228-0460",
+      "notes": "A lighted outdoor rink at the city’s Reynolds ballfield complex, off Presque Isle Avenue. The city page gives no season, hours or price.",
+      "url": "https://marquettemi.gov/community-services/parks-and-recreation/",
+      "sources": [
+        {
+          "name": "City of Marquette — Parks and Recreation",
+          "url": "https://marquettemi.gov/community-services/parks-and-recreation/",
+          "retrieved": "2026-11-22"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-mt-butte-centerville-park",
       "name": "Centerville Park",
       "address": "North Main and Mullin streets",

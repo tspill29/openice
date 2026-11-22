@@ -24,6 +24,33 @@ const HOUR_DETROIT = {
   retrieved: RETRIEVED,
 };
 
+// Batch 2 (2026-11-22): each from the operator's own page, read that day.
+const READ_2 = '2026-11-22';
+
+const GR_PARKS = {
+  name: 'City of Grand Rapids Parks & Recreation — Rosa Parks Circle Ice Rink',
+  url: 'https://www.grandrapidsmi.gov/departments/parks-recreation/recreation/rosa-parks-circle-ice-rink/',
+  retrieved: READ_2,
+};
+
+const A2_BUHR = {
+  name: 'City of Ann Arbor Parks & Recreation — Buhr Park Pool & Ice Arena',
+  url: 'https://www.a2gov.org/parks-and-recreation/parks-and-places/buhr-pool-and-ice-arena/',
+  retrieved: READ_2,
+};
+
+const TC_RINKS = {
+  name: 'City of Traverse City — Ice Skating Rinks',
+  url: 'https://www.traversecitymi.gov/community/recreation-directory/ice-skating-rinks/',
+  retrieved: READ_2,
+};
+
+const MQT_PARKS = {
+  name: 'City of Marquette — Parks and Recreation',
+  url: 'https://marquettemi.gov/community-services/parks-and-recreation/',
+  retrieved: READ_2,
+};
+
 const records = [
   {
     id: 'us-mi-detroit-campus-martius',
@@ -124,6 +151,93 @@ const records = [
     sources: [HOUR_DETROIT],
     status: 'unverified',
   },
+  {
+    id: 'us-mi-grand-rapids-rosa-parks-circle',
+    name: 'Rosa Parks Circle Ice Rink',
+    address: '135 Monroe Center St NW',
+    city: 'Grand Rapids',
+    q: 'Rosa Parks Circle, Grand Rapids, Michigan',
+    kind: 'unknown',
+    sheets: 1,
+    boards: 'none',
+    skate_rental: true,
+    restrooms: true,
+    cost: 'fee',
+    cost_note:
+      'Adults $6, under-18s $3, skate rental included. A 10-punch card is $22 (a youth visit is one punch, an adult two). Sharpening $6.',
+    hours_note:
+      'Opens Friday, Dec. 4, 2026, weather permitting. 90-minute sessions from 11 am (10 am Fri–Sat) to 8:30 pm (9:30 pm Fri–Sat). Closure hotline 616-456-3699.',
+    maintainer: 'city',
+    phone: '616-456-3696',
+    notes:
+      'The city’s staffed downtown rink, run by Grand Rapids Parks & Recreation. Rental skates are hockey-style only, skating aids are free, and wheelchairs are welcome on the ice.',
+    url: GR_PARKS.url,
+    sources: [GR_PARKS],
+    status: 'seasonal',
+  },
+  {
+    id: 'us-mi-ann-arbor-buhr-park',
+    name: 'Buhr Park Outdoor Ice Arena',
+    address: '2751 Packard Road',
+    city: 'Ann Arbor',
+    q: 'Buhr Park, Ann Arbor, Michigan',
+    kind: 'unknown',
+    sheets: 1,
+    boards: 'full',
+    skate_rental: true,
+    pickup: true,
+    stick_and_puck: true,
+    cost: 'fee',
+    cost_note:
+      'Open skate: adults $6, seniors and youth $5, 3 and under free; rental $3. Sticks & Pucks and drop-in hockey $8 adult, $7 senior or youth, goalies free.',
+    hours_note: 'Scheduled to open Sunday, Nov. 15, 2026, weather permitting. Open skate most days at midday; check the city schedule.',
+    maintainer: 'city',
+    phone: '734-794-6234',
+    notes:
+      'A covered, open-air, regulation-size rink with outdoor heaters, home to the city’s adult draft hockey league. Veterans Memorial Ice Arena is closed for 2026–27, so this is the city’s only ice this season.',
+    url: A2_BUHR.url,
+    sources: [A2_BUHR],
+    status: 'seasonal',
+  },
+  {
+    id: 'us-mi-traverse-city-thirlby-field',
+    name: 'Thirlby Field Ice Rink',
+    address: '14th and Pine Street',
+    city: 'Traverse City',
+    q: 'Thirlby Field, Traverse City, Michigan',
+    kind: 'unknown',
+    sheets: 1,
+    boards: 'none',
+    lights: true,
+    cost: 'free',
+    hours_note: 'Generally mid-January to early March, weather permitting. Lights go off at 9 pm.',
+    maintainer: 'city',
+    phone: '231-922-4700',
+    notes: 'One of the two free rinks the city makes each winter. Helmets are suggested; skate at your own risk.',
+    url: TC_RINKS.url,
+    sources: [TC_RINKS],
+    status: 'seasonal',
+  },
+  {
+    id: 'us-mi-traverse-city-fm-park',
+    name: 'F&M Park Ice Rink',
+    address: 'State Street between Railroad and Hope',
+    city: 'Traverse City',
+    q: 'F&M Park, Traverse City, Michigan',
+    kind: 'unknown',
+    sheets: 1,
+    boards: 'none',
+    lights: true,
+    warming_house: false,
+    cost: 'free',
+    hours_note: 'Generally mid-January to early March, weather permitting. Lights go off at 9 pm.',
+    maintainer: 'city',
+    phone: '231-922-4700',
+    notes: 'A free city rink with no warming house. Helmets are suggested; skate at your own risk.',
+    url: TC_RINKS.url,
+    sources: [TC_RINKS],
+    status: 'seasonal',
+  },
 ];
 
 export const region = {
@@ -132,5 +246,30 @@ export const region = {
   country: 'US',
   timezone: 'America/Detroit',
   records,
-  pending: [],
+  pending: [
+    {
+      id: 'us-mi-marquette-reynolds-field',
+      name: 'Reynolds Athletic Field Ice Rink',
+      address: 'Presque Isle Ave and Wright Street',
+      city: 'Marquette',
+      region: 'MI',
+      country: 'US',
+      blocked_on:
+        'Not in OpenStreetMap as "Reynolds Athletic Field", "Reynolds Athletic Fields", "Reynolds Field" or "Reynolds Park" in Marquette, and "Presque Isle Avenue & Wright Street, Marquette" returns nothing. The city gives no street address; needs a geocodable venue or address.',
+      timezone: 'America/Detroit',
+      q: 'Reynolds Athletic Field, Marquette, Michigan',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'none',
+      lights: true,
+      cost: 'unknown',
+      maintainer: 'city',
+      phone: '906-228-0460',
+      notes:
+        'A lighted outdoor rink at the city’s Reynolds ballfield complex, off Presque Isle Avenue. The city page gives no season, hours or price.',
+      url: MQT_PARKS.url,
+      sources: [MQT_PARKS],
+      status: 'seasonal',
+    },
+  ],
 };
