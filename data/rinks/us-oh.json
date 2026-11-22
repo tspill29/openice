@@ -112,6 +112,46 @@
       "status": "seasonal"
     },
     {
+      "id": "us-oh-cuyahoga-falls-downtown",
+      "name": "Downtown Cuyahoga Falls Ice Skating Rink",
+      "kind": "unknown",
+      "lat": 41.13499,
+      "lon": -81.48268,
+      "address": "2085 Front St.",
+      "city": "Cuyahoga Falls",
+      "region": "OH",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "stick_and_puck": false,
+      "cost": "free",
+      "cost_note": "Admission free for everyone. Skate rental $5 (youth 1 to adult 13). Card only (Visa, MasterCard, Discover) — no cash in 2026/27. No skate sharpening.",
+      "season": {
+        "opens": "11-28",
+        "closes": "02-15"
+      },
+      "hours_note": "2026/27: opens Nov. 28 (12–8 pm). Fri 3–8 pm, Sat–Sun 12–8 pm; rentals end 15 minutes before close. Holiday break Dec. 18 – Jan. 4 daily 12–8 pm; Dec. 24 and 31 10 am–4 pm; closed Dec. 25 and Jan. 1; open Jan. 18 and Feb. 15 (tentative last day) 12–8 pm. Subject to weather and ice.",
+      "maintainer": "city",
+      "phone": "330-971-8100",
+      "url": "https://www.cityofcf.com/places/ice-skating-rink",
+      "notes": "The city’s seasonal rink on the plaza by the Downtown Pavilion and Amphitheater. Hockey sticks, pucks and play are prohibited at all times. Parks and Recreation: 330-971-8225.",
+      "sources": [
+        {
+          "name": "City of Cuyahoga Falls — Ice Skating Rink",
+          "url": "https://www.cityofcf.com/places/ice-skating-rink",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-oh-dayton-riverscape",
       "name": "MetroParks Ice Rink at RiverScape MetroPark",
       "kind": "unknown",
@@ -136,6 +176,52 @@
           "name": "Five Rivers MetroParks — Ice Skating",
           "url": "https://www.metroparks.org/things-to-do/ice-skating/",
           "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-oh-toledo-ottawa-park",
+      "name": "Ottawa Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 41.6649,
+      "lon": -83.59411,
+      "address": "2015 Parkside Dr.",
+      "city": "Toledo",
+      "region": "OH",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "pickup": true,
+      "cost": "fee",
+      "cost_note": "Public skating admission is sold online through the rink’s booking calendar. The pages read give no price.",
+      "hours_note": "Sessions are scheduled on the online facility calendar; the pages read list no fixed hours. 2026-27 programming starts in December (adult league Mondays from Dec. 7).",
+      "maintainer": "private",
+      "phone": "419-885-1167",
+      "url": "https://ottawaparkrink.com/",
+      "notes": "Billed as the only open-air ice rink in northwest Ohio and southeast Michigan, in historic Ottawa Park. Daily drop-in hockey (full gear required), adult league, free youth Toledo Ice Crew program, and public and freestyle sessions.",
+      "sources": [
+        {
+          "name": "Ottawa Park Ice Rink (managed by Sylvania Tam-O-Shanter)",
+          "url": "https://ottawaparkrink.com/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "Ottawa Park Ice Rink — Public Skating",
+          "url": "https://ottawaparkrink.com/public-skating",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "Ottawa Park Ice Rink — Drop-In Hockey",
+          "url": "https://ottawaparkrink.com/drop-in-hockey",
+          "retrieved": "2026-11-22"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",

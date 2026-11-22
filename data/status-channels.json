@@ -2269,6 +2269,18 @@
       "source": "https://winterlandcle.com/skating"
     },
     {
+      "id": "us-oh-cuyahoga-falls-downtown",
+      "name": "Downtown Cuyahoga Falls Ice Skating Rink",
+      "region": "OH",
+      "city": "Cuyahoga Falls",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"ICE CONDITIONS\".",
+      "source": "https://www.cityofcf.com/places/ice-skating-rink"
+    },
+    {
       "id": "us-oh-dayton-riverscape",
       "name": "MetroParks Ice Rink at RiverScape MetroPark",
       "region": "OH",
@@ -2279,6 +2291,18 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://www.metroparks.org/things-to-do/ice-skating/"
+    },
+    {
+      "id": "us-oh-toledo-ottawa-park",
+      "name": "Ottawa Park Outdoor Rink",
+      "region": "OH",
+      "city": "Toledo",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://ottawaparkrink.com/"
     },
     {
       "id": "us-oh-toledo-the-ribbon",

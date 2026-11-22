@@ -16,6 +16,37 @@
 // calendar, but Cleveland's $15 ticket is up from the $12 of 2023-24, and
 // Cincinnati's page is at Elm Street Plaza, where the rink only moved in 2025.
 const READ = '2026-11-21';
+// Batch 2 (read 2026-11-22): Cuyahoga Falls (city page, 2026/27 schedule) and
+// the Ottawa Park rink in Toledo, which the Sylvania search turned up — it is
+// run by Sylvania Tam-O-Shanter but sits in Toledo. Neither page says how the
+// ice is made, so both are 'unknown'. Ottawa Park hosts leagues and daily
+// drop-in hockey, but its pages never call it a hockey rink, so boards stays
+// 'unknown'.
+const READ2 = '2026-11-22';
+
+const CF = {
+  name: 'City of Cuyahoga Falls — Ice Skating Rink',
+  url: 'https://www.cityofcf.com/places/ice-skating-rink',
+  retrieved: READ2,
+};
+
+const OTTAWA = {
+  name: 'Ottawa Park Ice Rink (managed by Sylvania Tam-O-Shanter)',
+  url: 'https://ottawaparkrink.com/',
+  retrieved: READ2,
+};
+
+const OTTAWA_DROPIN = {
+  name: 'Ottawa Park Ice Rink — Drop-In Hockey',
+  url: 'https://ottawaparkrink.com/drop-in-hockey',
+  retrieved: READ2,
+};
+
+const OTTAWA_PUBLIC = {
+  name: 'Ottawa Park Ice Rink — Public Skating',
+  url: 'https://ottawaparkrink.com/public-skating',
+  retrieved: READ2,
+};
 
 const CLE_PS = {
   name: 'Winterland CLE — Cleveland Foundation Ice Skating Rink, Public Square',
@@ -174,6 +205,54 @@ export const region = {
         'Five Rivers MetroParks’ rink under a covered pavilion beside the Great Miami River downtown, resurfaced by Zamboni. A heated tent is kept at 70 degrees, and the RiverScape Café is next to it.',
       url: FIVE_RIVERS.url,
       sources: [FIVE_RIVERS],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-oh-cuyahoga-falls-downtown',
+      name: 'Downtown Cuyahoga Falls Ice Skating Rink',
+      address: '2085 Front St.',
+      city: 'Cuyahoga Falls',
+      q: 'Downtown Pavilion, Cuyahoga Falls, Ohio',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      skate_rental: true,
+      stick_and_puck: false,
+      cost: 'free',
+      cost_note:
+        'Admission free for everyone. Skate rental $5 (youth 1 to adult 13). Card only (Visa, MasterCard, Discover) — no cash in 2026/27. No skate sharpening.',
+      season: { opens: '11-28', closes: '02-15' },
+      hours_note:
+        '2026/27: opens Nov. 28 (12–8 pm). Fri 3–8 pm, Sat–Sun 12–8 pm; rentals end 15 minutes before close. Holiday break Dec. 18 – Jan. 4 daily 12–8 pm; Dec. 24 and 31 10 am–4 pm; closed Dec. 25 and Jan. 1; open Jan. 18 and Feb. 15 (tentative last day) 12–8 pm. Subject to weather and ice.',
+      maintainer: 'city',
+      phone: '330-971-8100',
+      notes:
+        'The city’s seasonal rink on the plaza by the Downtown Pavilion and Amphitheater. Hockey sticks, pucks and play are prohibited at all times. Parks and Recreation: 330-971-8225.',
+      url: CF.url,
+      sources: [CF],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-oh-toledo-ottawa-park',
+      name: 'Ottawa Park Outdoor Rink',
+      address: '2015 Parkside Dr.',
+      city: 'Toledo',
+      q: '2015 Parkside Drive, Toledo, Ohio',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      skate_rental: true,
+      pickup: true,
+      cost: 'fee',
+      cost_note: 'Public skating admission is sold online through the rink’s booking calendar. The pages read give no price.',
+      hours_note: 'Sessions are scheduled on the online facility calendar; the pages read list no fixed hours. 2026-27 programming starts in December (adult league Mondays from Dec. 7).',
+      // City park, run by Sylvania Tam-O-Shanter (Sylvania Recreation Corp).
+      maintainer: 'private',
+      phone: '419-885-1167',
+      notes:
+        'Billed as the only open-air ice rink in northwest Ohio and southeast Michigan, in historic Ottawa Park. Daily drop-in hockey (full gear required), adult league, free youth Toledo Ice Crew program, and public and freestyle sessions.',
+      url: OTTAWA.url,
+      sources: [OTTAWA, OTTAWA_PUBLIC, OTTAWA_DROPIN],
       status: 'seasonal',
     },
   ],

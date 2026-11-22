@@ -74,6 +74,16 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'OH/Youngstown':
+    'Checked 2026-11-22. The only outdoor skating found is the City of Youngstown Parks and Recreation rink at Northside Pool (2160 Belmont Ave.), and Mahoning Matters (Dec. 20, 2025) says it is a synthetic rink donated by the JCC — not ice. The JCC Winter Campus rink is the same synthetic surface. Deep Freeze Ice Arena (360 McClurg Rd.) is indoor, and the Southern Park Mall rink is in Boardman and only in 2022 coverage. No city page for 2026-27 found.',
+  'OH/Kent':
+    'Checked 2026-11-22. Kent Skates, the free downtown rink on E. Erie St., closed for good after the 2022-23 season (Kent Stater, Nov. 27, 2024: no plans to bring it back, citing cost). kent.edu/kentskates now 404s. The Kent State Ice Arena (650 Loop Rd.) is indoor. Kent Parks and Recreation lists only a youth ice hockey clinic.',
+  'OH/Lakewood':
+    'Checked 2026-11-22. The city Recreation page (lakewoodoh.gov/recreation) names one ice facility, Winterhurst Ice Arena (14740 Lakewood Heights Blvd.), a city-owned arena operated by Lakewood City Ice. Lakewood Park’s skatepark is wheeled. A lakewoodoh.gov search for "ice skating" found only snow-removal pages. No outdoor ice found.',
+  'OH/Shaker Heights':
+    'Checked 2026-11-22. The Thornton Park pages (shakerheightsoh.gov/154, /283) list a year-round ice arena and, for outdoor winter use, only the sledding hill. No outdoor rink or pond skating is listed.',
+  'OH/Sylvania':
+    'Checked 2026-11-22. The City of Sylvania recreation page lists Tam-O-Shanter’s two NHL-sized ice arenas (indoor) and no outdoor ice. Tam-O-Shanter also runs the Ottawa Park Outdoor Rink, but that is at 2015 Parkside Dr. in Toledo; it was added under Toledo.',
   'MI/Kalamazoo':
     'Checked 2026-11-22. No City of Kalamazoo page lists outdoor ice. Arcadia Creek Festival Place, the downtown plaza, is fenced and closed to the public for a renovation starting after Labor Day 2026 (city news release, Mar. 9, 2026). The BIGGBY COFFEE Ice Cube (5076 Sports Dr.) and Lawson Ice Arena are indoor. Discover Kalamazoo’s ice-skating pages now 404, and kalamazoocity.org site search returned its 404 page. The Millennium Park rink is in Portage, a different city. Call 311 / 269-337-8000 to confirm.',
   'MA/Lowell':

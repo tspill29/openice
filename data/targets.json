@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 115,
+    "done": 116,
     "partial": 53,
-    "closed": 72,
-    "todo": 152,
-    "rinks": 236
+    "closed": 77,
+    "todo": 146,
+    "rinks": 238
   },
   "targets": [
     {
@@ -2228,7 +2228,7 @@
       "key": "OH/Toledo",
       "region": "OH",
       "place": "Toledo",
-      "rinks": 1,
+      "rinks": 2,
       "status": "done",
       "note": null
     },
@@ -2253,23 +2253,23 @@
       "region": "OH",
       "place": "Youngstown",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The only outdoor skating found is the City of Youngstown Parks and Recreation rink at Northside Pool (2160 Belmont Ave.), and Mahoning Matters (Dec. 20, 2025) says it is a synthetic rink donated by the JCC — not ice. The JCC Winter Campus rink is the same synthetic surface. Deep Freeze Ice Arena (360 McClurg Rd.) is indoor, and the Southern Park Mall rink is in Boardman and only in 2022 coverage. No city page for 2026-27 found."
     },
     {
       "key": "OH/Kent",
       "region": "OH",
       "place": "Kent",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. Kent Skates, the free downtown rink on E. Erie St., closed for good after the 2022-23 season (Kent Stater, Nov. 27, 2024: no plans to bring it back, citing cost). kent.edu/kentskates now 404s. The Kent State Ice Arena (650 Loop Rd.) is indoor. Kent Parks and Recreation lists only a youth ice hockey clinic."
     },
     {
       "key": "OH/Cuyahoga Falls",
       "region": "OH",
       "place": "Cuyahoga Falls",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -2277,24 +2277,24 @@
       "region": "OH",
       "place": "Lakewood",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The city Recreation page (lakewoodoh.gov/recreation) names one ice facility, Winterhurst Ice Arena (14740 Lakewood Heights Blvd.), a city-owned arena operated by Lakewood City Ice. Lakewood Park’s skatepark is wheeled. A lakewoodoh.gov search for \"ice skating\" found only snow-removal pages. No outdoor ice found."
     },
     {
       "key": "OH/Shaker Heights",
       "region": "OH",
       "place": "Shaker Heights",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The Thornton Park pages (shakerheightsoh.gov/154, /283) list a year-round ice arena and, for outdoor winter use, only the sledding hill. No outdoor rink or pond skating is listed."
     },
     {
       "key": "OH/Sylvania",
       "region": "OH",
       "place": "Sylvania",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The City of Sylvania recreation page lists Tam-O-Shanter’s two NHL-sized ice arenas (indoor) and no outdoor ice. Tam-O-Shanter also runs the Ottawa Park Outdoor Rink, but that is at 2015 Parkside Dr. in Toledo; it was added under Toledo."
     },
     {
       "key": "OR/Portland",
