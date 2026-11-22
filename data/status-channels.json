@@ -97,6 +97,30 @@
       "source": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php"
     },
     {
+      "id": "us-ak-soldotna-arc-lake-park",
+      "name": "ARC Lake Park",
+      "region": "AK",
+      "city": "Soldotna",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.soldotna.org/departments/parks_recreation/parks_directory.php"
+    },
+    {
+      "id": "us-ak-wasilla-newcomb-park",
+      "name": "Newcomb Park — Wasilla Lake",
+      "region": "AK",
+      "city": "Wasilla",
+      "kind": "lake",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cityofwasilla.gov/308/Newcomb-Park"
+    },
+    {
       "id": "us-co-alamosa-carroll-park",
       "name": "Carroll Park Ice Rink",
       "region": "CO",

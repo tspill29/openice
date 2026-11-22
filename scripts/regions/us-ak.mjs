@@ -32,6 +32,28 @@ function anc(record) {
   };
 }
 
+// ---------------------------------------------------------------------------
+// The rest of the state, added 2026-11-22. Each city's own parks page was read
+// that day. Fairbanks, Juneau and Palmer gave nothing to add — see
+// scripts/places.mjs for what was checked.
+const READ2 = '2026-11-22';
+
+const KENAI_RINK = {
+  name: 'City of Kenai Parks, Recreation & Beautification — Kenai Multi-Purpose Facility Ice Rink',
+  url: 'https://www.kenai.city/parksrec/page/kenai-multi-purpose-facility-ice-rink-0',
+  retrieved: READ2,
+};
+const SOLDOTNA_PARKS = {
+  name: 'City of Soldotna Parks & Recreation — Parks Directory',
+  url: 'https://www.soldotna.org/departments/parks_recreation/parks_directory.php',
+  retrieved: READ2,
+};
+const WASILLA_NEWCOMB = {
+  name: 'City of Wasilla Parks & Recreation — Newcomb Park',
+  url: 'https://www.cityofwasilla.gov/308/Newcomb-Park',
+  retrieved: READ2,
+};
+
 export const region = {
   file: 'us-ak',
   region: 'AK',
@@ -112,8 +134,60 @@ export const region = {
       boards: 'none',
       notes: `The best-known skating water in Anchorage, on the Coastal Trail. The city clears it and posts an ice depth once it is thick enough.`,
     }),
+    {
+      id: 'us-ak-soldotna-arc-lake-park',
+      name: 'ARC Lake Park',
+      address: '46603 Sterling Hwy',
+      city: 'Soldotna',
+      // The Sterling Highway runs the length of the peninsula and the house
+      // number comes back as the road midpoint; ask for the lake. OSM has it
+      // as "Arc Lake" in the borough, not under Soldotna.
+      q: 'Arc Lake, Kenai Peninsula Borough, Alaska',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      cost: 'unknown',
+      maintainer: 'city',
+      phone: '907-262-3151',
+      notes:
+        'The city lists a seasonal ice rink and skating path at this lakefront park, with fire rings. It does not say whether the ice is on the lake or flooded, or when it opens.',
+      url: SOLDOTNA_PARKS.url,
+      sources: [SOLDOTNA_PARKS],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-ak-wasilla-newcomb-park',
+      name: 'Newcomb Park — Wasilla Lake',
+      city: 'Wasilla',
+      q: 'Newcomb Park, Wasilla, Alaska',
+      kind: 'lake',
+      sheets: 1,
+      boards: 'unknown',
+      cost: 'unknown',
+      hours_note: 'Weather permitting, the city says skating runs from the end of December to the end of February.',
+      maintainer: 'city',
+      notes:
+        'Skating and hockey on Wasilla Lake off the city park on its shore. The city mentions lights for winter ambiance but not whether they light the ice for night skating. Lake ice is nobody’s promise — check it before you go out.',
+      url: WASILLA_NEWCOMB.url,
+      sources: [WASILLA_NEWCOMB],
+      status: 'seasonal',
+    },
   ],
   pending: [
+    {
+      id: 'us-ak-kenai-multi-purpose-facility',
+      name: 'Kenai Multi-Purpose Facility Ice Rink',
+      address: '9775 Kenai Spur Hwy',
+      city: 'Kenai',
+      region: 'AK',
+      country: 'US',
+      kind: 'refrigerated',
+      blocked_on:
+        'Not in OpenStreetMap under any name tried ("Kenai Multi-Purpose Facility", "Kenai Multipurpose Facility", "multi-purpose facility, Kenai", "Kenai ice rink"), and "9775 Kenai Spur Highway, Kenai" returns only the highway midpoint. Needs a geocodable venue name or a coordinate from an operator source.',
+      notes:
+        'A refrigerated, roofed but open-air city rink, not heated. Open October 1 to March 15; free for public use outside scheduled reservations. Parks Department 907-283-8261.',
+      sources: [KENAI_RINK],
+    },
     {
       id: 'us-ak-anchorage-bonnie-cusack',
       name: 'Bonnie Cusack Memorial Rinks',

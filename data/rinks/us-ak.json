@@ -241,6 +241,69 @@
         }
       ],
       "status": "seasonal"
+    },
+    {
+      "id": "us-ak-soldotna-arc-lake-park",
+      "name": "ARC Lake Park",
+      "kind": "unknown",
+      "lat": 60.44955,
+      "lon": -151.10302,
+      "address": "46603 Sterling Hwy",
+      "city": "Soldotna",
+      "region": "AK",
+      "country": "US",
+      "timezone": "America/Anchorage",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "907-262-3151",
+      "url": "https://www.soldotna.org/departments/parks_recreation/parks_directory.php",
+      "notes": "The city lists a seasonal ice rink and skating path at this lakefront park, with fire rings. It does not say whether the ice is on the lake or flooded, or when it opens.",
+      "sources": [
+        {
+          "name": "City of Soldotna Parks & Recreation — Parks Directory",
+          "url": "https://www.soldotna.org/departments/parks_recreation/parks_directory.php",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-ak-wasilla-newcomb-park",
+      "name": "Newcomb Park — Wasilla Lake",
+      "kind": "lake",
+      "lat": 61.58043,
+      "lon": -149.42643,
+      "city": "Wasilla",
+      "region": "AK",
+      "country": "US",
+      "timezone": "America/Anchorage",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Weather permitting, the city says skating runs from the end of December to the end of February.",
+      "maintainer": "city",
+      "url": "https://www.cityofwasilla.gov/308/Newcomb-Park",
+      "notes": "Skating and hockey on Wasilla Lake off the city park on its shore. The city mentions lights for winter ambiance but not whether they light the ice for night skating. Lake ice is nobody’s promise — check it before you go out.",
+      "sources": [
+        {
+          "name": "City of Wasilla Parks & Recreation — Newcomb Park",
+          "url": "https://www.cityofwasilla.gov/308/Newcomb-Park",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
     }
   ]
 }

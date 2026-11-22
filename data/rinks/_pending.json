@@ -18,6 +18,24 @@
       ]
     },
     {
+      "id": "us-ak-kenai-multi-purpose-facility",
+      "name": "Kenai Multi-Purpose Facility Ice Rink",
+      "address": "9775 Kenai Spur Hwy",
+      "city": "Kenai",
+      "region": "AK",
+      "country": "US",
+      "kind": "refrigerated",
+      "blocked_on": "Not in OpenStreetMap under any name tried (\"Kenai Multi-Purpose Facility\", \"Kenai Multipurpose Facility\", \"multi-purpose facility, Kenai\", \"Kenai ice rink\"), and \"9775 Kenai Spur Highway, Kenai\" returns only the highway midpoint. Needs a geocodable venue name or a coordinate from an operator source.",
+      "notes": "A refrigerated, roofed but open-air city rink, not heated. Open October 1 to March 15; free for public use outside scheduled reservations. Parks Department 907-283-8261.",
+      "sources": [
+        {
+          "name": "City of Kenai Parks, Recreation & Beautification — Kenai Multi-Purpose Facility Ice Rink",
+          "url": "https://www.kenai.city/parksrec/page/kenai-multi-purpose-facility-ice-rink-0",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "us-co-breckenridge-gold-run",
       "name": "Gold Run Nordic Center Pond",
       "city": "Breckenridge",

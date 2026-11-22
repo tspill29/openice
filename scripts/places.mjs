@@ -74,6 +74,8 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'AK/Juneau':
+    'Checked 2026-11-22. The City and Borough of Juneau Parks & Recreation "Ice Skating" menu item points to Treadwell Arena, which is indoor, and the Facilities page (juneau.org/parks-recreation/facilities) lists no other ice. A juneau.org search for "outdoor skating" returns no results. Skating on Mendenhall Lake and other natural water is not maintained by the city, so nothing was added.',
   'ND/Williston':
     'Checked 2026-11-22. The Williston Parks & Recreation District site (wpdis.specialdistrict.org) lists no outdoor rink or warming house: the homepage, Parks page, and the Spring Lake, Recreation and Railroad park pages mention no skating. Public ice is indoor, in the Pete Conlin Arena at the Raymond Family Community Center (1002 11th St W). The Evolution Sports Complex (three sheets) is an indoor build, under construction since July 27, 2026, projected to open summer 2028.',
   'SD/Pierre':
@@ -242,6 +244,10 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'AK/Fairbanks':
+    'No rink added. The Fairbanks North Star Borough Parks & Recreation "Your Facilities" page (fnsb.gov/1034, read 2026-11-22) lists Big Dipper Ice Arena (indoor) and reservable ice-fishing houses at Chena Lake and Tanana Lakes, but no outdoor rink. Only tourism listings (alaska.org) describe three outdoor rinks at the Hez Ray Sports Complex, with no address or operator page; the fnsb.gov site search returned nothing for "Hez Ray" or "skating". The borough points to a Park Finder GIS app that was not read. Ask FNSB Parks (907-459-1070).',
+  'AK/Palmer':
+    'No rink added. The City of Palmer City Parks page (palmerak.org/community-development/page/palmer-city-parks) refused automated reads (HTTP 403) on 2026-11-22, so it was not read. The Palmer Sports Center sponsorship page (read the same day) says the city is only planning an outdoor rink as a future second sheet; the Sports Center itself is indoor. Retry the parks page, or ask the city.',
   'SD/Mitchell':
     'No rink added. The only mention of outdoor ice on cityofmitchellsd.gov is a "Munroe Park Outdoor Rink" line in the 2026 Budget Changes (DocumentCenter/View/5727); the Monroe Park facility page (1101 N. Edmonds) lists no rink, and the city ice is the indoor Ice Arena (/439/Ice-Arena). Retry the Parks page in December or call Parks & Rec (605-995-8450). Checked 2026-11-22.',
   'MI/Lansing':
