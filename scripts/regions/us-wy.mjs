@@ -2,6 +2,10 @@
 // and Sheridan skate indoors, and the statewide tourism page names only
 // Casper's David Street Station and Jackson's Town Square as outdoor rinks.
 //
+// Jackson Hole's three free rinks (Jackson, Wilson, Alta) are Teton
+// County/Jackson Parks & Recreation's, read from its Outdoor Ice Rinks page.
+// Green River's is a line in a city park's amenity list.
+//
 // Casper's rink is run by David Street Station, a 501(c)(3) nonprofit, on the
 // downtown plaza. Its rink page gives hours and prices but no year; the event
 // dates on it (Dec. 5, 12, 19 and 31) and Visit Casper's listing of a
@@ -16,6 +20,18 @@ const READ = '2026-11-21';
 const DSS_RINK = {
   name: 'David Street Station — Ice Rink at David Street Station',
   url: 'https://www.davidstreetstation.com/ice-rink',
+  retrieved: READ,
+};
+
+const TETON_RINKS = {
+  name: 'Teton County/Jackson Parks & Recreation — Outdoor Ice Rinks',
+  url: 'https://tetoncountywy.gov/2822/Outdoor-Ice-Rinks',
+  retrieved: READ,
+};
+
+const GR_STRATTON = {
+  name: 'City of Green River — Stratton Myers Park',
+  url: 'https://www.grwyo.org/facilities/facility/details/strattonmyerspark-26',
   retrieved: READ,
 };
 
@@ -53,6 +69,80 @@ export const region = {
       sources: [DSS_RINK, VISIT_CASPER],
       status: 'seasonal',
     },
+    // Teton County/Jackson Parks & Recreation: three outdoor rinks, "free and
+    // open to the public", generally early December to mid-March. The page
+    // names no surface type and never calls any of them a hockey rink, so
+    // kind and boards stay 'unknown'. Powderhorn Park is no longer built
+    // (from 2025-26); its ice moved to the Fairgrounds.
+    {
+      id: 'us-wy-jackson-fairgrounds',
+      name: 'Fairgrounds Rink',
+      address: 'W. Snow King Ave.',
+      city: 'Jackson',
+      q: 'Teton County Fair & Rodeo Grounds, Jackson, Wyoming',
+      kind: 'unknown',
+      // The page names one rink here and gives no sheet count.
+      sheets: 1,
+      boards: 'unknown',
+      cost: 'free',
+      hours_note: 'Daily 11 am – 9 pm, generally early December to mid-March, weather permitting; ice maintenance in the mornings. Reservations Fri–Sun only, 72 hours ahead.',
+      maintainer: 'county',
+      notes: 'Run by Teton County/Jackson Parks & Recreation, which enlarged the Fairgrounds ice when it stopped building the Powderhorn Park rink. Hockey and figure skaters are asked to rotate or divide the space.',
+      url: TETON_RINKS.url,
+      sources: [TETON_RINKS],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-wy-wilson-owen-bircher',
+      name: 'Owen Bircher Park Rink',
+      address: 'Main St.',
+      city: 'Wilson',
+      q: 'Owen Bircher Park, Wilson, Wyoming',
+      kind: 'unknown',
+      // The page names one rink here and gives no sheet count.
+      sheets: 1,
+      boards: 'unknown',
+      cost: 'free',
+      pickup: true,
+      hours_note: 'Daily 11 am – 9 pm. Family Skate noon–2 pm (no sticks or pucks). Pickup hockey Tue, Wed and Fri 6–9 pm; children’s learn to skate/hockey Wed 5–6 pm. Reservations Sat–Sun only, outside Family Skate. Season generally early December to mid-March.',
+      maintainer: 'county',
+      notes: 'Run by Teton County/Jackson Parks & Recreation.',
+      url: TETON_RINKS.url,
+      sources: [TETON_RINKS],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-wy-alta-park',
+      name: 'Alta Park Rink',
+      address: 'Ski Hill Rd.',
+      city: 'Alta',
+      q: 'Alta Community Park, Alta, Wyoming',
+      kind: 'unknown',
+      // The page names one rink here and gives no sheet count.
+      sheets: 1,
+      boards: 'unknown',
+      cost: 'free',
+      hours_note: '9 am – dusk, open skate only (no reservations). Season generally early December to mid-March.',
+      maintainer: 'county',
+      notes: 'On Ski Hill Road east of Driggs, Idaho, on the Wyoming side. Run by Teton County/Jackson Parks & Recreation.',
+      url: TETON_RINKS.url,
+      sources: [TETON_RINKS],
+      status: 'seasonal',
+    },
   ],
-  pending: [],
+  pending: [
+    {
+      id: 'us-wy-green-river-stratton-myers',
+      name: 'Stratton Myers Park ice skating area',
+      city: 'Green River',
+      region: 'WY',
+      country: 'US',
+      kind: 'unknown',
+      blocked_on:
+        'Stratton Myers Park is not in OpenStreetMap under any name tried ("Stratton Myers Park, Green River, Wyoming", "Stratton Myers, Green River, Wyoming"), and "1795 Bridger Drive" returns only the Bridger Drive midpoint.',
+      notes:
+        'The City of Green River lists an "Ice skating area" among the amenities of Stratton Myers Park (1795 Bridger Dr.), alongside two ponds and lighted areas, with no season, hours, surface or price. Nothing read says it opens in 2026-27.',
+      sources: [GR_STRATTON],
+    },
+  ],
 };

@@ -1,6 +1,38 @@
 {
   "rinks": [
     {
+      "id": "us-wy-alta-park",
+      "name": "Alta Park Rink",
+      "kind": "unknown",
+      "lat": 43.75488,
+      "lon": -111.03921,
+      "address": "Ski Hill Rd.",
+      "city": "Alta",
+      "region": "WY",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "9 am – dusk, open skate only (no reservations). Season generally early December to mid-March.",
+      "maintainer": "county",
+      "url": "https://tetoncountywy.gov/2822/Outdoor-Ice-Rinks",
+      "notes": "On Ski Hill Road east of Driggs, Idaho, on the Wyoming side. Run by Teton County/Jackson Parks & Recreation.",
+      "sources": [
+        {
+          "name": "Teton County/Jackson Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://tetoncountywy.gov/2822/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-wy-casper-david-street-station",
       "name": "Ice Rink at David Street Station",
       "kind": "unknown",
@@ -30,6 +62,71 @@
         {
           "name": "Visit Casper — David Street Station",
           "url": "https://www.visitcasper.com/directory/david-street-station-unique-venues/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wy-jackson-fairgrounds",
+      "name": "Fairgrounds Rink",
+      "kind": "unknown",
+      "lat": 43.47395,
+      "lon": -110.76821,
+      "address": "W. Snow King Ave.",
+      "city": "Jackson",
+      "region": "WY",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Daily 11 am – 9 pm, generally early December to mid-March, weather permitting; ice maintenance in the mornings. Reservations Fri–Sun only, 72 hours ahead.",
+      "maintainer": "county",
+      "url": "https://tetoncountywy.gov/2822/Outdoor-Ice-Rinks",
+      "notes": "Run by Teton County/Jackson Parks & Recreation, which enlarged the Fairgrounds ice when it stopped building the Powderhorn Park rink. Hockey and figure skaters are asked to rotate or divide the space.",
+      "sources": [
+        {
+          "name": "Teton County/Jackson Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://tetoncountywy.gov/2822/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wy-wilson-owen-bircher",
+      "name": "Owen Bircher Park Rink",
+      "kind": "unknown",
+      "lat": 43.50006,
+      "lon": -110.87416,
+      "address": "Main St.",
+      "city": "Wilson",
+      "region": "WY",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Daily 11 am – 9 pm. Family Skate noon–2 pm (no sticks or pucks). Pickup hockey Tue, Wed and Fri 6–9 pm; children’s learn to skate/hockey Wed 5–6 pm. Reservations Sat–Sun only, outside Family Skate. Season generally early December to mid-March.",
+      "maintainer": "county",
+      "url": "https://tetoncountywy.gov/2822/Outdoor-Ice-Rinks",
+      "notes": "Run by Teton County/Jackson Parks & Recreation.",
+      "sources": [
+        {
+          "name": "Teton County/Jackson Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://tetoncountywy.gov/2822/Outdoor-Ice-Rinks",
           "retrieved": "2026-11-21"
         },
         {

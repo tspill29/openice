@@ -80,6 +80,8 @@ export const CLOSED = {
     'Checked 2026-11-21. The city’s ice is the Cheyenne Ice and Events Center (1530 W. Lincolnway), indoor; its pages (cheyennerec.org/cheyenne-ice-events-center, cheyenneiceandevents.com/skating) say only that skating runs October through March when ice is in. Visit Cheyenne’s City Parks page mentions Lions Park and Sloan’s Lake for boating and fishing, not skating. Travel Wyoming names Cheyenne only for indoor ice.',
   'WY/Laramie':
     'Checked 2026-11-21. The city Park Listings page (cityoflaramie.org/144) lists 20 parks with no ice, and Visit Laramie (Jan. 30, 2026) calls the Laramie Ice and Event Center (3510 Garfield St.) an indoor rink. Travel Wyoming names Laramie only for indoor ice.',
+  'WY/Cody':
+    'Checked 2026-11-21. A codywy.gov site search for "ice skating" returns snow-plan documents and parks with no ice (Mentock Park has a skateboard park); the city ice is the indoor Victor J. Riley Arena. The outdoor Homesteader Park rink that Cody tourism lists is in Powell (503 Homesteader Ct., Powell Recreation District), not Cody; powellrec.com has no rink page and cityofpowell.com search finds nothing, so it was not added.',
   'WY/Rock Springs':
     'Checked 2026-11-21. The city Family Recreation Center page (rswy.net) describes a full-size indoor ice arena (3900 Sweetwater Dr.), open August to April. The city park finder lists about 30 parks with no skating; Blairtown Park has a sledding hill. Travel Wyoming names Rock Springs only for indoor ice.',
   'WA/Tacoma':
@@ -168,6 +170,8 @@ export const PARTIAL = {
     'Kirrane Rink at Larz Anderson Park is parked in _pending.json: the town facility page gives the address but no town page says whether it opens for 2026–27, and design RFQs for a replacement rink went out in October 2025. brooklinerec.com site search returned nothing for skating or Kirrane. Checked 2026-11-21.',
   'MA/Somerville':
     'No rink added. The city site search (somervillema.gov) finds only 2012–13 notices for the Veterans Memorial rink and a second rink at 570 Somerville Ave., plus an undated RFP for operating the Founders Memorial rink. Nothing says whether either is outdoor or open in 2026–27. Checked 2026-11-21.',
+  'WY/Riverton':
+    'No rink added. County 10 (Dec. 2022) reports a seasonal outdoor rink at Tonkinfellar Plaza run by R Recreation, and a June 2025 city feasibility study says the outdoor hockey rink is run by association volunteers. No operator page was found: rivertonwy.gov site search returns nothing and its parks URL 404s, and R Recreation posts on Facebook (not read). Retry R Recreation or call the city (307-856-2227). Checked 2026-11-21.',
   'WY/Gillette':
     'No rink added. The city GIS layer of courts and fields (gisportal.gillettewy.gov, PWParksPathsRecMS/MapServer/3) has one polygon typed "Ice Rink" (OBJECTID 1889, ParkID 201110170940000000019), with no park name; the Parks layer query for that ParkID returned a server error. The city Parks page names no rink, the Campbell County Parks & Rec 2025-26 brochure on issuu did not render as text, and ccprd.com reset the connection. Spirit Hall and the Campbell County Ice Arena are indoor. Retry the brochure PDF or ask Parks (307-686-5275). Checked 2026-11-21.',
   'WY/Sheridan':

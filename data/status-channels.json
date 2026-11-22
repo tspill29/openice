@@ -2413,6 +2413,18 @@
       "source": "https://county.milwaukee.gov/EN/Parks/Explore/Slice-of-Ice"
     },
     {
+      "id": "us-wy-alta-park",
+      "name": "Alta Park Rink",
+      "region": "WY",
+      "city": "Alta",
+      "kind": "unknown",
+      "maintainer": "county",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://tetoncountywy.gov/2822/Outdoor-Ice-Rinks"
+    },
+    {
       "id": "us-wy-casper-david-street-station",
       "name": "Ice Rink at David Street Station",
       "region": "WY",
@@ -2423,6 +2435,30 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://www.davidstreetstation.com/ice-rink"
+    },
+    {
+      "id": "us-wy-jackson-fairgrounds",
+      "name": "Fairgrounds Rink",
+      "region": "WY",
+      "city": "Jackson",
+      "kind": "unknown",
+      "maintainer": "county",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://tetoncountywy.gov/2822/Outdoor-Ice-Rinks"
+    },
+    {
+      "id": "us-wy-wilson-owen-bircher",
+      "name": "Owen Bircher Park Rink",
+      "region": "WY",
+      "city": "Wilson",
+      "kind": "unknown",
+      "maintainer": "county",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://tetoncountywy.gov/2822/Outdoor-Ice-Rinks"
     }
   ]
 }

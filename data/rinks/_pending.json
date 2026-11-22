@@ -196,6 +196,23 @@
           "retrieved": "2026-11-21"
         }
       ]
+    },
+    {
+      "id": "us-wy-green-river-stratton-myers",
+      "name": "Stratton Myers Park ice skating area",
+      "city": "Green River",
+      "region": "WY",
+      "country": "US",
+      "kind": "unknown",
+      "blocked_on": "Stratton Myers Park is not in OpenStreetMap under any name tried (\"Stratton Myers Park, Green River, Wyoming\", \"Stratton Myers, Green River, Wyoming\"), and \"1795 Bridger Drive\" returns only the Bridger Drive midpoint.",
+      "notes": "The City of Green River lists an \"Ice skating area\" among the amenities of Stratton Myers Park (1795 Bridger Dr.), alongside two ponds and lighted areas, with no season, hours, surface or price. Nothing read says it opens in 2026-27.",
+      "sources": [
+        {
+          "name": "City of Green River — Stratton Myers Park",
+          "url": "https://www.grwyo.org/facilities/facility/details/strattonmyerspark-26",
+          "retrieved": "2026-11-21"
+        }
+      ]
     }
   ]
 }
