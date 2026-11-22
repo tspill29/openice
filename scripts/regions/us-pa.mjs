@@ -1,13 +1,13 @@
-// Pennsylvania. Four rinks from four operators' own pages, all read for the
+// Pennsylvania. Five rinks from five operators' own pages, all read for the
 // 2026-27 season except DCNR's Presque Isle page, which is undated guidance
-// that does not change season to season.
+// that does not change season to season. Bethlehem was added 2026-11-22.
 //
 // Philadelphia Parks & Recreation's five rinks (Rizzo, Scanlon, Laura Sims,
 // Simons, Tarken) are not here: the only page found is dated Jan. 9, 2026 —
 // last season — and it never says which of them are open-air. See PARTIAL in
 // scripts/places.mjs.
 //
-// `kind` is 'unknown' for the three built rinks: none of the pages says
+// `kind` is 'unknown' for the four built rinks: none of the pages says
 // whether the ice is refrigerated. Misery Bay is lake ice by definition.
 const READ = '2026-11-21';
 
@@ -27,6 +27,12 @@ const SCHENLEY = {
   name: 'City of Pittsburgh CitiParks — Schenley Skating Rink',
   url: 'https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Schenley-Skating-Rink',
   retrieved: READ,
+};
+
+const BETHLEHEM = {
+  name: 'City of Bethlehem — Earl E. Schaffer Bethlehem Municipal Ice Rink',
+  url: 'https://bethlehem-pa.gov/Recreation/Recreation-Activities/Ice-Rink',
+  retrieved: '2026-11-22',
 };
 
 const PRESQUE_ISLE = {
@@ -104,6 +110,27 @@ export const region = {
       notes: 'A CitiParks rink in Schenley Park, open since 1975; ice in winter, roller skating May–August. Sessions cap at 300 skaters.',
       url: SCHENLEY.url,
       sources: [SCHENLEY],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-pa-bethlehem-municipal-ice-rink',
+      name: 'Earl E. Schaffer Bethlehem Municipal Ice Rink',
+      address: "345 Illick's Mill Rd.",
+      city: 'Bethlehem',
+      q: "345 Illick's Mill Road, Bethlehem, PA",
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      skate_rental: true,
+      cost: 'fee',
+      cost_note: 'Public skate $8 youth (17 and under) and seniors (62+), $9 adults; skate rental $4. Season passes $70–$80 resident, $100–$110 non-resident. Stick time $12 a player, goalies free.',
+      season: { opens: '11-13', closes: '03-15' },
+      hours_note: 'Open mid-October to mid-March, weather permitting; public skate from Nov. 13. Sun, Mon, Wed 1–3 pm; Tue, Thu 2:30–4:30 pm; Fri 7–9 pm; Sat 1–3 and 7–9 pm. Holiday hours vary; sessions subject to staffing and weather.',
+      maintainer: 'city',
+      phone: '610-865-7000',
+      notes: "The city calls it the Lehigh Valley's only outdoor Olympic-sized rink. Rentable for hockey ($340 an hour) and stick-and-puck sessions from Nov. 17; pick-up games are not allowed. Adaptive skate by appointment. The phone is the city's main line; the page gives none for the rink.",
+      url: BETHLEHEM.url,
+      sources: [BETHLEHEM],
       status: 'seasonal',
     },
     {

@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 104,
-    "partial": 48,
-    "closed": 57,
-    "todo": 183,
-    "rinks": 224
+    "done": 105,
+    "partial": 49,
+    "closed": 60,
+    "todo": 178,
+    "rinks": 225
   },
   "targets": [
     {
@@ -2444,8 +2444,8 @@
       "key": "PA/Bethlehem",
       "region": "PA",
       "place": "Bethlehem",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -2453,8 +2453,8 @@
       "region": "PA",
       "place": "Wilkes-Barre",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city page (wilkes-barre.city/icerink) lists the Ice Skating Rink on Public Square for 2026-27 (opens Nov. 21, 2026, closes week of Jan. 4; open daily dawn to dusk; free skates on dated weekend sessions), but never says whether the surface is real ice. The city’s 2022 announcement and a WNEP story describe it as a synthetic rink. Add it only if a city page says it is real ice. Checked 2026-11-22."
     },
     {
       "key": "PA/Harrisburg",
@@ -2469,24 +2469,24 @@
       "region": "PA",
       "place": "Altoona",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The city Parks & Recreation page (altoonapa.gov/visitors/parks) lists parks, community centers, tennis and pickleball courts, Prospect Pool and a spray park, and says nothing about ice; year-round programs are referred to Central Blair Recreation and Parks Commission (cbrcparks.org, not read). The only Altoona ice found is Galactic Ice (750 Park Ave.), a rink facility not confirmed outdoor. \"Altoona outdoor rink\" results are the Iowa Wild rink in Altoona, Iowa."
     },
     {
       "key": "PA/Johnstown",
       "region": "PA",
       "place": "Johnstown",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. Downtown Central Park is under a city renovation, and Discover Downtown Johnstown moved its 2025 holiday events to Peoples Natural Gas Park, per news reports seen in search (not read). The \"Central Park Ice Skating\" page that searches return (two-rivers.org/node/6724) is Two Rivers, Wisconsin, not Johnstown. The ice found is indoor: 1st Summit Arena at the War Memorial and the North Central Recreation Center in Ebensburg. No operator page listing outdoor ice was found (none was read). Retry once the Central Park renovation finishes."
     },
     {
       "key": "PA/Meadville",
       "region": "PA",
       "place": "Meadville",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. Visit Crawford County’s MARC listing (visitcrawford.org/listing/meadville-area-recreation-complex-marc/) puts the George S. DeArment Ice Arena inside the main facility at 800 Thurston Rd., open September–March; its outdoor facilities are soccer and baseball fields, tennis courts, a shelter and a skate park, no ice. Diamond Park listings mention concerts and festivals, not skating."
     },
     {
       "key": "RI/Providence",

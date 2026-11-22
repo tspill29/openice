@@ -2209,6 +2209,18 @@
       "source": "https://www.sunrivervillagefun.com/sunriver-ice-skating/"
     },
     {
+      "id": "us-pa-bethlehem-municipal-ice-rink",
+      "name": "Earl E. Schaffer Bethlehem Municipal Ice Rink",
+      "region": "PA",
+      "city": "Bethlehem",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Status Map\".",
+      "source": "https://bethlehem-pa.gov/Recreation/Recreation-Activities/Ice-Rink"
+    },
+    {
       "id": "us-pa-erie-misery-bay",
       "name": "Misery Bay, Presque Isle State Park",
       "region": "PA",

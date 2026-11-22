@@ -1,6 +1,45 @@
 {
   "rinks": [
     {
+      "id": "us-pa-bethlehem-municipal-ice-rink",
+      "name": "Earl E. Schaffer Bethlehem Municipal Ice Rink",
+      "kind": "unknown",
+      "lat": 40.64025,
+      "lon": -75.38455,
+      "address": "345 Illick's Mill Rd.",
+      "city": "Bethlehem",
+      "region": "PA",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Public skate $8 youth (17 and under) and seniors (62+), $9 adults; skate rental $4. Season passes $70–$80 resident, $100–$110 non-resident. Stick time $12 a player, goalies free.",
+      "season": {
+        "opens": "11-13",
+        "closes": "03-15"
+      },
+      "hours_note": "Open mid-October to mid-March, weather permitting; public skate from Nov. 13. Sun, Mon, Wed 1–3 pm; Tue, Thu 2:30–4:30 pm; Fri 7–9 pm; Sat 1–3 and 7–9 pm. Holiday hours vary; sessions subject to staffing and weather.",
+      "maintainer": "city",
+      "phone": "610-865-7000",
+      "url": "https://bethlehem-pa.gov/Recreation/Recreation-Activities/Ice-Rink",
+      "notes": "The city calls it the Lehigh Valley's only outdoor Olympic-sized rink. Rentable for hockey ($340 an hour) and stick-and-puck sessions from Nov. 17; pick-up games are not allowed. Adaptive skate by appointment. The phone is the city's main line; the page gives none for the rink.",
+      "sources": [
+        {
+          "name": "City of Bethlehem — Earl E. Schaffer Bethlehem Municipal Ice Rink",
+          "url": "https://bethlehem-pa.gov/Recreation/Recreation-Activities/Ice-Rink",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-pa-erie-misery-bay",
       "name": "Misery Bay, Presque Isle State Park",
       "kind": "lake",
