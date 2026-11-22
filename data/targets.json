@@ -3,8 +3,8 @@
     "places": 392,
     "done": 116,
     "partial": 53,
-    "closed": 77,
-    "todo": 146,
+    "closed": 78,
+    "todo": 145,
     "rinks": 238
   },
   "targets": [
@@ -2461,8 +2461,8 @@
       "region": "PA",
       "place": "Harrisburg",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The city Parks & Recreation page (harrisburgpa.gov/services/parks_recreation/) lists its 25 parks and playgrounds (City Island, Riverfront Park, Reservoir Park, Italian Lake and the rest) and says nothing about ice or skating. The city’s M&T Bank Ice & Fire Festival page (Mar. 6, 2027) has ice sculptures, a 30-ft ice slide and roller skating in the City Island Carousel Pavilion, with no ice rink. The only ice found is indoor: Twin Ponds (3904 Corey Rd.), per search listings (not read). No outdoor ice found."
     },
     {
       "key": "PA/Altoona",
