@@ -138,6 +138,12 @@ export const CLOSED = {
     'Checked 2026-11-21. The only Medford ice found is The RRRink, indoor (1349 Center Dr.). The nearest outdoor ice is the Ashland Rotary Centennial Ice Rink in Ashland (its own queue entry), which did not open in 2025-26. No Medford Parks page was read.',
   'OR/Hood River':
     'Checked 2026-11-21. The Hood River Valley Parks + Recreation District parks overview (hoodriverparksandrec.org/parks-overview) lists its parks and facilities (Aquatic Center, Skate Park, pump track) with no ice rink or skating pond, and searches found no outdoor ice in Hood River.',
+  'OR/Corvallis':
+    'Checked 2026-11-21. A corvallisoregon.gov site search for "ice skating" returns no results, and searches found no outdoor ice in Corvallis; the only Corvallis Parks and Recreation skating found was a trip to Portland’s (now closed, indoor) Lloyd Center rink.',
+  'OR/La Grande':
+    'Checked 2026-11-21. A cityoflagrande.org site search for "skating" returns only the Pioneer Park SK8 (skateboard) Park and planning documents; the Parks & Recreation divisions are aquatics, recreation, parks maintenance and urban forestry, with no ice. Searches found no outdoor ice in La Grande; the nearest found is in Enterprise and Pendleton.',
+  'OR/Baker City':
+    'Checked 2026-11-21. The city used to flood the Sam-O Park basketball court as a skating rink, but per the Baker City Herald (June 9, 2025) that ended in 2018 when the court would no longer hold water, and the council voted to let Baker Loves Bikes remove the court for a bike jump park. A bakercity.com search for "ice skating" returned nothing. No current outdoor ice found.',
   'RI/Pawtucket':
     'Checked 2026-11-21. The city Parks and Recreation seasonal page (pawtucketri.gov/parks-and-recreation/seasonal-booklet-and-information) lists Slater Park rentals, the carousel and the pool, and nothing on skating. The only Pawtucket ice found is the Dennis M. Lynch Arena (Blackstone Valley Sports Center), which is indoor.',
   'RI/Cranston':
@@ -150,6 +156,8 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'OR/Klamath Falls':
+    'Bill Collier Ice Arena (Klamath Ice Sports, klamathicesports.org) is parked in _pending.json: it is not in OpenStreetMap under any name tried, and the operator pages read give no street address. Source and prices are recorded on the pending entry; it needs a geocodable address or venue. Checked 2026-11-21.',
   'MA/Brookline':
     'Kirrane Rink at Larz Anderson Park is parked in _pending.json: the town facility page gives the address but no town page says whether it opens for 2026–27, and design RFQs for a replacement rink went out in October 2025. brooklinerec.com site search returned nothing for skating or Kirrane. Checked 2026-11-21.',
   'MA/Somerville':

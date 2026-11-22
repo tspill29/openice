@@ -174,6 +174,28 @@
       ],
       "status": "seasonal",
       "blocked_on": "Geocoder returned nothing for \"Sesame Street Park, Butte, Montana\"."
+    },
+    {
+      "id": "us-or-klamath-falls-bill-collier",
+      "name": "Bill Collier Ice Arena",
+      "city": "Klamath Falls",
+      "region": "OR",
+      "country": "US",
+      "kind": "unknown",
+      "blocked_on": "Not in OpenStreetMap under any name tried (\"Bill Collier Ice Arena, Klamath Falls, Oregon\", \"Bill Collier Community Ice Arena\", \"Klamath Ice Sports\"). The operator’s pages read give no street address.",
+      "notes": "Run by Klamath Ice Sports, a non-profit, which calls it Oregon’s premier outdoor ice arena, in a year-round multi-use pavilion. Public sessions Fri–Sun: admission $12, skate rental $5, skate helpers $10. Phone 541-850-5758. Home of the Klamath Falls Ice Hawks; hockey, figure skating and curling.",
+      "sources": [
+        {
+          "name": "Klamath Ice Sports — Bill Collier Ice Arena",
+          "url": "https://www.klamathicesports.org/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Klamath Ice Sports — About Us",
+          "url": "https://www.klamathicesports.org/page/show/8834890-about-us",
+          "retrieved": "2026-11-21"
+        }
+      ]
     }
   ]
 }

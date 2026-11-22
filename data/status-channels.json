@@ -1957,6 +1957,18 @@
       "source": "https://metroparkstoledo.com/features-and-rentals/winter-at-the-ribbon/"
     },
     {
+      "id": "us-or-ashland-rotary-centennial",
+      "name": "Ashland Rotary Centennial Ice Rink",
+      "region": "OR",
+      "city": "Ashland",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.ashlandoregon.gov/604/Ashland-Rotary-Centennial-Ice-Rink"
+    },
+    {
       "id": "us-or-bend-the-pavilion",
       "name": "The Pavilion",
       "region": "OR",
@@ -1967,6 +1979,18 @@
       "verdict": "yes",
       "why": "Operator page says \"Current Conditions\".",
       "source": "https://www.bendparksandrec.org/facility/the-pavilion/"
+    },
+    {
+      "id": "us-or-sunriver-village",
+      "name": "The Village at Sunriver Ice Rink",
+      "region": "OR",
+      "city": "Sunriver",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.sunrivervillagefun.com/sunriver-ice-skating/"
     },
     {
       "id": "us-pa-erie-misery-bay",

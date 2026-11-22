@@ -1,6 +1,47 @@
 {
   "rinks": [
     {
+      "id": "us-or-ashland-rotary-centennial",
+      "name": "Ashland Rotary Centennial Ice Rink",
+      "kind": "unknown",
+      "lat": 42.19499,
+      "lon": -122.7171,
+      "address": "95 Winburn Way",
+      "city": "Ashland",
+      "region": "OR",
+      "country": "US",
+      "timezone": "America/Los_Angeles",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "pickup": true,
+      "cost": "fee",
+      "cost_note": "Recreational skating: ages 0–5 free, 6–13 $4, 14 and up $5; skate rental $3. Hockey sessions: 0–5 free, 6–15 $5, 16 and up $9. Cheap Skate sessions have $1 rentals; Free Figure Skating and Free Stick & Puck sessions are free with your own skates. 10-admission multipasses sold online. A 3% fee is added to card payments.",
+      "hours_note": "The 2026-27 season opened Nov. 20, 2026; session times are on the city’s monthly schedule. The rink may close for bad weather.",
+      "maintainer": "city",
+      "phone": "541-488-5340",
+      "url": "https://www.ashlandoregon.gov/604/Ashland-Rotary-Centennial-Ice-Rink",
+      "notes": "City rink in Lithia Park at Winburn Way and Nutley Street, under a cover (a snow-load kit went on in July 2026). It did not open in 2025-26 while the cover was brought up to code. Learn to Skate lessons, school field trips and All In! adapted skating. No jumps, spins or hockey during recreational sessions.",
+      "sources": [
+        {
+          "name": "City of Ashland Parks & Recreation — Ashland Rotary Centennial Ice Rink",
+          "url": "https://www.ashlandoregon.gov/604/Ashland-Rotary-Centennial-Ice-Rink",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "City of Ashland Parks & Recreation — Ice rink programs and pricing (2026-27 flyer)",
+          "url": "https://www.ashlandoregon.gov/ImageRepository/Document?documentId=5261",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-or-bend-the-pavilion",
       "name": "The Pavilion",
       "kind": "unknown",
@@ -32,6 +73,39 @@
         {
           "name": "Bend Park and Recreation District â€” Ice Sports",
           "url": "https://www.bendparksandrec.org/activities/sports/ice-sports/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-or-sunriver-village",
+      "name": "The Village at Sunriver Ice Rink",
+      "kind": "unknown",
+      "lat": 43.87344,
+      "lon": -121.43627,
+      "city": "Sunriver",
+      "region": "OR",
+      "country": "US",
+      "timezone": "America/Los_Angeles",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Per session: 13 and up $18, 5–12 $14, 4 and under free with a paying adult; skate assist $8. Thanksgiving and winter break: $20 / $15 / free, skate assist $10. $4 off with your own skates. Season pass $200 for the first skater, $100 for each additional.",
+      "hours_note": "Season runs from the weekend before Thanksgiving to the second weekend in April, weather permitting. Regular sessions: Sun 10 am–1 pm and 2–5 pm; Mon–Thu 3–8 pm; Fri–Sat 10 am–1 pm, 2–5 pm and 6–9 pm. Longer hours on school holidays.",
+      "maintainer": "private",
+      "url": "https://www.sunrivervillagefun.com/sunriver-ice-skating/",
+      "notes": "Seasonal rink \"located right under the Pavilion\" at The Village at Sunriver, run by Alpine Entertainment. Every skater needs a signed digital waiver. Skates from toddler 6 to men’s 15. Skate assists for children 12 and under, first come first served. Ice is resurfaced in the hour between sessions.",
+      "sources": [
+        {
+          "name": "Alpine Entertainment (Sunriver Village Fun) — Ice Skating",
+          "url": "https://www.sunrivervillagefun.com/sunriver-ice-skating/",
           "retrieved": "2026-11-21"
         },
         {
