@@ -114,6 +114,12 @@ export const CLOSED = {
     'Checked 2026-11-21. Rutland Recreation and Parks (rutlandcity.org/departments/recreation-department, rutland-recreation.squarespace.com and its Parks & Facilities page) lists only Giorgetti Arena (2 Oak Street Ext.), an indoor ice arena open November through February. White Memorial Park lists a pool, tennis and basketball courts, no rink. A "Rutland rink" news item found in search is from The Landmark, a Massachusetts paper.',
   'UT/Provo':
     'Checked 2026-11-21. The only ice on Provo City pages found (provo.gov, provo.org) is Peaks Ice Arena, 100 N. Seven Peaks Blvd., two indoor sheets. provo.gov returned 403 to a direct fetch, so no parks page was read beyond search listings. Outdoor skating in Provo turned up only as history (a 1930s North Park rink marker, an old Utah Lake State Park newspaper item).',
+  'UT/Sandy':
+    'Checked 2026-11-22. sandy.utah.gov special-events and activity pages list a skate park but no ice. The only Sandy ice found is the Utah Mammoth practice facility (10450 S. State St.), indoor, per search listings. "The Rink at South Towne", an outdoor mall rink, appears only in a 2015-16 Sandy Journal event listing (403 to a fetch). No outdoor ice found.',
+  'UT/Orem':
+    'Checked 2026-11-22. An orem.gov site search for "ice rink" returns only unrelated pages (landlord licensing, water), and searches found no Orem park with outdoor ice. Nearest ice is Provo’s indoor Peaks Ice Arena; nearest outdoor is Midway.',
+  'UT/Heber City':
+    'Checked 2026-11-22. The heberut.gov site search for "ice rink" rendered no results, and the Heber Valley tourism page "Icy Fun in Heber Valley" (gohebervalley.com) lists only the Midway Ice Rink for skating, in neighbouring Midway (in the dataset). No outdoor ice found in Heber City itself.',
   'UT/Ogden':
     'Checked 2026-11-21. An ogdencity.gov site search for "ice skating" lists nothing, and Visit Ogden’s directory has only the indoor Weber County Ice Sheet (4390 Harrison Blvd.) and Neptune, a roller rink. Pineview Reservoir skating appears only in an undated Visit Ogden blog, with no operator clearing it.',
   'UT/West Valley City':
@@ -231,7 +237,7 @@ export const PARTIAL = {
   'VT/Barre':
     'No rink added. The city parks page (barrecity.org/city-parks-and-playgrounds.html) lists no outdoor skating. The only outdoor rink found, North Barre on Treatment Plant Dr., is in a 2017 Kids VT guide, too old to cite. BOR Ice and Turf Arena (barrecity.org/bor.html) is an enclosed arena. Retry by asking Barre Recreation. Checked 2026-11-21.',
   'UT/Park City':
-    'The Resort Center rink and Basin Recreation’s Willow Creek pond are in. Park City Municipal’s two outdoor rinks on the City Park softball field are not: the only mentions found are the city’s 2024 Year in Review PDF and a KPCW story from Jan. 22, 2026, both prior seasons, and no parkcity.gov page lists them for 2026-27. Retry parkcity.gov recreation or the Ice Arena (600 Gillmor Way) in December. Checked 2026-11-21.',
+    'The Resort Center rink and Basin Recreation’s Willow Creek pond are in. Park City Municipal’s two outdoor rinks on the City Park softball field are not: the only mentions found are the city’s 2024 Year in Review PDF and a KPCW story from Jan. 22, 2026, both prior seasons, and no parkcity.gov page lists them for 2026-27. Retry parkcity.gov recreation or the Ice Arena (600 Gillmor Way) in December. Checked 2026-11-21; rechecked 2026-11-22, the Ice Arena page (parkcity.gov/explore/ice_arena) still mentions no outdoor rinks.',
   'SD/Watertown':
     'No rink added. The city Parks & Athletic Complexes and Recreation Programs & Facilities pages (watertownsd.gov) list no outdoor rink; search summaries say the city 2025-29 capital book lists an outdoor ice rink among park assets, with no location. Casey Park rink appears only in a 2015 news story. Prairie Lakes Ice Arena is indoor. Retry the Park and Rec program catalog or call Parks & Rec (605-882-6260). Checked 2026-11-21.',
   'RI/Newport':

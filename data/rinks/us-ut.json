@@ -41,6 +41,43 @@
       "status": "seasonal"
     },
     {
+      "id": "us-ut-midway-town-square",
+      "name": "Midway Ice Rink",
+      "kind": "unknown",
+      "lat": 40.51305,
+      "lon": -111.47585,
+      "address": "Town Square, 1st North & Main",
+      "city": "Midway",
+      "region": "UT",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city says the rink is open from Thanksgiving weekend through March 15, weather permitting. Hours are on the rink’s own website, which did not load on 2026-11-22.",
+      "maintainer": "city",
+      "url": "https://www.midwaycityut.gov/live-work/city-parks/town-square/",
+      "notes": "Full-size ice rink on Midway Town Square, the city’s main event square, which also has a pavilion, gazebo and restrooms. The city was hiring rink staff for the upcoming winter season. No 2026-27 opening date was found.",
+      "sources": [
+        {
+          "name": "City of Midway — Town Square",
+          "url": "https://www.midwaycityut.gov/live-work/city-parks/town-square/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "City of Midway — Midway Ice Rink",
+          "url": "https://www.midwaycityut.gov/events/midway-ice-rink/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
       "id": "us-ut-park-city-resort-center",
       "name": "Resort Center Ice Skating Rink",
       "kind": "unknown",

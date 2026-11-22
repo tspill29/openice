@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 105,
+    "done": 106,
     "partial": 49,
-    "closed": 60,
-    "todo": 178,
-    "rinks": 225
+    "closed": 63,
+    "todo": 174,
+    "rinks": 226
   },
   "targets": [
     {
@@ -2662,7 +2662,7 @@
       "place": "Park City",
       "rinks": 2,
       "status": "partial",
-      "note": "The Resort Center rink and Basin Recreation’s Willow Creek pond are in. Park City Municipal’s two outdoor rinks on the City Park softball field are not: the only mentions found are the city’s 2024 Year in Review PDF and a KPCW story from Jan. 22, 2026, both prior seasons, and no parkcity.gov page lists them for 2026-27. Retry parkcity.gov recreation or the Ice Arena (600 Gillmor Way) in December. Checked 2026-11-21."
+      "note": "The Resort Center rink and Basin Recreation’s Willow Creek pond are in. Park City Municipal’s two outdoor rinks on the City Park softball field are not: the only mentions found are the city’s 2024 Year in Review PDF and a KPCW story from Jan. 22, 2026, both prior seasons, and no parkcity.gov page lists them for 2026-27. Retry parkcity.gov recreation or the Ice Arena (600 Gillmor Way) in December. Checked 2026-11-21; rechecked 2026-11-22, the Ice Arena page (parkcity.gov/explore/ice_arena) still mentions no outdoor rinks."
     },
     {
       "key": "UT/West Valley City",
@@ -2685,31 +2685,31 @@
       "region": "UT",
       "place": "Sandy",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. sandy.utah.gov special-events and activity pages list a skate park but no ice. The only Sandy ice found is the Utah Mammoth practice facility (10450 S. State St.), indoor, per search listings. \"The Rink at South Towne\", an outdoor mall rink, appears only in a 2015-16 Sandy Journal event listing (403 to a fetch). No outdoor ice found."
     },
     {
       "key": "UT/Orem",
       "region": "UT",
       "place": "Orem",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. An orem.gov site search for \"ice rink\" returns only unrelated pages (landlord licensing, water), and searches found no Orem park with outdoor ice. Nearest ice is Provo’s indoor Peaks Ice Arena; nearest outdoor is Midway."
     },
     {
       "key": "UT/Heber City",
       "region": "UT",
       "place": "Heber City",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The heberut.gov site search for \"ice rink\" rendered no results, and the Heber Valley tourism page \"Icy Fun in Heber Valley\" (gohebervalley.com) lists only the Midway Ice Rink for skating, in neighbouring Midway (in the dataset). No outdoor ice found in Heber City itself."
     },
     {
       "key": "UT/Midway",
       "region": "UT",
       "place": "Midway",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {

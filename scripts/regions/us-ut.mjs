@@ -1,9 +1,11 @@
-// Utah. Four rinks in three places, each from the operator's own page, read on the day.
+// Utah. Five rinks in four places, each from the operator's own page, read on the day.
 //
 // Salt Lake City's outdoor ice is the Gallivan Center rink downtown. Logan's is
 // the city rink at Carol and Jim Laub Plaza, which opens today. Park City has the
 // Resort Center rink at the base of Park City Mountain and Basin Recreation's
-// Willow Creek Park pond.
+// Willow Creek Park pond. Midway's is the city rink on Town Square (added
+// 2026-11-22 from midwaycityut.gov; the rink's own site, midwayiceskating.com,
+// did not resolve, so no hours or prices are recorded).
 //
 // Park City Municipal's two City Park rinks (softball field) are not here: the
 // only mentions found are the city's 2024 year in review and a Jan. 2026 KPCW
@@ -60,6 +62,18 @@ const BASIN_WINTER = {
   name: 'Basin Recreation — Winter in the Basin',
   url: 'https://basinrecreationutah.gov/explore/winter-in-the-basin/',
   retrieved: READ,
+};
+
+const MIDWAY_SQUARE = {
+  name: 'City of Midway — Town Square',
+  url: 'https://www.midwaycityut.gov/live-work/city-parks/town-square/',
+  retrieved: '2026-11-22',
+};
+
+const MIDWAY_EVENT = {
+  name: 'City of Midway — Midway Ice Rink',
+  url: 'https://www.midwaycityut.gov/events/midway-ice-rink/',
+  retrieved: '2026-11-22',
 };
 
 export const region = {
@@ -154,6 +168,25 @@ export const region = {
         'Basin Recreation clears and mops the dog pond into a natural ice rink when it freezes. Bring your own skates; no dogs on the ice. The park page also says the pond closed Sept. 28, 2026 for bank work, so this winter’s skating is not confirmed.',
       url: BASIN_WILLOW.url,
       sources: [BASIN_WILLOW, BASIN_WINTER],
+      status: 'unverified',
+    },
+    {
+      id: 'us-ut-midway-town-square',
+      name: 'Midway Ice Rink',
+      address: 'Town Square, 1st North & Main',
+      city: 'Midway',
+      q: 'Midway Ice Rink, Midway, Utah',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      cost: 'unknown',
+      hours_note:
+        'The city says the rink is open from Thanksgiving weekend through March 15, weather permitting. Hours are on the rink’s own website, which did not load on 2026-11-22.',
+      maintainer: 'city',
+      notes:
+        'Full-size ice rink on Midway Town Square, the city’s main event square, which also has a pavilion, gazebo and restrooms. The city was hiring rink staff for the upcoming winter season. No 2026-27 opening date was found.',
+      url: MIDWAY_SQUARE.url,
+      sources: [MIDWAY_SQUARE, MIDWAY_EVENT],
       status: 'unverified',
     },
   ],

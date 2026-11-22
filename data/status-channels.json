@@ -2365,6 +2365,18 @@
       "source": "https://www.loganutah.gov/government/departments/parks_and_recreation/carol_and_jim_laub_plaza/ice_skating_rink.php"
     },
     {
+      "id": "us-ut-midway-town-square",
+      "name": "Midway Ice Rink",
+      "region": "UT",
+      "city": "Midway",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.midwaycityut.gov/live-work/city-parks/town-square/"
+    },
+    {
       "id": "us-ut-park-city-resort-center",
       "name": "Resort Center Ice Skating Rink",
       "region": "UT",
