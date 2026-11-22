@@ -1,6 +1,78 @@
 {
   "rinks": [
     {
+      "id": "us-vt-fairlee-lake-morey-skating-trail",
+      "name": "Lake Morey Skating Trail",
+      "kind": "lake",
+      "lat": 43.9227,
+      "lon": -72.15279,
+      "city": "Fairlee",
+      "region": "VT",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "cost_note": "The town’s rules sheet says the trail is free for public use; donations are taken at fairleevt.gov.",
+      "hours_note": "The rules sheet gives trail hours of 8 a.m. to 5 p.m., weather dependent. The town ended the 2026 season on Feb. 26 and says it looks forward to the 2027 skating season; no opening date is posted yet.",
+      "maintainer": "city",
+      "phone": "802-333-4363",
+      "url": "https://fairleevt.gov/lakemorey",
+      "notes": "A Town of Fairlee maintained skating trail and rinks on Lake Morey, for bladed sports only (no walking, biking or fishing on the maintained ice). Skate at your own risk: the town warns of unmarked obstacles and natural hazards. The phone is the town office.",
+      "sources": [
+        {
+          "name": "Town of Fairlee — Lake Morey",
+          "url": "https://fairleevt.gov/lakemorey",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "Town of Fairlee — Lake Morey Skating Trail Rules (PDF)",
+          "url": "https://fairleevt.gov/uploads/dm/1915/Lake_Morey_Skating_Trail_Rules.pdf",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-vt-north-hero-city-bay",
+      "name": "Great Ice! Rinks on City Bay",
+      "kind": "lake",
+      "lat": 44.81838,
+      "lon": -73.28485,
+      "city": "North Hero",
+      "region": "VT",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "skate_rental": true,
+      "cost": "unknown",
+      "cost_note": "The page gives no price for skating. Skate loans are self-service; it does not say whether they cost anything.",
+      "hours_note": "Skate loans are available 24/7 from the Dwayne Cormier Winter Station, behind Kraemer & Kin. The page posts ice conditions and thickness; on 2026-11-21 it read \"Waiting for Winter\", 0 inches. The Great Ice! festival is in February.",
+      "maintainer": "volunteer",
+      "url": "https://greaticevt.org/",
+      "notes": "Lighted rinks on the frozen bay in North Hero village, kept by the volunteer Great Ice! group, whose donations pay for rink maintenance, lighting and the Zamboni. Restrooms are at Hero’s Welcome General Store, Kraemer & Kin and North Hero House. The page counts more than one rink but not how many; this record stands for them all.",
+      "sources": [
+        {
+          "name": "Great Ice! — Skating",
+          "url": "https://greaticevt.org/",
+          "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-vt-stowe-spruce-peak-village",
       "name": "Spruce Peak Village Ice Rink",
       "kind": "unknown",

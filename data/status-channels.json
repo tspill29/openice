@@ -2173,6 +2173,30 @@
       "source": "https://thegallivancenter.com/ice-rink/"
     },
     {
+      "id": "us-vt-fairlee-lake-morey-skating-trail",
+      "name": "Lake Morey Skating Trail",
+      "region": "VT",
+      "city": "Fairlee",
+      "kind": "lake",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"ice Report\".",
+      "source": "https://fairleevt.gov/lakemorey"
+    },
+    {
+      "id": "us-vt-north-hero-city-bay",
+      "name": "Great Ice! Rinks on City Bay",
+      "region": "VT",
+      "city": "North Hero",
+      "kind": "lake",
+      "maintainer": "volunteer",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Ice Conditions\".",
+      "source": "https://greaticevt.org/"
+    },
+    {
       "id": "us-vt-stowe-spruce-peak-village",
       "name": "Spruce Peak Village Ice Rink",
       "region": "VT",

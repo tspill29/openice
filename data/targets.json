@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 87,
-    "partial": 39,
-    "closed": 41,
-    "todo": 225,
-    "rinks": 200
+    "done": 89,
+    "partial": 44,
+    "closed": 42,
+    "todo": 217,
+    "rinks": 202
   },
   "targets": [
     {
@@ -2526,7 +2526,7 @@
       "place": "Newport",
       "rinks": 0,
       "status": "partial",
-      "note": "No rink added. Newport Harbor Island Resort (1 Goat Island, formerly Gurneys Newport) says only \"skating on a charming ice rink\" on its home page; the site has no rink page, address, season or price, and the recent rink dates found are in local news. The downtown Newport Skating Center domain (newportskatingcenter.com) is parked. Retry the resort site in December. Checked 2026-11-21."
+      "note": "No rink added. Newport Harbor Island Resort (1 Goat Island, formerly Gurneys Newport) says only \"skating on a charming ice rink\" on its home page; the site has no rink page, address, season or price, and the recent rink dates found are in local news. The downtown Newport Skating Center domain (newportskatingcenter.com) is parked. Retry the resort site in December. Checked 2026-11-21; rechecked the same day: the resort site refused the connection, and newportri.gov has no skating page. Retry in December."
     },
     {
       "key": "RI/Woonsocket",
@@ -2534,7 +2534,7 @@
       "place": "Woonsocket",
       "rinks": 0,
       "status": "partial",
-      "note": "No rink added. The River Island Park rink (Bernon St.) appears only in undated directory and news listings, one saying it failed inspection and closed for a season; a woonsocketri.gov site search for \"skating\" returns only council minutes, and the old parks URL 404s. Bernon Park pond flooding is in 2018 news. Retry by calling Parks and Recreation. Checked 2026-11-21."
+      "note": "No rink added. The River Island Park rink (Bernon St.) appears only in undated directory and news listings, one saying it failed inspection and closed for a season; a woonsocketri.gov site search for \"skating\" returns only council minutes, and the old parks URL 404s. Bernon Park pond flooding is in 2018 news. Retry by calling Parks and Recreation. Checked 2026-11-21; rechecked the same day: the city’s Parks & Recreation Division, City Parks, Recreation Destinations and River Island Art Park pages list no rink (the park page names a \"Winter Wonderland\" event, not skating)."
     },
     {
       "key": "RI/South Kingstown",
@@ -2717,16 +2717,16 @@
       "region": "VT",
       "place": "Burlington",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city Parks, Recreation & Waterfront site (enjoyburlington.com) refused the connection twice on 2026-11-21, once by direct fetch and once in a browser. Search summaries name outdoor rinks at Lakeside (Conger Ave.), Battery, Callahan, Roosevelt and Starr Farm parks, from the Hello Burlington tourism page and an enjoyburlington.com \"Winter Updates\" post (?p=2125), neither read. Leddy Park’s Paquette Arena is indoor. Retry enjoyburlington.com/winter-outdoors. Checked 2026-11-21."
     },
     {
       "key": "VT/South Burlington",
       "region": "VT",
       "place": "South Burlington",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. sbvt.gov refused the connection twice on 2026-11-21 (direct fetch and browser), so the city Recreation & Parks pages were not read. The only outdoor lead is an \"SBHS Outdoor Ice Rink is Now Open\" school notice seen in search results, unread and undated. Cairns Arena (599 Swift St.) is indoor. Retry sbvt.gov or call Recreation & Parks. Checked 2026-11-21."
     },
     {
       "key": "VT/Rutland",
@@ -2742,7 +2742,7 @@
       "place": "Montpelier",
       "rinks": 0,
       "status": "partial",
-      "note": "No rink added. Search results and Vermont Public stories describe The Rink at State Street on the Statehouse lawn (city with Montpelier Alive and volunteers), but neither montpelieralive.com/winter nor the city Recreation page (montpelier-vt.org/838) or Facilities list mentions it. Unread leads: montpelier-vt.org/1184/Rec-Facilities and /915/Rec-Center. Retry in December or call Recreation (802-225-8699). Checked 2026-11-21."
+      "note": "No rink added. Search results and Vermont Public stories describe The Rink at State Street on the Statehouse lawn (city with Montpelier Alive and volunteers), but neither montpelieralive.com/winter nor the city Recreation page (montpelier-vt.org/838) or Facilities list mentions it. Retry in December or call Recreation (802-225-8699). Checked 2026-11-21; rechecked the same day: montpelier-vt.org/1184/Rec-Facilities and /915/Rec-Center (open gym and pickleball at 55 Barre St.) mention no skating either."
     },
     {
       "key": "VT/Barre",
@@ -2765,31 +2765,31 @@
       "region": "VT",
       "place": "Middlebury",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The town Parks in Town list (townofmiddlebury.org) and the Parks & Recreation and Getting Outdoors pages mention no skating. A 2021 Addison Independent story says the town built an outdoor rink on the rec fields by Mary Hogan School; nothing newer was found. Middlebury College’s outdoor rink by the McCullough Tent appears only in a Feb. 2021 student event, and Chip Kenyon Arena is indoor and closed to the public. Retry by calling Parks & Rec (802-458-8015). Checked 2026-11-21."
     },
     {
       "key": "VT/St. Johnsbury",
       "region": "VT",
       "place": "St. Johnsbury",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The town Recreation page (stjvt.com/recreation) lists Four Seasons Park (26 Winter St.) and Buck Park (521 Portland St.) but says nothing about skating, and the Rec1 program catalog (secure.rec1.com/VT/st-johnsbury-vt/catalog) lists no skating program. Third-party event listings call them the town’s free outdoor rinks; those are not operator pages. Fenton Chester Arena is indoor. Retry the town’s Facebook page (facebook.com/stjrec) or call Recreation (802-397-1407). Checked 2026-11-21."
     },
     {
       "key": "VT/Fairlee",
       "region": "VT",
       "place": "Fairlee",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "VT/North Hero",
       "region": "VT",
       "place": "North Hero",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -2797,16 +2797,16 @@
       "region": "VT",
       "place": "Brattleboro",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The town rink is the Nelson Withington Skating Facility in Living Memorial Park (61 Memorial Park Dr.); its page (brattleboro.gov/skating-facility) gives the 2026-27 season (Oct. 24 to Mar. 7), hours and prices but never says outdoor, and the town’s roof-replacement project and bid notices describe a roofed metal building. No other town page lists outdoor skating."
     },
     {
       "key": "VT/Waitsfield",
       "region": "VT",
       "place": "Waitsfield",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Skatium (40 Slow Rd.) is an outdoor natural-ice rink run by a nonprofit, per the Mad River Valley Chamber listing (madrivervalley.com) and a 2018 Warren town notice, neither an operator page for this season. skatium.org does not resolve, and the rink posts on facebook.com/skatium, which was not read. Retry the Facebook page or call 802-496-8845. Checked 2026-11-21."
     },
     {
       "key": "WA/Seattle",

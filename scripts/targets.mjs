@@ -71,14 +71,21 @@ const summary = {
 const rinksByRegion = {};
 for (const t of targets) rinksByRegion[t.region] = (rinksByRegion[t.region] ?? 0) + t.rinks;
 
+// A state whose only open places are partials has already been looked at, and
+// a partial usually waits on something (a season's page, a phone call). Offer
+// states with untouched places first, or the queue loops on the same partials
+// every hour. Partials come back once no 'todo' place is left anywhere.
 const open = targets.filter((t) => t.status === 'todo' || t.status === 'partial');
+const hasTodo = new Set(targets.filter((t) => t.status === 'todo').map((t) => t.region));
 const nextRegion = open
   .map((t) => t.region)
-  .sort((a, b) => rinksByRegion[a] - rinksByRegion[b])[0];
+  .sort((a, b) => (hasTodo.has(b) - hasTodo.has(a)) || (rinksByRegion[a] - rinksByRegion[b]))[0];
 
 const next = open
   .filter((t) => t.region === nextRegion)
-  .sort((a, b) => PLACES[a.region].indexOf(a.place) - PLACES[b.region].indexOf(b.place))
+  .sort((a, b) =>
+    ((a.status === 'partial') - (b.status === 'partial')) ||
+    (PLACES[a.region].indexOf(a.place) - PLACES[b.region].indexOf(b.place)))
   .slice(0, batchSize);
 
 writeFileSync(resolve(root, 'data/targets.json'), JSON.stringify({ summary, targets }, null, 2) + '\n');
