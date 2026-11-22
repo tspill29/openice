@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 106,
-    "partial": 49,
-    "closed": 63,
-    "todo": 174,
-    "rinks": 226
+    "done": 108,
+    "partial": 50,
+    "closed": 66,
+    "todo": 168,
+    "rinks": 228
   },
   "targets": [
     {
@@ -909,23 +909,23 @@
       "region": "IN",
       "place": "Bloomington",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The city ice page (bloomington.in.gov/ice, updated Nov. 5, 2026) covers only the Frank Southern Ice Arena (2100 S. Henderson St.), which city history pages say was enclosed in 1987 and is now a seasonal indoor arena. No pond or outdoor rink is listed. The recreation skating page (bloomington.in.gov/recreation/sports/skating) returned 403 and was not read."
     },
     {
       "key": "IN/Valparaiso",
       "region": "IN",
       "place": "Valparaiso",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "IN/Elkhart",
       "region": "IN",
       "place": "Elkhart",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -933,24 +933,24 @@
       "region": "IN",
       "place": "Hammond",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city parks page (gohammond.com/parks, read 2026-11-22) lists \"Ice Skating\" and a warming house among Pulaski Park’s amenities (139th St. & Sheffield Ave.), with no season, hours or price. The city’s \"Pulaski Park Ice Rink Now Open\" post is undated in search and now 404s. A ConstructConnect listing for Pulaski Park Site Improvements (bid June 11, 2026, awarded) says the project redevelops \"the existing ice rink and pool area into a skate park and mini pitch soccer fields\". Ask Hammond Parks (219-853-6378) whether the rink survives this winter."
     },
     {
       "key": "IN/Michigan City",
       "region": "IN",
       "place": "Michigan City",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The Parks & Recreation pages (michigancityin.gov/city-departments/parks-recreation, parks.michigancityin.gov, its Washington Park page) list no ice, and a parks-site search for \"ice skating\" returns only the skate park. The free community rink at 5th and Pine appears only in a parks department release on greatnews.life last updated Jan. 8, 2015, so it was not added."
     },
     {
       "key": "IN/Lafayette",
       "region": "IN",
       "place": "Lafayette",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The Parks & Recreation, Parks & Trails, Columbian Park and Riverfront Parks pages (lafayette.in.gov/3525, /408, /447, /444) list no ice rink or skating, and the city site search for \"ice skating\" returned no results. The Visit Lafayette-West Lafayette homepage (homeofpurdue.com, read in part) listed no rink."
     },
     {
       "key": "MA/Boston",

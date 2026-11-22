@@ -841,6 +841,18 @@
       "source": "https://theiceatcartergreen.com/"
     },
     {
+      "id": "us-in-elkhart-nibco-water-ice-park",
+      "name": "NIBCO Water and Ice Park",
+      "region": "IN",
+      "city": "Elkhart",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cityofelkhartin.gov/departments/parks-and-recreation/facilities-parks/facilities/nibco-water-ice-park/"
+    },
+    {
       "id": "us-in-fort-wayne-headwaters-park",
       "name": "Headwaters Park Ice Rink",
       "region": "IN",
@@ -887,6 +899,18 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://visithowardpark.com/ice-skating/"
+    },
+    {
+      "id": "us-in-valparaiso-central-park-plaza",
+      "name": "Central Park Plaza Ice Rink",
+      "region": "IN",
+      "city": "Valparaiso",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "http://www.centralparkplazavalpo.com/2147/Ice-Rink"
     },
     {
       "id": "us-ma-boston-frog-pond",

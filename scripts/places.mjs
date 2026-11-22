@@ -74,6 +74,12 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'IN/Bloomington':
+    'Checked 2026-11-22. The city ice page (bloomington.in.gov/ice, updated Nov. 5, 2026) covers only the Frank Southern Ice Arena (2100 S. Henderson St.), which city history pages say was enclosed in 1987 and is now a seasonal indoor arena. No pond or outdoor rink is listed. The recreation skating page (bloomington.in.gov/recreation/sports/skating) returned 403 and was not read.',
+  'IN/Michigan City':
+    'Checked 2026-11-22. The Parks & Recreation pages (michigancityin.gov/city-departments/parks-recreation, parks.michigancityin.gov, its Washington Park page) list no ice, and a parks-site search for "ice skating" returns only the skate park. The free community rink at 5th and Pine appears only in a parks department release on greatnews.life last updated Jan. 8, 2015, so it was not added.',
+  'IN/Lafayette':
+    'Checked 2026-11-22. The Parks & Recreation, Parks & Trails, Columbian Park and Riverfront Parks pages (lafayette.in.gov/3525, /408, /447, /444) list no ice rink or skating, and the city site search for "ice skating" returned no results. The Visit Lafayette-West Lafayette homepage (homeofpurdue.com, read in part) listed no rink.',
   'NH/Dover':
     'Checked 2026-11-22. The Recreation pages (dover.nh.gov/government/city-operations/recreation and /arena) list one ice facility, the Dover Ice Arena (110 Portland Ave.), a year-round indoor twin-sheet arena with public skate. No outdoor rink is listed. A dover.nh.gov search for outdoor skating found only master-plan ideas (a temporary rink at Guppey Park, Willand Pond in the 2000 plan), nothing the city runs.',
   'ID/Moscow':
@@ -204,6 +210,8 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'IN/Hammond':
+    'No rink added. The city parks page (gohammond.com/parks, read 2026-11-22) lists "Ice Skating" and a warming house among Pulaski Park’s amenities (139th St. & Sheffield Ave.), with no season, hours or price. The city’s "Pulaski Park Ice Rink Now Open" post is undated in search and now 404s. A ConstructConnect listing for Pulaski Park Site Improvements (bid June 11, 2026, awarded) says the project redevelops "the existing ice rink and pool area into a skate park and mini pitch soccer fields". Ask Hammond Parks (219-853-6378) whether the rink survives this winter.',
   'ID/Hailey':
     'No rink added. Hailey Ice’s site (haileyice.org/about, read 2026-11-22) mentions its free outdoor natural ice sheet at McKercher Park and the Hailey Rodeo grounds only in the past tense, and lists only the indoor Campion Ice House (771 Main St. S.). An Eye on Sun Valley piece (Oct. 30, 2025) and tourism listings name an outdoor "Ron’s Rink" at the Ice House, but no operator page describes it. Ask Hailey Ice (208-928-4905).',
   'ID/Sandpoint':

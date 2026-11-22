@@ -8,6 +8,10 @@
 //
 // Fishers and Evansville were checked and have no public outdoor ice; see
 // CLOSED in scripts/places.mjs.
+//
+// 2026-11-22: Valparaiso (Central Park Plaza) and Elkhart (NIBCO Water and Ice
+// Park) added. Bloomington, Michigan City and Lafayette are CLOSED; Hammond is
+// PARTIAL — its Pulaski Park ice may have been redeveloped this year.
 const READ = '2026-11-21';
 
 const HOLLIDAY = {
@@ -56,6 +60,33 @@ const CARTER_RATES = {
   name: 'The Ice at Carter Green — Rates and Fees',
   url: 'https://theiceatcartergreen.com/rates-and-fees.html',
   retrieved: READ,
+};
+
+// Added 2026-11-22: Valparaiso and Elkhart, from each city's own parks pages.
+const READ_2 = '2026-11-22';
+
+const VALPO_RINK = {
+  name: 'Central Park Plaza (Valpo Parks) — Ice Rink',
+  url: 'http://www.centralparkplazavalpo.com/2147/Ice-Rink',
+  retrieved: READ_2,
+};
+
+const VALPO_PRICES = {
+  name: 'Central Park Plaza (Valpo Parks) — Admission and Skate Rental',
+  url: 'http://www.centralparkplazavalpo.com/2167/Pricing-Hours',
+  retrieved: READ_2,
+};
+
+const VALPO_HOURS = {
+  name: 'Central Park Plaza (Valpo Parks) — Hours of Operation',
+  url: 'http://www.centralparkplazavalpo.com/2246/Hours-of-Operation',
+  retrieved: READ_2,
+};
+
+const NIBCO = {
+  name: 'City of Elkhart Parks & Recreation — NIBCO Water and Ice Park',
+  url: 'https://www.cityofelkhartin.gov/departments/parks-and-recreation/facilities-parks/facilities/nibco-water-ice-park/',
+  retrieved: READ_2,
 };
 
 export const region = {
@@ -179,6 +210,55 @@ export const region = {
         'The seasonal rink in the middle of the Carmel Christkindlmarkt downtown; the site names the City of Carmel and Carmel Christkindlmarkt, Inc. It does not mention hockey.',
       url: CARTER.url,
       sources: [CARTER, CARTER_RATES],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-in-valparaiso-central-park-plaza',
+      name: 'Central Park Plaza Ice Rink',
+      address: '68 Lafayette St.',
+      city: 'Valparaiso',
+      q: 'Central Park Plaza, Valparaiso, Indiana',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      skate_rental: true,
+      warming_house: true,
+      cost: 'fee',
+      cost_note:
+        '$8 admission, $12 with skate rental, $10 each for groups of 10 or more. 5-admission booklet with rental $60; 10-admission punch card $72; season pass $150 (passes other than the booklet exclude rental). Pay at the counter on the day; no advance sales.',
+      season: { opens: '11-20', closes: '02-28' },
+      hours_note:
+        'Open to the public only during open-skate hours, which change week to week (e.g. 10 am–10 pm or 5–9 pm); see the rink calendar. Closed Thanksgiving and Christmas Day; Christmas Eve 10 am–5 pm, New Year’s Eve 10 am–7 pm, New Year’s Day 12–10 pm.',
+      maintainer: 'city',
+      phone: '219-548-4888',
+      notes:
+        'An 80 × 120 ft outdoor rink under the arched roof of the open-air Urschel Pavilion, run by Valpo Parks. The Indiana Beverage Activity Center beside it has tables for warming up and a concession stand. Valpo Parks runs youth hockey and a 4-on-4 adult league here; open hockey is not offered during holiday hours.',
+      url: VALPO_RINK.url,
+      sources: [VALPO_RINK, VALPO_PRICES, VALPO_HOURS],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-in-elkhart-nibco-water-ice-park',
+      name: 'NIBCO Water and Ice Park',
+      address: '301 NIBCO Pkwy.',
+      city: 'Elkhart',
+      q: 'NIBCO Water and Ice Park, Elkhart, Indiana',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      skate_rental: true,
+      lights: true,
+      cost: 'fee',
+      cost_note:
+        'Youth 3–12 $8, adults 13+ $10, non-skaters $5, 2 and under free. $5 Skate Thursdays (not over winter break). Skate rental free; sharpening $10.',
+      hours_note:
+        'Winter season runs from the first Saturday of December to early March, weather permitting. Thu 5–9 pm, Fri 5–10 pm, Sat 1–5 and 6–10 pm, Sun 1–5 pm; daily with longer hours over winter break (Dec. 21 – Jan. 1). May close for bad weather or extreme cold. The city page reads "Opening Saturday, December 5, 2027", which looks like a typo for 2026; not confirmed.',
+      maintainer: 'city',
+      phone: '574-970-7490',
+      notes:
+        'A lit outdoor ice trail downtown, run by Elkhart Parks & Recreation; a splash pad and roller rink in summer. Only games approved by NIBCO management are allowed, and the page does not mention hockey.',
+      url: NIBCO.url,
+      sources: [NIBCO],
       status: 'seasonal',
     },
   ],
