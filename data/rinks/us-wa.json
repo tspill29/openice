@@ -1,6 +1,40 @@
 {
   "rinks": [
     {
+      "id": "us-wa-olympia-oly-on-ice",
+      "name": "Oly on Ice",
+      "kind": "unknown",
+      "lat": 47.04405,
+      "lon": -122.90738,
+      "address": "529 4th Ave. W.",
+      "city": "Olympia",
+      "region": "WA",
+      "country": "US",
+      "timezone": "America/Los_Angeles",
+      "sheets": 1,
+      "boards": "none",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "General admission (4 and up), Nov. 20–Dec. 20 and Jan. 2–18: Mon–Tue $11, Wed–Thu $15, Fri–Sun $18. Winter break (Dec. 21–Jan. 1): $18 every day. Toddler with skates (3 and under) $6. Season pass $119. Admission includes 75 minutes of skating and skate rental.",
+      "hours_note": "A seasonal pop-up: Nov. 20, 2026 to Jan. 18, 2027; closed Thanksgiving (Nov. 26). Skate times are on the Oly on Ice ticketing site. The first hour on Sundays and Mondays is a sensory-friendly skate (low lights, no music).",
+      "maintainer": "private",
+      "url": "https://www.experienceolympia.com/events/annual-events/oly-on-ice/",
+      "notes": "A pop-up ice rink under a large white tent in Isthmus Park, downtown Olympia. Free parking in the lot just east of the rink during operating hours; more free parking in the lot to the west and city lots on evenings and weekends. Special events through the season (library nights, choirs, Cocoa with a Cop, live music). The page does not say who operates the rink or how the ice is made.",
+      "sources": [
+        {
+          "name": "Experience Olympia & Beyond — Oly on Ice",
+          "url": "https://www.experienceolympia.com/events/annual-events/oly-on-ice/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-wa-seattle-occidental-square",
       "name": "Holiday Ice Skating Rink in Occidental Square",
       "kind": "unknown",

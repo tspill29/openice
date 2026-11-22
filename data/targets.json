@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 93,
-    "partial": 45,
-    "closed": 46,
-    "todo": 208,
-    "rinks": 209
+    "done": 94,
+    "partial": 46,
+    "closed": 50,
+    "todo": 202,
+    "rinks": 210
   },
   "targets": [
     {
@@ -2861,15 +2861,15 @@
       "region": "WA",
       "place": "Yakima",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. A yakimawa.gov site search for \"ice skating\" showed no results page with rinks, and searches found no city park with outdoor ice. The Yakima Ice Rink (1700 E. Beech St.) is a volunteer-run indoor rink, and the Valley Mall Winter Wonderland rink in Union Gap is synthetic Glice, per a Visit Yakima listing of Jan. 2026 seen in search (not read), and has reportedly moved inside. No outdoor ice found."
     },
     {
       "key": "WA/Olympia",
       "region": "WA",
       "place": "Olympia",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -2877,32 +2877,32 @@
       "region": "WA",
       "place": "Everett",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The Port of Everett’s seasonal Pacific Ice rink at Pacific Rim Plaza, Waterfront Place (1028 13th St.) is the only outdoor ice found, but its page (portofeverett.com/pacificice) now redirects to the TicketSpice home page, and the newest Port notice found is for 2023-24. An April 2026 grant agreement titled \"2026 Waterfront Place Winter\" names no rink. Angel of the Winds Arena’s Everett Community Ice Rink is indoor. Retry the Port’s news page in late November or call the Port. Checked 2026-11-22."
     },
     {
       "key": "WA/Spokane Valley",
       "region": "WA",
       "place": "Spokane Valley",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The city Visit a Park page (spokanevalleywa.gov/165) lists 23 parks and properties, with splash pads, pools and a playground but no ice, and a spokanevalleywa.gov site search for \"ice skating\" returns no results. The nearest outdoor ice is Spokane’s Numerica Skate Ribbon, already in the dataset."
     },
     {
       "key": "WA/Walla Walla",
       "region": "WA",
       "place": "Walla Walla",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The city Parks and Recreation page (wallawallawa.gov/government/parks-and-recreation) lists 15 parks, a golf course, an aviary, a pool and trails, and no ice; the city site search URL returned 404. The only local ice found is the Ice Chalet, described in a 2013 Whitman Wire story (not read) as the only rink within 40 miles, not confirmed outdoor. A synthetic-ice rink proposed in Waitsburg was tabled in 2025."
     },
     {
       "key": "WA/Pullman",
       "region": "WA",
       "place": "Pullman",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. pullman-wa.gov site search returned 404, and the WSU University Recreation local-resources page mentions no skating. Searches found no outdoor ice in Pullman; the nearest rink is the indoor Palouse Ice Rink in Moscow, Idaho."
     },
     {
       "key": "WI/Madison",
