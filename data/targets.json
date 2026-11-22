@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 85,
-    "partial": 38,
-    "closed": 36,
-    "todo": 233,
-    "rinks": 198
+    "done": 87,
+    "partial": 39,
+    "closed": 39,
+    "todo": 227,
+    "rinks": 200
   },
   "targets": [
     {
@@ -2349,31 +2349,31 @@
       "region": "OR",
       "place": "Corvallis",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. A corvallisoregon.gov site search for \"ice skating\" returns no results, and searches found no outdoor ice in Corvallis; the only Corvallis Parks and Recreation skating found was a trip to Portland’s (now closed, indoor) Lloyd Center rink."
     },
     {
       "key": "OR/Klamath Falls",
       "region": "OR",
       "place": "Klamath Falls",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "Bill Collier Ice Arena (Klamath Ice Sports, klamathicesports.org) is parked in _pending.json: it is not in OpenStreetMap under any name tried, and the operator pages read give no street address. Source and prices are recorded on the pending entry; it needs a geocodable address or venue. Checked 2026-11-21."
     },
     {
       "key": "OR/Ashland",
       "region": "OR",
       "place": "Ashland",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "OR/Sunriver",
       "region": "OR",
       "place": "Sunriver",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -2381,16 +2381,16 @@
       "region": "OR",
       "place": "La Grande",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. A cityoflagrande.org site search for \"skating\" returns only the Pioneer Park SK8 (skateboard) Park and planning documents; the Parks & Recreation divisions are aquatics, recreation, parks maintenance and urban forestry, with no ice. Searches found no outdoor ice in La Grande; the nearest found is in Enterprise and Pendleton."
     },
     {
       "key": "OR/Baker City",
       "region": "OR",
       "place": "Baker City",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. The city used to flood the Sam-O Park basketball court as a skating rink, but per the Baker City Herald (June 9, 2025) that ended in 2018 when the court would no longer hold water, and the council voted to let Baker Loves Bikes remove the court for a bike jump park. A bakercity.com search for \"ice skating\" returned nothing. No current outdoor ice found."
     },
     {
       "key": "PA/Philadelphia",
