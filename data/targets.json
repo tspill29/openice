@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 89,
-    "partial": 44,
-    "closed": 42,
-    "todo": 217,
-    "rinks": 202
+    "done": 90,
+    "partial": 45,
+    "closed": 43,
+    "todo": 214,
+    "rinks": 205
   },
   "targets": [
     {
@@ -3116,8 +3116,8 @@
       "key": "WY/Jackson",
       "region": "WY",
       "place": "Jackson",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -3125,16 +3125,16 @@
       "region": "WY",
       "place": "Cody",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-21. A codywy.gov site search for \"ice skating\" returns snow-plan documents and parks with no ice (Mentock Park has a skateboard park); the city ice is the indoor Victor J. Riley Arena. The outdoor Homesteader Park rink that Cody tourism lists is in Powell (503 Homesteader Ct., Powell Recreation District), not Cody; powellrec.com has no rink page and cityofpowell.com search finds nothing, so it was not added."
     },
     {
       "key": "WY/Riverton",
       "region": "WY",
       "place": "Riverton",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. County 10 (Dec. 2022) reports a seasonal outdoor rink at Tonkinfellar Plaza run by R Recreation, and a June 2025 city feasibility study says the outdoor hockey rink is run by association volunteers. No operator page was found: rivertonwy.gov site search returns nothing and its parks URL 404s, and R Recreation posts on Facebook (not read). Retry R Recreation or call the city (307-856-2227). Checked 2026-11-21."
     },
     {
       "key": "WY/Green River",
