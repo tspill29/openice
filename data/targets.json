@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 94,
+    "done": 98,
     "partial": 46,
-    "closed": 51,
-    "todo": 201,
-    "rinks": 210
+    "closed": 53,
+    "todo": 195,
+    "rinks": 216
   },
   "targets": [
     {
@@ -1996,24 +1996,24 @@
       "key": "NJ/Toms River",
       "region": "NJ",
       "place": "Toms River",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "NJ/Cherry Hill",
       "region": "NJ",
       "place": "Cherry Hill",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "NJ/Paramus",
       "region": "NJ",
       "place": "Paramus",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -2021,23 +2021,23 @@
       "region": "NJ",
       "place": "Summit",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. A summitcommunityprograms.com site search for \"skating\" finds only one-day events in the Elm Street parking lot (Miracle on Elm Street, Nov. 28, 2025; skating days in 2016 that Patch described as a rented synthetic rink) and roller skating at the Rec. cityofsummit.org lists Memorial Field with a playground and field house, no ice. No standing outdoor ice found."
     },
     {
       "key": "NJ/Mahwah",
       "region": "NJ",
       "place": "Mahwah",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. A mahwahtwp.org site search for \"ice skating\" returns senior-trip flyers (Rockefeller Center) and a hockey association listing, no township rink. The DARE rink behind the municipal pool and the MMA rink appear only in undated Patch items, the latter reported closed over council safety concerns. No outdoor ice found."
     },
     {
       "key": "NJ/Ridgewood",
       "region": "NJ",
       "place": "Ridgewood",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {

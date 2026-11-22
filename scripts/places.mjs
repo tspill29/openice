@@ -120,6 +120,10 @@ export const CLOSED = {
     'Checked 2026-11-21. The only ice found in Morristown is indoor: the Morris County Park Commission\'s Mennen Sports Arena (161 Hanover Ave.) and Twin Oaks. Searches found no town page listing outdoor ice (no town page was read). Most "Morristown outdoor rink" results are the fire-department rink in Morristown, New York.',
   'NJ/Hoboken':
     'Checked 2026-11-21. The city\'s Johnny Ray McDonald Jr. Hockey Rink (124 Grand St.) was renovated for a youth ball-hockey program (hobokennj.gov, Aug. 26, 2025), not ice. The only Hoboken skating found was a synthetic pop-up under the 14th St. viaduct in 2016-17. Nearest outdoor ice is Newport Skates in Jersey City.',
+  'NJ/Summit':
+    'Checked 2026-11-22. A summitcommunityprograms.com site search for "skating" finds only one-day events in the Elm Street parking lot (Miracle on Elm Street, Nov. 28, 2025; skating days in 2016 that Patch described as a rented synthetic rink) and roller skating at the Rec. cityofsummit.org lists Memorial Field with a playground and field house, no ice. No standing outdoor ice found.',
+  'NJ/Mahwah':
+    'Checked 2026-11-22. A mahwahtwp.org site search for "ice skating" returns senior-trip flyers (Rockefeller Center) and a hockey association listing, no township rink. The DARE rink behind the municipal pool and the MMA rink appear only in undated Patch items, the latter reported closed over council safety concerns. No outdoor ice found.',
   'NE/Kearney':
     'Checked 2026-11-21. A search of cityofkearney.org for "ice skating" returned no results, and the Apollo Park page lists only an inline (roller) hockey rink. The only Kearney skating listing found was a Visit Kearney holiday event from Jan. 2019. Most "Kearney outdoor rink" results are Kearney, Ontario.',
   'NE/Bellevue':
