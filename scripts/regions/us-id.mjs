@@ -16,7 +16,19 @@
 // Boise is in CLOSED: Idaho IceWorld is indoor, and Glide on Grove downtown is
 // synthetic ice. Pocatello is left in the queue: the city's facilities PDF,
 // which reportedly lists a winter rink at Oak St. and Yellowstone Ave., 404s.
+//
+// Second batch, read 2026-11-22:
+//   - McCall's Gold Glove Park rink: the city's rink sign says "natural ice",
+//     so `kind` is 'natural'. Hours are "Public Skate & Hockey" but nothing
+//     calls it a hockey rink, so `boards` is 'unknown'. No price.
+//   - The Pond in Ponderay, the Sandpoint area's only rink, is written up in
+//     full but parked: its address geocodes only to a street midpoint. Its Our
+//     Story page says boards and a chiller, so it is 'refrigerated'; tickets
+//     are sold but no price is published, so `cost` is 'unknown'.
+//   - Moscow, Twin Falls and Rexburg are in CLOSED; Hailey and Sandpoint in
+//     PARTIAL (see scripts/places.mjs).
 const READ = '2026-11-21';
+const READ2 = '2026-11-22';
 
 const IF_WINTER = {
   name: 'City of Idaho Falls Parks & Recreation — Winter Outdoor Recreation',
@@ -40,6 +52,42 @@ const CDA_FAQ = {
   name: 'CDA On Ice — Frequently Asked Questions',
   url: 'https://cdaonice.com/faq',
   retrieved: READ,
+};
+
+const MCCALL = {
+  name: 'City of McCall Parks & Recreation — Outdoor Ice Rink',
+  url: 'https://www.mccall.id.us/299/Outdoor-Ice-Rink',
+  retrieved: READ2,
+};
+
+const MCCALL_RULES = {
+  name: 'City of McCall Parks & Recreation — Ice Rink Guidelines',
+  url: 'https://www.mccall.id.us/documentcenter/view/909',
+  retrieved: READ2,
+};
+
+const POND = {
+  name: 'The Pond presented by STCU',
+  url: 'https://skatethepond.com/',
+  retrieved: READ2,
+};
+
+const POND_STORY = {
+  name: 'The Pond — Our Story',
+  url: 'https://skatethepond.com/ourstory/',
+  retrieved: READ2,
+};
+
+const POND_CONTACT = {
+  name: 'The Pond — Reach Out (location)',
+  url: 'https://skatethepond.com/reachout/',
+  retrieved: READ2,
+};
+
+const PONDERAY = {
+  name: 'City of Ponderay — The Pond Ice Skating Rink',
+  url: 'https://cityofponderay.org/grants-and-community-projects/the-pond-ice-skating-rink/',
+  retrieved: READ2,
 };
 
 const SUN_VALLEY = {
@@ -142,6 +190,56 @@ export const region = {
       sources: [SUN_VALLEY],
       status: 'active',
     },
+    {
+      id: 'us-id-mccall-gold-glove-park',
+      name: 'Gold Glove Park Outdoor Ice Rink',
+      address: '720 Fairway Dr.',
+      city: 'McCall',
+      // "Gold Glove Park" is not in OpenStreetMap; the house number resolves to the address itself.
+      q: '720 Fairway Drive, McCall, Idaho',
+      kind: 'natural',
+      sheets: 1,
+      boards: 'unknown',
+      cost: 'unknown',
+      hours_note:
+        'Open daily when weather permits, noon to 8 pm, for public skate and hockey. Last season it opened January 27, 2026; the page sets no date for 2026–27.',
+      maintainer: 'city',
+      phone: '208-634-3006',
+      notes:
+        'Built and maintained by McCall Parks & Recreation. The city’s sign calls it natural ice that can get rough or uneven, and the page warns the surface is often uneven. No pets, keep pucks on the ice. Skate rentals are at McCall Sports Exchange, not at the rink. The page gives no price.',
+      url: MCCALL.url,
+      sources: [MCCALL, MCCALL_RULES],
+      status: 'seasonal',
+    },
   ],
-  pending: [],
+  pending: [
+    {
+      id: 'us-id-ponderay-the-pond',
+      name: 'The Pond',
+      address: '995 Kootenai Cutoff Rd.',
+      city: 'Ponderay',
+      region: 'ID',
+      country: 'US',
+      blocked_on:
+        'Not in OpenStreetMap as "The Pond" or "Field of Dreams, Ponderay", and "995 Kootenai Cutoff Road, Ponderay" returns only the Kootenai Cutoff Road midpoint. The operator places it at Hwy. 200 and Kootenai Cutoff Road; needs a geocodable venue name or a house-level address.',
+      q: '995 Kootenai Cutoff Road, Ponderay, Idaho',
+      timezone: 'America/Los_Angeles',
+      kind: 'refrigerated',
+      sheets: 1,
+      boards: 'unknown',
+      skate_rental: true,
+      stick_and_puck: true,
+      cost: 'unknown',
+      cost_note:
+        'Tickets are sold online in advance or on site (cards only, no cash); no price is published. Rental skates are free.',
+      hours_note:
+        'Seasonal, open in winter. The rink is uncovered and sessions can be cancelled when weather spoils the ice. Lit for skating after dark.',
+      maintainer: 'private',
+      notes:
+        'At Hwy. 200 and Kootenai Cutoff Road; run as a non-profit by North Idaho Ice on a site the City of Ponderay provided. The operator lists boards, a chiller and a Zamboni, and calls it Bonner County’s first ice rink. Public skate (no sticks), stick & puck (helmets required) and private group ice.',
+      url: POND.url,
+      sources: [POND, POND_STORY, POND_CONTACT, PONDERAY],
+      status: 'seasonal',
+    },
+  ],
 };

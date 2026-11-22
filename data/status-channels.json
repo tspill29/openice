@@ -673,6 +673,18 @@
       "source": "https://www.idahofallsidaho.gov/572/Winter-Outdoor-Recreation"
     },
     {
+      "id": "us-id-mccall-gold-glove-park",
+      "name": "Gold Glove Park Outdoor Ice Rink",
+      "region": "ID",
+      "city": "McCall",
+      "kind": "natural",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.mccall.id.us/299/Outdoor-Ice-Rink"
+    },
+    {
       "id": "us-id-meridian-village-rink",
       "name": "The Village Rink at The Village at Meridian",
       "region": "ID",

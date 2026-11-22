@@ -74,6 +74,12 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'ID/Moscow':
+    'Checked 2026-11-22. The City of Moscow homepage and Recreation page (ci.moscow.id.us/1081/Recreation) list the Hamilton Indoor Recreation Center and field schedules, with no ice rink or skating. The only ice found is the Palouse Ice Rink, which tourism and county listings (not read in full) describe as indoor and a roller rink in summer.',
+  'ID/Twin Falls':
+    'Checked 2026-11-22. The Parks and Recreation pages (tfid.org/486, tfid.org/182/Parks-and-Facilities) list no ice rink or skating. The downtown City Hall Commons rink ran only a couple of seasons around 2018–22, per local radio, and radio reports say the city donated its rink equipment to Rupert.',
+  'ID/Rexburg':
+    'Checked 2026-11-22. The city’s rink is The Neutral Zone at Riverside Park, which the city’s Feb. 3, 2026 release (rexburgid.gov/article/2678676) calls an indoor rink; the seasonal page’s "new ice skating rink at Riverside Park" is the same one. The current Teton Lakes Winter Park page (rexburgid.gov/o/parksrecreation/page/teton-lakes-winter-park/) lists cross-country skiing, sledding and ski rentals and no longer mentions an ice rink; the old rexburg.org page that did now 404s.',
   'WY/Sheridan':
     'Checked 2026-11-22. The Sheridan Recreation District’s 2026/27 Winter Program Guide (sheridanrecreation.com/files/c6940b797, read in full as text) lists skiing, running and indoor programs and no ice rink or skating; its Thorne-Rider Park and Facilities pages list no rink either. The "West Thorne-Rider Ice Rink" appears only in a 2014 visitor listing. The town’s ice is Whitney Rink at the M&M’s Center, indoor, already covered.',
   'MA/Springfield':
@@ -184,6 +190,10 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'ID/Hailey':
+    'No rink added. Hailey Ice’s site (haileyice.org/about, read 2026-11-22) mentions its free outdoor natural ice sheet at McKercher Park and the Hailey Rodeo grounds only in the past tense, and lists only the indoor Campion Ice House (771 Main St. S.). An Eye on Sun Valley piece (Oct. 30, 2025) and tourism listings name an outdoor "Ron’s Rink" at the Ice House, but no operator page describes it. Ask Hailey Ice (208-928-4905).',
+  'ID/Sandpoint':
+    'No rink in Sandpoint itself. The area’s rink, The Pond (995 Kootenai Cutoff Rd., Ponderay), is written up from its operator’s pages but parked in _pending.json because the address geocodes only to the road midpoint. The city site (sandpointidaho.gov) has no skating in its park directory or site search (2026-11-22). Visit Sandpoint, the chamber’s site, says skaters use Lake Pend Oreille at the Third Avenue Pier and that the city often clears an area at City Beach; no city page confirms either, so neither was added.',
   'WY/Green River':
     'Stratton Myers Park "ice skating area" (City of Green River amenity list, 1795 Bridger Dr.) is parked in _pending.json: rechecked 2026-11-22, Nominatim still has no Stratton Myers Park under any spelling and the address resolves only to the Bridger Drive midpoint. The city page gives no season, surface or price. Needs a geocodable venue or a city page that places the ice.',
   'WY/Gillette':

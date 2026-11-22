@@ -35,6 +35,51 @@
       ]
     },
     {
+      "id": "us-id-ponderay-the-pond",
+      "name": "The Pond",
+      "address": "995 Kootenai Cutoff Rd.",
+      "city": "Ponderay",
+      "region": "ID",
+      "country": "US",
+      "blocked_on": "Not in OpenStreetMap as \"The Pond\" or \"Field of Dreams, Ponderay\", and \"995 Kootenai Cutoff Road, Ponderay\" returns only the Kootenai Cutoff Road midpoint. The operator places it at Hwy. 200 and Kootenai Cutoff Road; needs a geocodable venue name or a house-level address.",
+      "q": "995 Kootenai Cutoff Road, Ponderay, Idaho",
+      "timezone": "America/Los_Angeles",
+      "kind": "refrigerated",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "cost_note": "Tickets are sold online in advance or on site (cards only, no cash); no price is published. Rental skates are free.",
+      "hours_note": "Seasonal, open in winter. The rink is uncovered and sessions can be cancelled when weather spoils the ice. Lit for skating after dark.",
+      "maintainer": "private",
+      "notes": "At Hwy. 200 and Kootenai Cutoff Road; run as a non-profit by North Idaho Ice on a site the City of Ponderay provided. The operator lists boards, a chiller and a Zamboni, and calls it Bonner County’s first ice rink. Public skate (no sticks), stick & puck (helmets required) and private group ice.",
+      "url": "https://skatethepond.com/",
+      "sources": [
+        {
+          "name": "The Pond presented by STCU",
+          "url": "https://skatethepond.com/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "The Pond — Our Story",
+          "url": "https://skatethepond.com/ourstory/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "The Pond — Reach Out (location)",
+          "url": "https://skatethepond.com/reachout/",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "City of Ponderay — The Pond Ice Skating Rink",
+          "url": "https://cityofponderay.org/grants-and-community-projects/the-pond-ice-skating-rink/",
+          "retrieved": "2026-11-22"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-il-chicago-peninsula-sky-rink",
       "name": "Peninsula Sky Rink",
       "city": "Chicago",

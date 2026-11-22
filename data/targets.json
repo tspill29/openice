@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 98,
-    "partial": 46,
-    "closed": 53,
-    "todo": 195,
-    "rinks": 216
+    "done": 99,
+    "partial": 48,
+    "closed": 56,
+    "todo": 189,
+    "rinks": 217
   },
   "targets": [
     {
@@ -684,8 +684,8 @@
       "key": "ID/McCall",
       "region": "ID",
       "place": "McCall",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -693,40 +693,40 @@
       "region": "ID",
       "place": "Moscow",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The City of Moscow homepage and Recreation page (ci.moscow.id.us/1081/Recreation) list the Hamilton Indoor Recreation Center and field schedules, with no ice rink or skating. The only ice found is the Palouse Ice Rink, which tourism and county listings (not read in full) describe as indoor and a roller rink in summer."
     },
     {
       "key": "ID/Twin Falls",
       "region": "ID",
       "place": "Twin Falls",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The Parks and Recreation pages (tfid.org/486, tfid.org/182/Parks-and-Facilities) list no ice rink or skating. The downtown City Hall Commons rink ran only a couple of seasons around 2018–22, per local radio, and radio reports say the city donated its rink equipment to Rupert."
     },
     {
       "key": "ID/Sandpoint",
       "region": "ID",
       "place": "Sandpoint",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink in Sandpoint itself. The area’s rink, The Pond (995 Kootenai Cutoff Rd., Ponderay), is written up from its operator’s pages but parked in _pending.json because the address geocodes only to the road midpoint. The city site (sandpointidaho.gov) has no skating in its park directory or site search (2026-11-22). Visit Sandpoint, the chamber’s site, says skaters use Lake Pend Oreille at the Third Avenue Pier and that the city often clears an area at City Beach; no city page confirms either, so neither was added."
     },
     {
       "key": "ID/Hailey",
       "region": "ID",
       "place": "Hailey",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Hailey Ice’s site (haileyice.org/about, read 2026-11-22) mentions its free outdoor natural ice sheet at McKercher Park and the Hailey Rodeo grounds only in the past tense, and lists only the indoor Campion Ice House (771 Main St. S.). An Eye on Sun Valley piece (Oct. 30, 2025) and tourism listings name an outdoor \"Ron’s Rink\" at the Ice House, but no operator page describes it. Ask Hailey Ice (208-928-4905)."
     },
     {
       "key": "ID/Rexburg",
       "region": "ID",
       "place": "Rexburg",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The city’s rink is The Neutral Zone at Riverside Park, which the city’s Feb. 3, 2026 release (rexburgid.gov/article/2678676) calls an indoor rink; the seasonal page’s \"new ice skating rink at Riverside Park\" is the same one. The current Teton Lakes Winter Park page (rexburgid.gov/o/parksrecreation/page/teton-lakes-winter-park/) lists cross-country skiing, sledding and ski rentals and no longer mentions an ice rink; the old rexburg.org page that did now 404s."
     },
     {
       "key": "IL/Chicago",

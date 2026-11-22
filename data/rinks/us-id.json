@@ -75,6 +75,44 @@
       "status": "seasonal"
     },
     {
+      "id": "us-id-mccall-gold-glove-park",
+      "name": "Gold Glove Park Outdoor Ice Rink",
+      "kind": "natural",
+      "lat": 44.91934,
+      "lon": -116.08961,
+      "address": "720 Fairway Dr.",
+      "city": "McCall",
+      "region": "ID",
+      "country": "US",
+      "timezone": "America/Boise",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open daily when weather permits, noon to 8 pm, for public skate and hockey. Last season it opened January 27, 2026; the page sets no date for 2026–27.",
+      "maintainer": "city",
+      "phone": "208-634-3006",
+      "url": "https://www.mccall.id.us/299/Outdoor-Ice-Rink",
+      "notes": "Built and maintained by McCall Parks & Recreation. The city’s sign calls it natural ice that can get rough or uneven, and the page warns the surface is often uneven. No pets, keep pucks on the ice. Skate rentals are at McCall Sports Exchange, not at the rink. The page gives no price.",
+      "sources": [
+        {
+          "name": "City of McCall Parks & Recreation — Outdoor Ice Rink",
+          "url": "https://www.mccall.id.us/299/Outdoor-Ice-Rink",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "City of McCall Parks & Recreation — Ice Rink Guidelines",
+          "url": "https://www.mccall.id.us/documentcenter/view/909",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-id-meridian-village-rink",
       "name": "The Village Rink at The Village at Meridian",
       "kind": "unknown",
