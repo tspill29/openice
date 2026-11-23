@@ -86,6 +86,8 @@ export const CLOSED = {
     'Checked 2026-11-23. The Montrose Recreation District facilities page (montroserec.specialdistrict.org/facilities) lists the Community Rec Center, Flex Rec and field house with no ice rink; a Change.org petition asks the city to build one. No outdoor ice found.',
   'CO/Boulder':
     'Checked 2026-11-23. No City of Boulder Parks & Recreation page found lists outdoor ice, and a bouldercolorado.gov search for "ice skating" returned no results. The downtown rink (Winterskate, 13th St. at One Boulder Plaza / Teahouse Plaza) is marked "now closed and will not reopen" by Uncover Colorado. The CU Boulder rink is indoor and members-only. Louisville Old Town Skate and the Longmont rinks are in other cities. Recheck if a downtown rink is announced.',
+  'CO/Cañon City':
+    'Checked 2026-11-23. The city runs no recreation programs and its Parks Division page (canoncity.gov/348/Parks-Division) mentions no ice or skating. The Cañon City Area Recreation and Park District facilities page (ccrec.org/facilities: Ash Street, Riverwalk, Harrison, John Griffin, Rouse and Pathfinder parks) and home page list no rink; a district director’s letter in the 2024 activity guide calls a sheet of ice an early plan that never happened. Search found no outdoor rink. The 2026-27 Winter/Spring Activity Guide (pagesuite flipbook) was not read as text.',
   'IL/Peoria':
     'Checked 2026-11-22. The Peoria Park District Hockey & Skating page (peoriaparks.org/programs/hockey-skating/) lists only Owens Ice Center (1019 W. Lake Ave.), two indoor NHL sheets. The downtown PNC Winterfest outdoor rink by City Hall turns up only in 2015-2017 coverage; nothing current was found. Nothing to add.',
   'IL/Champaign':

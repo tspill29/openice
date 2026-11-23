@@ -3,8 +3,8 @@
     "places": 392,
     "done": 158,
     "partial": 95,
-    "closed": 107,
-    "todo": 32,
+    "closed": 108,
+    "todo": 31,
     "rinks": 401
   },
   "targets": [
@@ -437,8 +437,8 @@
       "region": "CO",
       "place": "Cañon City",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-23. The city runs no recreation programs and its Parks Division page (canoncity.gov/348/Parks-Division) mentions no ice or skating. The Cañon City Area Recreation and Park District facilities page (ccrec.org/facilities: Ash Street, Riverwalk, Harrison, John Griffin, Rouse and Pathfinder parks) and home page list no rink; a district director’s letter in the 2024 activity guide calls a sheet of ice an early plan that never happened. Search found no outdoor rink. The 2026-27 Winter/Spring Activity Guide (pagesuite flipbook) was not read as text."
     },
     {
       "key": "CT/Hartford",
