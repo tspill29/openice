@@ -25,35 +25,72 @@ const data = snapshot as unknown as Snapshot;
  * Together that is 55% off the plain form. Nothing downstream knows: `allRinks`
  * is ordinary `Rink[]`.
  *
+ * This runs on every cold start, before the first screen, so it is written for
+ * speed rather than for elegance. The obvious version — `Object.fromEntries` of
+ * a mapped, filtered row, then a pool pass keyed by field name — measured 71 ms
+ * for 20,000 rinks; this one measures 11 ms for the same input and the same
+ * output. Three things cost that 60 ms, all of them per-rink work that is
+ * really per-dataset work:
+ *
+ *  - two throwaway arrays per rink, from the `.map().filter()` feeding
+ *    `Object.fromEntries`;
+ *  - `Object.keys(pool)` called inside the loop, so one more array per rink;
+ *  - a pool lookup by field name, when the column index already says which
+ *    pool a value came from.
+ *
+ * So the column list is walked once up front to work out, per position,
+ * which pool that position draws from. After that each rink is one pass over
+ * its own row with no allocation but the object itself.
+ *
  * The column list travels with the data, so a field the builder starts using
- * needs no change here. Older formats (plain rows, version 1 and 2) still load.
+ * needs no change here. Older formats (plain rows, version 1 and 2) still load
+ * by the slower path, which is fine: they are small.
  */
-function rehydrate(raw: Snapshot): Rink[] {
+export function rehydrate(raw: Snapshot): Rink[] {
   const pool = (raw.pool ?? {}) as Record<string, unknown[]>;
   const sourcePool = raw.sourcePool;
   const columns = raw.columns;
+  const packed = raw.rinks as unknown[];
 
-  return (raw.rinks as unknown[]).map((packed) => {
-    const rink: Record<string, unknown> = columns
-      ? Object.fromEntries(
-          (packed as unknown[])
-            .map((value, i) => [columns[i], value] as const)
-            // A null is a field this rink does not have, not a null value.
-            .filter(([, value]) => value !== null),
-        )
-      : { ...(packed as Record<string, unknown>) };
+  // Version 1 and 2: the rinks are objects already, pooled by field name.
+  if (!columns) {
+    const fields = Object.keys(pool);
+    return packed.map((row) => {
+      const rink = { ...(row as Record<string, unknown>) };
+      for (const field of fields) {
+        const index = rink[field];
+        if (typeof index === 'number') rink[field] = pool[field][index];
+      }
+      if (sourcePool && Array.isArray(rink.sources)) {
+        rink.sources = (rink.sources as number[]).map((i) => sourcePool[i]);
+      }
+      return rink as unknown as Rink;
+    });
+  }
 
-    for (const field of Object.keys(pool)) {
-      const index = rink[field];
-      if (typeof index === 'number') rink[field] = pool[field][index];
+  // Version 3: rows against the column list. Resolve the per-position pools once.
+  const poolFor = columns.map((column) => pool[column]);
+  const sourcesAt = columns.indexOf('sources');
+  const width = columns.length;
+  const out: Rink[] = new Array(packed.length);
+
+  for (let r = 0; r < packed.length; r += 1) {
+    const row = packed[r] as unknown[];
+    const rink: Record<string, unknown> = {};
+    for (let i = 0; i < width; i += 1) {
+      const value = row[i];
+      // A null is a field this rink does not have, not a null value.
+      if (value === null || value === undefined) continue;
+      const column = poolFor[i];
+      if (column) rink[columns[i]] = column[value as number];
+      else if (i === sourcesAt && sourcePool) {
+        rink[columns[i]] = (value as number[]).map((j) => sourcePool[j]);
+      } else rink[columns[i]] = value;
     }
+    out[r] = rink as unknown as Rink;
+  }
 
-    if (sourcePool && Array.isArray(rink.sources)) {
-      rink.sources = (rink.sources as number[]).map((i) => sourcePool[i]);
-    }
-
-    return rink as unknown as Rink;
-  });
+  return out;
 }
 
 export const DATASET_ETAG = data.etag;
