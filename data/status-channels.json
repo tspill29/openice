@@ -97,6 +97,18 @@
       "source": "https://www.muni.org/departments/parks_and_recreation/winter_maintenance.php"
     },
     {
+      "id": "us-ak-homer-ben-walters-beluga-lake",
+      "name": "Ben Walters Park — Beluga Lake",
+      "region": "AK",
+      "city": "Homer",
+      "kind": "lake",
+      "maintainer": "none",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cityofhomer-ak.gov/parks-trails/ben-walters"
+    },
+    {
       "id": "us-ak-soldotna-arc-lake-park",
       "name": "ARC Lake Park",
       "region": "AK",

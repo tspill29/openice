@@ -243,6 +243,37 @@
       "status": "seasonal"
     },
     {
+      "id": "us-ak-homer-ben-walters-beluga-lake",
+      "name": "Ben Walters Park — Beluga Lake",
+      "kind": "lake",
+      "lat": 59.64281,
+      "lon": -151.51123,
+      "city": "Homer",
+      "region": "AK",
+      "country": "US",
+      "timezone": "America/Anchorage",
+      "sheets": 1,
+      "boards": "none",
+      "restrooms": true,
+      "cost": "unknown",
+      "maintainer": "none",
+      "url": "https://www.cityofhomer-ak.gov/parks-trails/ben-walters",
+      "notes": "The city says winter weather can make for outdoor skating on Beluga Lake off this park, with a fire pit in the covered gazebo and restrooms nearby. It does not say anyone clears or tests the ice, and it calls the restrooms seasonal. Lake ice is nobody’s promise — check it before you go out.",
+      "sources": [
+        {
+          "name": "City of Homer Parks & Trails — Ben Walters Park",
+          "url": "https://www.cityofhomer-ak.gov/parks-trails/ben-walters",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-ak-soldotna-arc-lake-park",
       "name": "ARC Lake Park",
       "kind": "unknown",

@@ -74,6 +74,8 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'AK/Sitka':
+    'Checked 2026-11-22. The City and Borough of Sitka Parks & Recreation page (cityofsitka.com/Government/City-Departments/Parks-Recreation) lists its parks and fields (Moller, Kimsham, Vilandre, Crescent, Pioneer, Swan Lake Peninsula, Whale Park, Turnaround Skate Park), the school buildings it rents and Blatchley Pool; none is an outdoor rink and the page does not mention ice skating. Nothing to add.',
   'AK/Juneau':
     'Checked 2026-11-22. The City and Borough of Juneau Parks & Recreation "Ice Skating" menu item points to Treadwell Arena, which is indoor, and the Facilities page (juneau.org/parks-recreation/facilities) lists no other ice. A juneau.org search for "outdoor skating" returns no results. Skating on Mendenhall Lake and other natural water is not maintained by the city, so nothing was added.',
   'ND/Williston':
@@ -256,6 +258,10 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'AK/Kenai':
+    'Kenai Multi-Purpose Facility Ice Rink (9775 Kenai Spur Hwy) is sourced from the city page but parked in data/rinks/_pending.json: OpenStreetMap has no feature for it under any name tried (retried 2026-11-22), and the house number returns only the highway midpoint. Needs a geocodable venue name or an operator-published coordinate.',
+  'AK/Eagle River':
+    'No rink added. The Eagle River/Chugiak Parks & Recreation page on muni.org (read 2026-11-22) lists no rink, and the department's own park site (erparks.muni.org, which search results show listing a winter ice rink at Eagle River Town Square Park, 11924 Business Blvd) returned a Cloudflare 1033 tunnel error that day. Mirror Lake skating appears only in news (a January 2026 pop-up skate) and an old 2023-24 status table. Retry erparks.muni.org, or call 907-343-1500.',
   'MT/Kalispell':
     'No rink added. Flathead Beacon pieces (2008-2014) describe the volunteer Woodland Ice Center and pond skating at Woodland Park, but the city Woodland Park page (kalispell.com/830, read 2026-11-22) lists only pavilions, a skatepark and "ponds with wildlife", and the Flathead Valley Hockey Association sites (flatheadflames.org, fvha.org) no longer resolve. Retry with a current FVHA page or ask Kalispell Parks (406-758-7718).',
   'MT/Livingston':

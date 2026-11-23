@@ -54,6 +54,12 @@ const WASILLA_NEWCOMB = {
   retrieved: READ2,
 };
 
+const HOMER_BEN_WALTERS = {
+  name: 'City of Homer Parks & Trails — Ben Walters Park',
+  url: 'https://www.cityofhomer-ak.gov/parks-trails/ben-walters',
+  retrieved: READ2,
+};
+
 export const region = {
   file: 'us-ak',
   region: 'AK',
@@ -170,6 +176,25 @@ export const region = {
         'Skating and hockey on Wasilla Lake off the city park on its shore. The city mentions lights for winter ambiance but not whether they light the ice for night skating. Lake ice is nobody’s promise — check it before you go out.',
       url: WASILLA_NEWCOMB.url,
       sources: [WASILLA_NEWCOMB],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-ak-homer-ben-walters-beluga-lake',
+      name: 'Ben Walters Park — Beluga Lake',
+      city: 'Homer',
+      // "Ben Walters Park" is not in OpenStreetMap; the lake is. The park is on
+      // the lake's west shore, so the pin is the lake, not the gazebo.
+      q: 'Beluga Lake, Homer, Alaska',
+      kind: 'lake',
+      sheets: 1,
+      boards: 'none',
+      cost: 'unknown',
+      restrooms: true,
+      maintainer: 'none',
+      notes:
+        'The city says winter weather can make for outdoor skating on Beluga Lake off this park, with a fire pit in the covered gazebo and restrooms nearby. It does not say anyone clears or tests the ice, and it calls the restrooms seasonal. Lake ice is nobody’s promise — check it before you go out.',
+      url: HOMER_BEN_WALTERS.url,
+      sources: [HOMER_BEN_WALTERS],
       status: 'seasonal',
     },
   ],
