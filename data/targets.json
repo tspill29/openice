@@ -3,8 +3,8 @@
     "places": 392,
     "done": 129,
     "partial": 56,
-    "closed": 83,
-    "todo": 124,
+    "closed": 85,
+    "todo": 122,
     "rinks": 280
   },
   "targets": [
@@ -989,8 +989,8 @@
       "region": "MA",
       "place": "Somerville",
       "rinks": 0,
-      "status": "partial",
-      "note": "No rink added. The city site search (somervillema.gov) finds only 2012–13 notices for the Veterans Memorial rink and a second rink at 570 Somerville Ave., plus an undated RFP for operating the Founders Memorial rink. Nothing says whether either is outdoor or open in 2026–27. Checked 2026-11-21."
+      "status": "closed",
+      "note": "Checked 2026-11-22. The city’s two rinks sit side by side at 570 Somerville Ave. The Mar. 20, 2025 city announcement converts Founders Rink to a multi-purpose gym floor and describes the pair as indoor, weather-protected space; Veterans Memorial Rink next door is a DCR rink run by FMC Ice Sports. No city page lists outdoor ice or pond skating."
     },
     {
       "key": "MA/Brookline",
@@ -1053,16 +1053,16 @@
       "region": "MA",
       "place": "Arlington",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. Arlington Recreation’s facility list (arlingtonma.myrec.com/info/facilities) has one ice venue, the Ed Burns Arena & Ice Skating Rink (422 Summer St.), the town’s indoor rink; Reservoir Beach and Spy Pond Field are listed for summer and field use only. No town page lists outdoor ice, and town fire and police statements in past winters say the town never declares pond ice safe. arlingtonma.gov/departments/recreation returned 403. Recreation: 781-316-3880."
     },
     {
       "key": "MA/Northampton",
       "region": "MA",
       "place": "Northampton",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The only outdoor ice found is the Look Park rink (40 by 80 ft, behind the Garden House), reported reopened in January 2024 by the Daily Hampshire Gazette and The Reminder. The operator’s site, lookpark.org, refused connections on 2026-11-22 (curl, browser and fetch all failed), so nothing current was read. The city site has no recreation page that loads (/1435/Recreation 404) and its search results load only by script. Retry lookpark.org or call the park. Checked 2026-11-22."
     },
     {
       "key": "ME/Portland",
