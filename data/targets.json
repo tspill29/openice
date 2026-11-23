@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 142,
-    "partial": 82,
+    "done": 146,
+    "partial": 84,
     "closed": 100,
-    "todo": 68,
-    "rinks": 311
+    "todo": 62,
+    "rinks": 332
   },
   "targets": [
     {
@@ -2924,40 +2924,40 @@
       "key": "WI/Green Bay",
       "region": "WI",
       "place": "Green Bay",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 6,
+      "status": "partial",
+      "note": "The six rinks on the city rink page are in. Atkinson (624 Ethel St.) and Muir (1761 Biemeret St.) facility pages also list an ice rink but are not on the current rink page; not added. The 2026-27 season was not yet posted on 2026-11-23."
     },
     {
       "key": "WI/Appleton",
       "region": "WI",
       "place": "Appleton",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 5,
+      "status": "done",
       "note": null
     },
     {
       "key": "WI/Eau Claire",
       "region": "WI",
       "place": "Eau Claire",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 5,
+      "status": "done",
       "note": null
     },
     {
       "key": "WI/La Crosse",
       "region": "WI",
       "place": "La Crosse",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {
       "key": "WI/Wausau",
       "region": "WI",
       "place": "Wausau",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 3,
+      "status": "done",
       "note": null
     },
     {
@@ -2965,8 +2965,8 @@
       "region": "WI",
       "place": "Oshkosh",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Checked 2026-11-23: the city Parks pages (oshkoshwi.gov/parks, Menominee Park Zoo and Events pages, Park Rules) and the 2026 Parks Activity Guide PDF name no outdoor ice; Park Rules mention only the Red Arrow skate park. The 2025 PDFs that described the Menominee Park Zoo lagoon rink (520 Pratt Trail, weekend attendants and free skate rental) now redirect to the homepage, and the Roe Park downtown rink (408 Washington Ave.) appears only in 2021 and Jan. 2025 coverage. Ask Parks (920-236-5080) whether either runs in 2026-27."
     },
     {
       "key": "WI/Kenosha",

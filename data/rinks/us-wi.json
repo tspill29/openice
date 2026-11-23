@@ -1,6 +1,682 @@
 {
   "rinks": [
     {
+      "id": "us-wi-appleton-colony-oaks",
+      "name": "Colony Oaks Park",
+      "kind": "unknown",
+      "lat": 44.26905,
+      "lon": -88.35929,
+      "address": "801 N Briarcliff Dr",
+      "city": "Appleton",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "920-832-5905",
+      "url": "https://parks.appletonwi.gov/business_detail_T12_R5.php",
+      "notes": "An ice skating rink \"when winter conditions allow\". Nothing published on boards, lights or a warming house.",
+      "sources": [
+        {
+          "name": "Appleton Parks and Recreation — Colony Oaks Park",
+          "url": "https://parks.appletonwi.gov/business_detail_T12_R5.php",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-appleton-erb",
+      "name": "Erb Park",
+      "kind": "unknown",
+      "lat": 44.28052,
+      "lon": -88.40472,
+      "address": "1800 N Morrison St",
+      "city": "Appleton",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "920-832-5905",
+      "url": "https://parks.appletonwi.gov/business_detail_T12_R9.php",
+      "notes": "An ice rink and a sled hill in winter. Nothing published on boards, lights or a warming house.",
+      "sources": [
+        {
+          "name": "Appleton Parks and Recreation — Erb Park",
+          "url": "https://parks.appletonwi.gov/business_detail_T12_R9.php",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-appleton-highview",
+      "name": "Highview Park",
+      "kind": "unknown",
+      "lat": 44.30552,
+      "lon": -88.40517,
+      "city": "Appleton",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "920-832-5905",
+      "url": "https://parks.appletonwi.gov/business_detail_T12_R11.php",
+      "notes": "A skating rink in winter. The park page gives 110 E Wayfarer Ln and the activity guide 110 W Wayfarer Ln, so no address is recorded.",
+      "sources": [
+        {
+          "name": "Appleton Parks and Recreation — Highview Park",
+          "url": "https://parks.appletonwi.gov/business_detail_T12_R11.php",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-appleton-jones",
+      "name": "Jones Park",
+      "kind": "unknown",
+      "lat": 44.25955,
+      "lon": -88.40842,
+      "address": "301 W Lawrence St",
+      "city": "Appleton",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "unknown",
+      "cost_note": "No admission price published. Skate rental at The Goaltender is $3, cash only, limited sizes.",
+      "hours_note": "Main rink open park hours 5 am–11 pm. Family Skate (no hockey) Fri 5:30–8:30 pm, Sat–Sun 11 am–2 pm. The Goaltender warming house Mon–Fri 5:30–8:30 pm, Sat–Sun 11 am–7 pm. Season opens around Dec 26, weather permitting.",
+      "maintainer": "city",
+      "phone": "920-832-5905",
+      "url": "https://parks.appletonwi.gov/business_detail_T12_R14.php",
+      "notes": "Seasonal hockey and family ice rinks downtown; the pavilion (The Goaltender) is a supervised warming shelter with restrooms and cash-only concessions.",
+      "sources": [
+        {
+          "name": "Appleton Parks and Recreation — Jones Park",
+          "url": "https://parks.appletonwi.gov/business_detail_T12_R14.php",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "Appleton Parks and Recreation — Fall/Winter 2026-2027 Activity Guide",
+          "url": "https://cms2.revize.com/revize/appletonparkandrec/Documents/How%20Do%20I/View/Appleton%20Fall.Wiinter%20Activity%20Guide%2026-27%20FINAL.pdf",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-appleton-pierce",
+      "name": "Pierce Park",
+      "kind": "unknown",
+      "lat": 44.25344,
+      "lon": -88.42198,
+      "address": "1035 W Prospect Ave",
+      "city": "Appleton",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "920-832-5905",
+      "url": "https://parks.appletonwi.gov/business_detail_T12_R22.php",
+      "notes": "The park page says \"seasonal ice rinks\" and lists Hockey and Ice Skating among its amenities, but does not say how many sheets or call one a hockey rink.",
+      "sources": [
+        {
+          "name": "Appleton Parks and Recreation — Pierce Park",
+          "url": "https://parks.appletonwi.gov/business_detail_T12_R22.php",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-eau-claire-boyd",
+      "name": "Boyd Park",
+      "kind": "unknown",
+      "lat": 44.81352,
+      "lon": -91.48537,
+      "city": "Eau Claire",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Season Dec 26, 2026–Feb 28, 2027, weather permitting. Warming shelters Mon–Fri 4–7 pm, Sat–Sun 12–7 pm; closed Dec 24–25. Conditions on the Parks, Recreation & Forestry Facebook page.",
+      "maintainer": "city",
+      "phone": "715-839-5032",
+      "url": "https://www.eauclairewi.gov/511/Outdoor-Rinks-Winter-Activities",
+      "notes": "General skating with a warming shelter; not one of the city’s boarded rinks.",
+      "sources": [
+        {
+          "name": "City of Eau Claire — Outdoor Rinks | Winter Activities",
+          "url": "https://www.eauclairewi.gov/511/Outdoor-Rinks-Winter-Activities",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-eau-claire-mitscher",
+      "name": "Mitscher",
+      "kind": "unknown",
+      "lat": 44.78155,
+      "lon": -91.48652,
+      "city": "Eau Claire",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "Season Dec 26, 2026–Feb 28, 2027, weather permitting. Warming shelters Mon–Fri 4–7 pm, Sat–Sun 12–7 pm; closed Dec 24–25. Conditions on the Parks, Recreation & Forestry Facebook page.",
+      "maintainer": "city",
+      "phone": "715-839-5032",
+      "url": "https://www.eauclairewi.gov/511/Outdoor-Rinks-Winter-Activities",
+      "notes": "General skating, weather dependent. No warming shelter listed.",
+      "sources": [
+        {
+          "name": "City of Eau Claire — Outdoor Rinks | Winter Activities",
+          "url": "https://www.eauclairewi.gov/511/Outdoor-Rinks-Winter-Activities",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-eau-claire-pinehurst",
+      "name": "Pinehurst Park",
+      "kind": "unknown",
+      "lat": 44.85216,
+      "lon": -91.45145,
+      "city": "Eau Claire",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Season Dec 26, 2026–Feb 28, 2027, weather permitting. Warming shelters Mon–Fri 4–7 pm, Sat–Sun 12–7 pm; closed Dec 24–25. Conditions on the Parks, Recreation & Forestry Facebook page.",
+      "maintainer": "city",
+      "phone": "715-839-5032",
+      "url": "https://www.eauclairewi.gov/511/Outdoor-Rinks-Winter-Activities",
+      "notes": "A boarded hockey rink and a general skating rink, plus a crokicurl rink, sledding and a gear share. The warming shelter opens Dec 15.",
+      "sources": [
+        {
+          "name": "City of Eau Claire — Outdoor Rinks | Winter Activities",
+          "url": "https://www.eauclairewi.gov/511/Outdoor-Rinks-Winter-Activities",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-eau-claire-putnam-heights",
+      "name": "Putnam Heights Elementary",
+      "kind": "unknown",
+      "lat": 44.78819,
+      "lon": -91.50502,
+      "city": "Eau Claire",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Season Dec 26, 2026–Feb 28, 2027, weather permitting. Warming shelters Mon–Fri 4–7 pm, Sat–Sun 12–7 pm; closed Dec 24–25. Conditions on the Parks, Recreation & Forestry Facebook page.",
+      "maintainer": "city",
+      "phone": "715-839-5032",
+      "url": "https://www.eauclairewi.gov/511/Outdoor-Rinks-Winter-Activities",
+      "notes": "A boarded hockey rink and a general skating rink, with a warming shelter.",
+      "sources": [
+        {
+          "name": "City of Eau Claire — Outdoor Rinks | Winter Activities",
+          "url": "https://www.eauclairewi.gov/511/Outdoor-Rinks-Winter-Activities",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-eau-claire-roosevelt",
+      "name": "Roosevelt Elementary",
+      "kind": "unknown",
+      "lat": 44.83024,
+      "lon": -91.52185,
+      "city": "Eau Claire",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Season Dec 26, 2026–Feb 28, 2027, weather permitting. Warming shelters Mon–Fri 4–7 pm, Sat–Sun 12–7 pm; closed Dec 24–25. Conditions on the Parks, Recreation & Forestry Facebook page.",
+      "maintainer": "city",
+      "phone": "715-839-5032",
+      "url": "https://www.eauclairewi.gov/511/Outdoor-Rinks-Winter-Activities",
+      "notes": "A boarded hockey rink and a general skating rink, with a warming shelter.",
+      "sources": [
+        {
+          "name": "City of Eau Claire — Outdoor Rinks | Winter Activities",
+          "url": "https://www.eauclairewi.gov/511/Outdoor-Rinks-Winter-Activities",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-green-bay-astor",
+      "name": "Astor Park",
+      "kind": "unknown",
+      "lat": 44.49842,
+      "lon": -88.00956,
+      "address": "1100 Porlier Street",
+      "city": "Green Bay",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "skate_rental": false,
+      "cost": "free",
+      "hours_note": "Rink power 4:00–9:30 pm: press the ON button at the rink. Weather-dependent; the ice takes 5–7 days to build.",
+      "maintainer": "city",
+      "phone": "920-448-3365",
+      "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
+      "notes": "A skating rink; the city does not list a hockey rink here. Lights come on automatically. Enclosed park shelter.",
+      "sources": [
+        {
+          "name": "City of Green Bay Parks, Recreation & Forestry — Hockey & Ice Skating",
+          "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Green Bay — Astor Park facility page",
+          "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/86",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Green Bay — Ice & Hockey Rinks FAQs",
+          "url": "https://www.greenbaywi.gov/Faq.aspx?QID=393",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-green-bay-colburn",
+      "name": "Enos Colburn Park",
+      "kind": "unknown",
+      "lat": 44.51656,
+      "lon": -88.05991,
+      "address": "901 S Fisk Street",
+      "city": "Green Bay",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "skate_rental": false,
+      "cost": "free",
+      "hours_note": "Rink power 4:00–9:30 pm: press the ON button at the rink. Weather-dependent; the ice takes 5–7 days to build.",
+      "maintainer": "city",
+      "phone": "920-448-3365",
+      "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
+      "notes": "A hockey rink and a skating rink. Enclosed park shelter.",
+      "sources": [
+        {
+          "name": "City of Green Bay Parks, Recreation & Forestry — Hockey & Ice Skating",
+          "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Green Bay — Enos Colburn Park facility page",
+          "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/96",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Green Bay — Ice & Hockey Rinks FAQs",
+          "url": "https://www.greenbaywi.gov/Faq.aspx?QID=393",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-green-bay-edison",
+      "name": "Edison Park",
+      "kind": "unknown",
+      "lat": 44.49068,
+      "lon": -87.94927,
+      "address": "442 Alpine Drive",
+      "city": "Green Bay",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "skate_rental": false,
+      "cost": "free",
+      "hours_note": "Rink power 4:00–9:30 pm: press the ON button at the rink. Weather-dependent; the ice takes 5–7 days to build.",
+      "maintainer": "city",
+      "phone": "920-448-3365",
+      "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
+      "notes": "A hockey rink. The facility page counts no separate skating rink.",
+      "sources": [
+        {
+          "name": "City of Green Bay Parks, Recreation & Forestry — Hockey & Ice Skating",
+          "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Green Bay — Edison Park facility page",
+          "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/61",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Green Bay — Ice & Hockey Rinks FAQs",
+          "url": "https://www.greenbaywi.gov/Faq.aspx?QID=393",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-green-bay-macarthur",
+      "name": "MacArthur Family Park",
+      "kind": "unknown",
+      "lat": 44.51873,
+      "lon": -88.09058,
+      "address": "1331 Hobart Drive",
+      "city": "Green Bay",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "skate_rental": false,
+      "cost": "free",
+      "hours_note": "Rink power 4:00–9:30 pm: press the ON button at the rink. Weather-dependent; the ice takes 5–7 days to build.",
+      "maintainer": "city",
+      "phone": "920-448-3365",
+      "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
+      "notes": "A hockey rink and a skating rink. Open shelter only.",
+      "sources": [
+        {
+          "name": "City of Green Bay Parks, Recreation & Forestry — Hockey & Ice Skating",
+          "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Green Bay — MacArthur Family Park facility page",
+          "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/105",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Green Bay — Ice & Hockey Rinks FAQs",
+          "url": "https://www.greenbaywi.gov/Faq.aspx?QID=393",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-green-bay-perkins",
+      "name": "Perkins Park",
+      "kind": "unknown",
+      "lat": 44.54042,
+      "lon": -88.04676,
+      "address": "600 N Fisk Street",
+      "city": "Green Bay",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "unknown",
+      "lights": false,
+      "skate_rental": false,
+      "cost": "free",
+      "hours_note": "Rink power 4:00–9:30 pm: press the ON button at the rink. Weather-dependent; the ice takes 5–7 days to build.",
+      "maintainer": "city",
+      "phone": "920-448-3365",
+      "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
+      "notes": "The facility page counts a hockey rink and a skating rink, but the city rink page does not mark Perkins as having a hockey rink, so boards are unknown. No lights.",
+      "sources": [
+        {
+          "name": "City of Green Bay Parks, Recreation & Forestry — Hockey & Ice Skating",
+          "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Green Bay — Perkins Park facility page",
+          "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/165",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Green Bay — Ice & Hockey Rinks FAQs",
+          "url": "https://www.greenbaywi.gov/Faq.aspx?QID=393",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-green-bay-red-smith",
+      "name": "Red Smith Park",
+      "kind": "unknown",
+      "lat": 44.54651,
+      "lon": -87.90824,
+      "address": "2820 Durham Road",
+      "city": "Green Bay",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "skate_rental": false,
+      "cost": "free",
+      "hours_note": "Rink power 4:00–9:30 pm: press the ON button at the rink. Weather-dependent; the ice takes 5–7 days to build.",
+      "maintainer": "city",
+      "phone": "920-448-3365",
+      "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
+      "notes": "A hockey rink and a skating rink.",
+      "sources": [
+        {
+          "name": "City of Green Bay Parks, Recreation & Forestry — Hockey & Ice Skating",
+          "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Green Bay — Red Smith Park facility page",
+          "url": "https://www.greenbaywi.gov/Facilities/Facility/Details/167",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Green Bay — Ice & Hockey Rinks FAQs",
+          "url": "https://www.greenbaywi.gov/Faq.aspx?QID=393",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-la-crosse-copeland",
+      "name": "Copeland Park Outdoor Ice Rink",
+      "kind": "unknown",
+      "lat": 43.83841,
+      "lon": -91.25035,
+      "address": "1130 Copeland Park Dr",
+      "city": "La Crosse",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Available daily, dependent on ice conditions.",
+      "maintainer": "city",
+      "phone": "608-789-7533",
+      "url": "https://www.cityoflacrosse.org/Your-Government/Departments/Parks-Recreation-Forestry/Recreation/Outdoor-Ice-Skating-Rinks",
+      "notes": "An open-air rink by the Oktoberfest Shelter; it can be rented for events. Nothing published on boards, surface or price.",
+      "sources": [
+        {
+          "name": "City of La Crosse Parks, Recreation & Forestry — Outdoor Ice Skating Rinks",
+          "url": "https://www.cityoflacrosse.org/Your-Government/Departments/Parks-Recreation-Forestry/Recreation/Outdoor-Ice-Skating-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-la-crosse-riverside",
+      "name": "Riverside Park Ice Rink",
+      "kind": "unknown",
+      "lat": 43.81531,
+      "lon": -91.25533,
+      "address": "220 Veterans Memorial Dr E",
+      "city": "La Crosse",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "unknown",
+      "cost_note": "Rotary Lights says skate rental is free. No rink admission price published.",
+      "hours_note": "Open with the Rotary Lights display (Nov 27–Dec 31, 2026, 5–10 pm) when the weather allows; the city points to Rotary Lights for rink hours.",
+      "maintainer": "city",
+      "phone": "608-784-9993",
+      "url": "https://www.cityoflacrosse.org/Your-Government/Departments/Parks-Recreation-Forestry/Recreation/Outdoor-Ice-Skating-Rinks",
+      "notes": "An open-air rink inside the Rotary Lights holiday display. Rotary Lights lists the display at 410 Veterans Memorial Drive; the city gives 220.",
+      "sources": [
+        {
+          "name": "City of La Crosse Parks, Recreation & Forestry — Outdoor Ice Skating Rinks",
+          "url": "https://www.cityoflacrosse.org/Your-Government/Departments/Parks-Recreation-Forestry/Recreation/Outdoor-Ice-Skating-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "Rotary Lights — Riverside Park",
+          "url": "https://rotarylights.org",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-wi-madison-door-creek",
       "name": "Door Creek Park",
       "kind": "flooded",
@@ -490,6 +1166,120 @@
           "name": "Milwaukee County Parks — Slice of Ice opens for the season (press release)",
           "url": "https://urbanmilwaukee.com/pressrelease/milwaukee-county-parks-opens-slice-of-ice-at-red-arrow-park-for-2025-26-season/",
           "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-wausau-400-block",
+      "name": "400 Block",
+      "kind": "unknown",
+      "lat": 44.96019,
+      "lon": -89.62729,
+      "address": "401 North Third Street",
+      "city": "Wausau",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 5–8 pm, Sat–Sun 10 am–8 pm; holidays Mon–Sat 1–8 pm, Sun 1–4:30 pm; Christmas Eve closes 8 pm, closed Christmas Day. Opened daily as conditions and staffing allow; usually through mid-February. Status is not posted online — check the department Facebook page.",
+      "maintainer": "county",
+      "phone": "715-261-1550",
+      "url": "https://www.marathoncounty.gov/recreation/things-to-do",
+      "notes": "A downtown outdoor rink with a warming house and lighted skating area.",
+      "sources": [
+        {
+          "name": "Wausau & Marathon County Parks, Recreation & Forestry — Things to Do (Outdoor Ice Rinks)",
+          "url": "https://www.marathoncounty.gov/recreation/things-to-do",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "Marathon County — 400 Block facility page",
+          "url": "https://www.marathoncounty.gov/Home/Components/FacilityDirectory/FacilityDirectory/76/60",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-wausau-marathon-park",
+      "name": "Marathon Park",
+      "kind": "unknown",
+      "lat": 44.95711,
+      "lon": -89.65033,
+      "address": "1201 Stewart Avenue",
+      "city": "Wausau",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 5–8 pm, Sat–Sun 10 am–8 pm; holidays Mon–Sat 1–8 pm, Sun 1–4:30 pm; Christmas Eve closes 8 pm, closed Christmas Day. Opened daily as conditions and staffing allow; usually through mid-February. Status is not posted online — check the department Facebook page.",
+      "maintainer": "county",
+      "phone": "715-261-1550",
+      "url": "https://www.marathoncounty.gov/recreation/things-to-do",
+      "notes": "The outdoor rink, with a warming house and lights. Not the indoor ice in the park’s Multi-Purpose Buildings, which is paid open skate.",
+      "sources": [
+        {
+          "name": "Wausau & Marathon County Parks, Recreation & Forestry — Things to Do (Outdoor Ice Rinks)",
+          "url": "https://www.marathoncounty.gov/recreation/things-to-do",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "Marathon County — Marathon Park facility page",
+          "url": "https://www.marathoncounty.gov/Home/Components/FacilityDirectory/FacilityDirectory/40/60",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-wausau-thom-field",
+      "name": "Thom Field",
+      "kind": "unknown",
+      "lat": 44.96954,
+      "lon": -89.61443,
+      "city": "Wausau",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming houses Mon–Fri 5–8 pm, Sat–Sun 10 am–8 pm; holidays Mon–Sat 1–8 pm, Sun 1–4:30 pm; Christmas Eve closes 8 pm, closed Christmas Day. Opened daily as conditions and staffing allow; usually through mid-February. Status is not posted online — check the department Facebook page.",
+      "maintainer": "county",
+      "phone": "715-261-1550",
+      "url": "https://www.marathoncounty.gov/recreation/things-to-do",
+      "notes": "An outdoor rink with a warming house and lights. The department publishes no address for it.",
+      "sources": [
+        {
+          "name": "Wausau & Marathon County Parks, Recreation & Forestry — Things to Do (Outdoor Ice Rinks)",
+          "url": "https://www.marathoncounty.gov/recreation/things-to-do",
+          "retrieved": "2026-11-23"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",

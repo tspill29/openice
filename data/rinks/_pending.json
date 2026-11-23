@@ -425,6 +425,30 @@
       "blocked_on": "Geocoder returned nothing for \"Sertoma Park, Yankton, South Dakota\"."
     },
     {
+      "id": "us-wi-eau-claire-sam-davey",
+      "name": "Sam Davey",
+      "city": "Eau Claire",
+      "q": "Sam Davey Park, Eau Claire, Wisconsin",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.eauclairewi.gov/511/Outdoor-Rinks-Winter-Activities",
+      "sources": [
+        {
+          "name": "City of Eau Claire — Outdoor Rinks | Winter Activities",
+          "url": "https://www.eauclairewi.gov/511/Outdoor-Rinks-Winter-Activities",
+          "retrieved": "2026-11-23"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Season Dec 26, 2026–Feb 28, 2027, weather permitting. Warming shelters Mon–Fri 4–7 pm, Sat–Sun 12–7 pm; closed Dec 24–25. Conditions on the Parks, Recreation & Forestry Facebook page.",
+      "phone": "715-839-5032",
+      "notes": "General skating, weather dependent. No warming shelter listed.",
+      "blocked_on": "Geocoder returned nothing for \"Sam Davey Park, Eau Claire, Wisconsin\"."
+    },
+    {
       "id": "us-wy-green-river-stratton-myers",
       "name": "Stratton Myers Park ice skating area",
       "city": "Green River",

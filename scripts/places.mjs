@@ -411,6 +411,10 @@ export const PARTIAL = {
   'CT/Waterbury':
     'No City of Waterbury page lists outdoor ice. A 2022 Waterbury Observer piece mentions a temporary rink at a Hamilton Park event; nothing current. Beware: most "Waterbury outdoor rink" results are Waterbury, Vermont. Checked 2026-11-20.',
   'WI/Milwaukee': 'Only the downtown Slice of Ice rink. Milwaukee County Parks runs others that have not been checked.',
+  'WI/Oshkosh':
+    'No rink added. Checked 2026-11-23: the city Parks pages (oshkoshwi.gov/parks, Menominee Park Zoo and Events pages, Park Rules) and the 2026 Parks Activity Guide PDF name no outdoor ice; Park Rules mention only the Red Arrow skate park. The 2025 PDFs that described the Menominee Park Zoo lagoon rink (520 Pratt Trail, weekend attendants and free skate rental) now redirect to the homepage, and the Roe Park downtown rink (408 Washington Ave.) appears only in 2021 and Jan. 2025 coverage. Ask Parks (920-236-5080) whether either runs in 2026-27.',
+  'WI/Green Bay':
+    'The six rinks on the city rink page are in. Atkinson (624 Ethel St.) and Muir (1761 Biemeret St.) facility pages also list an ice rink but are not on the current rink page; not added. The 2026-27 season was not yet posted on 2026-11-23.',
   'IL/Chicago': 'The six Park District outdoor rinks are in. Private and suburban rinks around the city are not.',
   'MI/Detroit':
     'Campus Martius only. Detroit Parks & Recreation was checked 2026-11-23: its department page and the Adams Butzel Complex page name only indoor ice, and the Clark Park page (detroitmi.gov, 4301 W. Vernor Hwy.) lists the park amenities with no rink. The Clark Park outdoor hockey rink, run by the Clark Park Coalition, appears only in news (WDET Feb. 2025, Fox 2), and the coalition site clarkparkdetroit.com did not resolve that day. Find a coalition page for 2026-27 or call the coalition.',

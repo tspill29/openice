@@ -158,11 +158,282 @@ const records = [
   },
 ];
 
+// ---------------------------------------------------------------------------
+// Batch 2 (2026-11-23): Green Bay, Appleton, Eau Claire, La Crosse, Wausau.
+// Each from the operator's own page, read that day. Where a page is silent the
+// field is unknown or left out.
+const READ_2 = '2026-11-23';
+
+const GB = {
+  name: 'City of Green Bay Parks, Recreation & Forestry — Hockey & Ice Skating',
+  url: 'https://www.greenbaywi.gov/333/Hockey-Ice-Skating',
+  retrieved: READ_2,
+};
+const GB_FAQ = {
+  name: 'City of Green Bay — Ice & Hockey Rinks FAQs',
+  url: 'https://www.greenbaywi.gov/Faq.aspx?QID=393',
+  retrieved: READ_2,
+};
+const gbFacility = (id, park) => ({
+  name: `City of Green Bay — ${park} facility page`,
+  url: `https://www.greenbaywi.gov/Facilities/Facility/Details/${id}`,
+  retrieved: READ_2,
+});
+
+const APP_GUIDE = {
+  name: 'Appleton Parks and Recreation — Fall/Winter 2026-2027 Activity Guide',
+  url: 'https://cms2.revize.com/revize/appletonparkandrec/Documents/How%20Do%20I/View/Appleton%20Fall.Wiinter%20Activity%20Guide%2026-27%20FINAL.pdf',
+  retrieved: READ_2,
+};
+const appPark = (r, park) => ({
+  name: `Appleton Parks and Recreation — ${park}`,
+  url: `https://parks.appletonwi.gov/business_detail_T12_R${r}.php`,
+  retrieved: READ_2,
+});
+
+const EC = {
+  name: 'City of Eau Claire — Outdoor Rinks | Winter Activities',
+  url: 'https://www.eauclairewi.gov/511/Outdoor-Rinks-Winter-Activities',
+  retrieved: READ_2,
+};
+
+const LAX = {
+  name: 'City of La Crosse Parks, Recreation & Forestry — Outdoor Ice Skating Rinks',
+  url: 'https://www.cityoflacrosse.org/Your-Government/Departments/Parks-Recreation-Forestry/Recreation/Outdoor-Ice-Skating-Rinks',
+  retrieved: READ_2,
+};
+const ROTARY = {
+  name: 'Rotary Lights — Riverside Park',
+  url: 'https://rotarylights.org',
+  retrieved: READ_2,
+};
+
+const WAU = {
+  name: 'Wausau & Marathon County Parks, Recreation & Forestry — Things to Do (Outdoor Ice Rinks)',
+  url: 'https://www.marathoncounty.gov/recreation/things-to-do',
+  retrieved: READ_2,
+};
+const WAU_400 = {
+  name: 'Marathon County — 400 Block facility page',
+  url: 'https://www.marathoncounty.gov/Home/Components/FacilityDirectory/FacilityDirectory/76/60',
+  retrieved: READ_2,
+};
+const WAU_MP = {
+  name: 'Marathon County — Marathon Park facility page',
+  url: 'https://www.marathoncounty.gov/Home/Components/FacilityDirectory/FacilityDirectory/40/60',
+  retrieved: READ_2,
+};
+
+/** A rink from batch 2. Everything not passed is unknown or absent. */
+function wi({ city, slug, name, q, kind = 'unknown', sheets = 1, boards = 'unknown', cost = 'unknown', maintainer = 'city', sources, url, status = 'seasonal', ...rest }) {
+  return {
+    id: `us-wi-${city.toLowerCase().replace(/\s+/g, '-')}-${slug}`,
+    name,
+    city,
+    q: q ?? `${name}, ${city}, Wisconsin`,
+    kind,
+    sheets,
+    boards,
+    cost,
+    maintainer,
+    url: url ?? sources[0].url,
+    sources,
+    status,
+    ...rest,
+  };
+}
+
+// Green Bay: page 333 lists six parks and stars the four with a hockey rink.
+// It says the rinks are free, that there are no skate rentals, and that lights
+// run 4–9:30 pm on a push button (Astor's come on automatically; Perkins has
+// none). Its latest notice closed the rinks for 2025-26 on Feb. 16, 2026;
+// nothing for 2026-27 was posted on 2026-11-23. Sheet counts come from each
+// park's facility page ("Hockey Rinks: 1 Ice Rinks: 1").
+const GB_HOURS = 'Rink power 4:00–9:30 pm: press the ON button at the rink. Weather-dependent; the ice takes 5–7 days to build.';
+function gb({ slug, name, id, address, q, hockey, sheets, lights = true, notes }) {
+  return wi({
+    city: 'Green Bay',
+    slug,
+    name,
+    q: q ?? `${name}, Green Bay, Wisconsin`,
+    address,
+    sheets,
+    boards: hockey ? 'full' : 'unknown',
+    cost: 'free',
+    lights,
+    skate_rental: false,
+    hours_note: GB_HOURS,
+    phone: '920-448-3365',
+    notes,
+    sources: [GB, gbFacility(id, name), GB_FAQ],
+    url: GB.url,
+  });
+}
+
+// Eau Claire: open Dec. 26, 2026 to Feb. 28, 2027, weather permitting. The
+// page lists Pinehurst, Putnam Heights and Roosevelt as its boarded rinks, so
+// the other three are general skating only.
+const EC_HOURS =
+  'Season Dec 26, 2026–Feb 28, 2027, weather permitting. Warming shelters Mon–Fri 4–7 pm, Sat–Sun 12–7 pm; closed Dec 24–25. Conditions on the Parks, Recreation & Forestry Facebook page.';
+function ec({ slug, name, q, hockey, warming, notes }) {
+  return wi({
+    city: 'Eau Claire',
+    slug,
+    name,
+    q,
+    sheets: hockey ? 2 : 1,
+    boards: hockey ? 'full' : 'none',
+    ...(warming ? { warming_house: true } : {}),
+    hours_note: EC_HOURS,
+    phone: '715-839-5032',
+    notes,
+    sources: [EC],
+  });
+}
+
+// Wausau: the joint city–county department lists three outdoor rinks, each
+// with lighted skating areas and a warming house. No price, surface or boards
+// for any of them; the fees on the page are for indoor open skate.
+const WAU_HOURS =
+  'Warming houses Mon–Fri 5–8 pm, Sat–Sun 10 am–8 pm; holidays Mon–Sat 1–8 pm, Sun 1–4:30 pm; Christmas Eve closes 8 pm, closed Christmas Day. Opened daily as conditions and staffing allow; usually through mid-February. Status is not posted online — check the department Facebook page.';
+function wau({ slug, name, address, q, sources, notes }) {
+  return wi({
+    city: 'Wausau',
+    slug,
+    name,
+    ...(address ? { address } : {}),
+    q,
+    lights: true,
+    warming_house: true,
+    maintainer: 'county',
+    hours_note: WAU_HOURS,
+    phone: '715-261-1550',
+    notes,
+    sources,
+    url: WAU.url,
+  });
+}
+
+const BATCH_2 = [
+  gb({ slug: 'astor', name: 'Astor Park', id: 86, address: '1100 Porlier Street', hockey: false, sheets: 1, notes: 'A skating rink; the city does not list a hockey rink here. Lights come on automatically. Enclosed park shelter.' }),
+  gb({ slug: 'colburn', name: 'Enos Colburn Park', id: 96, address: '901 S Fisk Street', q: 'Colburn Park, Green Bay, Wisconsin', hockey: true, sheets: 2, notes: 'A hockey rink and a skating rink. Enclosed park shelter.' }),
+  gb({ slug: 'edison', name: 'Edison Park', id: 61, address: '442 Alpine Drive', hockey: true, sheets: 1, notes: 'A hockey rink. The facility page counts no separate skating rink.' }),
+  gb({ slug: 'macarthur', name: 'MacArthur Family Park', id: 105, address: '1331 Hobart Drive', q: '1331 Hobart Drive, Green Bay, WI', hockey: true, sheets: 2, notes: 'A hockey rink and a skating rink. Open shelter only.' }),
+  gb({
+    slug: 'perkins',
+    name: 'Perkins Park',
+    id: 165,
+    address: '600 N Fisk Street',
+    hockey: false,
+    sheets: 2,
+    lights: false,
+    notes: 'The facility page counts a hockey rink and a skating rink, but the city rink page does not mark Perkins as having a hockey rink, so boards are unknown. No lights.',
+  }),
+  gb({ slug: 'red-smith', name: 'Red Smith Park', id: 167, address: '2820 Durham Road', hockey: true, sheets: 2, notes: 'A hockey rink and a skating rink.' }),
+
+  wi({
+    city: 'Appleton',
+    slug: 'jones',
+    name: 'Jones Park',
+    address: '301 W Lawrence St',
+    sheets: 2,
+    boards: 'full',
+    warming_house: true,
+    restrooms: true,
+    skate_rental: true,
+    cost_note: 'No admission price published. Skate rental at The Goaltender is $3, cash only, limited sizes.',
+    hours_note:
+      'Main rink open park hours 5 am–11 pm. Family Skate (no hockey) Fri 5:30–8:30 pm, Sat–Sun 11 am–2 pm. The Goaltender warming house Mon–Fri 5:30–8:30 pm, Sat–Sun 11 am–7 pm. Season opens around Dec 26, weather permitting.',
+    phone: '920-832-5905',
+    notes: 'Seasonal hockey and family ice rinks downtown; the pavilion (The Goaltender) is a supervised warming shelter with restrooms and cash-only concessions.',
+    sources: [appPark(14, 'Jones Park'), APP_GUIDE],
+  }),
+  wi({
+    city: 'Appleton',
+    slug: 'pierce',
+    name: 'Pierce Park',
+    address: '1035 W Prospect Ave',
+    phone: '920-832-5905',
+    notes: 'The park page says "seasonal ice rinks" and lists Hockey and Ice Skating among its amenities, but does not say how many sheets or call one a hockey rink.',
+    sources: [appPark(22, 'Pierce Park')],
+  }),
+  wi({
+    city: 'Appleton',
+    slug: 'erb',
+    name: 'Erb Park',
+    address: '1800 N Morrison St',
+    phone: '920-832-5905',
+    notes: 'An ice rink and a sled hill in winter. Nothing published on boards, lights or a warming house.',
+    sources: [appPark(9, 'Erb Park')],
+  }),
+  wi({
+    city: 'Appleton',
+    slug: 'colony-oaks',
+    name: 'Colony Oaks Park',
+    address: '801 N Briarcliff Dr',
+    q: '801 N Briarcliff Dr, Appleton, WI',
+    phone: '920-832-5905',
+    notes: 'An ice skating rink "when winter conditions allow". Nothing published on boards, lights or a warming house.',
+    sources: [appPark(5, 'Colony Oaks Park')],
+  }),
+  wi({
+    city: 'Appleton',
+    slug: 'highview',
+    name: 'Highview Park',
+    phone: '920-832-5905',
+    notes: 'A skating rink in winter. The park page gives 110 E Wayfarer Ln and the activity guide 110 W Wayfarer Ln, so no address is recorded.',
+    sources: [appPark(11, 'Highview Park')],
+  }),
+
+  ec({ slug: 'pinehurst', name: 'Pinehurst Park', q: 'Pinehurst Park, Eau Claire, Wisconsin', hockey: true, warming: true, notes: 'A boarded hockey rink and a general skating rink, plus a crokicurl rink, sledding and a gear share. The warming shelter opens Dec 15.' }),
+  ec({ slug: 'putnam-heights', name: 'Putnam Heights Elementary', q: 'Putnam Heights Elementary School, Eau Claire, Wisconsin', hockey: true, warming: true, notes: 'A boarded hockey rink and a general skating rink, with a warming shelter.' }),
+  ec({ slug: 'roosevelt', name: 'Roosevelt Elementary', q: 'Roosevelt Elementary School, Eau Claire, Wisconsin', hockey: true, warming: true, notes: 'A boarded hockey rink and a general skating rink, with a warming shelter.' }),
+  ec({ slug: 'boyd', name: 'Boyd Park', q: 'Boyd Park, Eau Claire, Wisconsin', hockey: false, warming: true, notes: 'General skating with a warming shelter; not one of the city’s boarded rinks.' }),
+  ec({ slug: 'sam-davey', name: 'Sam Davey', q: 'Sam Davey Park, Eau Claire, Wisconsin', hockey: false, warming: false, notes: 'General skating, weather dependent. No warming shelter listed.' }),
+  ec({ slug: 'mitscher', name: 'Mitscher', q: 'Mitscher Park, Eau Claire, Wisconsin', hockey: false, warming: false, notes: 'General skating, weather dependent. No warming shelter listed.' }),
+
+  wi({
+    city: 'La Crosse',
+    slug: 'copeland',
+    name: 'Copeland Park Outdoor Ice Rink',
+    address: '1130 Copeland Park Dr',
+    q: 'Copeland Park, La Crosse, Wisconsin',
+    phone: '608-789-7533',
+    hours_note: 'Available daily, dependent on ice conditions.',
+    notes: 'An open-air rink by the Oktoberfest Shelter; it can be rented for events. Nothing published on boards, surface or price.',
+    sources: [LAX],
+  }),
+  wi({
+    city: 'La Crosse',
+    slug: 'riverside',
+    name: 'Riverside Park Ice Rink',
+    address: '220 Veterans Memorial Dr E',
+    q: 'Riverside Park, La Crosse, Wisconsin',
+    skate_rental: true,
+    phone: '608-784-9993',
+    hours_note: 'Open with the Rotary Lights display (Nov 27–Dec 31, 2026, 5–10 pm) when the weather allows; the city points to Rotary Lights for rink hours.',
+    cost_note: 'Rotary Lights says skate rental is free. No rink admission price published.',
+    notes: 'An open-air rink inside the Rotary Lights holiday display. Rotary Lights lists the display at 410 Veterans Memorial Drive; the city gives 220.',
+    sources: [LAX, ROTARY],
+  }),
+
+  wau({ slug: '400-block', name: '400 Block', address: '401 North Third Street', q: '400 Block, Wausau, Wisconsin', sources: [WAU, WAU_400], notes: 'A downtown outdoor rink with a warming house and lighted skating area.' }),
+  wau({
+    slug: 'marathon-park',
+    name: 'Marathon Park',
+    address: '1201 Stewart Avenue',
+    q: 'Marathon Park, Wausau, Wisconsin',
+    sources: [WAU, WAU_MP],
+    notes: 'The outdoor rink, with a warming house and lights. Not the indoor ice in the park’s Multi-Purpose Buildings, which is paid open skate.',
+  }),
+  wau({ slug: 'thom-field', name: 'Thom Field', q: 'Thom Field, Wausau, Wisconsin', sources: [WAU], notes: 'An outdoor rink with a warming house and lights. The department publishes no address for it.' }),
+];
+
 export const region = {
   file: 'us-wi',
   region: 'WI',
   country: 'US',
   timezone: 'America/Chicago',
-  records,
+  records: [...records, ...BATCH_2],
   pending: [],
 };
