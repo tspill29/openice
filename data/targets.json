@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 129,
-    "partial": 56,
-    "closed": 85,
-    "todo": 122,
-    "rinks": 280
+    "done": 131,
+    "partial": 59,
+    "closed": 86,
+    "todo": 116,
+    "rinks": 285
   },
   "targets": [
     {
@@ -1237,15 +1237,15 @@
       "region": "MI",
       "place": "Flint",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The City of Flint Parks & Recreation page (cityofflint.com/parks-and-recreation, read 2026-11-22) names no ice. The one outdoor rink found, the UM-Flint rink at the University Pavilion (303 S. Saginaw St.), appears only in university news from 2016–2019 (news.umflint.edu refused automated reads with 403) and umflint.edu/recservices now 404s, so this season is unconfirmed. Ask UM-Flint or Flint Parks (810-766-7426 ext. 3037)."
     },
     {
       "key": "MI/Midland",
       "region": "MI",
       "place": "Midland",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {
@@ -1253,24 +1253,24 @@
       "region": "MI",
       "place": "Houghton",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city’s ice is Dee Stadium (700 E. Lakeshore Dr., cityofhoughton.com/dee-st, read 2026-11-22), its ice arena with free weekly public skating October–April; the page does not call it outdoor, so it was not added. The flooded \"ice ribbon\" path at Kestner Waterfront Park appears only in 2021 news (Mining Gazette, WNMU), and a cityofhoughton.com search for \"ice\" finds nothing about it. Ask the city (906-482-1700) whether the ribbon is made this winter."
     },
     {
       "key": "MI/Petoskey",
       "region": "MI",
       "place": "Petoskey",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {
       "key": "MI/Royal Oak",
       "region": "MI",
       "place": "Royal Oak",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "Zucker Park (formerly Exchange Park) added from the city facility page. The Rink at Royal Oak at Centennial Commons, a paid downtown rink since 2022, has no city page (a romi.gov search for \"rink\" returns nothing) and only prior-season news coverage, so it was not added. Find its operator page. Checked 2026-11-22."
     },
     {
       "key": "MI/Sterling Heights",
@@ -1309,8 +1309,8 @@
       "region": "MI",
       "place": "Dearborn",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The city’s ice is the Dearborn Ice Skating Center (14900 Ford Rd., dearborn.gov/explore/parksandrec/disc), a year-round arena with two NHL-size sheets and 1,500 seats; the page names no outdoor ice. The Dec. 2, 2025 downtown holiday release (Peace Park East) is an ice-sculpture walk, not skating. No city page or search result names an outdoor rink or pond. City: 311 / 313-943-2150."
     },
     {
       "key": "MI/Livonia",

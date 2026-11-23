@@ -92,6 +92,8 @@ export const CLOSED = {
     'Checked 2026-11-22. The Thornton Park pages (shakerheightsoh.gov/154, /283) list a year-round ice arena and, for outdoor winter use, only the sledding hill. No outdoor rink or pond skating is listed.',
   'OH/Sylvania':
     'Checked 2026-11-22. The City of Sylvania recreation page lists Tam-O-Shanter’s two NHL-sized ice arenas (indoor) and no outdoor ice. Tam-O-Shanter also runs the Ottawa Park Outdoor Rink, but that is at 2015 Parkside Dr. in Toledo; it was added under Toledo.',
+  'MI/Dearborn':
+    'Checked 2026-11-22. The city’s ice is the Dearborn Ice Skating Center (14900 Ford Rd., dearborn.gov/explore/parksandrec/disc), a year-round arena with two NHL-size sheets and 1,500 seats; the page names no outdoor ice. The Dec. 2, 2025 downtown holiday release (Peace Park East) is an ice-sculpture walk, not skating. No city page or search result names an outdoor rink or pond. City: 311 / 313-943-2150.',
   'MI/Kalamazoo':
     'Checked 2026-11-22. No City of Kalamazoo page lists outdoor ice. Arcadia Creek Festival Place, the downtown plaza, is fenced and closed to the public for a renovation starting after Labor Day 2026 (city news release, Mar. 9, 2026). The BIGGBY COFFEE Ice Cube (5076 Sports Dr.) and Lawson Ice Arena are indoor. Discover Kalamazoo’s ice-skating pages now 404, and kalamazoocity.org site search returned its 404 page. The Millennium Park rink is in Portage, a different city. Call 311 / 269-337-8000 to confirm.',
   'MA/Lowell':
@@ -254,6 +256,12 @@ export const PARTIAL = {
     'No rink added. The City of Palmer City Parks page (palmerak.org/community-development/page/palmer-city-parks) refused automated reads (HTTP 403) on 2026-11-22, so it was not read. The Palmer Sports Center sponsorship page (read the same day) says the city is only planning an outdoor rink as a future second sheet; the Sports Center itself is indoor. Retry the parks page, or ask the city.',
   'SD/Mitchell':
     'No rink added. The only mention of outdoor ice on cityofmitchellsd.gov is a "Munroe Park Outdoor Rink" line in the 2026 Budget Changes (DocumentCenter/View/5727); the Monroe Park facility page (1101 N. Edmonds) lists no rink, and the city ice is the indoor Ice Arena (/439/Ice-Arena). Retry the Parks page in December or call Parks & Rec (605-995-8450). Checked 2026-11-22.',
+  'MI/Flint':
+    'No rink added. The City of Flint Parks & Recreation page (cityofflint.com/parks-and-recreation, read 2026-11-22) names no ice. The one outdoor rink found, the UM-Flint rink at the University Pavilion (303 S. Saginaw St.), appears only in university news from 2016–2019 (news.umflint.edu refused automated reads with 403) and umflint.edu/recservices now 404s, so this season is unconfirmed. Ask UM-Flint or Flint Parks (810-766-7426 ext. 3037).',
+  'MI/Houghton':
+    'No rink added. The city’s ice is Dee Stadium (700 E. Lakeshore Dr., cityofhoughton.com/dee-st, read 2026-11-22), its ice arena with free weekly public skating October–April; the page does not call it outdoor, so it was not added. The flooded "ice ribbon" path at Kestner Waterfront Park appears only in 2021 news (Mining Gazette, WNMU), and a cityofhoughton.com search for "ice" finds nothing about it. Ask the city (906-482-1700) whether the ribbon is made this winter.',
+  'MI/Royal Oak':
+    'Zucker Park (formerly Exchange Park) added from the city facility page. The Rink at Royal Oak at Centennial Commons, a paid downtown rink since 2022, has no city page (a romi.gov search for "rink" returns nothing) and only prior-season news coverage, so it was not added. Find its operator page. Checked 2026-11-22.',
   'MI/Lansing':
     'No rink added. The only reports of a city-flooded rink at Washington Park (2516 S. Washington Ave., 55 x 90 ft, free, no hockey) are undated Fox47/WILX stories, now 404; no lansingmi.gov page was found (its site search returns 404). The downtown Reutter Park rink is synthetic ice per a Downtown Lansing Inc. repost of a Lansing State Journal story, so it does not belong in an ice dataset. Choose Lansing lists only indoor rinks and Meridian Township / DeWitt ponds outside the city. Checked 2026-11-22.',
   'MI/Marquette':

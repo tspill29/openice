@@ -51,6 +51,31 @@ const MQT_PARKS = {
   retrieved: READ_2,
 };
 
+// Batch 3 (2026-11-22): each from the operator's own page, read that day.
+const PTK_WSP = {
+  name: 'City of Petoskey Parks & Recreation — Winter Sports Park',
+  url: 'https://www.petoskey.us/services/parks___recreation/parks/winter_sports_park.php',
+  retrieved: READ_2,
+};
+
+const MID_SKATE = {
+  name: 'City of Midland Parks & Recreation — Ice Skating',
+  url: 'https://www.cityofmidlandmi.gov/268/Ice-Skating',
+  retrieved: READ_2,
+};
+
+const MID_FOREST = {
+  name: 'City of Midland Parks & Recreation — Midland City Forest',
+  url: 'https://www.cityofmidlandmi.gov/cityforest',
+  retrieved: READ_2,
+};
+
+const RO_ZUCKER = {
+  name: 'City of Royal Oak — Isabel & Myron Zucker Park (formerly Exchange Park)',
+  url: 'https://www.romi.gov/facilities/facility/details/exchange-park-32',
+  retrieved: READ_2,
+};
+
 const records = [
   {
     id: 'us-mi-detroit-campus-martius',
@@ -236,6 +261,115 @@ const records = [
     notes: 'A free city rink with no warming house. Helmets are suggested; skate at your own risk.',
     url: TC_RINKS.url,
     sources: [TC_RINKS],
+    status: 'seasonal',
+  },
+  {
+    id: 'us-mi-petoskey-winter-sports-park-main',
+    name: 'Winter Sports Park Main Rink',
+    address: '1100 Winter Park Lane',
+    city: 'Petoskey',
+    // The house number returns the whole street; ask for the park by name.
+    q: 'Winter Sports Park, Petoskey, Michigan',
+    kind: 'unknown',
+    sheets: 1,
+    boards: 'unknown',
+    warming_house: true,
+    restrooms: true,
+    skate_rental: true,
+    cost: 'free',
+    cost_note: 'Free admission. Skate rental $7; free ice "scooters" for learners; skate sharpening on site.',
+    hours_note:
+      'Weather permitting: Mon–Fri 3–8 pm, Sat–Sun noon–8 pm, and noon–8 pm on Petoskey school snow days and days off. Typically opens late December and closes mid-March.',
+    maintainer: 'city',
+    phone: '231-347-1252',
+    notes:
+      'The skating rink at the city’s Winter Sports Park, beside a separate hockey rink and a sledding hill. The warming house has a fireplace, concession stand and restrooms.',
+    url: PTK_WSP.url,
+    sources: [PTK_WSP],
+    status: 'seasonal',
+  },
+  {
+    id: 'us-mi-petoskey-winter-sports-park-hockey',
+    name: 'Winter Sports Park Hockey Rink',
+    address: '1100 Winter Park Lane',
+    city: 'Petoskey',
+    // The house number returns the whole street; ask for the park by name.
+    q: 'Winter Sports Park, Petoskey, Michigan',
+    kind: 'unknown',
+    sheets: 1,
+    boards: 'full',
+    warming_house: true,
+    restrooms: true,
+    cost: 'free',
+    cost_note: 'Free admission.',
+    hours_note:
+      'Weather permitting: Mon–Fri 3–8 pm, Sat–Sun noon–8 pm, and noon–8 pm on Petoskey school snow days and days off. Typically opens late December and closes mid-March.',
+    maintainer: 'city',
+    phone: '231-347-1252',
+    notes: 'The hockey rink at the city’s Winter Sports Park, next to the main skating rink, sharing its warming house.',
+    url: PTK_WSP.url,
+    sources: [PTK_WSP],
+    status: 'seasonal',
+  },
+  {
+    id: 'us-mi-midland-city-forest',
+    name: 'City Forest Ice Skating Rink',
+    address: '2840 E. Monroe Road',
+    city: 'Midland',
+    q: '2840 East Monroe Road, Midland, MI',
+    kind: 'unknown',
+    sheets: 1,
+    boards: 'unknown',
+    lights: true,
+    skate_rental: true,
+    cost: 'free',
+    cost_note: 'No charge to enter the park. Skate rental $5 for 2 hours when the Chalet is open.',
+    hours_note: 'Lighted 8 am to 10 pm daily, weather permitting. Conditions on the Rainout Line, 989-399-0506.',
+    maintainer: 'city',
+    phone: '989-837-6930',
+    notes:
+      'One large lighted rink in front of the City Forest Chalet, for skaters of all levels. No hockey is allowed on this sheet — Emerson Park is the city’s hockey rink.',
+    url: MID_SKATE.url,
+    sources: [MID_SKATE, MID_FOREST],
+    status: 'seasonal',
+  },
+  {
+    id: 'us-mi-midland-emerson-park',
+    name: 'Emerson Park Ice Hockey Rink',
+    city: 'Midland',
+    q: 'Emerson Park, Midland, Michigan',
+    kind: 'flooded',
+    sheets: 1,
+    boards: 'full',
+    nets: true,
+    lights: true,
+    cost: 'free',
+    cost_note: 'Free to all skaters. Bring your own hockey gear; nets are provided.',
+    hours_note: 'Normal park hours, first come first served, not reservable. Self-serve light timer for night use.',
+    maintainer: 'city',
+    phone: '989-837-6930',
+    notes: 'An outdoor regulation-size hockey rink on a concrete pad that the city floods in winter.',
+    url: MID_SKATE.url,
+    sources: [MID_SKATE],
+    status: 'seasonal',
+  },
+  {
+    id: 'us-mi-royal-oak-zucker-park',
+    name: 'Isabel & Myron Zucker Park Outdoor Rink',
+    address: 'Campbell Road & Montrose',
+    city: 'Royal Oak',
+    q: 'Zucker Park, Royal Oak, Michigan',
+    kind: 'unknown',
+    sheets: 1,
+    boards: 'unknown',
+    cost: 'unknown',
+    hours_note: 'City parks are open 6 am to 11 pm. The city gives no rink season or hours.',
+    maintainer: 'city',
+    phone: '248-246-3000',
+    notes:
+      'The city lists an outdoor ice skating rink among this park’s features. The park was Exchange Park until it was renamed in 2023.',
+    url: RO_ZUCKER.url,
+    sources: [RO_ZUCKER],
     status: 'seasonal',
   },
 ];

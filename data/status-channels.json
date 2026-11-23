@@ -1285,6 +1285,54 @@
       "source": null
     },
     {
+      "id": "us-mi-midland-city-forest",
+      "name": "City Forest Ice Skating Rink",
+      "region": "MI",
+      "city": "Midland",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cityofmidlandmi.gov/268/Ice-Skating"
+    },
+    {
+      "id": "us-mi-midland-emerson-park",
+      "name": "Emerson Park Ice Hockey Rink",
+      "region": "MI",
+      "city": "Midland",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cityofmidlandmi.gov/268/Ice-Skating"
+    },
+    {
+      "id": "us-mi-petoskey-winter-sports-park-hockey",
+      "name": "Winter Sports Park Hockey Rink",
+      "region": "MI",
+      "city": "Petoskey",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"CLOSED for season\".",
+      "source": "https://www.petoskey.us/services/parks___recreation/parks/winter_sports_park.php"
+    },
+    {
+      "id": "us-mi-petoskey-winter-sports-park-main",
+      "name": "Winter Sports Park Main Rink",
+      "region": "MI",
+      "city": "Petoskey",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"CLOSED for season\".",
+      "source": "https://www.petoskey.us/services/parks___recreation/parks/winter_sports_park.php"
+    },
+    {
       "id": "us-mi-rochester-bear-creek",
       "name": "Bear Creek Nature Park Ice Rink",
       "region": "MI",
@@ -1295,6 +1343,18 @@
       "verdict": "yes",
       "why": "The rink's own record records a channel: \"hotline on 248-651-4440 ext\".",
       "source": null
+    },
+    {
+      "id": "us-mi-royal-oak-zucker-park",
+      "name": "Isabel & Myron Zucker Park Outdoor Rink",
+      "region": "MI",
+      "city": "Royal Oak",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.romi.gov/facilities/facility/details/exchange-park-32"
     },
     {
       "id": "us-mi-sterling-heights-dodge-park",
