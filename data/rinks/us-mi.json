@@ -178,6 +178,76 @@
       "status": "unverified"
     },
     {
+      "id": "us-mi-holland-ice-park",
+      "name": "Holland Ice Park",
+      "kind": "unknown",
+      "lat": 42.79565,
+      "lon": -86.10568,
+      "city": "Holland",
+      "region": "MI",
+      "country": "US",
+      "timezone": "America/Detroit",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "616-355-1130",
+      "url": "https://www.cityofholland.com/1148/Holland-Community-Ice-Skating-Park",
+      "notes": "A city skating park at Window on the Waterfront Park, on 6th Street near College Avenue: a rink with a connected skating ribbon, plus a separate curling sheet. Concessions on site, and a snowmelt plaza with three fireplaces. The city page gives no prices or hours.",
+      "sources": [
+        {
+          "name": "City of Holland Parks & Recreation — Holland Community Ice Skating Park",
+          "url": "https://www.cityofholland.com/1148/Holland-Community-Ice-Skating-Park",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mi-livonia-greenmead",
+      "name": "Greenmead Outdoor Ice Rink",
+      "kind": "unknown",
+      "lat": 42.43657,
+      "lon": -83.41808,
+      "address": "20501 Newburgh Road",
+      "city": "Livonia",
+      "region": "MI",
+      "country": "US",
+      "timezone": "America/Detroit",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "hours_note": "Daily, dawn to dusk, in past seasons. Bring your own skates; the city asks skaters to stay off when it is warmer than 32°F.",
+      "maintainer": "city",
+      "phone": "248-477-7375",
+      "notes": "A free, boardless city rink in the northwest corner of Greenmead Historical Park, near the Farm House and Victory Parkway. Both city notices are from earlier winters (the first from 2021), so this season is unconfirmed.",
+      "sources": [
+        {
+          "name": "Livonia Parks and Recreation News — Outdoor Ice Rink at Greenmead (winter 2021)",
+          "url": "https://livonia.gov/CivicSend/ViewMessage/Message/133415",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "Livonia Parks and Recreation News — Free ice rink at Greenmead (undated)",
+          "url": "https://livonia.gov/CivicSend/ViewMessage/message/163103",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
       "id": "us-mi-midland-city-forest",
       "name": "City Forest Ice Skating Rink",
       "kind": "unknown",
@@ -390,6 +460,39 @@
         }
       ],
       "status": "seasonal"
+    },
+    {
+      "id": "us-mi-saginaw-hoyt-park",
+      "name": "Hoyt Park Ice Skating",
+      "kind": "unknown",
+      "lat": 43.41491,
+      "lon": -83.94883,
+      "city": "Saginaw",
+      "region": "MI",
+      "country": "US",
+      "timezone": "America/Detroit",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "skate_rental": true,
+      "cost": "unknown",
+      "cost_note": "Skate rental $2 last season. The county page gives no admission price.",
+      "hours_note": "Last season (2026) ran Saturday sessions from Jan. 17 to Feb. 21, mostly noon to 4 pm, with a night skate and a pond hockey tournament. No 2026–27 schedule yet.",
+      "maintainer": "volunteer",
+      "notes": "The Friends of Hoyt Park make a skating surface the size of three hockey rinks, with sledding hills and a warming house serving hot chocolate during skate times.",
+      "sources": [
+        {
+          "name": "Saginaw County Parks & Recreation calendar — Friends of Hoyt Park: Bringing Back the Ice (2026 season)",
+          "url": "https://www.saginawcountymi.gov/calendar/friends-of-hoyt-park-bringing-back-the-ice/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
     },
     {
       "id": "us-mi-sterling-heights-dodge-park",

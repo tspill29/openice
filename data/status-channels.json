@@ -1489,6 +1489,30 @@
       "source": null
     },
     {
+      "id": "us-mi-holland-ice-park",
+      "name": "Holland Ice Park",
+      "region": "MI",
+      "city": "Holland",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cityofholland.com/1148/Holland-Community-Ice-Skating-Park"
+    },
+    {
+      "id": "us-mi-livonia-greenmead",
+      "name": "Greenmead Outdoor Ice Rink",
+      "region": "MI",
+      "city": "Livonia",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "No operator page in the dataset, so nothing was checked. Not a finding either way.",
+      "source": null
+    },
+    {
       "id": "us-mi-midland-city-forest",
       "name": "City Forest Ice Skating Rink",
       "region": "MI",
@@ -1559,6 +1583,18 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://www.romi.gov/facilities/facility/details/exchange-park-32"
+    },
+    {
+      "id": "us-mi-saginaw-hoyt-park",
+      "name": "Hoyt Park Ice Skating",
+      "region": "MI",
+      "city": "Saginaw",
+      "kind": "unknown",
+      "maintainer": "volunteer",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "No operator page in the dataset, so nothing was checked. Not a finding either way.",
+      "source": null
     },
     {
       "id": "us-mi-sterling-heights-dodge-park",

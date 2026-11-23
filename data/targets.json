@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 138,
-    "partial": 80,
-    "closed": 99,
-    "todo": 75,
-    "rinks": 307
+    "done": 141,
+    "partial": 81,
+    "closed": 100,
+    "todo": 70,
+    "rinks": 310
   },
   "targets": [
     {
@@ -1182,7 +1182,7 @@
       "place": "Detroit",
       "rinks": 1,
       "status": "partial",
-      "note": "Campus Martius only. Detroit Parks & Recreation has not been checked."
+      "note": "Campus Martius only. Detroit Parks & Recreation was checked 2026-11-23: its department page and the Adams Butzel Complex page name only indoor ice, and the Clark Park page (detroitmi.gov, 4301 W. Vernor Hwy.) lists the park amenities with no rink. The Clark Park outdoor hockey rink, run by the Clark Park Coalition, appears only in news (WDET Feb. 2025, Fox 2), and the coalition site clarkparkdetroit.com did not resolve that day. Find a coalition page for 2026-27 or call the coalition."
     },
     {
       "key": "MI/Grand Rapids",
@@ -1316,16 +1316,16 @@
       "key": "MI/Livonia",
       "region": "MI",
       "place": "Livonia",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "MI/Saginaw",
       "region": "MI",
       "place": "Saginaw",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -1333,23 +1333,23 @@
       "region": "MI",
       "place": "Escanaba",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Enhance Escanaba (enhanceescanaba.org, read 2026-11-23) is raising money for a refrigerated, portable rink with hockey-style walls in Ludington Park, south of the tennis-court lot, to be donated to the city, but the page still calls it proposed. Only a WZMQ headline (Nov. 5, 2026) says it is being installed; the city Recreation page (escanaba.org/parksrec) and the Ludington Park listing name no rink. The city natural-ice rinks have not opened since 2021. Recheck in December or ask Recreation (906-786-4141)."
     },
     {
       "key": "MI/Sault Ste. Marie",
       "region": "MI",
       "place": "Sault Ste. Marie",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-23. The city Parks & Recreation pages (saultcity.com/parksrec) list two ice venues, the Pullar Community Building and Kaines Rink (1001 E. Easterday Ave.); the Kaines page offers ice rental only, with no skate rental, and never says outdoor, and the Parks and Trails and Playgrounds & Recreation pages name no rink, pond or skating. Most \"Sault outdoor rink\" results are Sault Ste. Marie, Ontario. Ask the city (906-632-5700) whether Kaines is open-air."
     },
     {
       "key": "MI/Holland",
       "region": "MI",
       "place": "Holland",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {

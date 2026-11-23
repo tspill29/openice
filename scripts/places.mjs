@@ -100,6 +100,8 @@ export const CLOSED = {
     'Checked 2026-11-22. The City of Sylvania recreation page lists Tam-O-Shanter’s two NHL-sized ice arenas (indoor) and no outdoor ice. Tam-O-Shanter also runs the Ottawa Park Outdoor Rink, but that is at 2015 Parkside Dr. in Toledo; it was added under Toledo.',
   'MI/Dearborn':
     'Checked 2026-11-22. The city’s ice is the Dearborn Ice Skating Center (14900 Ford Rd., dearborn.gov/explore/parksandrec/disc), a year-round arena with two NHL-size sheets and 1,500 seats; the page names no outdoor ice. The Dec. 2, 2025 downtown holiday release (Peace Park East) is an ice-sculpture walk, not skating. No city page or search result names an outdoor rink or pond. City: 311 / 313-943-2150.',
+  'MI/Sault Ste. Marie':
+    'Checked 2026-11-23. The city Parks & Recreation pages (saultcity.com/parksrec) list two ice venues, the Pullar Community Building and Kaines Rink (1001 E. Easterday Ave.); the Kaines page offers ice rental only, with no skate rental, and never says outdoor, and the Parks and Trails and Playgrounds & Recreation pages name no rink, pond or skating. Most "Sault outdoor rink" results are Sault Ste. Marie, Ontario. Ask the city (906-632-5700) whether Kaines is open-air.',
   'MI/Kalamazoo':
     'Checked 2026-11-22. No City of Kalamazoo page lists outdoor ice. Arcadia Creek Festival Place, the downtown plaza, is fenced and closed to the public for a renovation starting after Labor Day 2026 (city news release, Mar. 9, 2026). The BIGGBY COFFEE Ice Cube (5076 Sports Dr.) and Lawson Ice Arena are indoor. Discover Kalamazoo’s ice-skating pages now 404, and kalamazoocity.org site search returned its 404 page. The Millennium Park rink is in Portage, a different city. Call 311 / 269-337-8000 to confirm.',
   'MA/Lowell':
@@ -408,7 +410,10 @@ export const PARTIAL = {
     'No City of Waterbury page lists outdoor ice. A 2022 Waterbury Observer piece mentions a temporary rink at a Hamilton Park event; nothing current. Beware: most "Waterbury outdoor rink" results are Waterbury, Vermont. Checked 2026-11-20.',
   'WI/Milwaukee': 'Only the downtown Slice of Ice rink. Milwaukee County Parks runs others that have not been checked.',
   'IL/Chicago': 'The six Park District outdoor rinks are in. Private and suburban rinks around the city are not.',
-  'MI/Detroit': 'Campus Martius only. Detroit Parks & Recreation has not been checked.',
+  'MI/Detroit':
+    'Campus Martius only. Detroit Parks & Recreation was checked 2026-11-23: its department page and the Adams Butzel Complex page name only indoor ice, and the Clark Park page (detroitmi.gov, 4301 W. Vernor Hwy.) lists the park amenities with no rink. The Clark Park outdoor hockey rink, run by the Clark Park Coalition, appears only in news (WDET Feb. 2025, Fox 2), and the coalition site clarkparkdetroit.com did not resolve that day. Find a coalition page for 2026-27 or call the coalition.',
+  'MI/Escanaba':
+    'No rink added. Enhance Escanaba (enhanceescanaba.org, read 2026-11-23) is raising money for a refrigerated, portable rink with hockey-style walls in Ludington Park, south of the tennis-court lot, to be donated to the city, but the page still calls it proposed. Only a WZMQ headline (Nov. 5, 2026) says it is being installed; the city Recreation page (escanaba.org/parksrec) and the Ludington Park listing name no rink. The city natural-ice rinks have not opened since 2021. Recheck in December or ask Recreation (906-786-4141).',
   'NY/Buffalo':
     'Canalside and Rotary Rink are in. The Riverside (Bud Bakewell) and Cazenovia rinks look like indoor arenas from listings, and the Olmsted Parks Conservancy FAQ names a Hasek’s Heroes rink, but no city or Conservancy page read says what is outdoor. Martin Luther King Jr. Park: the Conservancy park page (bfloparks.org/parks/martin-luther-king-jr-park) lists "one giant splash pad/ice rink" among its amenities but gives no season, hours or operator, and its skating blog posts are from 2017-2018; not added. Checked 2026-11-23.',
   'NY/New York':
