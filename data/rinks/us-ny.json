@@ -313,6 +313,43 @@
       "status": "seasonal"
     },
     {
+      "id": "us-ny-new-york-rockefeller-center",
+      "name": "The Rink at Rockefeller Center",
+      "kind": "unknown",
+      "lat": 40.75926,
+      "lon": -73.97996,
+      "city": "New York",
+      "region": "NY",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Timed tickets: General Skate from $22, VIP Skate from $131. Every guest on the rink level needs a ticket, including non-skating chaperones. Skate rental on site; lockers are free.",
+      "season": {
+        "opens": "10-10"
+      },
+      "hours_note": "Daily 9 am–midnight; hours vary for holidays and special events. Sessions are 60 minutes from the booked entry time.",
+      "maintainer": "private",
+      "phone": "877-692-7625",
+      "url": "https://www.rockefellercenter.com/tickets/the-rink-at-rockefeller-center/",
+      "notes": "The sunken plaza rink below 30 Rock, skated since 1936. The 2026–27 season opened Oct. 10, 2026. Enter on the rink level via 49th Street between Fifth and Sixth Avenues. The operator says the rink runs outdoors in most weather; severe weather can delay or cancel sessions. Under-6s must skate with an adult and ages 7–13 must be supervised.",
+      "sources": [
+        {
+          "name": "Rockefeller Center — The Rink at Rockefeller Center (tickets, hours, FAQs)",
+          "url": "https://www.rockefellercenter.com/tickets/the-rink-at-rockefeller-center/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-ny-new-york-wollman-rink",
       "name": "Wollman Rink",
       "kind": "unknown",

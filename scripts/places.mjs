@@ -270,6 +270,8 @@ export const CLOSED = {
     'Checked 2026-11-23. The village Parks & Recreation amenities list (cantonny.gov/services/parks_recreation/amenities.php) has one ice facility, the Canton Recreational Pavilion, which its own page (cantonny.gov/services/parks_recreation/pavilion.php) describes as "an indoor event center in the summer and community ice rink in the winter" with an artificial ice surface, locker rooms and a heated lobby. The outdoor rink beside the Pavilion appears only in old NorthCountryNow renovation stories; no village page lists it.',
   'NY/Niagara Falls':
     'Checked 2026-11-23. The City of Niagara Falls Recreation page (niagarafallsny.gov/residents/recreation/index.php) lists one ice rink, the Hyde Park Ice Pavilion (911 Robbins Dr.), which Destination Niagara USA describes as "two indoor skating rinks". The downtown outdoor Rainbow Rink (First St. & Rainbow Blvd.) appears only in an undated WKBW story (Nov. 30 opening on a Friday, so 2018); nothing current from the city.',
+  'NY/Lake George':
+    'Checked 2026-11-23. The Village of Lake George site (villagelakegeorge.digitaltowpathny.gov) mentions no skating. The village’s Beach Road rink at Lights at the Lake is synthetic ice (lakegeorge.com tourism listing, 2024-25 season), so it is not ice. The Lake George Recreation Center listing names no rink. The nearby outdoor rinks (Warrensburg, Chestertown, Glens Falls Crandall Park) are in other towns.',
 };
 
 /** Places whose rinks are in the dataset but which are not finished. */
@@ -408,13 +410,13 @@ export const PARTIAL = {
   'IL/Chicago': 'The six Park District outdoor rinks are in. Private and suburban rinks around the city are not.',
   'MI/Detroit': 'Campus Martius only. Detroit Parks & Recreation has not been checked.',
   'NY/Buffalo':
-    'Canalside and Rotary Rink are in. The Riverside (Bud Bakewell) and Cazenovia rinks look like indoor arenas from listings, and the Olmsted Parks Conservancy FAQ names a Hasek\'s Heroes rink, but no city or Conservancy page read says what is outdoor. The MLK Jr. Park rink was closed in 2023-24 per an old Conservancy note; nothing current was read. Checked 2026-11-21.',
+    'Canalside and Rotary Rink are in. The Riverside (Bud Bakewell) and Cazenovia rinks look like indoor arenas from listings, and the Olmsted Parks Conservancy FAQ names a Hasek’s Heroes rink, but no city or Conservancy page read says what is outdoor. Martin Luther King Jr. Park: the Conservancy park page (bfloparks.org/parks/martin-luther-king-jr-park) lists "one giant splash pad/ice rink" among its amenities but gives no season, hours or operator, and its skating blog posts are from 2017-2018; not added. Checked 2026-11-23.',
   'NY/New York':
-    'Five outdoor rinks are in (Wollman, Gottesman, Bryant Park, LeFrak outdoor, Clove Lakes). NYC Parks also lists Abe Stark Rink (Coney Island) and World Ice Arena (Flushing Meadows); neither page was read and both are believed indoor. Rockefeller Center and other private rinks were not checked. Checked 2026-11-21.',
+    'Six outdoor rinks are in (Wollman, Gottesman, Bryant Park, LeFrak outdoor, Clove Lakes, Rockefeller Center). NYC Parks’ list page calls World Ice Arena its year-round indoor rink, so it is out. The Abe Stark Rink page (nycgovparks.org/facilities/iceskating/1: Coney Island Boardwalk and W. 19th St., Oct. 17, 2026 to Mar. 21, 2027, $14, rental $7) never says outdoor or indoor and it is believed enclosed; not added. Other private rinks were not checked. Checked 2026-11-23.',
   'NY/Lake Placid':
-    'The Olympic speed skating oval is in. Mirror Lake skating and any village rinks were not checked. Checked 2026-11-21.',
+    'The Olympic speed skating oval is in. Mirror Lake skating (cleared rink and track off the public beach, free) is described only by the ROOST tourism site (lakeplacid.com/ice-skating/mirror-lake-winter). The North Elba Park District pages (northelba.villageoflakeplacid.ny.gov/departments/park_/) cover the toboggan chute onto the lake but say nothing about skating, and the Mirror Lake Beach page there is a 404. Find a village or park district notice. Checked 2026-11-23.',
   'NY/Albany':
-    'Empire State Plaza (state-run) is in. City of Albany parks (e.g. Washington Park) were not checked. Checked 2026-11-21.',
+    'Empire State Plaza (state-run) is in. The city’s only rink, Swinburne Ice Skating Rink (810 Clinton Ave.), is "closed until further notice" per albanyny.gov/2235/Swinburne-Ice-Skating-Rink. Washington Park Lake skating appears only in a 2021 news item (civmix.com); no current city page. Checked 2026-11-23.',
   'NY/Utica':
     'No rink added. The city runs an outdoor rink on Memorial Parkway (220 Memorial Pkwy, per a Lite 98.7 listing), but the newest city page found is last season\'s release (cityofutica.com/newsroom/press-releases/2025/outdoor-ice-skating-rink-on-the-parkway-opens-friday-november-28-2025: opened Nov. 28, 2025, $5 skate, $5 rental). As read on 2026-11-23 the city newsroom has nothing for 2026-27. The city parks page lists an ice rink at the Val Bialas winter sports complex (Roscoe Conkling Park) without saying outdoor or indoor. Retry the newsroom after Thanksgiving. Checked 2026-11-23.',
   'NY/Watertown':
@@ -429,4 +431,6 @@ export const PARTIAL = {
     'No rink added. The city Parks & Recreation page (oswegony.gov/departments/parks_recreation/index.php) lists two city rinks: James P. Cullinan Rink ("Kingsford", 281 W 5th St.), with a 2026-27 open-skate flyer (Sat-Sun from Nov. 28, 4-5:30 and 6:30-8 pm; 11 and under free, 12+ $2, rentals $3), and Anthony J. Crisafulli Rink ("The Fort", Fort Ontario), operated mid-September through April. Neither the city nor the tourism listings say outdoor, covered or enclosed, so neither was added. Confirm with DPW (315-342-8180). Checked 2026-11-23.',
   'NY/Yonkers':
     'Tibbetts Brook Park (Westchester County natural skating) is in. The City of Yonkers site (yonkersny.gov) returned 403 and was not read. The Cross County Center holiday pop-up is a synthetic surface (Patch, Nov. 2025) and the Murray Memorial Skating Center is indoor; neither added. Checked 2026-11-23.',
+  'NY/White Plains':
+    'No rink added. The city rink is Ebersole Ice Rink in Delfino Park (110 Lake St.); its city facility page (cityofwhiteplains.com/facilities/facility/details/Ebersole-Ice-Rink-40) gives public sessions and rates (adult $12, youth $10, rental $6) but never says outdoor, covered or indoor. Westchester County’s winter page lists no skating at its White Plains parks (Saxon Woods, Maple Moor, Cranberry Lake). Confirm Ebersole’s enclosure with the city (914-422-1390). Checked 2026-11-23.',
 };

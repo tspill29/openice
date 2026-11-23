@@ -2977,6 +2977,18 @@
       "source": "https://www.nycgovparks.org/facilities/iceskating/2"
     },
     {
+      "id": "us-ny-new-york-rockefeller-center",
+      "name": "The Rink at Rockefeller Center",
+      "region": "NY",
+      "city": "New York",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "The operator page could not be read (HTTP 403).",
+      "source": "https://www.rockefellercenter.com/tickets/the-rink-at-rockefeller-center/"
+    },
+    {
       "id": "us-ny-new-york-wollman-rink",
       "name": "Wollman Rink",
       "region": "NY",

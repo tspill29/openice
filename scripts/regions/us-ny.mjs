@@ -8,7 +8,7 @@
 // Valley Sports Complex is indoor. NYC Parks also lists Abe Stark Rink and World
 // Ice Arena, which were not added because no page read says they are outdoor.
 // LeFrak Center has a covered rink and an outdoor one; only the outdoor one is
-// here.
+// here. The Rink at Rockefeller Center is private and comes from its own page.
 //
 // Yonkers' one entry is Westchester County's natural skating at Tibbetts Brook
 // Park, read on the county's own skating page.
@@ -117,6 +117,15 @@ const WC_TIBBETTS = {
   name: 'Westchester County Parks — Tibbetts Brook Park',
   url: 'https://parks.westchestercountyny.gov/tibbetts-brook-park',
   retrieved: READ_YONKERS,
+};
+
+/** Pages read for the 2026-11-23 partials batch. */
+const READ_PARTIALS = '2026-11-23';
+
+const ROCKEFELLER = {
+  name: 'Rockefeller Center — The Rink at Rockefeller Center (tickets, hours, FAQs)',
+  url: 'https://www.rockefellercenter.com/tickets/the-rink-at-rockefeller-center/',
+  retrieved: READ_PARTIALS,
 };
 
 const CLOVE_PARK = {
@@ -321,6 +330,28 @@ export const region = {
         'Between 40th and 42nd Streets, open rain or shine. NYC Parks gives the closing date as "February 28, 2026", which cannot be right for a season opening Oct. 28, 2026, so no closing date is recorded.',
       url: nycParks(3, 'The Rink at Bryant Park').url,
       sources: [nycParks(3, 'The Rink at Bryant Park'), NYC_LIST],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-ny-new-york-rockefeller-center',
+      name: 'The Rink at Rockefeller Center',
+      city: 'New York',
+      q: 'Rockefeller Center, Manhattan, New York',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      skate_rental: true,
+      cost: 'fee',
+      cost_note:
+        'Timed tickets: General Skate from $22, VIP Skate from $131. Every guest on the rink level needs a ticket, including non-skating chaperones. Skate rental on site; lockers are free.',
+      season: { opens: '10-10' },
+      hours_note: 'Daily 9 am–midnight; hours vary for holidays and special events. Sessions are 60 minutes from the booked entry time.',
+      maintainer: 'private',
+      phone: '877-692-7625',
+      notes:
+        'The sunken plaza rink below 30 Rock, skated since 1936. The 2026–27 season opened Oct. 10, 2026. Enter on the rink level via 49th Street between Fifth and Sixth Avenues. The operator says the rink runs outdoors in most weather; severe weather can delay or cancel sessions. Under-6s must skate with an adult and ages 7–13 must be supervised.',
+      url: ROCKEFELLER.url,
+      sources: [ROCKEFELLER],
       status: 'seasonal',
     },
     {
