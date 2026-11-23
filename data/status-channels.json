@@ -3013,6 +3013,18 @@
       "source": "https://www.syr.gov/Venues/Parks-Recreation-Community-Centers/Clinton-Square-Ice-Rink"
     },
     {
+      "id": "us-ny-yonkers-tibbetts-brook-park",
+      "name": "Tibbetts Brook Park skating",
+      "region": "NY",
+      "city": "Yonkers",
+      "kind": "unknown",
+      "maintainer": "county",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"closed for the season\".",
+      "source": "https://parks.westchestercountyny.gov/cross-country-skiing-and-skating"
+    },
+    {
       "id": "us-oh-akron-lock-3",
       "name": "Lock 3 ice rinks",
       "region": "OH",

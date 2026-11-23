@@ -2,10 +2,10 @@
   "summary": {
     "places": 392,
     "done": 138,
-    "partial": 75,
-    "closed": 96,
-    "todo": 83,
-    "rinks": 305
+    "partial": 79,
+    "closed": 98,
+    "todo": 77,
+    "rinks": 306
   },
   "targets": [
     {
@@ -2141,48 +2141,48 @@
       "region": "NY",
       "place": "Binghamton",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Local news (WNBF, Dec. 2024) and a Macaroni KID guide describe a free, unsupervised, weather-dependent 90 x 45 ft outdoor rink at the Little League field in Recreation Park (off Seminary Ave.), and a Cheri Lindsey Park rink that did not open in 2024. No city page read mentions either: the Parks & Recreation page and the RecDesk facility list (cityofbinghamton.recdesk.com) have no rink, and the city news list (to 11/06/2026) has nothing on skating. Find a city notice for the 2026-27 season. Checked 2026-11-23."
     },
     {
       "key": "NY/Schenectady",
       "region": "NY",
       "place": "Schenectady",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The county Recreational Facility (Ray Wemple Memorial Rink) pages (schenectadycountyny.gov/node/399, /recreation-facility/schedule) never say indoor or outdoor and have nothing past March 2026; it hosts youth and high-school hockey and is believed indoor. The Discover Schenectady River Rink at Mohawk Harbor (outdoor, 60 x 100 ft, opened Dec. 2021) has no current page: discoverschenectady.com/river-rink is a 404. City of Schenectady parks pages were not found. Checked 2026-11-23."
     },
     {
       "key": "NY/Oswego",
       "region": "NY",
       "place": "Oswego",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city Parks & Recreation page (oswegony.gov/departments/parks_recreation/index.php) lists two city rinks: James P. Cullinan Rink (\"Kingsford\", 281 W 5th St.), with a 2026-27 open-skate flyer (Sat-Sun from Nov. 28, 4-5:30 and 6:30-8 pm; 11 and under free, 12+ $2, rentals $3), and Anthony J. Crisafulli Rink (\"The Fort\", Fort Ontario), operated mid-September through April. Neither the city nor the tourism listings say outdoor, covered or enclosed, so neither was added. Confirm with DPW (315-342-8180). Checked 2026-11-23."
     },
     {
       "key": "NY/Canton",
       "region": "NY",
       "place": "Canton",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-23. The village Parks & Recreation amenities list (cantonny.gov/services/parks_recreation/amenities.php) has one ice facility, the Canton Recreational Pavilion, which its own page (cantonny.gov/services/parks_recreation/pavilion.php) describes as \"an indoor event center in the summer and community ice rink in the winter\" with an artificial ice surface, locker rooms and a heated lobby. The outdoor rink beside the Pavilion appears only in old NorthCountryNow renovation stories; no village page lists it."
     },
     {
       "key": "NY/Niagara Falls",
       "region": "NY",
       "place": "Niagara Falls",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-23. The City of Niagara Falls Recreation page (niagarafallsny.gov/residents/recreation/index.php) lists one ice rink, the Hyde Park Ice Pavilion (911 Robbins Dr.), which Destination Niagara USA describes as \"two indoor skating rinks\". The downtown outdoor Rainbow Rink (First St. & Rainbow Blvd.) appears only in an undated WKBW story (Nov. 30 opening on a Friday, so 2018); nothing current from the city."
     },
     {
       "key": "NY/Yonkers",
       "region": "NY",
       "place": "Yonkers",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "Tibbetts Brook Park (Westchester County natural skating) is in. The City of Yonkers site (yonkersny.gov) returned 403 and was not read. The Cross County Center holiday pop-up is a synthetic surface (Patch, Nov. 2025) and the Murray Memorial Skating Center is indoor; neither added. Checked 2026-11-23."
     },
     {
       "key": "NY/White Plains",

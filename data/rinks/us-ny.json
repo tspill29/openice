@@ -442,6 +442,47 @@
         }
       ],
       "status": "seasonal"
+    },
+    {
+      "id": "us-ny-yonkers-tibbetts-brook-park",
+      "name": "Tibbetts Brook Park skating",
+      "kind": "unknown",
+      "lat": 40.92131,
+      "lon": -73.87927,
+      "address": "355 Midland Avenue",
+      "city": "Yonkers",
+      "region": "NY",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "skate_rental": false,
+      "cost": "free",
+      "cost_note": "The county says admission to its winter skating is free everywhere except Ward Pound Ridge Reservation. Bring your own skates.",
+      "hours_note": "Seven days a week during daylight hours, only when the county posts the safe-ice flag or sign.",
+      "maintainer": "county",
+      "phone": "914-864-7275",
+      "url": "https://parks.westchestercountyny.gov/cross-country-skiing-and-skating",
+      "notes": "Westchester County lists Tibbetts Brook Park as a winter skating location; its skating is on county lakes and ponds, and the page does not name the water here. Ice is checked daily, and skating is allowed only while the white flag with the green ball (or a sign) is posted. Daily ice updates: county parks Facebook page or (914) 864-PARK.",
+      "sources": [
+        {
+          "name": "Westchester County Parks — Skiing and Skating (Winter Activity Locations)",
+          "url": "https://parks.westchestercountyny.gov/cross-country-skiing-and-skating",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "Westchester County Parks — Tibbetts Brook Park",
+          "url": "https://parks.westchestercountyny.gov/tibbetts-brook-park",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
     }
   ]
 }

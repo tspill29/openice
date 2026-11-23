@@ -10,6 +10,9 @@
 // LeFrak Center has a covered rink and an outdoor one; only the outdoor one is
 // here.
 //
+// Yonkers' one entry is Westchester County's natural skating at Tibbetts Brook
+// Park, read on the county's own skating page.
+//
 // `kind` is 'unknown' everywhere except the Lake Placid oval, whose operator
 // says it has a refrigeration system.
 import { RETRIEVED } from '../sources.mjs';
@@ -99,6 +102,21 @@ const WOLLMAN_PLAN = {
   name: 'Wollman Rink NYC — Plan Your Visit',
   url: 'https://wollmanrinknyc.com/plan/',
   retrieved: READ,
+};
+
+/** Pages read for the Yonkers batch. */
+const READ_YONKERS = '2026-11-23';
+
+const WC_SKATING = {
+  name: 'Westchester County Parks — Skiing and Skating (Winter Activity Locations)',
+  url: 'https://parks.westchestercountyny.gov/cross-country-skiing-and-skating',
+  retrieved: READ_YONKERS,
+};
+
+const WC_TIBBETTS = {
+  name: 'Westchester County Parks — Tibbetts Brook Park',
+  url: 'https://parks.westchestercountyny.gov/tibbetts-brook-park',
+  retrieved: READ_YONKERS,
 };
 
 const CLOVE_PARK = {
@@ -344,6 +362,28 @@ export const region = {
         'An outdoor rink in Clove Lakes Park, Staten Island, on Victory Boulevard west of Clove Road. Snack bar and a skating school (718-390-7245).',
       url: nycParks(6, 'WWII Veterans War Memorial Ice Skating Rink').url,
       sources: [nycParks(6, 'WWII Veterans War Memorial Ice Skating Rink'), CLOVE_PARK],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-ny-yonkers-tibbetts-brook-park',
+      name: 'Tibbetts Brook Park skating',
+      address: '355 Midland Avenue',
+      city: 'Yonkers',
+      q: 'Tibbetts Brook Park, Yonkers, New York',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      skate_rental: false,
+      restrooms: true,
+      cost: 'free',
+      cost_note: 'The county says admission to its winter skating is free everywhere except Ward Pound Ridge Reservation. Bring your own skates.',
+      hours_note: 'Seven days a week during daylight hours, only when the county posts the safe-ice flag or sign.',
+      maintainer: 'county',
+      phone: '914-864-7275',
+      notes:
+        'Westchester County lists Tibbetts Brook Park as a winter skating location; its skating is on county lakes and ponds, and the page does not name the water here. Ice is checked daily, and skating is allowed only while the white flag with the green ball (or a sign) is posted. Daily ice updates: county parks Facebook page or (914) 864-PARK.',
+      url: WC_SKATING.url,
+      sources: [WC_SKATING, WC_TIBBETTS],
       status: 'seasonal',
     },
   ],
