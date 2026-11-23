@@ -8,7 +8,94 @@
 // is not the same claim as `pickup: false`.
 import { RETRIEVED, S } from './sources.mjs';
 
+// Batch 2 (read 2026-11-23): each operator's own page, read that day.
+//   - None of these pages says refrigerated or flooded, so `kind` is 'unknown'
+//     except Frisco, where the town calls it natural pond ice.
+//   - No page calls its rink a hockey rink or describes the boards (Steamboat's
+//     says the NiceRink kit has "sideboards", height not given), so `boards`
+//     is 'unknown' throughout.
+//   - Only Steamboat and Frisco give a price ("free"); the others are 'unknown'.
+const READ_B2 = '2026-11-23';
+const STEAMBOAT = {
+  name: 'City of Steamboat Springs — Outdoor Ice Rink',
+  url: 'https://www.steamboatsprings.net/1136/Outdoor-Ice-Rink',
+  retrieved: READ_B2,
+};
+const FRISCO = {
+  name: 'Town of Frisco — Meadow Creek Pond Open for Ice Skating (Dec. 19, 2025)',
+  url: 'https://www.townoffrisco.com/discover/blog/meadow-creek-pond-open-for-ice-skating-2025/',
+  retrieved: READ_B2,
+};
+const BRECK = {
+  name: 'Breckenridge Recreation — About the Stephen C. West Ice Arena',
+  url: 'https://www.breckenridgerecreation.com/rates/locations/stephen-c-west-ice-arena/about-the-rink',
+  retrieved: READ_B2,
+};
+const LAKECO = {
+  name: 'Lake County, CO Parks & Recreation — Huck Finn Ice Rink',
+  url: 'https://www.lakecountyco.gov/383/Huck-Finn-Ice-Rink',
+  retrieved: READ_B2,
+};
+
 export const records = [
+  {
+    id: 'us-co-frisco-meadow-creek-pond',
+    name: 'Meadow Creek Pond',
+    kind: 'pond',
+    q: 'Meadow Creek Park, Frisco, CO',
+    city: 'Frisco',
+    sheets: 1,
+    boards: 'unknown',
+    lights: true,
+    skate_rental: false,
+    cost: 'free',
+    hours_note: '8 am–10 pm daily while conditions allow; lit 4–10 pm. Snow clearing waits on the roads after a storm.',
+    maintainer: 'city',
+    url: FRISCO.url,
+    notes: 'Natural pond ice behind Walmart, cleared by Frisco Public Works. Ice measured 4–8 inches in Dec. 2025; ropes mark thin ice at the inflow and outflow. No fishing on the skating area. Bring your own skates.',
+    sources: [FRISCO],
+    status: 'seasonal',
+  },
+  {
+    id: 'us-co-breckenridge-stephen-c-west-outdoor',
+    name: 'Stephen C. West Ice Arena — Outdoor Rink',
+    kind: 'unknown',
+    q: 'Stephen C. West Ice Arena, Breckenridge, CO',
+    address: '0189 Boreas Pass Rd, Breckenridge, CO 80424',
+    city: 'Breckenridge',
+    sheets: 1,
+    boards: 'unknown',
+    skate_rental: true,
+    cost: 'unknown',
+    season: { opens: '09-01', closes: '03-31' },
+    hours_note: 'Public sessions most days; check the arena schedule.',
+    maintainer: 'city',
+    phone: '970-547-9974',
+    url: BRECK.url,
+    notes: 'A full-size open-air covered rink beside the indoor arena, iced September to March and turfed in summer. Figure and hockey skate rentals in the arena.',
+    sources: [BRECK],
+    status: 'seasonal',
+  },
+  {
+    id: 'us-co-leadville-huck-finn',
+    name: 'Huck Finn Ice Rink',
+    kind: 'unknown',
+    q: '445 Maple Street, Leadville, CO',
+    address: '445 Maple St, Leadville, CO 80461',
+    city: 'Leadville',
+    sheets: 1,
+    boards: 'unknown',
+    skate_rental: true,
+    cost: 'unknown',
+    season: { opens: '12-01', closes: '02-28' },
+    hours_note: 'Open December to February, weather permitting.',
+    maintainer: 'county',
+    phone: '719-839-5476',
+    url: LAKECO.url,
+    notes: 'Lake County calls it the largest and highest man-made rink in Colorado. Skate and hockey equipment rentals, a snack bar and a fire pit.',
+    sources: [LAKECO],
+    status: 'seasonal',
+  },
   {
     id: 'us-co-evergreen-evergreen-lake',
     name: 'Evergreen Lake Ice Rink',
@@ -694,6 +781,17 @@ export const records = [
 // coordinates is worse than no rink. Resolve one by finding its street address,
 // then move it into `records` above.
 export const pending = [
+  {
+    id: 'us-co-steamboat-springs-howelsen-outdoor',
+    name: 'Free Community Outdoor Skating Rink (Howelsen Hill)',
+    city: 'Steamboat Springs',
+    region: 'CO',
+    country: 'US',
+    kind: 'unknown',
+    blocked_on: 'The rink is on the Howelsen Hill tennis courts, which OpenStreetMap does not name ("Howelsen Tennis Courts" and "tennis court near Howelsen Parkway" return nothing). "Howelsen Ice Arena" (OSM: "Howelson Ice Arena") and "Howelsen Hill Ski Area" resolve, but those are the indoor arena and the ski area, not the outdoor sheet. Needs a coordinate for the courts.',
+    notes: 'Free city rink on the tennis courts, 5–10 pm daily in season, lit by the court lights; public skate, figure skating and hockey. No rentals, but a skate library in the Howelsen Ice Arena lobby (970-871-7033). Closed early in 2025-26 when warm weather ruined the ice.',
+    sources: [STEAMBOAT],
+  },
   {
     id: 'us-co-breckenridge-gold-run',
     name: 'Gold Run Nordic Center Pond',

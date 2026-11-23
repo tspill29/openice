@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 153,
-    "partial": 89,
-    "closed": 100,
-    "todo": 50,
-    "rinks": 387
+    "done": 156,
+    "partial": 91,
+    "closed": 101,
+    "todo": 44,
+    "rinks": 390
   },
   "targets": [
     {
@@ -109,8 +109,8 @@
       "region": "CO",
       "place": "Boulder",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-23. No City of Boulder Parks & Recreation page found lists outdoor ice, and a bouldercolorado.gov search for \"ice skating\" returned no results. The downtown rink (Winterskate, 13th St. at One Boulder Plaza / Teahouse Plaza) is marked \"now closed and will not reopen\" by Uncover Colorado. The CU Boulder rink is indoor and members-only. Louisville Old Town Skate and the Longmont rinks are in other cities. Recheck if a downtown rink is announced."
     },
     {
       "key": "CO/Fort Collins",
@@ -157,39 +157,39 @@
       "region": "CO",
       "place": "Durango",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city rink is Chapman Hill (500 Florida Rd.; 970-375-7395), and its pages (durangogov.org/ChapmanHill, durangoco.gov/1488/Ice-Rink-Roller-Rink) give public skate, stick and puck and drop-in hockey, with 2026 prices (adult $8, youth/senior $7, 3 and under free, rental $3, drop-in hockey $10). Neither page says outdoor, covered or enclosed, so it was not added. Confirm with Parks & Recreation (970-375-7321). Checked 2026-11-23."
     },
     {
       "key": "CO/Steamboat Springs",
       "region": "CO",
       "place": "Steamboat Springs",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "The city’s free outdoor rink on the Howelsen Hill tennis courts is sourced from steamboatsprings.net/1136/Outdoor-Ice-Rink but parked in data/rinks/_pending.json: OSM does not name the tennis courts, and the arena and ski-area points are not the outdoor sheet. The page said \"Closed For The 25-26 Season\" when read. Skeeter’s rink at Steamboat Square appears only in old listings and was not checked against an operator page. Checked 2026-11-23."
     },
     {
       "key": "CO/Breckenridge",
       "region": "CO",
       "place": "Breckenridge",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "CO/Frisco",
       "region": "CO",
       "place": "Frisco",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "CO/Leadville",
       "region": "CO",
       "place": "Leadville",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {

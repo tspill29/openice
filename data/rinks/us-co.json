@@ -142,6 +142,44 @@
       "verified_at": "2026-11-20"
     },
     {
+      "id": "us-co-breckenridge-stephen-c-west-outdoor",
+      "name": "Stephen C. West Ice Arena — Outdoor Rink",
+      "kind": "unknown",
+      "lat": 39.47319,
+      "lon": -106.04011,
+      "address": "0189 Boreas Pass Rd, Breckenridge, CO 80424",
+      "city": "Breckenridge",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "09-01",
+        "closes": "03-31"
+      },
+      "hours_note": "Public sessions most days; check the arena schedule.",
+      "maintainer": "city",
+      "phone": "970-547-9974",
+      "url": "https://www.breckenridgerecreation.com/rates/locations/stephen-c-west-ice-arena/about-the-rink",
+      "notes": "A full-size open-air covered rink beside the indoor arena, iced September to March and turfed in summer. Figure and hockey skate rentals in the arena.",
+      "sources": [
+        {
+          "name": "Breckenridge Recreation — About the Stephen C. West Ice Arena",
+          "url": "https://www.breckenridgerecreation.com/rates/locations/stephen-c-west-ice-arena/about-the-rink",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-co-colorado-springs-acacia-park",
       "name": "Skate in the Park at Acacia Park",
       "kind": "refrigerated",
@@ -430,6 +468,39 @@
       "status": "unverified"
     },
     {
+      "id": "us-co-frisco-meadow-creek-pond",
+      "name": "Meadow Creek Pond",
+      "kind": "pond",
+      "lat": 39.58697,
+      "lon": -106.09777,
+      "city": "Frisco",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "skate_rental": false,
+      "cost": "free",
+      "hours_note": "8 am–10 pm daily while conditions allow; lit 4–10 pm. Snow clearing waits on the roads after a storm.",
+      "maintainer": "city",
+      "url": "https://www.townoffrisco.com/discover/blog/meadow-creek-pond-open-for-ice-skating-2025/",
+      "notes": "Natural pond ice behind Walmart, cleared by Frisco Public Works. Ice measured 4–8 inches in Dec. 2025; ropes mark thin ice at the inflow and outflow. No fishing on the skating area. Bring your own skates.",
+      "sources": [
+        {
+          "name": "Town of Frisco — Meadow Creek Pond Open for Ice Skating (Dec. 19, 2025)",
+          "url": "https://www.townoffrisco.com/discover/blog/meadow-creek-pond-open-for-ice-skating-2025/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-co-glenwood-springs-community-center",
       "name": "Glenwood Springs Community Center Ice Rink",
       "kind": "refrigerated",
@@ -697,6 +768,44 @@
       ],
       "status": "seasonal",
       "verified_at": "2026-11-20"
+    },
+    {
+      "id": "us-co-leadville-huck-finn",
+      "name": "Huck Finn Ice Rink",
+      "kind": "unknown",
+      "lat": 39.24618,
+      "lon": -106.29937,
+      "address": "445 Maple St, Leadville, CO 80461",
+      "city": "Leadville",
+      "region": "CO",
+      "country": "US",
+      "timezone": "America/Denver",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-01",
+        "closes": "02-28"
+      },
+      "hours_note": "Open December to February, weather permitting.",
+      "maintainer": "county",
+      "phone": "719-839-5476",
+      "url": "https://www.lakecountyco.gov/383/Huck-Finn-Ice-Rink",
+      "notes": "Lake County calls it the largest and highest man-made rink in Colorado. Skate and hockey equipment rentals, a snack bar and a fire pit.",
+      "sources": [
+        {
+          "name": "Lake County, CO Parks & Recreation — Huck Finn Ice Rink",
+          "url": "https://www.lakecountyco.gov/383/Huck-Finn-Ice-Rink",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
     },
     {
       "id": "us-co-longmont-roosevelt-park",

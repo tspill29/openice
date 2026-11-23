@@ -53,6 +53,23 @@
       ]
     },
     {
+      "id": "us-co-steamboat-springs-howelsen-outdoor",
+      "name": "Free Community Outdoor Skating Rink (Howelsen Hill)",
+      "city": "Steamboat Springs",
+      "region": "CO",
+      "country": "US",
+      "kind": "unknown",
+      "blocked_on": "The rink is on the Howelsen Hill tennis courts, which OpenStreetMap does not name (\"Howelsen Tennis Courts\" and \"tennis court near Howelsen Parkway\" return nothing). \"Howelsen Ice Arena\" (OSM: \"Howelson Ice Arena\") and \"Howelsen Hill Ski Area\" resolve, but those are the indoor arena and the ski area, not the outdoor sheet. Needs a coordinate for the courts.",
+      "notes": "Free city rink on the tennis courts, 5–10 pm daily in season, lit by the court lights; public skate, figure skating and hockey. No rentals, but a skate library in the Howelsen Ice Arena lobby (970-871-7033). Closed early in 2025-26 when warm weather ruined the ice.",
+      "sources": [
+        {
+          "name": "City of Steamboat Springs — Outdoor Ice Rink",
+          "url": "https://www.steamboatsprings.net/1136/Outdoor-Ice-Rink",
+          "retrieved": "2026-11-23"
+        }
+      ]
+    },
+    {
       "id": "us-id-ponderay-the-pond",
       "name": "The Pond",
       "address": "995 Kootenai Cutoff Rd.",

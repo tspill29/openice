@@ -74,6 +74,8 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'CO/Boulder':
+    'Checked 2026-11-23. No City of Boulder Parks & Recreation page found lists outdoor ice, and a bouldercolorado.gov search for "ice skating" returned no results. The downtown rink (Winterskate, 13th St. at One Boulder Plaza / Teahouse Plaza) is marked "now closed and will not reopen" by Uncover Colorado. The CU Boulder rink is indoor and members-only. Louisville Old Town Skate and the Longmont rinks are in other cities. Recheck if a downtown rink is announced.',
   'IL/Peoria':
     'Checked 2026-11-22. The Peoria Park District Hockey & Skating page (peoriaparks.org/programs/hockey-skating/) lists only Owens Ice Center (1019 W. Lake Ave.), two indoor NHL sheets. The downtown PNC Winterfest outdoor rink by City Hall turns up only in 2015-2017 coverage; nothing current was found. Nothing to add.',
   'IL/Champaign':
@@ -278,6 +280,10 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'CO/Steamboat Springs':
+    'The city’s free outdoor rink on the Howelsen Hill tennis courts is sourced from steamboatsprings.net/1136/Outdoor-Ice-Rink but parked in data/rinks/_pending.json: OSM does not name the tennis courts, and the arena and ski-area points are not the outdoor sheet. The page said "Closed For The 25-26 Season" when read. Skeeter’s rink at Steamboat Square appears only in old listings and was not checked against an operator page. Checked 2026-11-23.',
+  'CO/Durango':
+    'No rink added. The city rink is Chapman Hill (500 Florida Rd.; 970-375-7395), and its pages (durangogov.org/ChapmanHill, durangoco.gov/1488/Ice-Rink-Roller-Rink) give public skate, stick and puck and drop-in hockey, with 2026 prices (adult $8, youth/senior $7, 3 and under free, rental $3, drop-in hockey $10). Neither page says outdoor, covered or enclosed, so it was not added. Confirm with Parks & Recreation (970-375-7321). Checked 2026-11-23.',
   'NH/Hanover':
     'No rink added. Dartmouth runs both public outdoor rinks: a 70 x 120 ft rink on the north side of the Green (President’s Office, open to the public since winter 2023-24, per president.dartmouth.edu, Dec. 18, 2023) and Occom Pond (Outdoor Programs Office). The newest Dartmouth pages found are from Jan.-Feb. 2025; the outdoors.dartmouth.edu site has no skating page and its Winter.pdf was not readable as text. Nothing for 2025-26 or 2026-27 was read. Find a current Dartmouth page for either rink. Checked 2026-11-22.',
   'NH/Berlin':

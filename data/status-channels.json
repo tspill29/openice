@@ -181,6 +181,18 @@
       "source": "https://www.beavercreek.com/explore-the-resort/activities/winter-activities/winter-ice-skating.aspx"
     },
     {
+      "id": "us-co-breckenridge-stephen-c-west-outdoor",
+      "name": "Stephen C. West Ice Arena — Outdoor Rink",
+      "region": "CO",
+      "city": "Breckenridge",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "The operator page could not be read (HTTP 403).",
+      "source": "https://www.breckenridgerecreation.com/rates/locations/stephen-c-west-ice-arena/about-the-rink"
+    },
+    {
       "id": "us-co-colorado-springs-acacia-park",
       "name": "Skate in the Park at Acacia Park",
       "region": "CO",
@@ -265,6 +277,18 @@
       "source": null
     },
     {
+      "id": "us-co-frisco-meadow-creek-pond",
+      "name": "Meadow Creek Pond",
+      "region": "CO",
+      "city": "Frisco",
+      "kind": "pond",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"ice conditions\".",
+      "source": "https://www.townoffrisco.com/discover/blog/meadow-creek-pond-open-for-ice-skating-2025/"
+    },
+    {
       "id": "us-co-glenwood-springs-community-center",
       "name": "Glenwood Springs Community Center Ice Rink",
       "region": "CO",
@@ -347,6 +371,18 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://www.belmarcolorado.com/the-rink-at-belmar"
+    },
+    {
+      "id": "us-co-leadville-huck-finn",
+      "name": "Huck Finn Ice Rink",
+      "region": "CO",
+      "city": "Leadville",
+      "kind": "unknown",
+      "maintainer": "county",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"CLOSED for the season\".",
+      "source": "https://www.lakecountyco.gov/383/Huck-Finn-Ice-Rink"
     },
     {
       "id": "us-co-longmont-roosevelt-park",
