@@ -429,11 +429,113 @@ const BATCH_2 = [
   wau({ slug: 'thom-field', name: 'Thom Field', q: 'Thom Field, Wausau, Wisconsin', sources: [WAU], notes: 'An outdoor rink with a warming house and lights. The department publishes no address for it.' }),
 ];
 
+// ---------------------------------------------------------------------------
+// Batch 3 (2026-11-23): Superior and Stevens Point, each from the city's own
+// page read that day. Kenosha and Sheboygan city sites sat behind a bot
+// challenge; Racine and Janesville publish no outdoor rink. See places.mjs.
+const READ_3 = '2026-11-23';
+
+const SUP = {
+  name: 'City of Superior Parks, Recreation & Forestry — Outdoor Skating Rinks & Warming Sheds',
+  url: 'https://www.superiorwi.gov/220/Outdoor-Skating-Rinks',
+  retrieved: READ_3,
+};
+
+const SP = {
+  name: 'City of Stevens Point Parks, Recreation & Forestry — Outdoor Ice Skating & Hockey Rinks',
+  url: 'https://stevenspoint.com/164/Outdoor-Ice-Rinks',
+  retrieved: READ_3,
+};
+const SP_WSA = {
+  name: 'City of Stevens Point — Iverson Park Winter Sports Area',
+  url: 'https://stevenspoint.com/163/Winter-Sports-Area',
+  retrieved: READ_3,
+};
+
+// Superior: the page lists seven rinks, each tab an image card with the
+// address and warming-shed phone. It says the city floods them ("flood days"),
+// staffs every warming shed (each with a portable toilet or an indoor
+// bathroom) and lends donated skates free at all rinks. It does not say which
+// rinks are hockey rinks, so boards stay unknown; no price is published.
+const SUP_HOURS =
+  'Warming sheds staffed Mon–Fri 4–9 pm, Sat–Sun noon–8 pm once the season opens. The rinks may be used outside those hours, but stay off during flood days and posted closures. Closed at a wind chill of -25°F.';
+const SUP_NOTE =
+  'A city-flooded rink with a staffed warming shed (portable toilet or indoor bathroom). Hockey helmets are required on the city’s hockey rinks for skaters 16 and under, and skaters under 18 need a guardian-signed emergency form. The page does not say whether this rink is a hockey rink.';
+function sup({ slug, name, address, q, phone }) {
+  return wi({
+    city: 'Superior',
+    slug,
+    name,
+    address,
+    q: q ?? `${address}, Superior, Wisconsin`,
+    kind: 'flooded',
+    warming_house: true,
+    restrooms: true,
+    skate_rental: true,
+    cost_note: 'No skating price published. Donated hockey and figure skates are lent free at every rink; call the warming shed for sizes.',
+    hours_note: SUP_HOURS,
+    phone,
+    notes: SUP_NOTE,
+    sources: [SUP],
+  });
+}
+
+const BATCH_3 = [
+  sup({ slug: 'allouez', name: 'Allouez Skating Rink', address: '3631 East 2nd Street', phone: '218-391-8694' }),
+  sup({ slug: 'billings-park', name: 'Billings Park Skating Rink', address: '18th Street & New York Avenue', q: 'Billings Park, Superior, Wisconsin', phone: '218-391-6979' }),
+  sup({ slug: 'carl-gullo', name: 'Carl Gullo Skating Rink', address: '510 26th Avenue East', phone: '218-391-2210' }),
+  sup({ slug: 'pattison', name: 'Pattison Skating Rink', address: '1016 Faxon Street', phone: '218-390-2368' }),
+  sup({ slug: 'red-barn', name: 'Red Barn Skating Rink', address: '901 E 6th Street', phone: '218-390-2365' }),
+  sup({ slug: 'south-end', name: 'South End Skating Rink', address: '5902 Weeks Avenue', phone: '218-390-2371' }),
+  sup({ slug: 'wade-bowl', name: 'Wade Bowl Skating Rink', address: '1228 Clough Avenue', phone: '218-391-6978' }),
+
+  // Stevens Point: page 164's table gives lights and staffing per rink; only
+  // Goerke gets detail. No addresses are published, so the geocoder gets the
+  // park name. No price published. The "Downtown" rink is left out: the city
+  // page names no location for it.
+  wi({
+    city: 'Stevens Point',
+    slug: 'goerke',
+    name: 'Goerke Park',
+    sheets: 2,
+    boards: 'full',
+    lights: true,
+    warming_house: true,
+    restrooms: true,
+    phone: '715-346-1531',
+    hours_note:
+      'Lighted until 9 pm, weather permitting. Warming house supervised Mon–Fri 6–9 pm, Sat noon–8 pm, Sun noon–5 pm. Season runs roughly the second week of December through February.',
+    notes: 'A lighted outdoor hockey rink and a lighted recreational skating area, with restrooms and a warming house.',
+    sources: [SP],
+  }),
+  wi({
+    city: 'Stevens Point',
+    slug: 'iverson',
+    name: 'Iverson Park',
+    lights: true,
+    warming_house: true,
+    phone: '715-346-1531',
+    hours_note:
+      'Park open sunrise to 11 pm when conditions allow. Staff on site, lodge open and lights on Fri 6–9 pm, Sat noon–8 pm, Sun noon–5 pm. Closes at an air temperature or wind chill of -15°F.',
+    notes: 'An outdoor lighted recreational rink in the Iverson Park Winter Sports Area, beside the sled runs and toboggan slides, with a warming lodge.',
+    sources: [SP, SP_WSA],
+  }),
+  wi({
+    city: 'Stevens Point',
+    slug: 'east-oaks',
+    name: 'East Oaks Park',
+    lights: false,
+    phone: '715-346-1531',
+    notes: 'An unlit, unstaffed outdoor rink, weather permitting. Daylight skating only.',
+    sources: [SP],
+  }),
+];
+
 export const region = {
   file: 'us-wi',
   region: 'WI',
   country: 'US',
   timezone: 'America/Chicago',
-  records: [...records, ...BATCH_2],
+  records: [...records, ...BATCH_2, ...BATCH_3],
   pending: [],
 };

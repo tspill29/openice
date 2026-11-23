@@ -500,6 +500,30 @@
       "blocked_on": "Geocoder returned nothing for \"Sam Davey Park, Eau Claire, Wisconsin\"."
     },
     {
+      "id": "us-wi-stevens-point-east-oaks",
+      "name": "East Oaks Park",
+      "city": "Stevens Point",
+      "q": "East Oaks Park, Stevens Point, Wisconsin",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://stevenspoint.com/164/Outdoor-Ice-Rinks",
+      "sources": [
+        {
+          "name": "City of Stevens Point Parks, Recreation & Forestry — Outdoor Ice Skating & Hockey Rinks",
+          "url": "https://stevenspoint.com/164/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        }
+      ],
+      "status": "seasonal",
+      "lights": false,
+      "phone": "715-346-1531",
+      "notes": "An unlit, unstaffed outdoor rink, weather permitting. Daylight skating only.",
+      "blocked_on": "Geocoder returned nothing for \"East Oaks Park, Stevens Point, Wisconsin\"."
+    },
+    {
       "id": "us-wy-green-river-stratton-myers",
       "name": "Stratton Myers Park ice skating area",
       "city": "Green River",

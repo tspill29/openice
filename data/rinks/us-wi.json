@@ -1176,6 +1176,339 @@
       "status": "seasonal"
     },
     {
+      "id": "us-wi-stevens-point-goerke",
+      "name": "Goerke Park",
+      "kind": "unknown",
+      "lat": 44.525,
+      "lon": -89.5613,
+      "city": "Stevens Point",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Lighted until 9 pm, weather permitting. Warming house supervised Mon–Fri 6–9 pm, Sat noon–8 pm, Sun noon–5 pm. Season runs roughly the second week of December through February.",
+      "maintainer": "city",
+      "phone": "715-346-1531",
+      "url": "https://stevenspoint.com/164/Outdoor-Ice-Rinks",
+      "notes": "A lighted outdoor hockey rink and a lighted recreational skating area, with restrooms and a warming house.",
+      "sources": [
+        {
+          "name": "City of Stevens Point Parks, Recreation & Forestry — Outdoor Ice Skating & Hockey Rinks",
+          "url": "https://stevenspoint.com/164/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-stevens-point-iverson",
+      "name": "Iverson Park",
+      "kind": "unknown",
+      "lat": 44.51791,
+      "lon": -89.54002,
+      "city": "Stevens Point",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Park open sunrise to 11 pm when conditions allow. Staff on site, lodge open and lights on Fri 6–9 pm, Sat noon–8 pm, Sun noon–5 pm. Closes at an air temperature or wind chill of -15°F.",
+      "maintainer": "city",
+      "phone": "715-346-1531",
+      "url": "https://stevenspoint.com/164/Outdoor-Ice-Rinks",
+      "notes": "An outdoor lighted recreational rink in the Iverson Park Winter Sports Area, beside the sled runs and toboggan slides, with a warming lodge.",
+      "sources": [
+        {
+          "name": "City of Stevens Point Parks, Recreation & Forestry — Outdoor Ice Skating & Hockey Rinks",
+          "url": "https://stevenspoint.com/164/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Stevens Point — Iverson Park Winter Sports Area",
+          "url": "https://stevenspoint.com/163/Winter-Sports-Area",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-superior-allouez",
+      "name": "Allouez Skating Rink",
+      "kind": "flooded",
+      "lat": 46.69184,
+      "lon": -92.02837,
+      "address": "3631 East 2nd Street",
+      "city": "Superior",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "unknown",
+      "cost_note": "No skating price published. Donated hockey and figure skates are lent free at every rink; call the warming shed for sizes.",
+      "hours_note": "Warming sheds staffed Mon–Fri 4–9 pm, Sat–Sun noon–8 pm once the season opens. The rinks may be used outside those hours, but stay off during flood days and posted closures. Closed at a wind chill of -25°F.",
+      "maintainer": "city",
+      "phone": "218-391-8694",
+      "url": "https://www.superiorwi.gov/220/Outdoor-Skating-Rinks",
+      "notes": "A city-flooded rink with a staffed warming shed (portable toilet or indoor bathroom). Hockey helmets are required on the city’s hockey rinks for skaters 16 and under, and skaters under 18 need a guardian-signed emergency form. The page does not say whether this rink is a hockey rink.",
+      "sources": [
+        {
+          "name": "City of Superior Parks, Recreation & Forestry — Outdoor Skating Rinks & Warming Sheds",
+          "url": "https://www.superiorwi.gov/220/Outdoor-Skating-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-superior-billings-park",
+      "name": "Billings Park Skating Rink",
+      "kind": "flooded",
+      "lat": 46.71616,
+      "lon": -92.12815,
+      "address": "18th Street & New York Avenue",
+      "city": "Superior",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "unknown",
+      "cost_note": "No skating price published. Donated hockey and figure skates are lent free at every rink; call the warming shed for sizes.",
+      "hours_note": "Warming sheds staffed Mon–Fri 4–9 pm, Sat–Sun noon–8 pm once the season opens. The rinks may be used outside those hours, but stay off during flood days and posted closures. Closed at a wind chill of -25°F.",
+      "maintainer": "city",
+      "phone": "218-391-6979",
+      "url": "https://www.superiorwi.gov/220/Outdoor-Skating-Rinks",
+      "notes": "A city-flooded rink with a staffed warming shed (portable toilet or indoor bathroom). Hockey helmets are required on the city’s hockey rinks for skaters 16 and under, and skaters under 18 need a guardian-signed emergency form. The page does not say whether this rink is a hockey rink.",
+      "sources": [
+        {
+          "name": "City of Superior Parks, Recreation & Forestry — Outdoor Skating Rinks & Warming Sheds",
+          "url": "https://www.superiorwi.gov/220/Outdoor-Skating-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-superior-carl-gullo",
+      "name": "Carl Gullo Skating Rink",
+      "kind": "flooded",
+      "lat": 46.70046,
+      "lon": -92.04523,
+      "address": "510 26th Avenue East",
+      "city": "Superior",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "unknown",
+      "cost_note": "No skating price published. Donated hockey and figure skates are lent free at every rink; call the warming shed for sizes.",
+      "hours_note": "Warming sheds staffed Mon–Fri 4–9 pm, Sat–Sun noon–8 pm once the season opens. The rinks may be used outside those hours, but stay off during flood days and posted closures. Closed at a wind chill of -25°F.",
+      "maintainer": "city",
+      "phone": "218-391-2210",
+      "url": "https://www.superiorwi.gov/220/Outdoor-Skating-Rinks",
+      "notes": "A city-flooded rink with a staffed warming shed (portable toilet or indoor bathroom). Hockey helmets are required on the city’s hockey rinks for skaters 16 and under, and skaters under 18 need a guardian-signed emergency form. The page does not say whether this rink is a hockey rink.",
+      "sources": [
+        {
+          "name": "City of Superior Parks, Recreation & Forestry — Outdoor Skating Rinks & Warming Sheds",
+          "url": "https://www.superiorwi.gov/220/Outdoor-Skating-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-superior-pattison",
+      "name": "Pattison Skating Rink",
+      "kind": "flooded",
+      "lat": 46.71163,
+      "lon": -92.0924,
+      "address": "1016 Faxon Street",
+      "city": "Superior",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "unknown",
+      "cost_note": "No skating price published. Donated hockey and figure skates are lent free at every rink; call the warming shed for sizes.",
+      "hours_note": "Warming sheds staffed Mon–Fri 4–9 pm, Sat–Sun noon–8 pm once the season opens. The rinks may be used outside those hours, but stay off during flood days and posted closures. Closed at a wind chill of -25°F.",
+      "maintainer": "city",
+      "phone": "218-390-2368",
+      "url": "https://www.superiorwi.gov/220/Outdoor-Skating-Rinks",
+      "notes": "A city-flooded rink with a staffed warming shed (portable toilet or indoor bathroom). Hockey helmets are required on the city’s hockey rinks for skaters 16 and under, and skaters under 18 need a guardian-signed emergency form. The page does not say whether this rink is a hockey rink.",
+      "sources": [
+        {
+          "name": "City of Superior Parks, Recreation & Forestry — Outdoor Skating Rinks & Warming Sheds",
+          "url": "https://www.superiorwi.gov/220/Outdoor-Skating-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-superior-red-barn",
+      "name": "Red Barn Skating Rink",
+      "kind": "flooded",
+      "lat": 46.71539,
+      "lon": -92.06618,
+      "address": "901 E 6th Street",
+      "city": "Superior",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "unknown",
+      "cost_note": "No skating price published. Donated hockey and figure skates are lent free at every rink; call the warming shed for sizes.",
+      "hours_note": "Warming sheds staffed Mon–Fri 4–9 pm, Sat–Sun noon–8 pm once the season opens. The rinks may be used outside those hours, but stay off during flood days and posted closures. Closed at a wind chill of -25°F.",
+      "maintainer": "city",
+      "phone": "218-390-2365",
+      "url": "https://www.superiorwi.gov/220/Outdoor-Skating-Rinks",
+      "notes": "A city-flooded rink with a staffed warming shed (portable toilet or indoor bathroom). Hockey helmets are required on the city’s hockey rinks for skaters 16 and under, and skaters under 18 need a guardian-signed emergency form. The page does not say whether this rink is a hockey rink.",
+      "sources": [
+        {
+          "name": "City of Superior Parks, Recreation & Forestry — Outdoor Skating Rinks & Warming Sheds",
+          "url": "https://www.superiorwi.gov/220/Outdoor-Skating-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-superior-south-end",
+      "name": "South End Skating Rink",
+      "kind": "flooded",
+      "lat": 46.66866,
+      "lon": -92.09222,
+      "address": "5902 Weeks Avenue",
+      "city": "Superior",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "unknown",
+      "cost_note": "No skating price published. Donated hockey and figure skates are lent free at every rink; call the warming shed for sizes.",
+      "hours_note": "Warming sheds staffed Mon–Fri 4–9 pm, Sat–Sun noon–8 pm once the season opens. The rinks may be used outside those hours, but stay off during flood days and posted closures. Closed at a wind chill of -25°F.",
+      "maintainer": "city",
+      "phone": "218-390-2371",
+      "url": "https://www.superiorwi.gov/220/Outdoor-Skating-Rinks",
+      "notes": "A city-flooded rink with a staffed warming shed (portable toilet or indoor bathroom). Hockey helmets are required on the city’s hockey rinks for skaters 16 and under, and skaters under 18 need a guardian-signed emergency form. The page does not say whether this rink is a hockey rink.",
+      "sources": [
+        {
+          "name": "City of Superior Parks, Recreation & Forestry — Outdoor Skating Rinks & Warming Sheds",
+          "url": "https://www.superiorwi.gov/220/Outdoor-Skating-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-superior-wade-bowl",
+      "name": "Wade Bowl Skating Rink",
+      "kind": "flooded",
+      "lat": 46.72382,
+      "lon": -92.09026,
+      "address": "1228 Clough Avenue",
+      "city": "Superior",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "unknown",
+      "cost_note": "No skating price published. Donated hockey and figure skates are lent free at every rink; call the warming shed for sizes.",
+      "hours_note": "Warming sheds staffed Mon–Fri 4–9 pm, Sat–Sun noon–8 pm once the season opens. The rinks may be used outside those hours, but stay off during flood days and posted closures. Closed at a wind chill of -25°F.",
+      "maintainer": "city",
+      "phone": "218-391-6978",
+      "url": "https://www.superiorwi.gov/220/Outdoor-Skating-Rinks",
+      "notes": "A city-flooded rink with a staffed warming shed (portable toilet or indoor bathroom). Hockey helmets are required on the city’s hockey rinks for skaters 16 and under, and skaters under 18 need a guardian-signed emergency form. The page does not say whether this rink is a hockey rink.",
+      "sources": [
+        {
+          "name": "City of Superior Parks, Recreation & Forestry — Outdoor Skating Rinks & Warming Sheds",
+          "url": "https://www.superiorwi.gov/220/Outdoor-Skating-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-wi-wausau-400-block",
       "name": "400 Block",
       "kind": "unknown",

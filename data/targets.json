@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 156,
-    "partial": 91,
-    "closed": 101,
-    "todo": 44,
-    "rinks": 390
+    "done": 157,
+    "partial": 95,
+    "closed": 102,
+    "todo": 38,
+    "rinks": 399
   },
   "targets": [
     {
@@ -2973,48 +2973,48 @@
       "region": "WI",
       "place": "Kenosha",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. kenosha.org (parks Locations & Amenities page) served a bot-verification page (HTTP 403) to both a direct fetch and the browser on 2026-11-23, so no operator page was read. Search listings and Visit Kenosha describe a free 32 x 60 ft city rink at Veterans Memorial Park with loaner skates, and a Feb. 2024 city release also names a Poerio Park rink; neither is confirmed for 2026-27."
     },
     {
       "key": "WI/Racine",
       "region": "WI",
       "place": "Racine",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Checked 2026-11-23: City of Racine Parks pages (cityofracinewi.gov park listings, Pershing Park) name no outdoor ice. The only outdoor rink found is the Downtown Racine Corporation rink on Monument Square, described in a Racine County Eye article from Jan. 2019 (updated Feb. 2020); racinedowntown.com search has nothing current, so it is not confirmed for 2026-27."
     },
     {
       "key": "WI/Sheboygan",
       "region": "WI",
       "place": "Sheboygan",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. sheboyganwi.gov served a bot-verification page (HTTP 403) on 2026-11-23, so no parks page was read. Search over that site turned up only facility pages (Kiwanis, Evergreen, Voigt, Grace parks) with no ice listed in their snippets. The nearby Rochester Park rink is Sheboygan Falls, a different city; Blue Line Ice Arena is indoor."
     },
     {
       "key": "WI/Superior",
       "region": "WI",
       "place": "Superior",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 7,
+      "status": "done",
       "note": null
     },
     {
       "key": "WI/Stevens Point",
       "region": "WI",
       "place": "Stevens Point",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 2,
+      "status": "partial",
+      "note": "Goerke and Iverson are in; East Oaks Park is parked (no geocode). The city rink table (stevenspoint.com/164) also lists a lighted, unstaffed \"Downtown\" rink but gives no location; tourism listings place it in the Mathias Mitchell Public Square (820 Main St.), but that page returned 403, so it is not added."
     },
     {
       "key": "WI/Janesville",
       "region": "WI",
       "place": "Janesville",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-23. The city Parks General Information page (janesvillewi.gov/departments-services/public-works/parks-division/parks-general-information) says ice skating is available indoors at the Janesville Ice Arena (821 Beloit Ave.) during public skate hours and names no outdoor rink or pond. Search found no other city page with outdoor ice."
     },
     {
       "key": "WI/Waukesha",

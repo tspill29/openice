@@ -276,10 +276,20 @@ export const CLOSED = {
     'Checked 2026-11-23. The City of Niagara Falls Recreation page (niagarafallsny.gov/residents/recreation/index.php) lists one ice rink, the Hyde Park Ice Pavilion (911 Robbins Dr.), which Destination Niagara USA describes as "two indoor skating rinks". The downtown outdoor Rainbow Rink (First St. & Rainbow Blvd.) appears only in an undated WKBW story (Nov. 30 opening on a Friday, so 2018); nothing current from the city.',
   'NY/Lake George':
     'Checked 2026-11-23. The Village of Lake George site (villagelakegeorge.digitaltowpathny.gov) mentions no skating. The village’s Beach Road rink at Lights at the Lake is synthetic ice (lakegeorge.com tourism listing, 2024-25 season), so it is not ice. The Lake George Recreation Center listing names no rink. The nearby outdoor rinks (Warrensburg, Chestertown, Glens Falls Crandall Park) are in other towns.',
+  'WI/Janesville':
+    'Checked 2026-11-23. The city Parks General Information page (janesvillewi.gov/departments-services/public-works/parks-division/parks-general-information) says ice skating is available indoors at the Janesville Ice Arena (821 Beloit Ave.) during public skate hours and names no outdoor rink or pond. Search found no other city page with outdoor ice.',
 };
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'WI/Kenosha':
+    'No rink added. kenosha.org (parks Locations & Amenities page) served a bot-verification page (HTTP 403) to both a direct fetch and the browser on 2026-11-23, so no operator page was read. Search listings and Visit Kenosha describe a free 32 x 60 ft city rink at Veterans Memorial Park with loaner skates, and a Feb. 2024 city release also names a Poerio Park rink; neither is confirmed for 2026-27.',
+  'WI/Sheboygan':
+    'No rink added. sheboyganwi.gov served a bot-verification page (HTTP 403) on 2026-11-23, so no parks page was read. Search over that site turned up only facility pages (Kiwanis, Evergreen, Voigt, Grace parks) with no ice listed in their snippets. The nearby Rochester Park rink is Sheboygan Falls, a different city; Blue Line Ice Arena is indoor.',
+  'WI/Racine':
+    'No rink added. Checked 2026-11-23: City of Racine Parks pages (cityofracinewi.gov park listings, Pershing Park) name no outdoor ice. The only outdoor rink found is the Downtown Racine Corporation rink on Monument Square, described in a Racine County Eye article from Jan. 2019 (updated Feb. 2020); racinedowntown.com search has nothing current, so it is not confirmed for 2026-27.',
+  'WI/Stevens Point':
+    'Goerke and Iverson are in; East Oaks Park is parked (no geocode). The city rink table (stevenspoint.com/164) also lists a lighted, unstaffed "Downtown" rink but gives no location; tourism listings place it in the Mathias Mitchell Public Square (820 Main St.), but that page returned 403, so it is not added.',
   'CO/Steamboat Springs':
     'The city’s free outdoor rink on the Howelsen Hill tennis courts is sourced from steamboatsprings.net/1136/Outdoor-Ice-Rink but parked in data/rinks/_pending.json: OSM does not name the tennis courts, and the arena and ski-area points are not the outdoor sheet. The page said "Closed For The 25-26 Season" when read. Skeeter’s rink at Steamboat Square appears only in old listings and was not checked against an operator page. Checked 2026-11-23.',
   'CO/Durango':
