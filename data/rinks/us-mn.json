@@ -1,6 +1,1217 @@
 {
   "rinks": [
     {
+      "id": "us-mn-bloomington-brookside",
+      "name": "Brookside Park Rinks",
+      "kind": "flooded",
+      "lat": 44.82354,
+      "lon": -93.31922,
+      "address": "10000 Xerxes Ave. S.",
+      "city": "Bloomington",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-14",
+        "closes": "02-28"
+      },
+      "hours_note": "Lit daily 4:30–10 pm. Warming houses Mon–Thu 4–8 pm, Fri 4–9 pm, Sat 10 am–9 pm, Sun noon–8 pm; closed Dec. 24–25. Closed at −10°F, wind chill −20, over 2 in. of snow or soft ice. Ice line 952-563-8878, option 3.",
+      "maintainer": "city",
+      "phone": "952-563-8878",
+      "url": "https://www.bloomingtonmn.gov/rinks",
+      "notes": "Hockey and general skating. The city builds these by flooding fields with fire hoses or a tank truck. Opens Dec. 14, 2026, weather permitting; the page gives Feb. 28, 2027 as the end but also says most rinks close mid-February.",
+      "sources": [
+        {
+          "name": "City of Bloomington — Outdoor skating rinks and warming houses",
+          "url": "https://www.bloomingtonmn.gov/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-bloomington-bryant",
+      "name": "Bryant Park Rinks",
+      "kind": "flooded",
+      "lat": 44.85001,
+      "lon": -93.29384,
+      "address": "1001 W. 85th St.",
+      "city": "Bloomington",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-14",
+        "closes": "02-28"
+      },
+      "hours_note": "Lit daily 4:30–10 pm. Warming houses Mon–Thu 4–8 pm, Fri 4–9 pm, Sat 10 am–9 pm, Sun noon–8 pm; closed Dec. 24–25. Closed at −10°F, wind chill −20, over 2 in. of snow or soft ice. Ice line 952-563-8878, option 3.",
+      "maintainer": "city",
+      "phone": "952-563-8878",
+      "url": "https://www.bloomingtonmn.gov/rinks",
+      "notes": "Hockey and general skating. The city builds these by flooding fields with fire hoses or a tank truck. Opens Dec. 14, 2026, weather permitting; the page gives Feb. 28, 2027 as the end but also says most rinks close mid-February.",
+      "sources": [
+        {
+          "name": "City of Bloomington — Outdoor skating rinks and warming houses",
+          "url": "https://www.bloomingtonmn.gov/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-bloomington-kelly",
+      "name": "Kelly Park Rinks",
+      "kind": "flooded",
+      "lat": 44.81898,
+      "lon": -93.27503,
+      "address": "185 E. 102nd St.",
+      "city": "Bloomington",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-14",
+        "closes": "02-28"
+      },
+      "hours_note": "Lit daily 4:30–10 pm. Warming houses Mon–Thu 4–8 pm, Fri 4–9 pm, Sat 10 am–9 pm, Sun noon–8 pm; closed Dec. 24–25. Closed at −10°F, wind chill −20, over 2 in. of snow or soft ice. Ice line 952-563-8878, option 3.",
+      "maintainer": "city",
+      "phone": "952-563-8878",
+      "url": "https://www.bloomingtonmn.gov/rinks",
+      "notes": "Hockey and general skating. The city builds these by flooding fields with fire hoses or a tank truck. Opens Dec. 14, 2026, weather permitting; the page gives Feb. 28, 2027 as the end but also says most rinks close mid-February.",
+      "sources": [
+        {
+          "name": "City of Bloomington — Outdoor skating rinks and warming houses",
+          "url": "https://www.bloomingtonmn.gov/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-bloomington-poplar-bridge",
+      "name": "Poplar Bridge Park Rinks",
+      "kind": "flooded",
+      "lat": 44.84863,
+      "lon": -93.33875,
+      "address": "4600 W. 85th St.",
+      "city": "Bloomington",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-14",
+        "closes": "02-28"
+      },
+      "hours_note": "Lit daily 4:30–10 pm. Warming houses Mon–Thu 4–8 pm, Fri 4–9 pm, Sat 10 am–9 pm, Sun noon–8 pm; closed Dec. 24–25. Closed at −10°F, wind chill −20, over 2 in. of snow or soft ice. Ice line 952-563-8878, option 3.",
+      "maintainer": "city",
+      "phone": "952-563-8878",
+      "url": "https://www.bloomingtonmn.gov/rinks",
+      "notes": "Hockey and general skating. The city builds these by flooding fields with fire hoses or a tank truck. Opens Dec. 14, 2026, weather permitting; the page gives Feb. 28, 2027 as the end but also says most rinks close mid-February.",
+      "sources": [
+        {
+          "name": "City of Bloomington — Outdoor skating rinks and warming houses",
+          "url": "https://www.bloomingtonmn.gov/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-bloomington-ridgeview",
+      "name": "Ridgeview Park Rinks",
+      "kind": "flooded",
+      "lat": 44.83308,
+      "lon": -93.36059,
+      "address": "6001 W. 94th St.",
+      "city": "Bloomington",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-14",
+        "closes": "02-28"
+      },
+      "hours_note": "Lit daily 4:30–10 pm. Warming houses Mon–Thu 4–8 pm, Fri 4–9 pm, Sat 10 am–9 pm, Sun noon–8 pm; closed Dec. 24–25. Closed at −10°F, wind chill −20, over 2 in. of snow or soft ice. Ice line 952-563-8878, option 3.",
+      "maintainer": "city",
+      "phone": "952-563-8878",
+      "url": "https://www.bloomingtonmn.gov/rinks",
+      "notes": "Hockey and general skating. The city builds these by flooding fields with fire hoses or a tank truck. Opens Dec. 14, 2026, weather permitting; the page gives Feb. 28, 2027 as the end but also says most rinks close mid-February.",
+      "sources": [
+        {
+          "name": "City of Bloomington — Outdoor skating rinks and warming houses",
+          "url": "https://www.bloomingtonmn.gov/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-bloomington-running",
+      "name": "Running Park Rinks",
+      "kind": "flooded",
+      "lat": 44.83149,
+      "lon": -93.25777,
+      "address": "9501 12th Ave. S.",
+      "city": "Bloomington",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 3,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-14",
+        "closes": "02-28"
+      },
+      "hours_note": "Lit daily 4:30–10 pm. Warming houses Mon–Thu 4–8 pm, Fri 4–9 pm, Sat 10 am–9 pm, Sun noon–8 pm; closed Dec. 24–25. Closed at −10°F, wind chill −20, over 2 in. of snow or soft ice. Ice line 952-563-8878, option 3.",
+      "maintainer": "city",
+      "phone": "952-563-8878",
+      "url": "https://www.bloomingtonmn.gov/rinks",
+      "notes": "Two hockey rinks and general skating. The city builds these by flooding fields with fire hoses or a tank truck. Opens Dec. 14, 2026, weather permitting; the page gives Feb. 28, 2027 as the end but also says most rinks close mid-February.",
+      "sources": [
+        {
+          "name": "City of Bloomington — Outdoor skating rinks and warming houses",
+          "url": "https://www.bloomingtonmn.gov/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-bloomington-southwood",
+      "name": "Southwood Park Rinks",
+      "kind": "flooded",
+      "lat": 44.79981,
+      "lon": -93.3411,
+      "address": "4800 Terracewood Dr.",
+      "city": "Bloomington",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-14",
+        "closes": "02-28"
+      },
+      "hours_note": "Lit daily 4:30–10 pm. Warming houses Mon–Thu 4–8 pm, Fri 4–9 pm, Sat 10 am–9 pm, Sun noon–8 pm; closed Dec. 24–25. Closed at −10°F, wind chill −20, over 2 in. of snow or soft ice. Ice line 952-563-8878, option 3.",
+      "maintainer": "city",
+      "phone": "952-563-8878",
+      "url": "https://www.bloomingtonmn.gov/rinks",
+      "notes": "Hockey and general skating. The city builds these by flooding fields with fire hoses or a tank truck. Opens Dec. 14, 2026, weather permitting; the page gives Feb. 28, 2027 as the end but also says most rinks close mid-February.",
+      "sources": [
+        {
+          "name": "City of Bloomington — Outdoor skating rinks and warming houses",
+          "url": "https://www.bloomingtonmn.gov/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-bloomington-sunrise",
+      "name": "Sunrise Park Rinks",
+      "kind": "flooded",
+      "lat": 44.83286,
+      "lon": -93.39365,
+      "address": "9401 Bloomington Ferry Rd.",
+      "city": "Bloomington",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-14",
+        "closes": "02-28"
+      },
+      "hours_note": "Lit daily 4:30–10 pm. Warming houses Mon–Thu 4–8 pm, Fri 4–9 pm, Sat 10 am–9 pm, Sun noon–8 pm; closed Dec. 24–25. Closed at −10°F, wind chill −20, over 2 in. of snow or soft ice. Ice line 952-563-8878, option 3.",
+      "maintainer": "city",
+      "phone": "952-563-8878",
+      "url": "https://www.bloomingtonmn.gov/rinks",
+      "notes": "Hockey and general skating. The city builds these by flooding fields with fire hoses or a tank truck. Opens Dec. 14, 2026, weather permitting; the page gives Feb. 28, 2027 as the end but also says most rinks close mid-February.",
+      "sources": [
+        {
+          "name": "City of Bloomington — Outdoor skating rinks and warming houses",
+          "url": "https://www.bloomingtonmn.gov/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-bloomington-westwood",
+      "name": "Westwood Park Rinks",
+      "kind": "flooded",
+      "lat": 44.80666,
+      "lon": -93.3242,
+      "address": "3490 W. 109th St.",
+      "city": "Bloomington",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 3,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-14",
+        "closes": "02-28"
+      },
+      "hours_note": "Lit daily 4:30–10 pm. Warming houses Mon–Thu 4–8 pm, Fri 4–9 pm, Sat 10 am–9 pm, Sun noon–8 pm; closed Dec. 24–25. Closed at −10°F, wind chill −20, over 2 in. of snow or soft ice. Ice line 952-563-8878, option 3.",
+      "maintainer": "city",
+      "phone": "952-563-8878",
+      "url": "https://www.bloomingtonmn.gov/rinks",
+      "notes": "Two hockey rinks and general skating. The city builds these by flooding fields with fire hoses or a tank truck. Opens Dec. 14, 2026, weather permitting; the page gives Feb. 28, 2027 as the end but also says most rinks close mid-February.",
+      "sources": [
+        {
+          "name": "City of Bloomington — Outdoor skating rinks and warming houses",
+          "url": "https://www.bloomingtonmn.gov/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-eagan-bridle-ridge",
+      "name": "Bridle Ridge Park Rinks",
+      "kind": "unknown",
+      "lat": 44.81371,
+      "lon": -93.1146,
+      "address": "3990 Elrene Road",
+      "city": "Eagan",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 3,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-18"
+      },
+      "hours_note": "Warming house Mon–Thu 4–8 pm, Fri 4–9 pm, Sat 10 am–9 pm, Sun 10 am–8 pm. Closed at −10°F, wind chill −15, uncleared snow or a thaw; see the city Field and Rinks Status page. Hotline 651-675-5511, option 3.",
+      "maintainer": "city",
+      "phone": "651-675-5511",
+      "url": "https://cityofeagan.com/rinks",
+      "notes": "Two hockey rinks and a pleasure rink, lit, with a warming house. No sticks on the pleasure rink. Targeting Dec. 18, 2026, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Eagan Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://cityofeagan.com/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-eagan-bur-oaks",
+      "name": "Bur Oaks Park Rink",
+      "kind": "unknown",
+      "lat": 44.83851,
+      "lon": -93.11505,
+      "address": "3421 Rolling Hills Drive",
+      "city": "Eagan",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": false,
+      "warming_house": false,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-18"
+      },
+      "hours_note": "Closed at −10°F, wind chill −15, uncleared snow or a thaw; see the city Field and Rinks Status page. Hotline 651-675-5511, option 3.",
+      "maintainer": "city",
+      "phone": "651-675-5511",
+      "url": "https://cityofeagan.com/rinks",
+      "notes": "A pleasure rink with no shelter building or staff on site. Targeting Dec. 18, 2026, weather permitting. No lights.",
+      "sources": [
+        {
+          "name": "City of Eagan Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://cityofeagan.com/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-eagan-carnelian",
+      "name": "Carnelian Park Rinks",
+      "kind": "unknown",
+      "lat": 44.80874,
+      "lon": -93.1941,
+      "address": "1800 Carnelian Lane",
+      "city": "Eagan",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-18"
+      },
+      "hours_note": "Closed at −10°F, wind chill −15, uncleared snow or a thaw; see the city Field and Rinks Status page. Hotline 651-675-5511, option 3.",
+      "maintainer": "city",
+      "phone": "651-675-5511",
+      "url": "https://cityofeagan.com/rinks",
+      "notes": "A hockey rink and a pleasure rink with user-activated lights and no staff on site. No sticks on the pleasure rink. Targeting Dec. 18, 2026.",
+      "sources": [
+        {
+          "name": "City of Eagan Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://cityofeagan.com/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-eagan-clearwater",
+      "name": "Clearwater Park Family Skating Site",
+      "kind": "unknown",
+      "lat": 44.79089,
+      "lon": -93.16683,
+      "address": "4580 Pilot Knob Road",
+      "city": "Eagan",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-18"
+      },
+      "hours_note": "User-activated lights shut off at 9 pm. Closed at −10°F, wind chill −15, uncleared snow or a thaw; see the city Field and Rinks Status page. Hotline 651-675-5511, option 3.",
+      "maintainer": "city",
+      "phone": "651-675-5511",
+      "url": "https://cityofeagan.com/rinks",
+      "notes": "A large pleasure-skating surface only; no hockey sticks on the ice and no staff on site. Targeting Dec. 18, 2026.",
+      "sources": [
+        {
+          "name": "City of Eagan Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://cityofeagan.com/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-eagan-goat-hill",
+      "name": "Goat Hill Park Rinks",
+      "kind": "refrigerated",
+      "lat": 44.7969,
+      "lon": -93.14301,
+      "address": "4391 Lexington Ave",
+      "city": "Eagan",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "unknown",
+      "warming_house": true,
+      "pickup": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "11-25",
+        "closes": "03-07"
+      },
+      "hours_note": "Shelter staffed Mon–Fri 4–9 pm, Sat 9 am–9 pm, Sun 10 am–8 pm. Eagan Hockey Association has the refrigerated rink Mon–Thu 5:30–9 pm, Fri 5–9 pm, Sat 9 am–1 pm. Closed at −10°F, wind chill −15, uncleared snow or a thaw; see the city Field and Rinks Status page. Hotline 651-675-5511, option 3.",
+      "maintainer": "city",
+      "phone": "651-675-5511",
+      "url": "https://cityofeagan.com/rinks",
+      "notes": "The south rink is covered and refrigerated, open Nov. 25, 2026 to Mar. 7, 2027; the north rink is uncovered and not refrigerated. Community-use time allows pickup hockey and broomball; leisure-skate time has no sticks or pucks.",
+      "sources": [
+        {
+          "name": "City of Eagan Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://cityofeagan.com/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-eagan-lexington",
+      "name": "Lexington Park Rink",
+      "kind": "unknown",
+      "lat": 44.85244,
+      "lon": -93.14283,
+      "address": "1036 McKee Street",
+      "city": "Eagan",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": false,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-18"
+      },
+      "hours_note": "Timed lights from a button on the pole by the rink, off at 9 pm. Closed at −10°F, wind chill −15, uncleared snow or a thaw; see the city Field and Rinks Status page. Hotline 651-675-5511, option 3.",
+      "maintainer": "city",
+      "phone": "651-675-5511",
+      "url": "https://cityofeagan.com/rinks",
+      "notes": "A pleasure rink with no shelter building or staff on site. Targeting Dec. 18, 2026, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Eagan Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://cityofeagan.com/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-eagan-pilot-knob",
+      "name": "Pilot Knob Park Rink",
+      "kind": "unknown",
+      "lat": 44.84445,
+      "lon": -93.16816,
+      "address": "1475 Towerview Road",
+      "city": "Eagan",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": false,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-18"
+      },
+      "hours_note": "Timed lights from a button on the pole by the rink, off at 9 pm. Closed at −10°F, wind chill −15, uncleared snow or a thaw; see the city Field and Rinks Status page. Hotline 651-675-5511, option 3.",
+      "maintainer": "city",
+      "phone": "651-675-5511",
+      "url": "https://cityofeagan.com/rinks",
+      "notes": "A pleasure rink with no shelter building or staff on site. Targeting Dec. 18, 2026, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Eagan Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://cityofeagan.com/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-eagan-rahn",
+      "name": "Rahn Park Rinks",
+      "kind": "unknown",
+      "lat": 44.79842,
+      "lon": -93.21177,
+      "address": "4425 Sandstone Drive",
+      "city": "Eagan",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 3,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-18"
+      },
+      "hours_note": "Warming house Fri 4–9 pm, Sat 10 am–9 pm, Sun 10 am–8 pm. Closed at −10°F, wind chill −15, uncleared snow or a thaw; see the city Field and Rinks Status page. Hotline 651-675-5511, option 3.",
+      "maintainer": "city",
+      "phone": "651-675-5511",
+      "url": "https://cityofeagan.com/rinks",
+      "notes": "Two hockey rinks and a pleasure rink, lit, with a warming house. No sticks on the pleasure rink. Targeting Dec. 18, 2026, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Eagan Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://cityofeagan.com/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-eagan-ridgecliff",
+      "name": "Ridgecliff Park Rinks",
+      "kind": "unknown",
+      "lat": 44.78537,
+      "lon": -93.19183,
+      "address": "1750 Covington Lane",
+      "city": "Eagan",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-18"
+      },
+      "hours_note": "Closed at −10°F, wind chill −15, uncleared snow or a thaw; see the city Field and Rinks Status page. Hotline 651-675-5511, option 3.",
+      "maintainer": "city",
+      "phone": "651-675-5511",
+      "url": "https://cityofeagan.com/rinks",
+      "notes": "A hockey rink and a pleasure rink with user-activated lights and no staff on site. No sticks on the pleasure rink. Targeting Dec. 18, 2026.",
+      "sources": [
+        {
+          "name": "City of Eagan Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://cityofeagan.com/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-eagan-sky-hill",
+      "name": "Sky Hill Park Rinks",
+      "kind": "unknown",
+      "lat": 44.82706,
+      "lon": -93.19373,
+      "address": "3590 Blue Cross Road",
+      "city": "Eagan",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 3,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-18"
+      },
+      "hours_note": "Warming house Fri 4–9 pm, Sat 10 am–9 pm, Sun 10 am–8 pm. Closed at −10°F, wind chill −15, uncleared snow or a thaw; see the city Field and Rinks Status page. Hotline 651-675-5511, option 3.",
+      "maintainer": "city",
+      "phone": "651-675-5511",
+      "url": "https://cityofeagan.com/rinks",
+      "notes": "Two hockey rinks and a pleasure rink, lit, with a warming house. No sticks on the pleasure rink. Targeting Dec. 18, 2026, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Eagan Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://cityofeagan.com/rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-edina-arden",
+      "name": "Arden Park Rinks",
+      "kind": "unknown",
+      "lat": 44.90899,
+      "lon": -93.33368,
+      "city": "Edina",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19",
+        "closes": "02-16"
+      },
+      "hours_note": "Mon–Fri 4:30–9 pm, Sat 9 am–9:30 pm, Sun 1–8 pm (parks may vary). Edina Hockey Association practices on the hockey rinks Mon–Thu, leagues Wed evenings and Sat mornings; otherwise first come, first served. Closed at −10°F or wind chill −15. Text CLOSURES to 844-682-9232.",
+      "maintainer": "city",
+      "phone": "952-826-0367",
+      "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+      "notes": "A leisure skating rink and a hockey rink. Season Dec. 19, 2026 to Feb. 16, 2027, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Edina Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-edina-cornelia-school",
+      "name": "Cornelia School Park Rinks",
+      "kind": "unknown",
+      "lat": 44.87426,
+      "lon": -93.33738,
+      "city": "Edina",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19",
+        "closes": "02-16"
+      },
+      "hours_note": "Mon–Fri 4:30–9 pm, Sat 9 am–9:30 pm, Sun 1–8 pm (parks may vary). Edina Hockey Association practices on the hockey rinks Mon–Thu, leagues Wed evenings and Sat mornings; otherwise first come, first served. Closed at −10°F or wind chill −15. Text CLOSURES to 844-682-9232.",
+      "maintainer": "city",
+      "phone": "952-826-0367",
+      "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+      "notes": "A leisure skating rink and a hockey rink. Season Dec. 19, 2026 to Feb. 16, 2027, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Edina Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-edina-countryside",
+      "name": "Countryside Park Rinks",
+      "kind": "unknown",
+      "lat": 44.89063,
+      "lon": -93.37074,
+      "city": "Edina",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19",
+        "closes": "02-16"
+      },
+      "hours_note": "Mon–Fri 4:30–9 pm, Sat 9 am–9:30 pm, Sun 1–8 pm (parks may vary). Edina Hockey Association practices on the hockey rinks Mon–Thu, leagues Wed evenings and Sat mornings; otherwise first come, first served. Closed at −10°F or wind chill −15. Text CLOSURES to 844-682-9232.",
+      "maintainer": "city",
+      "phone": "952-826-0367",
+      "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+      "notes": "A leisure skating rink and a hockey rink. Season Dec. 19, 2026 to Feb. 16, 2027, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Edina Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-edina-creek-valley",
+      "name": "Creek Valley Park Rinks",
+      "kind": "unknown",
+      "lat": 44.88729,
+      "lon": -93.38068,
+      "city": "Edina",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19",
+        "closes": "02-16"
+      },
+      "hours_note": "Mon–Fri 4:30–9 pm, Sat 9 am–9:30 pm, Sun 1–8 pm (parks may vary). Edina Hockey Association practices on the hockey rinks Mon–Thu, leagues Wed evenings and Sat mornings; otherwise first come, first served. Closed at −10°F or wind chill −15. Text CLOSURES to 844-682-9232.",
+      "maintainer": "city",
+      "phone": "952-826-0367",
+      "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+      "notes": "A leisure skating rink and a hockey rink. Season Dec. 19, 2026 to Feb. 16, 2027, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Edina Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-edina-highlands",
+      "name": "Highlands Park Rinks",
+      "kind": "unknown",
+      "lat": 44.9094,
+      "lon": -93.36796,
+      "city": "Edina",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19",
+        "closes": "02-16"
+      },
+      "hours_note": "Mon–Fri 4:30–9 pm, Sat 9 am–9:30 pm, Sun 1–8 pm (parks may vary). Edina Hockey Association practices on the hockey rinks Mon–Thu, leagues Wed evenings and Sat mornings; otherwise first come, first served. Closed at −10°F or wind chill −15. Text CLOSURES to 844-682-9232.",
+      "maintainer": "city",
+      "phone": "952-826-0367",
+      "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+      "notes": "A leisure skating rink and a hockey rink. Season Dec. 19, 2026 to Feb. 16, 2027, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Edina Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-edina-lewis",
+      "name": "Lewis Park Rinks",
+      "kind": "unknown",
+      "lat": 44.87222,
+      "lon": -93.36829,
+      "city": "Edina",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19",
+        "closes": "02-16"
+      },
+      "hours_note": "Mon–Fri 4:30–9 pm, Sat 9 am–9:30 pm, Sun 1–8 pm (parks may vary). Edina Hockey Association practices on the hockey rinks Mon–Thu, leagues Wed evenings and Sat mornings; otherwise first come, first served. Closed at −10°F or wind chill −15. Text CLOSURES to 844-682-9232.",
+      "maintainer": "city",
+      "phone": "952-826-0367",
+      "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+      "notes": "A leisure skating rink and a hockey rink. Season Dec. 19, 2026 to Feb. 16, 2027, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Edina Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-edina-normandale",
+      "name": "Normandale Park Rinks",
+      "kind": "unknown",
+      "lat": 44.88687,
+      "lon": -93.35733,
+      "city": "Edina",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19",
+        "closes": "02-16"
+      },
+      "hours_note": "Mon–Fri 4:30–9 pm, Sat 9 am–9:30 pm, Sun 1–8 pm (parks may vary). Edina Hockey Association practices on the hockey rinks Mon–Thu, leagues Wed evenings and Sat mornings; otherwise first come, first served. Closed at −10°F or wind chill −15. Text CLOSURES to 844-682-9232.",
+      "maintainer": "city",
+      "phone": "952-826-0367",
+      "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+      "notes": "A leisure skating rink and a hockey rink. Season Dec. 19, 2026 to Feb. 16, 2027, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Edina Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-edina-pamela",
+      "name": "Pamela Park Rinks",
+      "kind": "unknown",
+      "lat": 44.89406,
+      "lon": -93.33394,
+      "city": "Edina",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19",
+        "closes": "02-16"
+      },
+      "hours_note": "Mon–Fri 4:30–9 pm, Sat 9 am–9:30 pm, Sun 1–8 pm (parks may vary). Edina Hockey Association practices on the hockey rinks Mon–Thu, leagues Wed evenings and Sat mornings; otherwise first come, first served. Closed at −10°F or wind chill −15. Text CLOSURES to 844-682-9232.",
+      "maintainer": "city",
+      "phone": "952-826-0367",
+      "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+      "notes": "A leisure skating rink and a hockey rink. Season Dec. 19, 2026 to Feb. 16, 2027, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Edina Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-edina-strachauer",
+      "name": "Strachauer Park Rinks",
+      "kind": "unknown",
+      "lat": 44.89208,
+      "lon": -93.32406,
+      "city": "Edina",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19",
+        "closes": "02-16"
+      },
+      "hours_note": "Mon–Fri 4:30–9 pm, Sat 9 am–9:30 pm, Sun 1–8 pm (parks may vary). Edina Hockey Association practices on the hockey rinks Mon–Thu, leagues Wed evenings and Sat mornings; otherwise first come, first served. Closed at −10°F or wind chill −15. Text CLOSURES to 844-682-9232.",
+      "maintainer": "city",
+      "phone": "952-826-0367",
+      "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+      "notes": "A leisure skating rink and a hockey rink. Season Dec. 19, 2026 to Feb. 16, 2027, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Edina Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-edina-todd",
+      "name": "Todd Park Rinks",
+      "kind": "unknown",
+      "lat": 44.91866,
+      "lon": -93.35777,
+      "city": "Edina",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19",
+        "closes": "02-16"
+      },
+      "hours_note": "Mon–Fri 4:30–9 pm, Sat 9 am–9:30 pm, Sun 1–8 pm (parks may vary). Edina Hockey Association practices on the hockey rinks Mon–Thu, leagues Wed evenings and Sat mornings; otherwise first come, first served. Closed at −10°F or wind chill −15. Text CLOSURES to 844-682-9232.",
+      "maintainer": "city",
+      "phone": "952-826-0367",
+      "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+      "notes": "A leisure skating rink and a hockey rink. Season Dec. 19, 2026 to Feb. 16, 2027, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Edina Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-edina-walnut-ridge",
+      "name": "Walnut Ridge Park Rinks",
+      "kind": "unknown",
+      "lat": 44.89768,
+      "lon": -93.38818,
+      "city": "Edina",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19",
+        "closes": "02-16"
+      },
+      "hours_note": "Mon–Fri 4:30–9 pm, Sat 9 am–9:30 pm, Sun 1–8 pm (parks may vary). Edina Hockey Association practices on the hockey rinks Mon–Thu, leagues Wed evenings and Sat mornings; otherwise first come, first served. Closed at −10°F or wind chill −15. Text CLOSURES to 844-682-9232.",
+      "maintainer": "city",
+      "phone": "952-826-0367",
+      "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+      "notes": "A leisure skating rink and a hockey rink. Season Dec. 19, 2026 to Feb. 16, 2027, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Edina Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-edina-weber",
+      "name": "Weber Park Rinks",
+      "kind": "unknown",
+      "lat": 44.9281,
+      "lon": -93.33192,
+      "city": "Edina",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19",
+        "closes": "02-16"
+      },
+      "hours_note": "Mon–Fri 4:30–9 pm, Sat 9 am–9:30 pm, Sun 1–8 pm (parks may vary). Edina Hockey Association practices on the hockey rinks Mon–Thu, leagues Wed evenings and Sat mornings; otherwise first come, first served. Closed at −10°F or wind chill −15. Text CLOSURES to 844-682-9232.",
+      "maintainer": "city",
+      "phone": "952-826-0367",
+      "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+      "notes": "A leisure skating rink and a hockey rink. Season Dec. 19, 2026 to Feb. 16, 2027, weather permitting.",
+      "sources": [
+        {
+          "name": "City of Edina Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-edina-wooddale",
+      "name": "Wooddale Park Leisure Rink",
+      "kind": "unknown",
+      "lat": 44.91302,
+      "lon": -93.34044,
+      "address": "4500 W. 50th St.",
+      "city": "Edina",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": false,
+      "restrooms": false,
+      "cost": "unknown",
+      "hours_note": "Daylight skating only.",
+      "maintainer": "city",
+      "phone": "952-826-0367",
+      "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+      "notes": "A leisure rink with no lighting or restrooms; the city says it does only limited maintenance here.",
+      "sources": [
+        {
+          "name": "City of Edina Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://www.edinamn.gov/1891/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-mn-minneapolis-40th-street",
       "name": "40th Street Park",
       "kind": "flooded",
@@ -990,6 +2201,382 @@
           "name": "City of Saint Paul Parks and Recreation — Ice Rinks",
           "url": "https://www.stpaul.gov/departments/parks-and-recreation/activities-events/winter-activities-events/ice-rinks",
           "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-st-cloud-centennial",
+      "name": "Centennial Park Rinks",
+      "kind": "unknown",
+      "lat": 45.56859,
+      "lon": -94.17814,
+      "address": "1725 Centennial Dr",
+      "city": "St. Cloud",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "maintainer": "city",
+      "phone": "320-257-5959",
+      "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+      "notes": "Listed by the city for hockey and leisure skating.",
+      "sources": [
+        {
+          "name": "City of St. Cloud Park & Recreation — Skating, Sledding, and Skiing",
+          "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-st-cloud-haws",
+      "name": "Haws Park Rink",
+      "kind": "unknown",
+      "lat": 45.5462,
+      "lon": -94.15904,
+      "address": "805 13th St S",
+      "city": "St. Cloud",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "maintainer": "city",
+      "phone": "320-257-5959",
+      "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+      "notes": "Listed by the city as a hockey rink.",
+      "sources": [
+        {
+          "name": "City of St. Cloud Park & Recreation — Skating, Sledding, and Skiing",
+          "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-st-cloud-lake-george",
+      "name": "Lake George / Eastman Park",
+      "kind": "unknown",
+      "lat": 45.55501,
+      "lon": -94.16272,
+      "address": "425 East Lake Blvd",
+      "city": "St. Cloud",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "skate_rental": true,
+      "cost": "unknown",
+      "hours_note": "Warming shelter Mon–Fri 4–8 pm, Sat–Sun 1–8 pm; closed Dec. 24, 25 and Jan. 1. Skates free to use during shelter hours. The shelter closes for bad weather or poor ice.",
+      "maintainer": "city",
+      "phone": "320-257-5959",
+      "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+      "notes": "Leisure skating. No one is allowed on the ice at Lake George until the city declares it safe.",
+      "sources": [
+        {
+          "name": "City of St. Cloud Park & Recreation — Skating, Sledding, and Skiing",
+          "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-st-cloud-northway",
+      "name": "Northway Park Rink",
+      "kind": "unknown",
+      "lat": 45.57629,
+      "lon": -94.18674,
+      "address": "2450 15th St N",
+      "city": "St. Cloud",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "maintainer": "city",
+      "phone": "320-257-5959",
+      "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+      "notes": "Listed by the city as a hockey rink.",
+      "sources": [
+        {
+          "name": "City of St. Cloud Park & Recreation — Skating, Sledding, and Skiing",
+          "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-st-cloud-raymond",
+      "name": "Raymond Park Rinks",
+      "kind": "unknown",
+      "lat": 45.56986,
+      "lon": -94.15225,
+      "address": "324 Raymond Ave NE",
+      "city": "St. Cloud",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "maintainer": "city",
+      "phone": "320-257-5959",
+      "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+      "notes": "Listed by the city for hockey and leisure skating.",
+      "sources": [
+        {
+          "name": "City of St. Cloud Park & Recreation — Skating, Sledding, and Skiing",
+          "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-st-cloud-rolling-ridge",
+      "name": "Rolling Ridge Park Rinks",
+      "kind": "unknown",
+      "lat": 45.57867,
+      "lon": -94.25386,
+      "address": "6630 Kenwood Rd",
+      "city": "St. Cloud",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "maintainer": "city",
+      "phone": "320-257-5959",
+      "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+      "notes": "Listed by the city for hockey and leisure skating.",
+      "sources": [
+        {
+          "name": "City of St. Cloud Park & Recreation — Skating, Sledding, and Skiing",
+          "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-st-cloud-rotary-west",
+      "name": "Rotary West Park Rinks",
+      "kind": "unknown",
+      "lat": 45.54283,
+      "lon": -94.18814,
+      "address": "1507 Goettens Way",
+      "city": "St. Cloud",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "maintainer": "city",
+      "phone": "320-257-5959",
+      "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+      "notes": "Listed by the city for hockey and leisure skating.",
+      "sources": [
+        {
+          "name": "City of St. Cloud Park & Recreation — Skating, Sledding, and Skiing",
+          "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-st-cloud-schmidt",
+      "name": "Schmidt Park Rink",
+      "kind": "unknown",
+      "lat": 45.5403,
+      "lon": -94.15793,
+      "address": "751 18th St S",
+      "city": "St. Cloud",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "maintainer": "city",
+      "phone": "320-257-5959",
+      "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+      "notes": "Listed by the city as a hockey rink.",
+      "sources": [
+        {
+          "name": "City of St. Cloud Park & Recreation — Skating, Sledding, and Skiing",
+          "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-st-cloud-seberger",
+      "name": "Seberger Park Rink",
+      "kind": "unknown",
+      "lat": 45.55679,
+      "lon": -94.18158,
+      "address": "2001 2nd St N",
+      "city": "St. Cloud",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "maintainer": "city",
+      "phone": "320-257-5959",
+      "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+      "notes": "Listed by the city for leisure skating.",
+      "sources": [
+        {
+          "name": "City of St. Cloud Park & Recreation — Skating, Sledding, and Skiing",
+          "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-st-cloud-southwood-heights",
+      "name": "Southwood Heights Rink",
+      "kind": "unknown",
+      "lat": 45.51143,
+      "lon": -94.17229,
+      "address": "3500 17th Ave S",
+      "city": "St. Cloud",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "maintainer": "city",
+      "phone": "320-257-5959",
+      "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+      "notes": "Listed by the city for leisure skating.",
+      "sources": [
+        {
+          "name": "City of St. Cloud Park & Recreation — Skating, Sledding, and Skiing",
+          "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-st-cloud-talahi",
+      "name": "Talahi Rink",
+      "kind": "unknown",
+      "lat": 45.55024,
+      "lon": -94.13374,
+      "address": "1321 University Dr SE",
+      "city": "St. Cloud",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "maintainer": "city",
+      "phone": "320-257-5959",
+      "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+      "notes": "Listed by the city as a hockey rink.",
+      "sources": [
+        {
+          "name": "City of St. Cloud Park & Recreation — Skating, Sledding, and Skiing",
+          "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+          "retrieved": "2026-11-23"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",
