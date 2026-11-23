@@ -301,6 +301,30 @@
       "source": "https://www.glenwoodrec.com/189/ice-rink"
     },
     {
+      "id": "us-co-grand-lake-lakefront",
+      "name": "Grand Lake Natural Ice Rink (Gene Stover Lakefront Park)",
+      "region": "CO",
+      "city": "Grand Lake",
+      "kind": "lake",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://gograndlake.com/things-to-do/outdoor-activities/winter-spring/"
+    },
+    {
+      "id": "us-co-grand-lake-town-park",
+      "name": "Grand Lake Town Park Ice Rink",
+      "region": "CO",
+      "city": "Grand Lake",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://gograndlake.com/things-to-do/outdoor-activities/winter-spring/"
+    },
+    {
       "id": "us-co-gunnison-jorgensen",
       "name": "Jorgensen Ice Rink",
       "region": "CO",

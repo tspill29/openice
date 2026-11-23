@@ -74,6 +74,16 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'CO/Buena Vista':
+    'Checked 2026-11-23. The town recreation site (buenavistarec.com) returns no results for "skating" and nothing on ice or a rink for "ice"; its McPhelemy Park page mentions a pond only for summer paddling. No town rink found. A Chaffee County rink campaign (bluebird-lizard-9zxh.squarespace.com, undated) is a proposal, not a rink. Recheck if a county rink opens.',
+  'CO/Salida':
+    'Checked 2026-11-23. The City of Salida Parks and Parks & Recreation pages (cityofsalida.com/parks, /parksrec) name no rink, ice or skating; the only "skate" facility is the skatepark. The Chaffee County Amateur Hockey Association rink at Centennial Park appears only in 2021 council attachments and Gazette stories, and its open skate is listed (Salida Chamber calendar, through Mar. 2025) at the Chaffee County Fairgrounds North Building in Poncha Springs, which is indoors and another town. Recheck if CCAHA opens the Salida sheet.',
+  'CO/Fort Morgan':
+    'Checked 2026-11-23. A cityoffortmorgan.com site search for "ice skating" (91 hits) returns parks, a skatepark and a sidewalk-snow FAQ, but no rink or ice skating. No outdoor ice found. Recreation Department 970-542-3921.',
+  'CO/Greeley':
+    'Checked 2026-11-23. The city’s only rink is the Greeley Ice Haus (900 8th Ave.; greeleyco.gov Greeley Ice Haus page), an indoor ice arena. A city recreation news item mentions synthetic ice on a patio for an event, which is not ice. No outdoor rink found.',
+  'CO/Montrose':
+    'Checked 2026-11-23. The Montrose Recreation District facilities page (montroserec.specialdistrict.org/facilities) lists the Community Rec Center, Flex Rec and field house with no ice rink; a Change.org petition asks the city to build one. No outdoor ice found.',
   'CO/Boulder':
     'Checked 2026-11-23. No City of Boulder Parks & Recreation page found lists outdoor ice, and a bouldercolorado.gov search for "ice skating" returned no results. The downtown rink (Winterskate, 13th St. at One Boulder Plaza / Teahouse Plaza) is marked "now closed and will not reopen" by Uncover Colorado. The CU Boulder rink is indoor and members-only. Louisville Old Town Skate and the Longmont rinks are in other cities. Recheck if a downtown rink is announced.',
   'IL/Peoria':

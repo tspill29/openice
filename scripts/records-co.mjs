@@ -37,7 +37,69 @@ const LAKECO = {
   retrieved: READ_B2,
 };
 
+// Batch 3, Grand Lake (read 2026-11-23). gograndlake.com is the town's own
+// visitor-center site (same PO Box 99 as Town Hall); its winter page is the
+// current description and says the town sets up both rinks each winter. The two
+// town news releases give the addresses; they are from 2023-24 and 2024-25,
+// and nothing for 2026-27 has been posted yet.
+//   - The lake rink is "natural" ice on Grand Lake, so `kind` is 'lake'; the
+//     Town Park rink's ice is not described, so 'unknown'.
+//   - Only the Town Park rink is called free; the lake rink's cost is 'unknown'.
+//   - Loaner skates are free, from the warming hut — noted, not `skate_rental`.
+const GL_WINTER = {
+  name: 'Go Grand Lake (Town of Grand Lake) — Winter Activities',
+  url: 'https://gograndlake.com/things-to-do/outdoor-activities/winter-spring/',
+  retrieved: READ_B2,
+};
+const GL_TOWNPARK = {
+  name: 'Town of Grand Lake — Town Park Ice Skating Opens (Nov. 26, 2024)',
+  url: 'https://www.townofgrandlake.com/administration/page/town-park-ice-skating-opens',
+  retrieved: READ_B2,
+};
+const GL_LAKE = {
+  name: 'Town of Grand Lake — Grand Lake Natural Ice Skating Rink Opens (Dec. 29, 2023)',
+  url: 'https://www.townofgrandlake.com/administration/page/grand-lake-natural-ice-skating-rink-opens',
+  retrieved: READ_B2,
+};
+
 export const records = [
+  {
+    id: 'us-co-grand-lake-town-park',
+    name: 'Grand Lake Town Park Ice Rink',
+    kind: 'unknown',
+    q: '1026 Park Avenue, Grand Lake, CO',
+    address: '1026 Park Ave, Grand Lake, CO 80447',
+    city: 'Grand Lake',
+    sheets: 1,
+    boards: 'unknown',
+    cost: 'free',
+    hours_note: 'Opens about mid-December; stays open until the lake rink is frozen and ready.',
+    maintainer: 'city',
+    phone: '970-627-3435',
+    url: GL_WINTER.url,
+    notes: 'Town rink in Town Park next to the playground. Free loaner skates from the warming hut by Lakefront Park (1030 Lake Ave.). The newest town opening notice is from Nov. 2024.',
+    sources: [GL_WINTER, GL_TOWNPARK],
+    status: 'seasonal',
+  },
+  {
+    id: 'us-co-grand-lake-lakefront',
+    name: 'Grand Lake Natural Ice Rink (Gene Stover Lakefront Park)',
+    kind: 'lake',
+    q: '1030 Lake Avenue, Grand Lake, CO',
+    address: '1030 Lake Ave, Grand Lake, CO 80447',
+    city: 'Grand Lake',
+    sheets: 1,
+    boards: 'unknown',
+    warming_house: true,
+    cost: 'unknown',
+    hours_note: 'Opens later in the season, once the town finds the lake ice thick enough. Natural ice; conditions change fast — skate at your own risk.',
+    maintainer: 'city',
+    phone: '970-627-3435',
+    url: GL_WINTER.url,
+    notes: 'A town-set rink on Grand Lake itself, by Gene Stover Lakefront Park. Free loaner skates in the warming hut beside the rink; return them when done. The newest town opening notice is from Dec. 2023.',
+    sources: [GL_WINTER, GL_LAKE],
+    status: 'seasonal',
+  },
   {
     id: 'us-co-frisco-meadow-creek-pond',
     name: 'Meadow Creek Pond',
