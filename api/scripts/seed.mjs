@@ -9,7 +9,7 @@
 //
 // Emits SQL and pipes it through `wrangler d1 execute`, which is the only way to
 // load a few hundred rows without a request per row.
-import { readFileSync, writeFileSync, mkdtempSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { resolve, dirname, join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -25,7 +25,19 @@ if (remote === local) {
   process.exit(2);
 }
 
-const snapshot = JSON.parse(readFileSync(resolve(root, 'src/snapshot.json'), 'utf8'));
+// `snapshot.dist.json` is the plain, unpacked dataset that `npm run snapshot`
+// builds at the repo root. It is gitignored and not compiled into the Worker --
+// the Worker streams the same bytes from R2 -- so if it is missing, say what to
+// run rather than dying on an ENOENT stack.
+const snapshotPath = resolve(root, 'snapshot.dist.json');
+if (!existsSync(snapshotPath)) {
+  console.error(
+    `${snapshotPath} is missing.
+Run \`npm run snapshot\` at the repo root first; it builds this file.`,
+  );
+  process.exit(2);
+}
+const snapshot = JSON.parse(readFileSync(snapshotPath, 'utf8'));
 const q = (v) => (v === null || v === undefined ? 'NULL' : `'${String(v).replace(/'/g, "''")}'`);
 const b = (v) => (v === undefined || v === null ? 'NULL' : v ? 1 : 0);
 

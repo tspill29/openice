@@ -87,6 +87,13 @@ npm run snapshot; npm run status-channels
    out means every run ends on a dirty tree and the next one starts on somebody
    else's uncommitted change. `git add -A` from the repository root covers it.
 
+   Committing is where a build run stops. Do not deploy: a run that pushed the
+   API every hour would re-seed D1 under live traffic for the sake of one state.
+   The rinks you add reach production the next time somebody runs
+   `npm run release`, which is also what keeps D1 and the R2 object in step —
+   see `api/README.md`. So a long gap between build runs and a release is normal
+   and expected; it is only a problem if nobody ever releases.
+
 ## When a place has nothing
 
 If you check a place and it has no public outdoor ice, **say so in

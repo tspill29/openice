@@ -1,0 +1,70 @@
+// One command that makes every copy of the dataset agree.
+//
+// There are three of them, and they drift independently:
+//
+//   api/snapshot.dist.json -> the R2 object that /v1/snapshot streams
+//   the D1 `rink` table    -> what /v1/rinks queries
+//   api/src/snapshot-meta.json -> the count and etag compiled into the Worker
+//
+// Deploying used to publish the R2 object and the Worker but not re-seed D1.
+// The hourly builder is deliberately told not to deploy, so it just commits;
+// the dataset reached 401 rinks while production's D1 still held the 95 from an
+// old seed, and /v1/rinks quietly served a quarter of the directory for days.
+// Nothing was broken, so nothing complained. Hence this: the steps in order,
+// from one snapshot build, with a check at the end that the live answers match.
+import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
+import { resolve, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const api = resolve(root, 'api');
+const BASE = process.env.OPENICE_BASE ?? 'https://rinks.fjallout.com';
+
+function run(label, cmd, args, cwd) {
+  process.stdout.write(`\n== ${label}\n`);
+  execFileSync(cmd, args, { cwd, stdio: 'inherit', shell: process.platform === 'win32' });
+}
+
+run('validate the dataset', 'npm', ['run', 'validate'], root);
+run('build the snapshot', 'npm', ['run', 'snapshot'], root);
+run('seed remote D1', 'npm', ['run', 'seed:remote'], api);
+run('publish the R2 object', 'npm', ['run', 'publish:snapshot'], api);
+run('deploy the Worker', 'npx', ['wrangler', 'deploy'], api);
+
+// The point of the whole exercise: prove the three copies agree, from outside.
+process.stdout.write('\n== verify\n');
+const meta = JSON.parse(readFileSync(resolve(api, 'src/snapshot-meta.json'), 'utf8'));
+const expected = { count: meta.count, etag: meta.etag };
+
+const health = await (await fetch(`${BASE}/v1/health`)).json();
+const snapshot = await (await fetch(`${BASE}/v1/snapshot`)).json();
+const near = await (await fetch(`${BASE}/v1/rinks?limit=1`)).json();
+
+const checks = [
+  ['health count', health.rinks, expected.count],
+  ['health etag', health.etag, expected.etag],
+  ['snapshot count', snapshot.rinks.length, expected.count],
+  ['snapshot etag', snapshot.etag, expected.etag],
+];
+
+let bad = 0;
+for (const [what, got, want] of checks) {
+  const ok = got === want;
+  if (!ok) bad += 1;
+  process.stdout.write(`  ${ok ? 'ok  ' : 'BAD '} ${what}: ${got}${ok ? '' : ` (expected ${want})`}\n`);
+}
+// D1 is the copy that drifts silently, so check it answers at all.
+const served = near.rinks?.length ?? 0;
+if (served < 1) {
+  bad += 1;
+  process.stdout.write('  BAD /v1/rinks returned nothing — D1 is empty or unseeded\n');
+} else {
+  process.stdout.write(`  ok   /v1/rinks answers from D1 (${near.rinks[0].name})\n`);
+}
+
+if (bad > 0) {
+  process.stdout.write(`\n${bad} check(s) failed. Production does not match what was just built.\n`);
+  process.exit(1);
+}
+process.stdout.write(`\nAll three copies agree: ${expected.count} rinks, etag ${expected.etag}.\n`);

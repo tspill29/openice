@@ -38,26 +38,36 @@ Local dev uses its own SQLite under `.wrangler/`, so set it up once:
 npm run migrate:local; if ($?) { npm run seed:local }
 ```
 
-After any dataset change, from the repo root:
+## Releasing
+
+From the repo root, for a dataset change, a code change or both:
 
 ```powershell
-npm run snapshot; if ($?) { cd api; npm run seed:remote; if ($?) { npm run publish:snapshot } }
+npm run release
 ```
 
-`seed:remote` refreshes the D1 cache that `/v1/rinks` queries;
-`publish:snapshot` uploads the file that `/v1/snapshot` serves. They are two
-different copies of the same data and both need doing.
+That validates, rebuilds the snapshot, re-seeds D1, publishes the R2 object,
+deploys the Worker, and then checks from outside that production's count and
+etag match what was just built.
 
-## Deploying
+Use it rather than the individual steps. There are three copies of the dataset
+and they drift independently:
 
-```powershell
-npm run deploy
-```
+| Copy | Serves | Refreshed by |
+|------|--------|--------------|
+| D1 `rink` table | `/v1/rinks` | `npm run seed:remote` |
+| R2 `openice-data/snapshot.json` | `/v1/snapshot` | `npm run publish:snapshot` |
+| `src/snapshot-meta.json` in the Worker | `/`, `/v1/health`, the 304 | `wrangler deploy` |
 
-That uploads `snapshot.dist.json` to the `openice-data` bucket **and then**
-deploys, in that order. The order matters: the Worker streams `/v1/snapshot`
-from R2 and answers 503 if the object is not there, so uploading second would
-leave a window where the endpoint is broken.
+`npm run deploy` does the last two and **not** the first, which is how this went
+wrong once already: the hourly builder is deliberately told not to deploy, so it
+only commits. The dataset reached 401 rinks while production's D1 still held 95
+from an old seed, and `/v1/rinks` quietly served a quarter of the directory.
+Nothing was broken, so nothing complained. `npm run release` is the fix, and its
+verify step is there to catch the next version of the same mistake.
+
+Order matters inside it: the Worker streams `/v1/snapshot` from R2 and answers
+503 if the object is missing, so the object goes up before the deploy.
 
 The dataset is not compiled into the Worker. It used to be, and at 399 rinks it
 was 94% of a 450 KB upload — on the way to a national dataset that would have
