@@ -110,7 +110,7 @@ device and per IP, and every write lands as reviewable data, never straight live
 | POST   | `/conditions/:id/photo`     | attach a JPEG to your own report, once |
 | GET    | `/photos/:key`              | serve a photo, only while its report is visible |
 | POST   | `/submissions`              | new rink or correction |
-| GET    | `/snapshot`                 | whole dataset, gzipped, `ETag` — what the app caches offline |
+| GET    | `/snapshot`                 | whole dataset, plain, `ETag` — streamed from R2, not compiled into the Worker |
 | GET    | `/health`                   | |
 
 ## 4. Moderation, and why it is in v1

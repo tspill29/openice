@@ -27,6 +27,14 @@
     {
       "binding": "PHOTOS",
       "bucket_name": "openice-photos"
+    },
+    {
+      // The published dataset, uploaded by `npm run publish:snapshot`. A
+      // separate bucket from the photos on purpose: the nightly photo sweep
+      // deletes any R2 object it cannot tie to a condition report, and would
+      // delete the dataset.
+      "binding": "DATA",
+      "bucket_name": "openice-data"
     }
   ],
 

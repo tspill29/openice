@@ -17,3 +17,6 @@ data/.statuscache.json
 
 # Held while a builder run is working; never committed.
 data/.builder-lock
+
+# The plain dataset, built for upload to R2. Rebuild with npm run snapshot.
+api/snapshot.dist.json

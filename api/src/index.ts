@@ -10,22 +10,35 @@
  * generated and keeps in the keychain. That buys us one rating per device and a
  * write throttle, and nothing else — we never learn who anyone is.
  */
-import snapshotJson from './snapshot.json';
+import snapshotMeta from './snapshot-meta.json';
 
 export interface Env {
   DB: D1Database;
   /** Condition photos. Not public: everything is served through /v1/photos/:key. */
   PHOTOS: R2Bucket;
+  /** The published dataset. Separate from PHOTOS on purpose: the nightly photo
+   *  sweep deletes R2 objects it does not recognise, and would eat this. */
+  DATA: R2Bucket;
   /** Comma-separated origins allowed to call this from a browser. The app doesn't need it. */
   ALLOWED_ORIGINS?: string;
 }
 
-type Snapshot = {
+/**
+ * Counts and the etag — not the rinks.
+ *
+ * The whole dataset used to be compiled in here, and at 399 rinks it was 94% of
+ * the Worker's upload: 450 KB of which 425 KB was data that also lives in D1.
+ * On that trajectory a national dataset would have pushed the Worker past the
+ * 3 MB gzipped limit and made every cold start parse tens of megabytes of JSON.
+ *
+ * It now lives in R2 and is streamed. This stays so `/` and `/v1/health` can
+ * answer without a round trip, and so the etag is known without one.
+ */
+type SnapshotMeta = {
   version: number;
   etag: string;
   count: number;
   regions: string[];
-  rinks: Rink[];
 };
 
 type Rink = {
@@ -46,7 +59,7 @@ type Rink = {
   [key: string]: unknown;
 };
 
-const snapshot = snapshotJson as Snapshot;
+const snapshot = snapshotMeta as SnapshotMeta;
 
 /** Writes allowed per device per hour, by action. Deliberately tight. */
 const WRITE_LIMITS: Record<string, number> = {
@@ -63,6 +76,9 @@ const WRITE_LIMITS: Record<string, number> = {
  * limit did not come from our client.
  */
 const PHOTO_MAX_BYTES = 5 * 1024 * 1024;
+
+/** Where `npm run publish:snapshot` puts the dataset. */
+const SNAPSHOT_KEY = 'snapshot.json';
 
 /**
  * The contributor terms a submission must be made under. They grant us the CC
@@ -441,13 +457,33 @@ async function postSubmission(request: Request, env: Env): Promise<Response> {
   );
 }
 
-function getSnapshot(request: Request): Response {
+/**
+ * The whole dataset, streamed from R2.
+ *
+ * The etag comes from the meta compiled into the Worker, so a conditional
+ * request is answered without touching R2 at all — which is most requests,
+ * since the dataset changes a few times a day at most.
+ */
+async function getSnapshot(request: Request, env: Env): Promise<Response> {
   const tag = `"${snapshot.etag}"`;
   if (request.headers.get('If-None-Match') === tag) {
     return new Response(null, { status: 304, headers: { etag: tag } });
   }
-  return json(snapshot, {
-    headers: { etag: tag, 'cache-control': 'public, max-age=3600' },
+
+  const object = await env.DATA.get(SNAPSHOT_KEY);
+  if (!object) {
+    // The Worker deployed but the dataset was not uploaded. Say which, because
+    // the fix is one command and the alternative is a puzzling empty body.
+    console.error(`snapshot object ${SNAPSHOT_KEY} missing from R2`);
+    throw new HttpError(503, 'The dataset is not published yet. Try again shortly.');
+  }
+
+  return new Response(object.body, {
+    headers: {
+      'content-type': 'application/json; charset=utf-8',
+      etag: tag,
+      'cache-control': 'public, max-age=3600',
+    },
   });
 }
 
@@ -552,7 +588,7 @@ async function route(request: Request, env: Env): Promise<Response> {
     if (!isRead) throw new HttpError(405, `${method} not allowed here`);
     return json({ ok: true, rinks: snapshot.count, etag: snapshot.etag });
   }
-  if (path === '/v1/snapshot' && method === 'GET') return getSnapshot(request);
+  if (path === '/v1/snapshot' && method === 'GET') return getSnapshot(request, env);
   if (path === '/v1/rinks' && method === 'GET') return listRinks(url, env);
   if (path === '/v1/submissions' && method === 'POST') return postSubmission(request, env);
 

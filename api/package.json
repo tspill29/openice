@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "dev": "wrangler dev",
-    "deploy": "wrangler deploy",
+    "publish:snapshot": "wrangler r2 object put openice-data/snapshot.json --file ./snapshot.dist.json --content-type application/json --remote",
+    "deploy": "npm run publish:snapshot && wrangler deploy",
     "typecheck": "tsc --noEmit",
     "migrate:local": "wrangler d1 migrations apply openice --local",
     "migrate:remote": "wrangler d1 migrations apply openice --remote",

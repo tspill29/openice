@@ -13,8 +13,15 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const dir = resolve(root, 'data/rinks');
 const targets = [
+  // Bundled in the app: packed, machine-only, and committed because the app
+  // build reads it straight off disk.
   resolve(root, 'app/assets/data/rinks.json'),
-  resolve(root, 'api/src/snapshot.json'),
+  // Imported by the Worker: counts and the etag, nothing else. The dataset
+  // itself used to live here and was 94% of the Worker's upload.
+  resolve(root, 'api/src/snapshot-meta.json'),
+  // The plain dataset, uploaded to R2 at deploy time rather than compiled into
+  // the Worker. Build output, not committed — `npm run snapshot` rebuilds it.
+  resolve(root, 'api/snapshot.dist.json'),
 ];
 
 const rinks = [];
@@ -122,12 +129,22 @@ const bundled = JSON.stringify({ ...snapshot, version: 3, columns, pool, sourceP
 // served gzipped, which recovers most of the difference anyway.
 const served = JSON.stringify(snapshot);
 
+// What the Worker imports: a few hundred bytes, so its upload stops growing
+// with the dataset. The rinks themselves are in D1 and in R2.
+const meta = JSON.stringify(
+  { version: snapshot.version, etag, count: snapshot.count, regions: snapshot.regions },
+  null,
+  2,
+);
+
 writeFileSync(targets[0], bundled + '\n');
-writeFileSync(targets[1], served + '\n');
+writeFileSync(targets[1], meta + '\n');
+writeFileSync(targets[2], served + '\n');
 
 const plain = JSON.stringify(snapshot, null, 2).length;
 const saved = ((1 - bundled.length / plain) * 100).toFixed(0);
 console.log(`snapshot etag ${etag}: ${rinks.length} rinks across ${snapshot.regions.length} regions`);
 console.log(`  bundle  ${(bundled.length / 1024).toFixed(0)} KB  (${saved}% off the plain form, ${columns.length} columns, ${sourcePool.length} distinct sources)`);
-console.log(`  served  ${(served.length / 1024).toFixed(0)} KB  plain, gzipped on the wire`);
+console.log(`  served  ${(served.length / 1024).toFixed(0)} KB  plain, for R2 — upload with: cd api; npm run publish:snapshot`);
+console.log(`  meta    ${(meta.length / 1024).toFixed(1)} KB  compiled into the Worker`);
 for (const t of targets) console.log(`  -> ${t.replace(root, '.')}`);

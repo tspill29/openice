@@ -41,15 +41,42 @@ npm run migrate:local; if ($?) { npm run seed:local }
 After any dataset change, from the repo root:
 
 ```powershell
-npm run snapshot; if ($?) { cd api; npm run seed:remote }
+npm run snapshot; if ($?) { cd api; npm run seed:remote; if ($?) { npm run publish:snapshot } }
 ```
+
+`seed:remote` refreshes the D1 cache that `/v1/rinks` queries;
+`publish:snapshot` uploads the file that `/v1/snapshot` serves. They are two
+different copies of the same data and both need doing.
+
+## Deploying
+
+```powershell
+npm run deploy
+```
+
+That uploads `snapshot.dist.json` to the `openice-data` bucket **and then**
+deploys, in that order. The order matters: the Worker streams `/v1/snapshot`
+from R2 and answers 503 if the object is not there, so uploading second would
+leave a window where the endpoint is broken.
+
+The dataset is not compiled into the Worker. It used to be, and at 399 rinks it
+was 94% of a 450 KB upload — on the way to a national dataset that would have
+passed Cloudflare's 3 MB gzipped limit and made every cold start parse the lot.
+The Worker now carries `src/snapshot-meta.json` instead: the count, the regions
+and the etag, about 400 bytes. So `/` and `/v1/health` still answer without a
+round trip, and a conditional request with a matching `If-None-Match` is
+answered 304 without touching R2.
+
+Two buckets, deliberately: `openice-photos` for user photos and `openice-data`
+for the dataset. The nightly cron deletes any photo it cannot tie to a visible
+condition report, and a shared bucket would mean it deleted the dataset.
 
 ## Endpoints
 
 | Method | Path                       | Notes |
 |--------|----------------------------|-------|
 | GET    | `/v1/health`               | |
-| GET    | `/v1/snapshot`             | whole dataset + `ETag`; what the app caches |
+| GET    | `/v1/snapshot`             | whole dataset + `ETag`, streamed from R2; what the app caches |
 | GET    | `/v1/rinks`                | `?near=lat,lon&radius=&region=&kind=&cost=&q=&pickup=1&lights=1&limit=` |
 | GET    | `/v1/rinks/:id`            | rink + recent reports + rating summary |
 | GET    | `/v1/rinks/:id/conditions` | |
