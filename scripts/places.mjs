@@ -494,4 +494,10 @@ export const PARTIAL = {
     'No rink added. The city rink page (rochestermn.gov/activities-parks-culture/ice-rinks/) says only that outdoor skating ended for 2025-26 and to check back for 2026-27; it lists no rinks. The Dec. 2025 news item and the 311 knowledge-base rink articles return 404. Soldiers Field, Southern Woods and the hockey-rink parks appear only in news and tourism pages. Recheck in December. Checked 2026-11-23.',
   'MN/Edina':
     'The 12 neighborhood park rinks and the Wooddale leisure rink are in, from edinamn.gov/1891/Outdoor-Ice-Rinks (2026-27 season). Centennial Lakes Park skating runs on its own schedule and its page was not found on the city site (centenniallakespark.com redirects to edinamn.gov/CentennialLakesPark/, not read); not added. Checked 2026-11-23.',
+  'MN/Plymouth':
+    'No rink added. The city page (plymouthmn.gov/departments/parks-recreation-/facilities-reservations/warming-houses-and-ice-rinks) says the rinks and warming houses are closed for the season, "See you in December!", and its Regular Rink Hours, Warming House/Rink Sites and Holiday Hours sections are empty; only the closure guidelines remain (weather line 763-509-5205). The Park Finder is an ArcGIS map, not read. The page refuses plain fetches (403) but loads in a browser. Recheck in December. Checked 2026-11-23.',
+  'MN/Burnsville':
+    'Ten of the eleven rinks on burnsvillemn.gov/455/Outdoor-Ice-Rinks are in, with addresses from each park facility page. Terrace Oaks East is parked in data/rinks/_pending.json (no geocode for the park; only a trail inside it). The page still carries the 2025-26 closure notice and says nothing on sheet counts or which rinks are hockey, except Paha Sapa. Checked 2026-11-23.',
+  'MN/Minnetonka':
+    'Seven of the eight Minnetonka sites on the city page (2026-27, opens Dec. 19) are in. Boulder Creek Park is parked in data/rinks/_pending.json (geocodes only to Boulder Creek Drive). The page also lists six Hopkins rinks; those were left for the Hopkins entry. Checked 2026-11-23.',
 };

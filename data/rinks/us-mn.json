@@ -343,6 +343,667 @@
       "status": "seasonal"
     },
     {
+      "id": "us-mn-brooklyn-park-brookdale",
+      "name": "Brookdale Park Rinks",
+      "kind": "unknown",
+      "lat": 45.09345,
+      "lon": -93.3324,
+      "city": "Brooklyn Park",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Typically late December through Presidents’ Day weekend, weather permitting. Lit rinks 4:45–10 pm. Closed at −10°F at opening or −30 with wind chill, and not opened after 5+ inches of snow until plowed.",
+      "maintainer": "city",
+      "phone": "763-493-8333",
+      "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
+      "notes": "One boarded hockey rink and a pleasure rink. No hockey in pleasure areas. Not every rink is staffed.",
+      "sources": [
+        {
+          "name": "City of Brooklyn Park — Outdoor Skating Rinks",
+          "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-brooklyn-park-central",
+      "name": "Central Park Rinks",
+      "kind": "unknown",
+      "lat": 45.10477,
+      "lon": -93.34385,
+      "city": "Brooklyn Park",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Typically late December through Presidents’ Day weekend, weather permitting. Lit rinks 4:45–10 pm. Closed at −10°F at opening or −30 with wind chill, and not opened after 5+ inches of snow until plowed.",
+      "maintainer": "city",
+      "phone": "763-493-8333",
+      "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
+      "notes": "One boarded hockey rink and a pleasure rink. No hockey in pleasure areas. Not every rink is staffed.",
+      "sources": [
+        {
+          "name": "City of Brooklyn Park — Outdoor Skating Rinks",
+          "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-brooklyn-park-college",
+      "name": "College Park Pleasure Rink",
+      "kind": "unknown",
+      "lat": 45.10351,
+      "lon": -93.37959,
+      "city": "Brooklyn Park",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Typically late December through Presidents’ Day weekend, weather permitting. Lit rinks 4:45–10 pm. Closed at −10°F at opening or −30 with wind chill, and not opened after 5+ inches of snow until plowed.",
+      "maintainer": "city",
+      "phone": "763-493-8333",
+      "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
+      "notes": "A pleasure rink. No hockey in pleasure areas. Not every rink is staffed.",
+      "sources": [
+        {
+          "name": "City of Brooklyn Park — Outdoor Skating Rinks",
+          "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-brooklyn-park-edinbrook",
+      "name": "Edinbrook Park Pleasure Rink",
+      "kind": "unknown",
+      "lat": 45.12174,
+      "lon": -93.31842,
+      "city": "Brooklyn Park",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Typically late December through Presidents’ Day weekend, weather permitting. Lit rinks 4:45–10 pm. Closed at −10°F at opening or −30 with wind chill, and not opened after 5+ inches of snow until plowed.",
+      "maintainer": "city",
+      "phone": "763-493-8333",
+      "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
+      "notes": "A pleasure rink. No hockey in pleasure areas. Not every rink is staffed.",
+      "sources": [
+        {
+          "name": "City of Brooklyn Park — Outdoor Skating Rinks",
+          "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-brooklyn-park-jewell",
+      "name": "Jewell Park Pleasure Rink",
+      "kind": "unknown",
+      "lat": 45.11722,
+      "lon": -93.29961,
+      "city": "Brooklyn Park",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Typically late December through Presidents’ Day weekend, weather permitting. Lit rinks 4:45–10 pm. Closed at −10°F at opening or −30 with wind chill, and not opened after 5+ inches of snow until plowed.",
+      "maintainer": "city",
+      "phone": "763-493-8333",
+      "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
+      "notes": "A pleasure rink. No hockey in pleasure areas. Not every rink is staffed.",
+      "sources": [
+        {
+          "name": "City of Brooklyn Park — Outdoor Skating Rinks",
+          "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-brooklyn-park-monroe",
+      "name": "Monroe Park Pleasure Rink",
+      "kind": "unknown",
+      "lat": 45.09134,
+      "lon": -93.29142,
+      "city": "Brooklyn Park",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Typically late December through Presidents’ Day weekend, weather permitting. Lit rinks 4:45–10 pm. Closed at −10°F at opening or −30 with wind chill, and not opened after 5+ inches of snow until plowed.",
+      "maintainer": "city",
+      "phone": "763-493-8333",
+      "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
+      "notes": "A pleasure rink. No hockey in pleasure areas. Not every rink is staffed.",
+      "sources": [
+        {
+          "name": "City of Brooklyn Park — Outdoor Skating Rinks",
+          "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-brooklyn-park-norwood",
+      "name": "Norwood Park Rinks",
+      "kind": "unknown",
+      "lat": 45.10234,
+      "lon": -93.30909,
+      "city": "Brooklyn Park",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Typically late December through Presidents’ Day weekend, weather permitting. Lit rinks 4:45–10 pm. Closed at −10°F at opening or −30 with wind chill, and not opened after 5+ inches of snow until plowed. Push-button lights stay on until 10 pm.",
+      "maintainer": "city",
+      "phone": "763-493-8333",
+      "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
+      "notes": "One boarded hockey rink and a pleasure rink. No hockey in pleasure areas. Not every rink is staffed.",
+      "sources": [
+        {
+          "name": "City of Brooklyn Park — Outdoor Skating Rinks",
+          "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-brooklyn-park-willowstone",
+      "name": "Willowstone Park Rinks",
+      "kind": "unknown",
+      "lat": 45.1258,
+      "lon": -93.3068,
+      "city": "Brooklyn Park",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Typically late December through Presidents’ Day weekend, weather permitting. Lit rinks 4:45–10 pm. Closed at −10°F at opening or −30 with wind chill, and not opened after 5+ inches of snow until plowed. Push-button lights stay on until 10 pm.",
+      "maintainer": "city",
+      "phone": "763-493-8333",
+      "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
+      "notes": "One boarded hockey rink and a pleasure rink. No hockey in pleasure areas. Not every rink is staffed.",
+      "sources": [
+        {
+          "name": "City of Brooklyn Park — Outdoor Skating Rinks",
+          "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-burnsville-highland-forest",
+      "name": "Highland Forest Park Rink",
+      "kind": "unknown",
+      "lat": 44.76892,
+      "lon": -93.31455,
+      "address": "12920 Upton Avenue",
+      "city": "Burnsville",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Unstaffed. Push-button lights take about 10 minutes to come on and stay on until 9 pm. Staffed rinks close on weekends after an inch of snow. Weather hotline 952-895-4505.",
+      "maintainer": "city",
+      "phone": "952-895-4514",
+      "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+      "notes": "Wednesday nights are open-hockey nights; no hockey or broomball games otherwise unless posted. The city page still carried last season’s closure notice when read; the park page lists an outdoor skating rink and a warming house. Number of sheets not stated.",
+      "sources": [
+        {
+          "name": "City of Burnsville Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Burnsville — Highland Forest Park",
+          "url": "https://burnsvillemn.gov/Facilities/Facility/Details/Highland-Forest-Park-19",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-burnsville-knob-hill",
+      "name": "Knob Hill Park Rink",
+      "kind": "unknown",
+      "lat": 44.7599,
+      "lon": -93.29623,
+      "address": "1317 Knob Hill Lane",
+      "city": "Burnsville",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Unstaffed. Push-button lights take about 10 minutes to come on and stay on until 9 pm. Staffed rinks close on weekends after an inch of snow. Weather hotline 952-895-4505.",
+      "maintainer": "city",
+      "phone": "952-895-4514",
+      "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+      "notes": "Wednesday nights are open-hockey nights; no hockey or broomball games otherwise unless posted. The city page still carried last season’s closure notice when read; the park page lists an outdoor skating rink and a warming house. Number of sheets not stated.",
+      "sources": [
+        {
+          "name": "City of Burnsville Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Burnsville — Knob Hill Park",
+          "url": "https://burnsvillemn.gov/Facilities/Facility/Details/Knob-Hill-Park-25",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-burnsville-neill",
+      "name": "Neill Park Rink",
+      "kind": "unknown",
+      "lat": 44.75756,
+      "lon": -93.31326,
+      "address": "13501 Upton Avenue",
+      "city": "Burnsville",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Staffed evenings and weekends: Mon–Fri 4–9 pm, Sat–Sun noon–9 pm; also MLK Day and Presidents Day noon–9 pm. Staffed rinks close on weekends after an inch of snow. Weather hotline 952-895-4505.",
+      "maintainer": "city",
+      "phone": "952-895-4514",
+      "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+      "notes": "Wednesday nights are open-hockey nights; no hockey or broomball games otherwise unless posted. The city page still carried last season’s closure notice when read; the park page lists an outdoor skating rink and a warming house. Number of sheets not stated.",
+      "sources": [
+        {
+          "name": "City of Burnsville Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Burnsville — Neill Park",
+          "url": "https://burnsvillemn.gov/Facilities/Facility/Details/Neill-Park-59",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-burnsville-north-river-hills",
+      "name": "North River Hills Park Rink",
+      "kind": "unknown",
+      "lat": 44.7977,
+      "lon": -93.24731,
+      "address": "11501 19th Avenue",
+      "city": "Burnsville",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Staffed evenings and weekends: Mon–Fri 4–9 pm, Sat–Sun noon–9 pm; also MLK Day and Presidents Day noon–9 pm. Staffed rinks close on weekends after an inch of snow. Weather hotline 952-895-4505.",
+      "maintainer": "city",
+      "phone": "952-895-4514",
+      "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+      "notes": "Wednesday nights are open-hockey nights; no hockey or broomball games otherwise unless posted. The city page still carried last season’s closure notice when read; the park page lists an outdoor skating rink and a warming house. Number of sheets not stated.",
+      "sources": [
+        {
+          "name": "City of Burnsville Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Burnsville — North River Hills Park",
+          "url": "https://burnsvillemn.gov/Facilities/Facility/Details/North-River-Hills-Park-32",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-burnsville-northview",
+      "name": "Northview Park Rink",
+      "kind": "unknown",
+      "lat": 44.73377,
+      "lon": -93.30286,
+      "address": "14831 Deerwood Drive",
+      "city": "Burnsville",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Staffed weekends only (Sat–Sun noon–9 pm). On weeknights the warming house is closed and push-button lights are available. Staffed rinks close on weekends after an inch of snow. Weather hotline 952-895-4505.",
+      "maintainer": "city",
+      "phone": "952-895-4514",
+      "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+      "notes": "Wednesday nights are open-hockey nights; no hockey or broomball games otherwise unless posted. The city page still carried last season’s closure notice when read; the park page lists an outdoor skating rink and a warming house. Number of sheets not stated.",
+      "sources": [
+        {
+          "name": "City of Burnsville Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Burnsville — Northview Park",
+          "url": "https://burnsvillemn.gov/Facilities/Facility/Details/Northview-Park-33",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-burnsville-paha-sapa",
+      "name": "Paha Sapa Park Rink",
+      "kind": "unknown",
+      "lat": 44.73168,
+      "lon": -93.26407,
+      "address": "15016 Chicago Avenue South",
+      "city": "Burnsville",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Staffed evenings and weekends: Mon–Fri 4–9 pm, Sat–Sun noon–9 pm; also MLK Day and Presidents Day noon–9 pm. Staffed rinks close on weekends after an inch of snow. Weather hotline 952-895-4505.",
+      "maintainer": "city",
+      "phone": "952-895-4514",
+      "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+      "notes": "Wednesday nights are open-hockey nights; no hockey or broomball games otherwise unless posted. The city page still carried last season’s closure notice when read; the park page lists an outdoor skating rink and a warming house. Number of sheets not stated.",
+      "sources": [
+        {
+          "name": "City of Burnsville Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Burnsville — Paha Sapa Park",
+          "url": "https://burnsvillemn.gov/Facilities/Facility/Details/Paha-Sapa-Park-36",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-burnsville-red-oak",
+      "name": "Red Oak Park Rink",
+      "kind": "unknown",
+      "lat": 44.78669,
+      "lon": -93.23255,
+      "address": "12100 River Hills Drive",
+      "city": "Burnsville",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Staffed weekends only (Sat–Sun noon–9 pm). On weeknights the warming house is closed and push-button lights are available. Staffed rinks close on weekends after an inch of snow. Weather hotline 952-895-4505.",
+      "maintainer": "city",
+      "phone": "952-895-4514",
+      "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+      "notes": "Wednesday nights are open-hockey nights; no hockey or broomball games otherwise unless posted. The city page still carried last season’s closure notice when read; the park page lists an outdoor skating rink and a warming house. Number of sheets not stated.",
+      "sources": [
+        {
+          "name": "City of Burnsville Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Burnsville — Red Oak Park",
+          "url": "https://burnsvillemn.gov/Facilities/Facility/Details/Red-Oak-Park-38",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-burnsville-south-river-hills",
+      "name": "South River Hills Park Rink",
+      "kind": "unknown",
+      "lat": 44.79597,
+      "lon": -93.23123,
+      "address": "11514 River Hills Drive",
+      "city": "Burnsville",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Unstaffed. Push-button lights take about 10 minutes to come on and stay on until 9 pm. Staffed rinks close on weekends after an inch of snow. Weather hotline 952-895-4505.",
+      "maintainer": "city",
+      "phone": "952-895-4514",
+      "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+      "notes": "Wednesday nights are open-hockey nights; no hockey or broomball games otherwise unless posted. The city page still carried last season’s closure notice when read; the park page lists an outdoor skating rink and a warming house. Number of sheets not stated.",
+      "sources": [
+        {
+          "name": "City of Burnsville Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Burnsville — South River Hills Park",
+          "url": "https://burnsvillemn.gov/Facilities/Facility/Details/South-River-Hills-Park-42",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-burnsville-timberland",
+      "name": "Timberland Knolls Rink",
+      "kind": "unknown",
+      "lat": 44.76339,
+      "lon": -93.28154,
+      "address": "205 Harold Drive",
+      "city": "Burnsville",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Staffed weekends only (Sat–Sun noon–9 pm). On weeknights the warming house is closed and push-button lights are available. Staffed rinks close on weekends after an inch of snow. Weather hotline 952-895-4505.",
+      "maintainer": "city",
+      "phone": "952-895-4514",
+      "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+      "notes": "Wednesday nights are open-hockey nights; no hockey or broomball games otherwise unless posted. The city page still carried last season’s closure notice when read; the park page lists an outdoor skating rink and a warming house. Number of sheets not stated.",
+      "sources": [
+        {
+          "name": "City of Burnsville Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Burnsville — Timberland Knolls",
+          "url": "https://burnsvillemn.gov/Facilities/Facility/Details/Timberland-Knolls-49",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-burnsville-vista-view",
+      "name": "Vista View Park Rink",
+      "kind": "unknown",
+      "lat": 44.77017,
+      "lon": -93.29602,
+      "address": "1501 Circle Lane",
+      "city": "Burnsville",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Staffed weekends only (Sat–Sun noon–9 pm). On weeknights the warming house is closed and push-button lights are available. Staffed rinks close on weekends after an inch of snow. Weather hotline 952-895-4505.",
+      "maintainer": "city",
+      "phone": "952-895-4514",
+      "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+      "notes": "Wednesday nights are open-hockey nights; no hockey or broomball games otherwise unless posted. The city page still carried last season’s closure notice when read; the park page lists an outdoor skating rink and a warming house. Number of sheets not stated.",
+      "sources": [
+        {
+          "name": "City of Burnsville Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Burnsville — Vista View Park",
+          "url": "https://burnsvillemn.gov/Facilities/Facility/Details/Vista-View-53",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-mn-eagan-bridle-ridge",
       "name": "Bridle Ridge Park Rinks",
       "kind": "unknown",
@@ -1212,6 +1873,291 @@
       "status": "seasonal"
     },
     {
+      "id": "us-mn-maple-grove-boundary-creek",
+      "name": "Boundary Creek Park Rinks",
+      "kind": "unknown",
+      "lat": 45.14387,
+      "lon": -93.40861,
+      "address": "10122 104th Ave N",
+      "city": "Maple Grove",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Open during park hours, 6 am–11 pm. Lights on daily 4:30–8:30 pm where fitted. Rink supervisors rotate between sites Mon–Fri 4–8:30 pm, weekends, holidays and non-school days noon–8:30 pm. Closed at −10°F or wind chill −20. Weather line 763-494-5959.",
+      "maintainer": "city",
+      "phone": "763-494-6516",
+      "url": "https://www.maplegrovemn.gov/569/Outdoor-skating-rinks",
+      "notes": "Hockey and pleasure rinks with a shelter and lights, per the city list. Benches and restrooms at each site. Ice rental available outside business hours. The city page still read \"closed for the season\" from last winter.",
+      "sources": [
+        {
+          "name": "City of Maple Grove — Outdoor skating rinks",
+          "url": "https://www.maplegrovemn.gov/569/Outdoor-skating-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-maple-grove-cedar-island",
+      "name": "Cedar Island Elementary Rinks",
+      "kind": "unknown",
+      "lat": 45.07626,
+      "lon": -93.43762,
+      "address": "6701 East Fish Lake Rd",
+      "city": "Maple Grove",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Open during park hours, 6 am–11 pm. Lights on daily 4:30–8:30 pm where fitted. Rink supervisors rotate between sites Mon–Fri 4–8:30 pm, weekends, holidays and non-school days noon–8:30 pm. Closed at −10°F or wind chill −20. Weather line 763-494-5959.",
+      "maintainer": "city",
+      "phone": "763-494-6516",
+      "url": "https://www.maplegrovemn.gov/569/Outdoor-skating-rinks",
+      "notes": "Hockey and pleasure rinks with a shelter and lights, per the city list. Benches and restrooms at each site. Ice rental available outside business hours. The city page still read \"closed for the season\" from last winter.",
+      "sources": [
+        {
+          "name": "City of Maple Grove — Outdoor skating rinks",
+          "url": "https://www.maplegrovemn.gov/569/Outdoor-skating-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-maple-grove-central-park-loop",
+      "name": "Central Park Skate Loop",
+      "kind": "refrigerated",
+      "lat": 45.10183,
+      "lon": -93.43238,
+      "address": "12000 Central Park Way",
+      "city": "Maple Grove",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "skate_rental": true,
+      "pickup": false,
+      "cost": "unknown",
+      "cost_note": "No reservations needed. Skate rental $9 a pair; sharpening $9 a pair.",
+      "season": {
+        "opens": "11-27"
+      },
+      "hours_note": "Open daily 10 am–9 pm, resurfaced about every two hours. Phenow Pavilion warming house Mon–Fri 4–9 pm; weekends and District 279 non-school days 10 am–9 pm. Closed Thanksgiving and Christmas; Christmas Eve 10 am–noon. Closed at −10°F or wind chill −20. Opening Nov. 27, 2026 after warm weather pushed it back from Nov. 20.",
+      "maintainer": "city",
+      "phone": "763-494-6474",
+      "url": "https://www.maplegrovemn.gov/505/Central-Park",
+      "notes": "An 810-ft, 20-ft-wide refrigerated skating trail for leisure skating. No hockey sticks or pucks. PVC skating aids allowed and rentable.",
+      "sources": [
+        {
+          "name": "City of Maple Grove — Central Park",
+          "url": "https://www.maplegrovemn.gov/505/Central-Park",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-maple-grove-gleason-fields",
+      "name": "Gleason Fields Rinks",
+      "kind": "unknown",
+      "lat": 45.07664,
+      "lon": -93.52033,
+      "address": "18815 67th Ave N",
+      "city": "Maple Grove",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Open during park hours, 6 am–11 pm. Lights on daily 4:30–8:30 pm where fitted. Rink supervisors rotate between sites Mon–Fri 4–8:30 pm, weekends, holidays and non-school days noon–8:30 pm. Closed at −10°F or wind chill −20. Weather line 763-494-5959.",
+      "maintainer": "city",
+      "phone": "763-494-6516",
+      "url": "https://www.maplegrovemn.gov/569/Outdoor-skating-rinks",
+      "notes": "Hockey and pleasure rinks with a shelter and lights, per the city list. Benches and restrooms at each site. Ice rental available outside business hours. The city page still read \"closed for the season\" from last winter.",
+      "sources": [
+        {
+          "name": "City of Maple Grove — Outdoor skating rinks",
+          "url": "https://www.maplegrovemn.gov/569/Outdoor-skating-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-maple-grove-kerber",
+      "name": "Kerber Park Rinks",
+      "kind": "unknown",
+      "lat": 45.11914,
+      "lon": -93.45266,
+      "address": "9095 Elm Creek Blvd",
+      "city": "Maple Grove",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Open during park hours, 6 am–11 pm. Lights on daily 4:30–8:30 pm where fitted. Rink supervisors rotate between sites Mon–Fri 4–8:30 pm, weekends, holidays and non-school days noon–8:30 pm. Closed at −10°F or wind chill −20. Weather line 763-494-5959.",
+      "maintainer": "city",
+      "phone": "763-494-6516",
+      "url": "https://www.maplegrovemn.gov/569/Outdoor-skating-rinks",
+      "notes": "Hockey and pleasure rinks with a shelter and lights, per the city list. Benches and restrooms at each site. Ice rental available outside business hours. The city page still read \"closed for the season\" from last winter.",
+      "sources": [
+        {
+          "name": "City of Maple Grove — Outdoor skating rinks",
+          "url": "https://www.maplegrovemn.gov/569/Outdoor-skating-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-maple-grove-maple-grove-middle",
+      "name": "Maple Grove Middle School Rinks",
+      "kind": "unknown",
+      "lat": 45.08138,
+      "lon": -93.43104,
+      "address": "7000 Hemlock Ln",
+      "city": "Maple Grove",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Open during park hours, 6 am–11 pm. Lights on daily 4:30–8:30 pm where fitted. Rink supervisors rotate between sites Mon–Fri 4–8:30 pm, weekends, holidays and non-school days noon–8:30 pm. Closed at −10°F or wind chill −20. Weather line 763-494-5959.",
+      "maintainer": "city",
+      "phone": "763-494-6516",
+      "url": "https://www.maplegrovemn.gov/569/Outdoor-skating-rinks",
+      "notes": "Hockey and pleasure rinks with a shelter and lights, per the city list. Benches and restrooms at each site. Ice rental available outside business hours. The city page still read \"closed for the season\" from last winter.",
+      "sources": [
+        {
+          "name": "City of Maple Grove — Outdoor skating rinks",
+          "url": "https://www.maplegrovemn.gov/569/Outdoor-skating-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-maple-grove-thoresen",
+      "name": "Thoresen Special Use Park Rinks",
+      "kind": "unknown",
+      "lat": 45.06799,
+      "lon": -93.4069,
+      "address": "6259 Eagle Lake Dr",
+      "city": "Maple Grove",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": false,
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Open during park hours, 6 am–11 pm. Lights on daily 4:30–8:30 pm where fitted. Rink supervisors rotate between sites Mon–Fri 4–8:30 pm, weekends, holidays and non-school days noon–8:30 pm. Closed at −10°F or wind chill −20. Weather line 763-494-5959.",
+      "maintainer": "city",
+      "phone": "763-494-6516",
+      "url": "https://www.maplegrovemn.gov/569/Outdoor-skating-rinks",
+      "notes": "Hockey and pleasure rinks with a shelter, no lights, per the city list. Benches and restrooms at each site. Ice rental available outside business hours. The city page still read \"closed for the season\" from last winter.",
+      "sources": [
+        {
+          "name": "City of Maple Grove — Outdoor skating rinks",
+          "url": "https://www.maplegrovemn.gov/569/Outdoor-skating-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-maple-grove-weaver-lake",
+      "name": "Weaver Lake Park Rinks",
+      "kind": "unknown",
+      "lat": 45.10754,
+      "lon": -93.49233,
+      "address": "8401 Maple Grove Parkway",
+      "city": "Maple Grove",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Open during park hours, 6 am–11 pm. Lights on daily 4:30–8:30 pm where fitted. Rink supervisors rotate between sites Mon–Fri 4–8:30 pm, weekends, holidays and non-school days noon–8:30 pm. Closed at −10°F or wind chill −20. Weather line 763-494-5959.",
+      "maintainer": "city",
+      "phone": "763-494-6516",
+      "url": "https://www.maplegrovemn.gov/569/Outdoor-skating-rinks",
+      "notes": "Hockey and pleasure rinks with a shelter and lights, per the city list. Benches and restrooms at each site. Ice rental available outside business hours. The city page still read \"closed for the season\" from last winter.",
+      "sources": [
+        {
+          "name": "City of Maple Grove — Outdoor skating rinks",
+          "url": "https://www.maplegrovemn.gov/569/Outdoor-skating-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-mn-minneapolis-40th-street",
       "name": "40th Street Park",
       "kind": "flooded",
@@ -1917,6 +2863,265 @@
       "status": "seasonal"
     },
     {
+      "id": "us-mn-minnetonka-covington",
+      "name": "Covington Park Rink",
+      "kind": "unknown",
+      "lat": 44.89678,
+      "lon": -93.51787,
+      "address": "18920 Manchester St.",
+      "city": "Minnetonka",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19"
+      },
+      "hours_note": "2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "maintainer": "city",
+      "phone": "952-939-8203",
+      "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+      "notes": "A city skating rink with a warming house. The page does not say which sites have hockey rinks or how many sheets.",
+      "sources": [
+        {
+          "name": "City of Minnetonka — Outdoor Ice Rinks",
+          "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-minnetonka-gatewood",
+      "name": "Gatewood Elementary Rink",
+      "kind": "unknown",
+      "lat": 44.89734,
+      "lon": -93.46931,
+      "address": "14900 Gatewood Drive",
+      "city": "Minnetonka",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19"
+      },
+      "hours_note": "2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "maintainer": "city",
+      "phone": "952-939-8203",
+      "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+      "notes": "A city skating rink with a warming house. The page does not say which sites have hockey rinks or how many sheets.",
+      "sources": [
+        {
+          "name": "City of Minnetonka — Outdoor Ice Rinks",
+          "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-minnetonka-glen-lake",
+      "name": "Glen Lake Elementary Rink",
+      "kind": "unknown",
+      "lat": 44.91567,
+      "lon": -93.45652,
+      "address": "4801 Woodridge Road",
+      "city": "Minnetonka",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19"
+      },
+      "hours_note": "2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "maintainer": "city",
+      "phone": "952-939-8203",
+      "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+      "notes": "A city skating rink with a warming house. The page does not say which sites have hockey rinks or how many sheets.",
+      "sources": [
+        {
+          "name": "City of Minnetonka — Outdoor Ice Rinks",
+          "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-minnetonka-gro-tonka",
+      "name": "Gro Tonka Park Rink",
+      "kind": "unknown",
+      "lat": 44.94509,
+      "lon": -93.49434,
+      "address": "17003 Prospect Place",
+      "city": "Minnetonka",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19"
+      },
+      "hours_note": "2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "maintainer": "city",
+      "phone": "952-939-8203",
+      "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+      "notes": "A city skating rink with a warming house. The page does not say which sites have hockey rinks or how many sheets.",
+      "sources": [
+        {
+          "name": "City of Minnetonka — Outdoor Ice Rinks",
+          "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-minnetonka-mckenzie",
+      "name": "McKenzie Park Rink",
+      "kind": "unknown",
+      "lat": 44.93096,
+      "lon": -93.46801,
+      "address": "14950 McKenzie Blvd.",
+      "city": "Minnetonka",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19"
+      },
+      "hours_note": "2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "maintainer": "city",
+      "phone": "952-939-8203",
+      "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+      "notes": "A city skating rink with a warming house. The page does not say which sites have hockey rinks or how many sheets.",
+      "sources": [
+        {
+          "name": "City of Minnetonka — Outdoor Ice Rinks",
+          "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-minnetonka-meadow",
+      "name": "Meadow Park Rink",
+      "kind": "unknown",
+      "lat": 44.95041,
+      "lon": -93.45127,
+      "address": "2725 Oakland Road",
+      "city": "Minnetonka",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19"
+      },
+      "hours_note": "2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "maintainer": "city",
+      "phone": "952-939-8203",
+      "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+      "notes": "A city skating rink with a warming house. The page does not say which sites have hockey rinks or how many sheets.",
+      "sources": [
+        {
+          "name": "City of Minnetonka — Outdoor Ice Rinks",
+          "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-minnetonka-spring-hill",
+      "name": "Spring Hill Park Rink",
+      "kind": "unknown",
+      "lat": 44.90959,
+      "lon": -93.49256,
+      "address": "16714 Seymour Drive",
+      "city": "Minnetonka",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19"
+      },
+      "hours_note": "2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "maintainer": "city",
+      "phone": "952-939-8203",
+      "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+      "notes": "A city skating rink with a warming house. The page does not say which sites have hockey rinks or how many sheets.",
+      "sources": [
+        {
+          "name": "City of Minnetonka — Outdoor Ice Rinks",
+          "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-mn-saint-paul-battle-creek",
       "name": "Battle Creek Recreation Center",
       "kind": "flooded",
@@ -2576,6 +3781,185 @@
         {
           "name": "City of St. Cloud Park & Recreation — Skating, Sledding, and Skiing",
           "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-woodbury-colby-lake",
+      "name": "Colby Lake Park Rinks",
+      "kind": "unknown",
+      "lat": 44.92,
+      "lon": -92.90884,
+      "address": "9715 Valley Creek Road",
+      "city": "Woodbury",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Open the end of December through the end of February. Push-button lights 4:30–10 pm (each press lasts an hour). Warming houses closed Dec. 24–25. Weather line 651-714-3569.",
+      "maintainer": "city",
+      "phone": "651-714-3569",
+      "url": "https://www.woodburymn.gov/734/Outdoor-Public-Skating-and-Warming-Houses",
+      "notes": "A hockey rink and a pleasure rink. The warming house was marked temporarily closed for renovations on the page as read. Warming houses are watched by a roaming supervisor, not staffed full time. Portable toilets on site. No organized practices or games without a city permit. The city page still showed last season’s closure notice when read.",
+      "sources": [
+        {
+          "name": "City of Woodbury Parks and Recreation — Outdoor Public Skating and Warming Houses",
+          "url": "https://www.woodburymn.gov/734/Outdoor-Public-Skating-and-Warming-Houses",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-woodbury-fairview-sports-center",
+      "name": "Fairview Sports Center Outdoor Rink",
+      "kind": "unknown",
+      "lat": 44.88817,
+      "lon": -92.93911,
+      "address": "4125 Radio Drive",
+      "city": "Woodbury",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "Drop-in skating at no charge. Skate rental and sharpening $7 a pair.",
+      "hours_note": "Sun–Thu 9 am–4:30 pm, Fri–Sat 9 am–9 pm. Unavailable during private events and maintenance. Opens as conditions allow.",
+      "maintainer": "city",
+      "phone": "651-714-3740",
+      "url": "https://www.woodburymn.gov/934/Outdoor-Rink",
+      "notes": "A pleasure rink at the city sports center. No hockey sticks or pucks during open skating.",
+      "sources": [
+        {
+          "name": "City of Woodbury — Fairview Sports Center Outdoor Rink",
+          "url": "https://www.woodburymn.gov/934/Outdoor-Rink",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Woodbury Parks and Recreation — Outdoor Public Skating and Warming Houses",
+          "url": "https://www.woodburymn.gov/734/Outdoor-Public-Skating-and-Warming-Houses",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-woodbury-kargel",
+      "name": "Kargel Park Rinks",
+      "kind": "unknown",
+      "lat": 44.93771,
+      "lon": -92.91716,
+      "address": "9301 Tamarack Road",
+      "city": "Woodbury",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming house Mon–Fri 4–9 pm, Sat–Sun 1–9 pm. Open the end of December through the end of February. Push-button lights 4:30–10 pm (each press lasts an hour). Warming houses closed Dec. 24–25. Weather line 651-714-3569.",
+      "maintainer": "city",
+      "phone": "651-714-3569",
+      "url": "https://www.woodburymn.gov/734/Outdoor-Public-Skating-and-Warming-Houses",
+      "notes": "A hockey rink and a pleasure rink. Warming houses are watched by a roaming supervisor, not staffed full time. Portable toilets on site. No organized practices or games without a city permit. The city page still showed last season’s closure notice when read.",
+      "sources": [
+        {
+          "name": "City of Woodbury Parks and Recreation — Outdoor Public Skating and Warming Houses",
+          "url": "https://www.woodburymn.gov/734/Outdoor-Public-Skating-and-Warming-Houses",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-woodbury-ojibway",
+      "name": "Ojibway Park Hockey Rink",
+      "kind": "unknown",
+      "lat": 44.91161,
+      "lon": -92.95392,
+      "address": "2695 Ojibway Drive",
+      "city": "Woodbury",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "warming_house": false,
+      "cost": "unknown",
+      "hours_note": "Open the end of December through the end of February. Push-button lights 4:30–10 pm (each press lasts an hour). Warming houses closed Dec. 24–25. Weather line 651-714-3569.",
+      "maintainer": "city",
+      "phone": "651-714-3569",
+      "url": "https://www.woodburymn.gov/734/Outdoor-Public-Skating-and-Warming-Houses",
+      "notes": "A hockey rink only; no pleasure rink. Warming houses are watched by a roaming supervisor, not staffed full time. Portable toilets on site. No organized practices or games without a city permit. The city page still showed last season’s closure notice when read.",
+      "sources": [
+        {
+          "name": "City of Woodbury Parks and Recreation — Outdoor Public Skating and Warming Houses",
+          "url": "https://www.woodburymn.gov/734/Outdoor-Public-Skating-and-Warming-Houses",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-woodbury-shawnee",
+      "name": "Shawnee Park Rinks",
+      "kind": "unknown",
+      "lat": 44.9405,
+      "lon": -92.97392,
+      "address": "6515 Scheel Drive",
+      "city": "Woodbury",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming house Mon–Fri 4–9 pm, Sat–Sun 1–9 pm. Open the end of December through the end of February. Push-button lights 4:30–10 pm (each press lasts an hour). Warming houses closed Dec. 24–25. Weather line 651-714-3569.",
+      "maintainer": "city",
+      "phone": "651-714-3569",
+      "url": "https://www.woodburymn.gov/734/Outdoor-Public-Skating-and-Warming-Houses",
+      "notes": "A hockey rink and a pleasure rink. Warming houses are watched by a roaming supervisor, not staffed full time. Portable toilets on site. No organized practices or games without a city permit. The city page still showed last season’s closure notice when read.",
+      "sources": [
+        {
+          "name": "City of Woodbury Parks and Recreation — Outdoor Public Skating and Warming Houses",
+          "url": "https://www.woodburymn.gov/734/Outdoor-Public-Skating-and-Warming-Houses",
           "retrieved": "2026-11-23"
         },
         {

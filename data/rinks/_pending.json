@@ -259,6 +259,65 @@
       "status": "seasonal"
     },
     {
+      "id": "us-mn-burnsville-terrace-oaks-east",
+      "name": "Terrace Oaks East Rink",
+      "address": "12650 Parc Drive",
+      "city": "Burnsville",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Staffed weekends only (Sat–Sun noon–9 pm). On weeknights the warming house is closed and push-button lights are available. Staffed rinks close on weekends after an inch of snow. Weather hotline 952-895-4505.",
+      "maintainer": "city",
+      "phone": "952-895-4514",
+      "notes": "Wednesday nights are open-hockey nights; no hockey or broomball games otherwise unless posted. The city page still carried last season’s closure notice when read; the park page lists an outdoor skating rink and a warming house. Number of sheets not stated.",
+      "sources": [
+        {
+          "name": "City of Burnsville Parks & Recreation — Outdoor Ice Rinks",
+          "url": "https://burnsvillemn.gov/455/Outdoor-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Burnsville — Terrace Oaks East",
+          "url": "https://burnsvillemn.gov/Facilities/Facility/Details/Terrace-Oaks-East-47",
+          "retrieved": "2026-11-23"
+        }
+      ],
+      "region": "MN",
+      "country": "US",
+      "blocked_on": "The address \"12650 Parc Drive, Burnsville\" returns only the Parc Drive midpoint; \"Terrace Oaks East Park\" returns nothing; \"Terrace Oaks East\" returns a trail (\"Main Loop\") inside a large nature park, not the rink. Needs the rink’s spot in the park."
+    },
+    {
+      "id": "us-mn-minnetonka-boulder-creek",
+      "name": "Boulder Creek Park Rink",
+      "address": "5948 Stoneybrook Road",
+      "city": "Minnetonka",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19"
+      },
+      "hours_note": "2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "maintainer": "city",
+      "phone": "952-939-8203",
+      "notes": "A city skating rink with a warming house. The page does not say which sites have hockey rinks or how many sheets.",
+      "sources": [
+        {
+          "name": "City of Minnetonka — Outdoor Ice Rinks",
+          "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+          "retrieved": "2026-11-23"
+        }
+      ],
+      "region": "MN",
+      "country": "US",
+      "blocked_on": "The address \"5948 Stoneybrook Road, Minnetonka\" returns nothing; \"Boulder Creek Park\" returns nothing; \"Boulder Creek, Minnetonka\" returns Boulder Creek Drive, a street, not the park."
+    },
+    {
       "id": "us-mt-butte-centerville-park",
       "name": "Centerville Park",
       "address": "North Main and Mullin streets",

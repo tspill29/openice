@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 161,
-    "partial": 100,
+    "done": 164,
+    "partial": 103,
     "closed": 109,
-    "todo": 22,
-    "rinks": 417
+    "todo": 16,
+    "rinks": 455
   },
   "targets": [
     {
@@ -1420,8 +1420,8 @@
       "key": "MN/Woodbury",
       "region": "MN",
       "place": "Woodbury",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 5,
+      "status": "done",
       "note": null
     },
     {
@@ -1429,40 +1429,40 @@
       "region": "MN",
       "place": "Plymouth",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city page (plymouthmn.gov/departments/parks-recreation-/facilities-reservations/warming-houses-and-ice-rinks) says the rinks and warming houses are closed for the season, \"See you in December!\", and its Regular Rink Hours, Warming House/Rink Sites and Holiday Hours sections are empty; only the closure guidelines remain (weather line 763-509-5205). The Park Finder is an ArcGIS map, not read. The page refuses plain fetches (403) but loads in a browser. Recheck in December. Checked 2026-11-23."
     },
     {
       "key": "MN/Maple Grove",
       "region": "MN",
       "place": "Maple Grove",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 8,
+      "status": "done",
       "note": null
     },
     {
       "key": "MN/Brooklyn Park",
       "region": "MN",
       "place": "Brooklyn Park",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 8,
+      "status": "done",
       "note": null
     },
     {
       "key": "MN/Burnsville",
       "region": "MN",
       "place": "Burnsville",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 10,
+      "status": "partial",
+      "note": "Ten of the eleven rinks on burnsvillemn.gov/455/Outdoor-Ice-Rinks are in, with addresses from each park facility page. Terrace Oaks East is parked in data/rinks/_pending.json (no geocode for the park; only a trail inside it). The page still carries the 2025-26 closure notice and says nothing on sheet counts or which rinks are hockey, except Paha Sapa. Checked 2026-11-23."
     },
     {
       "key": "MN/Minnetonka",
       "region": "MN",
       "place": "Minnetonka",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 7,
+      "status": "partial",
+      "note": "Seven of the eight Minnetonka sites on the city page (2026-27, opens Dec. 19) are in. Boulder Creek Park is parked in data/rinks/_pending.json (geocodes only to Boulder Creek Drive). The page also lists six Hopkins rinks; those were left for the Hopkins entry. Checked 2026-11-23."
     },
     {
       "key": "MN/Hopkins",

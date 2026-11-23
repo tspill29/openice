@@ -554,11 +554,328 @@ const stCloud = [
   stcRink({ slug: 'talahi', name: 'Talahi Rink', address: '1321 University Dr SE', type: 'hockey' }),
 ];
 
+// ── Batch 3 (read 2026-11-23): Woodbury, Maple Grove, Brooklyn Park, Burnsville
+// and Minnetonka, each from the city's own rink page. Plymouth's rink page has
+// emptied its site list for the off-season and is in PARTIAL instead.
+
+const WOODBURY = {
+  name: 'City of Woodbury Parks and Recreation — Outdoor Public Skating and Warming Houses',
+  url: 'https://www.woodburymn.gov/734/Outdoor-Public-Skating-and-Warming-Houses',
+  retrieved: READ_1123,
+};
+const WOODBURY_FSC = {
+  name: 'City of Woodbury — Fairview Sports Center Outdoor Rink',
+  url: 'https://www.woodburymn.gov/934/Outdoor-Rink',
+  retrieved: READ_1123,
+};
+
+const WB_HOURS =
+  'Open the end of December through the end of February. Push-button lights 4:30–10 pm (each press lasts an hour). Warming houses closed Dec. 24–25. Weather line 651-714-3569.';
+const WB_NOTE =
+  'Warming houses are watched by a roaming supervisor, not staffed full time. Portable toilets on site. No organized practices or games without a city permit. The city page still showed last season’s closure notice when read.';
+
+function wbRink({ slug, name, address, pleasure, warming, hours, notes = WB_NOTE }) {
+  return {
+    id: `us-mn-woodbury-${slug}`,
+    name,
+    address,
+    city: 'Woodbury',
+    q: `${address}, Woodbury, MN`,
+    kind: 'unknown',
+    sheets: pleasure ? 2 : 1,
+    boards: 'full',
+    lights: true,
+    ...(warming === undefined ? {} : { warming_house: warming }),
+    cost: 'unknown',
+    hours_note: hours ? `${hours} ${WB_HOURS}` : WB_HOURS,
+    maintainer: 'city',
+    phone: '651-714-3569',
+    notes: `${pleasure ? 'A hockey rink and a pleasure rink.' : 'A hockey rink only; no pleasure rink.'} ${notes}`,
+    url: WOODBURY.url,
+    sources: [WOODBURY],
+    status: 'seasonal',
+  };
+}
+
+const woodbury = [
+  wbRink({
+    slug: 'colby-lake', name: 'Colby Lake Park Rinks', address: '9715 Valley Creek Road', pleasure: true,
+    notes: `The warming house was marked temporarily closed for renovations on the page as read. ${WB_NOTE}`,
+  }),
+  wbRink({
+    slug: 'kargel', name: 'Kargel Park Rinks', address: '9301 Tamarack Road', pleasure: true, warming: true,
+    hours: 'Warming house Mon–Fri 4–9 pm, Sat–Sun 1–9 pm.',
+  }),
+  wbRink({ slug: 'ojibway', name: 'Ojibway Park Hockey Rink', address: '2695 Ojibway Drive', pleasure: false, warming: false }),
+  wbRink({
+    slug: 'shawnee', name: 'Shawnee Park Rinks', address: '6515 Scheel Drive', pleasure: true, warming: true,
+    hours: 'Warming house Mon–Fri 4–9 pm, Sat–Sun 1–9 pm.',
+  }),
+  {
+    id: 'us-mn-woodbury-fairview-sports-center',
+    name: 'Fairview Sports Center Outdoor Rink',
+    address: '4125 Radio Drive',
+    city: 'Woodbury',
+    q: '4125 Radio Drive, Woodbury, MN',
+    kind: 'unknown',
+    sheets: 1,
+    boards: 'unknown',
+    skate_rental: true,
+    cost: 'free',
+    cost_note: 'Drop-in skating at no charge. Skate rental and sharpening $7 a pair.',
+    hours_note:
+      'Sun–Thu 9 am–4:30 pm, Fri–Sat 9 am–9 pm. Unavailable during private events and maintenance. Opens as conditions allow.',
+    maintainer: 'city',
+    phone: '651-714-3740',
+    notes: 'A pleasure rink at the city sports center. No hockey sticks or pucks during open skating.',
+    url: WOODBURY_FSC.url,
+    sources: [WOODBURY_FSC, WOODBURY],
+    status: 'seasonal',
+  },
+];
+
+const MAPLEGROVE = {
+  name: 'City of Maple Grove — Outdoor skating rinks',
+  url: 'https://www.maplegrovemn.gov/569/Outdoor-skating-rinks',
+  retrieved: READ_1123,
+};
+const MG_CENTRAL = {
+  name: 'City of Maple Grove — Central Park',
+  url: 'https://www.maplegrovemn.gov/505/Central-Park',
+  retrieved: READ_1123,
+};
+
+const MG_HOURS =
+  'Open during park hours, 6 am–11 pm. Lights on daily 4:30–8:30 pm where fitted. Rink supervisors rotate between sites Mon–Fri 4–8:30 pm, weekends, holidays and non-school days noon–8:30 pm. Closed at −10°F or wind chill −20. Weather line 763-494-5959.';
+
+function mgRink({ slug, name, address, lights = true }) {
+  return {
+    id: `us-mn-maple-grove-${slug}`,
+    name,
+    address,
+    city: 'Maple Grove',
+    q: `${address}, Maple Grove, MN`,
+    kind: 'unknown',
+    sheets: 2,
+    boards: 'full',
+    lights,
+    restrooms: true,
+    cost: 'unknown',
+    hours_note: MG_HOURS,
+    maintainer: 'city',
+    phone: '763-494-6516',
+    notes: `Hockey and pleasure rinks with a shelter${lights ? ' and lights' : ', no lights'}, per the city list. Benches and restrooms at each site. Ice rental available outside business hours. The city page still read "closed for the season" from last winter.`,
+    url: MAPLEGROVE.url,
+    sources: [MAPLEGROVE],
+    status: 'seasonal',
+  };
+}
+
+const mapleGrove = [
+  mgRink({ slug: 'boundary-creek', name: 'Boundary Creek Park Rinks', address: '10122 104th Ave N' }),
+  mgRink({ slug: 'cedar-island', name: 'Cedar Island Elementary Rinks', address: '6701 East Fish Lake Rd' }),
+  mgRink({ slug: 'gleason-fields', name: 'Gleason Fields Rinks', address: '18815 67th Ave N' }),
+  mgRink({ slug: 'kerber', name: 'Kerber Park Rinks', address: '9095 Elm Creek Blvd' }),
+  mgRink({ slug: 'maple-grove-middle', name: 'Maple Grove Middle School Rinks', address: '7000 Hemlock Ln' }),
+  mgRink({ slug: 'weaver-lake', name: 'Weaver Lake Park Rinks', address: '8401 Maple Grove Parkway' }),
+  mgRink({ slug: 'thoresen', name: 'Thoresen Special Use Park Rinks', address: '6259 Eagle Lake Dr', lights: false }),
+  {
+    id: 'us-mn-maple-grove-central-park-loop',
+    name: 'Central Park Skate Loop',
+    address: '12000 Central Park Way',
+    city: 'Maple Grove',
+    q: '12000 Central Park Way, Maple Grove, MN',
+    kind: 'refrigerated',
+    sheets: 1,
+    boards: 'unknown',
+    pickup: false,
+    warming_house: true,
+    skate_rental: true,
+    cost: 'unknown',
+    cost_note: 'No reservations needed. Skate rental $9 a pair; sharpening $9 a pair.',
+    season: { opens: '11-27' },
+    hours_note:
+      'Open daily 10 am–9 pm, resurfaced about every two hours. Phenow Pavilion warming house Mon–Fri 4–9 pm; weekends and District 279 non-school days 10 am–9 pm. Closed Thanksgiving and Christmas; Christmas Eve 10 am–noon. Closed at −10°F or wind chill −20. Opening Nov. 27, 2026 after warm weather pushed it back from Nov. 20.',
+    maintainer: 'city',
+    phone: '763-494-6474',
+    notes: 'An 810-ft, 20-ft-wide refrigerated skating trail for leisure skating. No hockey sticks or pucks. PVC skating aids allowed and rentable.',
+    url: MG_CENTRAL.url,
+    sources: [MG_CENTRAL],
+    status: 'seasonal',
+  },
+];
+
+const BROOKLYNPARK = {
+  name: 'City of Brooklyn Park — Outdoor Skating Rinks',
+  url: 'https://www.brooklynpark.org/parks/outdoor-skating-rinks/',
+  retrieved: READ_1123,
+};
+
+const BP_HOURS =
+  'Typically late December through Presidents’ Day weekend, weather permitting. Lit rinks 4:45–10 pm. Closed at −10°F at opening or −30 with wind chill, and not opened after 5+ inches of snow until plowed.';
+
+function bpRink({ slug, park, hockey, warming, lights }) {
+  return {
+    id: `us-mn-brooklyn-park-${slug}`,
+    name: `${park} Park ${hockey ? 'Rinks' : 'Pleasure Rink'}`,
+    city: 'Brooklyn Park',
+    q: `${park} Park, Brooklyn Park, Minnesota`,
+    kind: 'unknown',
+    sheets: hockey ? 2 : 1,
+    boards: hockey ? 'full' : 'unknown',
+    ...(lights ? { lights: true } : {}),
+    ...(warming ? { warming_house: true } : {}),
+    cost: 'unknown',
+    hours_note: lights ? `${BP_HOURS} Push-button lights stay on until 10 pm.` : BP_HOURS,
+    maintainer: 'city',
+    phone: '763-493-8333',
+    notes: `${hockey ? 'One boarded hockey rink and a pleasure rink.' : 'A pleasure rink.'} No hockey in pleasure areas. Not every rink is staffed.`,
+    url: BROOKLYNPARK.url,
+    sources: [BROOKLYNPARK],
+    status: 'seasonal',
+  };
+}
+
+const brooklynPark = [
+  bpRink({ slug: 'brookdale', park: 'Brookdale', hockey: true, warming: true }),
+  bpRink({ slug: 'central', park: 'Central', hockey: true, warming: true }),
+  bpRink({ slug: 'norwood', park: 'Norwood', hockey: true, warming: true, lights: true }),
+  bpRink({ slug: 'willowstone', park: 'Willowstone', hockey: true, warming: true, lights: true }),
+  bpRink({ slug: 'college', park: 'College' }),
+  bpRink({ slug: 'edinbrook', park: 'Edinbrook' }),
+  bpRink({ slug: 'jewell', park: 'Jewell', warming: true }),
+  bpRink({ slug: 'monroe', park: 'Monroe', warming: true }),
+];
+
+const BURNSVILLE = {
+  name: 'City of Burnsville Parks & Recreation — Outdoor Ice Rinks',
+  url: 'https://burnsvillemn.gov/455/Outdoor-Ice-Rinks',
+  retrieved: READ_1123,
+};
+
+const BV_STAFF = {
+  full: 'Staffed evenings and weekends: Mon–Fri 4–9 pm, Sat–Sun noon–9 pm; also MLK Day and Presidents Day noon–9 pm.',
+  weekend: 'Staffed weekends only (Sat–Sun noon–9 pm). On weeknights the warming house is closed and push-button lights are available.',
+  none: 'Unstaffed. Push-button lights take about 10 minutes to come on and stay on until 9 pm.',
+};
+
+function bvRink({ slug, name, address, facility, staff, boards = 'unknown' }) {
+  const source = {
+    name: `City of Burnsville — ${name.replace(/ Rink$/, '')}`,
+    url: `https://burnsvillemn.gov/Facilities/Facility/Details/${facility}`,
+    retrieved: READ_1123,
+  };
+  return {
+    id: `us-mn-burnsville-${slug}`,
+    name,
+    address,
+    city: 'Burnsville',
+    q: `${address}, Burnsville, MN`,
+    kind: 'unknown',
+    sheets: 1,
+    boards,
+    ...(staff === 'full' ? {} : { lights: true }),
+    warming_house: true,
+    cost: 'unknown',
+    hours_note: `${BV_STAFF[staff]} Staffed rinks close on weekends after an inch of snow. Weather hotline 952-895-4505.`,
+    maintainer: 'city',
+    phone: '952-895-4514',
+    notes:
+      'Wednesday nights are open-hockey nights; no hockey or broomball games otherwise unless posted. The city page still carried last season’s closure notice when read; the park page lists an outdoor skating rink and a warming house. Number of sheets not stated.',
+    url: BURNSVILLE.url,
+    sources: [BURNSVILLE, source],
+    status: 'seasonal',
+  };
+}
+
+const burnsville = [
+  bvRink({ slug: 'neill', name: 'Neill Park Rink', address: '13501 Upton Avenue', facility: 'Neill-Park-59', staff: 'full' }),
+  bvRink({ slug: 'north-river-hills', name: 'North River Hills Park Rink', address: '11501 19th Avenue', facility: 'North-River-Hills-Park-32', staff: 'full' }),
+  bvRink({ slug: 'paha-sapa', name: 'Paha Sapa Park Rink', address: '15016 Chicago Avenue South', facility: 'Paha-Sapa-Park-36', staff: 'full', boards: 'full' }),
+  bvRink({ slug: 'northview', name: 'Northview Park Rink', address: '14831 Deerwood Drive', facility: 'Northview-Park-33', staff: 'weekend' }),
+  bvRink({ slug: 'red-oak', name: 'Red Oak Park Rink', address: '12100 River Hills Drive', facility: 'Red-Oak-Park-38', staff: 'weekend' }),
+  bvRink({ slug: 'timberland', name: 'Timberland Knolls Rink', address: '205 Harold Drive', facility: 'Timberland-Knolls-49', staff: 'weekend' }),
+  bvRink({ slug: 'terrace-oaks-east', name: 'Terrace Oaks East Rink', address: '12650 Parc Drive', facility: 'Terrace-Oaks-East-47', staff: 'weekend' }),
+  bvRink({ slug: 'vista-view', name: 'Vista View Park Rink', address: '1501 Circle Lane', facility: 'Vista-View-53', staff: 'weekend' }),
+  bvRink({ slug: 'highland-forest', name: 'Highland Forest Park Rink', address: '12920 Upton Avenue', facility: 'Highland-Forest-Park-19', staff: 'none' }),
+  bvRink({ slug: 'knob-hill', name: 'Knob Hill Park Rink', address: '1317 Knob Hill Lane', facility: 'Knob-Hill-Park-25', staff: 'none' }),
+  bvRink({ slug: 'south-river-hills', name: 'South River Hills Park Rink', address: '11514 River Hills Drive', facility: 'South-River-Hills-Park-42', staff: 'none' }),
+];
+
+const MINNETONKA = {
+  name: 'City of Minnetonka — Outdoor Ice Rinks',
+  url: 'https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks',
+  retrieved: READ_1123,
+};
+
+const MTKA_HOURS =
+  'Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.';
+
+function mtkaRink(slug, name, address) {
+  return {
+    id: `us-mn-minnetonka-${slug}`,
+    name,
+    address,
+    city: 'Minnetonka',
+    q: `${address}, Minnetonka, MN`,
+    kind: 'unknown',
+    sheets: 1,
+    boards: 'unknown',
+    warming_house: true,
+    cost: 'unknown',
+    season: { opens: '12-19' },
+    hours_note: `2026-27 season opens Dec. 19, weather permitting. ${MTKA_HOURS}`,
+    maintainer: 'city',
+    phone: '952-939-8203',
+    notes: 'A city skating rink with a warming house. The page does not say which sites have hockey rinks or how many sheets.',
+    url: MINNETONKA.url,
+    sources: [MINNETONKA],
+    status: 'seasonal',
+  };
+}
+
+const minnetonka = [
+  mtkaRink('boulder-creek', 'Boulder Creek Park Rink', '5948 Stoneybrook Road'),
+  mtkaRink('covington', 'Covington Park Rink', '18920 Manchester St.'),
+  mtkaRink('gro-tonka', 'Gro Tonka Park Rink', '17003 Prospect Place'),
+  mtkaRink('mckenzie', 'McKenzie Park Rink', '14950 McKenzie Blvd.'),
+  mtkaRink('meadow', 'Meadow Park Rink', '2725 Oakland Road'),
+  mtkaRink('spring-hill', 'Spring Hill Park Rink', '16714 Seymour Drive'),
+  mtkaRink('gatewood', 'Gatewood Elementary Rink', '14900 Gatewood Drive'),
+  mtkaRink('glen-lake', 'Glen Lake Elementary Rink', '4801 Woodridge Road'),
+];
+
+// Where the house number only got the street back (or nothing), ask for the
+// park by name instead. A street midpoint on a long road is not a rink.
+const BY_NAME = {
+  'us-mn-woodbury-ojibway': 'Ojibway Park, Woodbury, Minnesota',
+  'us-mn-woodbury-shawnee': 'Shawnee Park, Woodbury, Minnesota',
+  'us-mn-maple-grove-kerber': 'Kerber Park, Maple Grove, Minnesota',
+  'us-mn-burnsville-paha-sapa': 'Paha Sapa Park, Burnsville, Minnesota',
+  'us-mn-minnetonka-covington': 'Covington Park, Minnetonka, Minnesota',
+};
+for (const r of [...woodbury, ...mapleGrove, ...burnsville, ...minnetonka]) if (BY_NAME[r.id]) r.q = BY_NAME[r.id];
+
+// Sourced, but nothing the geocoder returns is the rink. Parked, not guessed.
+const PARKED = {
+  'us-mn-burnsville-terrace-oaks-east':
+    'The address "12650 Parc Drive, Burnsville" returns only the Parc Drive midpoint; "Terrace Oaks East Park" returns nothing; "Terrace Oaks East" returns a trail ("Main Loop") inside a large nature park, not the rink. Needs the rink’s spot in the park.',
+  'us-mn-minnetonka-boulder-creek':
+    'The address "5948 Stoneybrook Road, Minnetonka" returns nothing; "Boulder Creek Park" returns nothing; "Boulder Creek, Minnetonka" returns Boulder Creek Drive, a street, not the park.',
+};
+const parkedOut = (list) => list.filter((r) => !PARKED[r.id]);
+const pending = [...burnsville, ...minnetonka]
+  .filter((r) => PARKED[r.id])
+  .map(({ q, url, status, ...r }) => ({ ...r, region: 'MN', country: 'US', blocked_on: PARKED[r.id] }));
+
 export const region = {
   file: 'us-mn',
   region: 'MN',
   country: 'US',
   timezone: 'America/Chicago',
-  records: [...minneapolis, ...saintPaul, ...bloomington, ...edina, ...eagan, ...stCloud],
-  pending: [],
+  records: [
+    ...minneapolis, ...saintPaul, ...bloomington, ...edina, ...eagan, ...stCloud,
+    ...woodbury, ...mapleGrove, ...brooklynPark, ...parkedOut(burnsville), ...parkedOut(minnetonka),
+  ],
+  pending,
 };
