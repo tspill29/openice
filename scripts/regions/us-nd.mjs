@@ -184,7 +184,153 @@ function minot({ slug, name, address, q, hockey, leisure }) {
   });
 }
 
+// ---------------------------------------------------------------------------
+// Jamestown, Devils Lake and Mandan, added 2026-11-23 from each operator's own
+// page, read that day.
+const READ3 = '2026-11-23';
+
+const JAMESTOWN = {
+  name: 'Jamestown Parks and Recreation — Winter Recreation',
+  url: 'https://jamestownparksandrec.com/winter-recreation/',
+  retrieved: READ3,
+};
+const DLPB = {
+  name: 'Devils Lake Park Board — Ice Skating',
+  url: 'https://dlbp.specialdistrict.org/ice-skating',
+  retrieved: READ3,
+};
+const MANDAN_GUIDE = {
+  name: 'Mandan Parks & Recreation — Fall/Winter 2026-2027 Activity Guide (Outdoor Ice Skating)',
+  url: 'https://www.mandanparks.com/DocumentCenter/View/528/activity-guide-page-by-page-for-fall-winter-2026-2027-USE',
+  retrieved: READ3,
+};
+const MANDAN_PARKS = {
+  name: 'Mandan Parks & Recreation — Complete List of Parks and Facilities (PDF)',
+  url: 'https://www.mandanparks.com/DocumentCenter/View/311',
+  retrieved: READ3,
+};
+
+// Jamestown: "free outdoor ice skating rinks" at Leapaldt and McElroy. The
+// page names no addresses, sheets or surface. Only McElroy has a warming house
+// on the skating list (the other is the Bunker sledding hill). Older pages
+// also named Meidinger Park; the 2026-27 page does not, so it is not added.
+const JT_NOTE =
+  'Weather dependent; opens and closes with ice and weather conditions. The city mentions pickup hockey but does not say whether the rink has boards.';
+function jt({ slug, name, warming }) {
+  return rink({
+    city: 'Jamestown',
+    slug,
+    name,
+    source: JAMESTOWN,
+    cost: 'free',
+    phone: '701-252-3982',
+    ...(warming
+      ? {
+          warming_house: true,
+          hours_note:
+            'Warming house Thu–Fri 4–8 pm, Sat–Sun 1–8 pm. Will not open at -15°F or wind chill -15 or lower. Cross-country ski rental at the warming house.',
+        }
+      : {}),
+    notes: `${warming ? 'Free outdoor rink with a warming house.' : 'Free outdoor rink; the city lists no warming house here.'} ${JT_NOTE}`,
+  });
+}
+
+// Mandan: "Mandan Park District maintains outdoor ice skating rinks throughout
+// Mandan!" — Legion Park, Borden Harbor, KC Park. Addresses come from the
+// district's parks list. No price or surface is published for outdoor ice.
+function mandan({ slug, name, address, q, ...extra }) {
+  return rink({
+    city: 'Mandan',
+    slug,
+    name,
+    address,
+    q: q ?? `${address}, Mandan, ND`,
+    source: MANDAN_GUIDE,
+    sources: [MANDAN_GUIDE, MANDAN_PARKS],
+    phone: '701-751-6161',
+    ...extra,
+  });
+}
+
+// Sourced but not placeable. OSM has none of these under any name tried, and
+// the operators publish no street address (Ruger gives only an intersection).
+/** A sourced record that will not geocode, reshaped for data/rinks/_pending.json. */
+function parked(record, blocked_on) {
+  const { q, sheets, boards, cost, maintainer, url, status, ...keep } = record;
+  return { ...keep, region: 'ND', country: 'US', blocked_on };
+}
+
+const ND_PARKED = [
+  parked(
+    jt({ slug: 'leapaldt', name: 'Leapaldt Park', warming: false }),
+    'Not in OpenStreetMap under any name tried ("Leapaldt Park, Jamestown, North Dakota", "Leapaldt Park", "Leapaldt"). The city publishes no address for the park.',
+  ),
+  parked(
+  rink({
+    city: 'Devils Lake',
+    slug: 'ruger',
+    name: 'Ruger Park',
+    q: 'Ruger Park, Devils Lake, North Dakota',
+    source: DLPB,
+    sources: [DLPB, { name: 'Devils Lake Park Board — Ruger Park', url: 'https://dlbp.specialdistrict.org/ruger-park', retrieved: READ3 }],
+    lights: true,
+    warming_house: true,
+    phone: '701-662-8243',
+    hours_note:
+      'Warming house and lights Mon–Fri 5–9 pm, Sat 12–9 pm, Sun 12–7 pm. Closed at -10°F or wind chill -20 or colder. Opens as soon as weather permits.',
+    notes: 'One lighted rink with a warming house. The park page says "outdoor skating rink with boards" but does not call it a hockey rink, so board height is unknown.',
+  }),
+    'Not in OpenStreetMap under any name tried ("Ruger Park, Devils Lake, North Dakota", "Ruger Park, Devils Lake", "Ruger Park, North Dakota"). The Park Board gives only "5th Avenue & 12th Street North", an intersection.',
+  ),
+  parked(
+  rink({
+    city: 'Devils Lake',
+    slug: 'lakewood',
+    name: 'Lakewood Park',
+    q: 'Lakewood Park, Devils Lake, North Dakota',
+    source: DLPB,
+    sources: [DLPB, { name: 'Devils Lake Park Board — Lakewood Park', url: 'https://dlbp.specialdistrict.org/lakewood-park', retrieved: READ3 }],
+    boards: 'full',
+    lights: true,
+    restrooms: true,
+    phone: '701-662-8243',
+    notes: 'A lighted outdoor hockey rink. Opens as soon as weather permits; no hours or warming house published.',
+  }),
+    '"Lakewood Park, Ramsey County, North Dakota" resolves only to the Lakewood Park hamlet point, not the 18-acre park or its rink; "Lakewood Park, Devils Lake" returns nothing. The Park Board publishes no street address.',
+  ),
+  parked(
+  rink({
+    city: 'Devils Lake',
+    slug: 'burdick-arena-outdoor',
+    name: 'Burdick Arena (outdoor rink)',
+    q: 'Burdick Arena, Devils Lake, North Dakota',
+    source: DLPB,
+    lights: true,
+    phone: '701-662-8243',
+    notes: 'The Park Board lists a lighted outdoor rink at the Burdick Arena, home of the Recreation Office, beside its indoor sheet. Nothing else about the outdoor rink is published.',
+  }),
+    'Not in OpenStreetMap under any name tried ("Burdick Arena, Devils Lake, North Dakota", "Burdick Arena, Devils Lake", "Burdick Arena, North Dakota", "Burdick Arena"). The Park Board publishes no street address for the arena.',
+  ),
+];
+
 const ND_REST = [
+  jt({ slug: 'mcelroy', name: 'McElroy Park', warming: true }),
+
+  mandan({
+    slug: 'legion',
+    name: 'Legion Park',
+    address: '1111 10th Ave SW',
+    sheets: 2,
+    boards: 'full',
+    warming_house: true,
+    restrooms: true,
+    hours_note: 'The warming house generally opens the third weekend in December and stays open into February.',
+    notes: 'Hockey boards and leisure ice, with a warming house and restrooms.',
+  }),
+  mandan({ slug: 'borden-harbor', name: 'Borden Harbor', address: '3805 Sandpiper Trail', q: 'Borden Harbor Park, Mandan, North Dakota', notes: 'Listed as a district outdoor rink. No warming house, boards or hours are published.' }),
+  mandan({ slug: 'kc', name: 'KC Park', address: '801 3rd Ave NE', notes: 'Listed as a district outdoor rink. No warming house, boards or hours are published.' }),
+
+
   fargo('Bennett Park', 'bennett'),
   fargo('Broadway Square', 'broadway-square', { url: 'https://www.fargoparks.com/broadway-square' }),
   fargo('Centennial Park', 'centennial'),
@@ -298,5 +444,5 @@ export const region = {
     bis({ slug: 'tatley-eagles', name: 'Tatley-Eagles Park', address: '602 Airport Rd.', phone: '701-222-6634', pleasure: true }),
     ...ND_REST,
   ],
-  pending: [],
+  pending: ND_PARKED,
 };

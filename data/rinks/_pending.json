@@ -357,6 +357,76 @@
       "blocked_on": "Geocoder returned nothing for \"Sesame Street Park, Butte, Montana\"."
     },
     {
+      "id": "us-nd-devils-lake-burdick-arena-outdoor",
+      "name": "Burdick Arena (outdoor rink)",
+      "city": "Devils Lake",
+      "kind": "unknown",
+      "sources": [
+        {
+          "name": "Devils Lake Park Board — Ice Skating",
+          "url": "https://dlbp.specialdistrict.org/ice-skating",
+          "retrieved": "2026-11-23"
+        }
+      ],
+      "lights": true,
+      "phone": "701-662-8243",
+      "notes": "The Park Board lists a lighted outdoor rink at the Burdick Arena, home of the Recreation Office, beside its indoor sheet. Nothing else about the outdoor rink is published.",
+      "region": "ND",
+      "country": "US",
+      "blocked_on": "Not in OpenStreetMap under any name tried (\"Burdick Arena, Devils Lake, North Dakota\", \"Burdick Arena, Devils Lake\", \"Burdick Arena, North Dakota\", \"Burdick Arena\"). The Park Board publishes no street address for the arena."
+    },
+    {
+      "id": "us-nd-devils-lake-lakewood",
+      "name": "Lakewood Park",
+      "city": "Devils Lake",
+      "kind": "unknown",
+      "sources": [
+        {
+          "name": "Devils Lake Park Board — Ice Skating",
+          "url": "https://dlbp.specialdistrict.org/ice-skating",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "Devils Lake Park Board — Lakewood Park",
+          "url": "https://dlbp.specialdistrict.org/lakewood-park",
+          "retrieved": "2026-11-23"
+        }
+      ],
+      "lights": true,
+      "restrooms": true,
+      "phone": "701-662-8243",
+      "notes": "A lighted outdoor hockey rink. Opens as soon as weather permits; no hours or warming house published.",
+      "region": "ND",
+      "country": "US",
+      "blocked_on": "\"Lakewood Park, Ramsey County, North Dakota\" resolves only to the Lakewood Park hamlet point, not the 18-acre park or its rink; \"Lakewood Park, Devils Lake\" returns nothing. The Park Board publishes no street address."
+    },
+    {
+      "id": "us-nd-devils-lake-ruger",
+      "name": "Ruger Park",
+      "city": "Devils Lake",
+      "kind": "unknown",
+      "sources": [
+        {
+          "name": "Devils Lake Park Board — Ice Skating",
+          "url": "https://dlbp.specialdistrict.org/ice-skating",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "Devils Lake Park Board — Ruger Park",
+          "url": "https://dlbp.specialdistrict.org/ruger-park",
+          "retrieved": "2026-11-23"
+        }
+      ],
+      "lights": true,
+      "warming_house": true,
+      "phone": "701-662-8243",
+      "hours_note": "Warming house and lights Mon–Fri 5–9 pm, Sat 12–9 pm, Sun 12–7 pm. Closed at -10°F or wind chill -20 or colder. Opens as soon as weather permits.",
+      "notes": "One lighted rink with a warming house. The park page says \"outdoor skating rink with boards\" but does not call it a hockey rink, so board height is unknown.",
+      "region": "ND",
+      "country": "US",
+      "blocked_on": "Not in OpenStreetMap under any name tried (\"Ruger Park, Devils Lake, North Dakota\", \"Ruger Park, Devils Lake\", \"Ruger Park, North Dakota\"). The Park Board gives only \"5th Avenue & 12th Street North\", an intersection."
+    },
+    {
       "id": "us-nd-fargo-horace-mann",
       "name": "Horace Mann Park",
       "city": "Fargo",
@@ -428,6 +498,24 @@
       "hours_note": "Warming houses Mon–Fri 4–8 pm, Sat–Sun 12–8 pm; Dec 24–25 closed; Dec 26–Jan 2 12–8 pm. Close early at -10°F or wind chill -30. Lights off and doors locked at 8 pm.",
       "notes": "The district lists this park as an outdoor rink location but does not say how many sheets it has or whether it is a hockey rink.",
       "blocked_on": "Geocoder returned nothing for \"Lemke Park, Fargo, North Dakota\"."
+    },
+    {
+      "id": "us-nd-jamestown-leapaldt",
+      "name": "Leapaldt Park",
+      "city": "Jamestown",
+      "kind": "unknown",
+      "sources": [
+        {
+          "name": "Jamestown Parks and Recreation — Winter Recreation",
+          "url": "https://jamestownparksandrec.com/winter-recreation/",
+          "retrieved": "2026-11-23"
+        }
+      ],
+      "phone": "701-252-3982",
+      "notes": "Free outdoor rink; the city lists no warming house here. Weather dependent; opens and closes with ice and weather conditions. The city mentions pickup hockey but does not say whether the rink has boards.",
+      "region": "ND",
+      "country": "US",
+      "blocked_on": "Not in OpenStreetMap under any name tried (\"Leapaldt Park, Jamestown, North Dakota\", \"Leapaldt Park\", \"Leapaldt\"). The city publishes no address for the park."
     },
     {
       "id": "us-or-klamath-falls-bill-collier",

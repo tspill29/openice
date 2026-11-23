@@ -1101,6 +1101,153 @@
       "status": "seasonal"
     },
     {
+      "id": "us-nd-jamestown-mcelroy",
+      "name": "McElroy Park",
+      "kind": "unknown",
+      "lat": 46.89485,
+      "lon": -98.70501,
+      "city": "Jamestown",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Warming house Thu–Fri 4–8 pm, Sat–Sun 1–8 pm. Will not open at -15°F or wind chill -15 or lower. Cross-country ski rental at the warming house.",
+      "maintainer": "district",
+      "phone": "701-252-3982",
+      "url": "https://jamestownparksandrec.com/winter-recreation/",
+      "notes": "Free outdoor rink with a warming house. Weather dependent; opens and closes with ice and weather conditions. The city mentions pickup hockey but does not say whether the rink has boards.",
+      "sources": [
+        {
+          "name": "Jamestown Parks and Recreation — Winter Recreation",
+          "url": "https://jamestownparksandrec.com/winter-recreation/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-mandan-borden-harbor",
+      "name": "Borden Harbor",
+      "kind": "unknown",
+      "lat": 46.79194,
+      "lon": -100.83244,
+      "address": "3805 Sandpiper Trail",
+      "city": "Mandan",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "district",
+      "phone": "701-751-6161",
+      "url": "https://www.mandanparks.com/DocumentCenter/View/528/activity-guide-page-by-page-for-fall-winter-2026-2027-USE",
+      "notes": "Listed as a district outdoor rink. No warming house, boards or hours are published.",
+      "sources": [
+        {
+          "name": "Mandan Parks & Recreation — Fall/Winter 2026-2027 Activity Guide (Outdoor Ice Skating)",
+          "url": "https://www.mandanparks.com/DocumentCenter/View/528/activity-guide-page-by-page-for-fall-winter-2026-2027-USE",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "Mandan Parks & Recreation — Complete List of Parks and Facilities (PDF)",
+          "url": "https://www.mandanparks.com/DocumentCenter/View/311",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-mandan-kc",
+      "name": "KC Park",
+      "kind": "unknown",
+      "lat": 46.83394,
+      "lon": -100.88824,
+      "address": "801 3rd Ave NE",
+      "city": "Mandan",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "district",
+      "phone": "701-751-6161",
+      "url": "https://www.mandanparks.com/DocumentCenter/View/528/activity-guide-page-by-page-for-fall-winter-2026-2027-USE",
+      "notes": "Listed as a district outdoor rink. No warming house, boards or hours are published.",
+      "sources": [
+        {
+          "name": "Mandan Parks & Recreation — Fall/Winter 2026-2027 Activity Guide (Outdoor Ice Skating)",
+          "url": "https://www.mandanparks.com/DocumentCenter/View/528/activity-guide-page-by-page-for-fall-winter-2026-2027-USE",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "Mandan Parks & Recreation — Complete List of Parks and Facilities (PDF)",
+          "url": "https://www.mandanparks.com/DocumentCenter/View/311",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nd-mandan-legion",
+      "name": "Legion Park",
+      "kind": "unknown",
+      "lat": 46.81631,
+      "lon": -100.90489,
+      "address": "1111 10th Ave SW",
+      "city": "Mandan",
+      "region": "ND",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "The warming house generally opens the third weekend in December and stays open into February.",
+      "maintainer": "district",
+      "phone": "701-751-6161",
+      "url": "https://www.mandanparks.com/DocumentCenter/View/528/activity-guide-page-by-page-for-fall-winter-2026-2027-USE",
+      "notes": "Hockey boards and leisure ice, with a warming house and restrooms.",
+      "sources": [
+        {
+          "name": "Mandan Parks & Recreation — Fall/Winter 2026-2027 Activity Guide (Outdoor Ice Skating)",
+          "url": "https://www.mandanparks.com/DocumentCenter/View/528/activity-guide-page-by-page-for-fall-winter-2026-2027-USE",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "Mandan Parks & Recreation — Complete List of Parks and Facilities (PDF)",
+          "url": "https://www.mandanparks.com/DocumentCenter/View/311",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-nd-minot-corbett",
       "name": "Corbett Ballpark",
       "kind": "unknown",

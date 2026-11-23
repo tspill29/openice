@@ -3217,6 +3217,54 @@
       "source": "https://www.gfparks.org/parks-facilities/parks/university/"
     },
     {
+      "id": "us-nd-jamestown-mcelroy",
+      "name": "McElroy Park",
+      "region": "ND",
+      "city": "Jamestown",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://jamestownparksandrec.com/winter-recreation/"
+    },
+    {
+      "id": "us-nd-mandan-borden-harbor",
+      "name": "Borden Harbor",
+      "region": "ND",
+      "city": "Mandan",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.mandanparks.com/DocumentCenter/View/528/activity-guide-page-by-page-for-fall-winter-2026-2027-USE"
+    },
+    {
+      "id": "us-nd-mandan-kc",
+      "name": "KC Park",
+      "region": "ND",
+      "city": "Mandan",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.mandanparks.com/DocumentCenter/View/528/activity-guide-page-by-page-for-fall-winter-2026-2027-USE"
+    },
+    {
+      "id": "us-nd-mandan-legion",
+      "name": "Legion Park",
+      "region": "ND",
+      "city": "Mandan",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.mandanparks.com/DocumentCenter/View/528/activity-guide-page-by-page-for-fall-winter-2026-2027-USE"
+    },
+    {
       "id": "us-nd-minot-corbett",
       "name": "Corbett Ballpark",
       "region": "ND",

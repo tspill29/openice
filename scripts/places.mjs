@@ -294,6 +294,10 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'ND/Devils Lake':
+    'No rink added; all three Park Board outdoor rinks are sourced (dlbp.specialdistrict.org/ice-skating, /ruger-park, /lakewood-park) but parked in data/rinks/_pending.json. Ruger Park (lighted, boards, warming house), Lakewood Park (lighted outdoor hockey rink) and the Burdick Arena outdoor rink are not in OpenStreetMap under any name tried, and the Board gives no street addresses (Ruger: "5th Avenue & 12th Street North" only). Needs addresses from the Recreation Office (701-662-8243). Checked 2026-11-23.',
+  'ND/Jamestown':
+    'McElroy Park is in. Leapaldt Park, the other free outdoor rink on jamestownparksandrec.com/winter-recreation, is parked in data/rinks/_pending.json: not in OpenStreetMap and the city gives no address. Meidinger Park appears only on older city pages, not the 2026-27 one, so it was not added. Checked 2026-11-23.',
   'WI/Kenosha':
     'No rink added. kenosha.org (parks Locations & Amenities page) served a bot-verification page (HTTP 403) to both a direct fetch and the browser on 2026-11-23, so no operator page was read. Search listings and Visit Kenosha describe a free 32 x 60 ft city rink at Veterans Memorial Park with loaner skates, and a Feb. 2024 city release also names a Poerio Park rink; neither is confirmed for 2026-27.',
   'WI/Sheboygan':
