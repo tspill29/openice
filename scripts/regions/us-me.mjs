@@ -6,12 +6,54 @@
 // its rinks, so those are 'natural'. Everything else says nothing about how
 // the ice is made and is 'unknown'.
 //
-// `cost` is 'unknown' throughout: no page here gives a price, and silence is
-// not "free".
+// `cost` is 'unknown' except Kennebunk, whose page says "free ice skating".
+// No other page gives a price, and silence is not "free".
 //
 // Lewiston and Camden were checked and have no current published outdoor ice;
 // see CLOSED in scripts/places.mjs.
+//
+// Added 2026-11-22: Scarborough (2), Kennebunk, Bath, Rangeley and Waterville,
+// each from the town's or city's own page. Rangeley and Waterville rest on
+// one-line town listings and are in PARTIAL. Presque Isle's city and Rec &
+// Parks pages mention no rink, so it is in PARTIAL with no record.
 const READ = '2026-11-21';
+const READ2 = '2026-11-22';
+
+const SCARBOROUGH = {
+  name: 'Scarborough Community Services — Skating Ponds',
+  url: 'https://www.scarboroughmaine.org/departments/community-services/beaches-parks-trails/skating-ponds',
+  retrieved: READ2,
+};
+
+const KENNEBUNK = {
+  name: 'Town of Kennebunk — Ice Rink',
+  url: 'https://kennebunkmaine.us/595',
+  retrieved: READ2,
+};
+
+const BATH = {
+  name: 'City of Bath Parks, Recreation & Cemeteries — Goddards Pond Ice Skating',
+  url: 'https://www.cityofbathmaine.gov/Departments/Parks-Recreation-Cemeteries/Parks-Facilities/Goddards-Pond',
+  retrieved: READ2,
+};
+
+const BATH_FACILITIES = {
+  name: 'City of Bath Parks, Recreation & Cemeteries — Parks Facilities',
+  url: 'https://www.cityofbathmaine.gov/Departments/Parks-Recreation-Cemeteries/Parks-Facilities',
+  retrieved: READ2,
+};
+
+const RANGELEY = {
+  name: 'Town of Rangeley — Parks & Recreation',
+  url: 'https://www.townofrangeley.com/226/Parks-Recreation',
+  retrieved: READ2,
+};
+
+const WATERVILLE = {
+  name: 'City of Waterville — Things to Do in Waterville FAQs',
+  url: 'https://www.waterville-me.gov/m/faq?cat=17',
+  retrieved: READ2,
+};
 
 const PORTLAND = {
   name: 'City of Portland Parks, Recreation & Facilities — Ice Skating',
@@ -231,6 +273,115 @@ export const region = {
       sources: [AUGUSTA_Q3, AUGUSTA_PARKS],
       status: 'seasonal',
     },
+
+    {
+      id: 'us-me-scarborough-municipal-pond',
+      name: 'Scarborough Municipal Skating Pond',
+      address: '20 Municipal Drive',
+      city: 'Scarborough',
+      q: '20 Municipal Drive, Scarborough, Maine',
+      kind: 'unknown',
+      sheets: 2,
+      boards: 'unknown',
+      lights: true,
+      cost: 'unknown',
+      hours_note: 'Last season: Mon–Fri 10 am–9 pm, Sat–Sun 9 am–9 pm, weather permitting; the pond lights go off at 9 pm. Status is posted daily on the town page and pinned on the Community Services Facebook page.',
+      maintainer: 'city',
+      phone: '207-730-4150',
+      notes: 'Behind the brick maintenance building, between the high school fields and Wentworth School. The pond is split in two and the back section is mainly for hockey. Park at Wentworth School or along the high school fields and tennis courts. Benches for changing skates.',
+      url: SCARBOROUGH.url,
+      sources: [SCARBOROUGH],
+      status: 'seasonal',
+    },
+    {
+      id: 'us-me-scarborough-wentworth-rink',
+      name: 'Wentworth Drive Ice Rink',
+      address: 'Wentworth Drive',
+      city: 'Scarborough',
+      // Wentworth Drive is a street; ask for the school beside the courts.
+      q: 'Wentworth School, Scarborough, Maine',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      cost: 'unknown',
+      maintainer: 'city',
+      phone: '207-730-4150',
+      notes: 'A 60 × 100 ft rink added for 2025–26 next to the tennis courts on Wentworth Drive. Skating only: the town says hockey is not permitted here and sends players to the back pond at 20 Municipal Drive.',
+      url: SCARBOROUGH.url,
+      sources: [SCARBOROUGH],
+      status: 'seasonal',
+    },
+
+    {
+      id: 'us-me-bath-goddards-pond',
+      name: 'Goddards Pond',
+      address: '2 Marshall Street',
+      city: 'Bath',
+      q: 'Goddards Pond, Bath, Maine',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      lights: true,
+      cost: 'unknown',
+      hours_note: 'Lit daily 4–9 pm, weather permitting. Warming hut 4–8 pm weekdays, noon–8 pm weekends. Open/closed is posted on the building and the department Facebook page.',
+      maintainer: 'city',
+      phone: '207-443-8330',
+      notes: 'A 2.83-acre multi-use site used for skating and hockey in winter, with pond hockey goals, a warming hut, limited concessions, bathrooms and music. Limited parking. Skate sharpening ($5) and a free seasonal skate loaner program at Parks & Recreation, 4 Sheridan Road.',
+      url: BATH.url,
+      sources: [BATH, BATH_FACILITIES],
+      status: 'seasonal',
+    },
+
+    {
+      id: 'us-me-rangeley-haley-pond-park',
+      name: 'Haley Pond Park',
+      city: 'Rangeley',
+      q: 'Haley Pond Park, Rangeley, Maine',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      cost: 'unknown',
+      // The town page says Parks & Recreation maintains all town parks.
+      maintainer: 'city',
+      phone: '207-864-3326',
+      notes: 'The town lists ice skating among the park amenities. It publishes no hours, lighting or who makes the ice.',
+      url: RANGELEY.url,
+      sources: [RANGELEY],
+      status: 'seasonal',
+    },
+
+    {
+      id: 'us-me-waterville-alfond-youth-center',
+      name: 'Alfond Youth & Community Center Outdoor Rink',
+      address: '126 North Street',
+      city: 'Waterville',
+      q: 'Alfond Youth Center, Waterville, Maine',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      cost: 'unknown',
+      // A nonprofit youth center, not a city rink.
+      maintainer: 'private',
+      phone: '207-873-0684',
+      notes: 'The city says there is a seasonal outdoor skating rink at the Alfond Youth Center and Boys & Girls Club. Neither the city nor the center publishes hours, size or price.',
+      url: WATERVILLE.url,
+      sources: [WATERVILLE],
+      status: 'seasonal',
+    },
   ],
-  pending: [],
+  pending: [
+    {
+      id: 'us-me-kennebunk-waterhouse-center',
+      name: 'Waterhouse Center Ice Rink',
+      city: 'Kennebunk',
+      region: 'ME',
+      country: 'US',
+      kind: 'unknown',
+      blocked_on:
+        'Not in OpenStreetMap under any name tried ("Waterhouse Center, Kennebunk, Maine", "Waterhouse Center, Kennebunk", "Waterhouse Center Pavilion, Kennebunk"); "Waterhouse, Kennebunk" returns only a bus stop on Grove Street. The town page gives no street address for the rink.',
+      notes:
+        'An open-sided 100 × 120 ft pavilion that the town turns into a free skating rink in winter, 8 am–8 pm daily, late November through March, weather permitting. No skate rentals. Parks & Recreation 207-985-2102 ext. 1335.',
+      sources: [KENNEBUNK],
+    },
+  ],
 };

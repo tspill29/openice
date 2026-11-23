@@ -141,6 +141,23 @@
       ]
     },
     {
+      "id": "us-me-kennebunk-waterhouse-center",
+      "name": "Waterhouse Center Ice Rink",
+      "city": "Kennebunk",
+      "region": "ME",
+      "country": "US",
+      "kind": "unknown",
+      "blocked_on": "Not in OpenStreetMap under any name tried (\"Waterhouse Center, Kennebunk, Maine\", \"Waterhouse Center, Kennebunk\", \"Waterhouse Center Pavilion, Kennebunk\"); \"Waterhouse, Kennebunk\" returns only a bus stop on Grove Street. The town page gives no street address for the rink.",
+      "notes": "An open-sided 100 × 120 ft pavilion that the town turns into a free skating rink in winter, 8 am–8 pm daily, late November through March, weather permitting. No skate rentals. Parks & Recreation 207-985-2102 ext. 1335.",
+      "sources": [
+        {
+          "name": "Town of Kennebunk — Ice Rink",
+          "url": "https://kennebunkmaine.us/595",
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
       "id": "us-mi-marquette-reynolds-field",
       "name": "Reynolds Athletic Field Ice Rink",
       "address": "Presque Isle Ave and Wright Street",

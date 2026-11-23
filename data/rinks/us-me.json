@@ -104,6 +104,45 @@
       "status": "seasonal"
     },
     {
+      "id": "us-me-bath-goddards-pond",
+      "name": "Goddards Pond",
+      "kind": "unknown",
+      "lat": 43.89553,
+      "lon": -69.81978,
+      "address": "2 Marshall Street",
+      "city": "Bath",
+      "region": "ME",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Lit daily 4–9 pm, weather permitting. Warming hut 4–8 pm weekdays, noon–8 pm weekends. Open/closed is posted on the building and the department Facebook page.",
+      "maintainer": "city",
+      "phone": "207-443-8330",
+      "url": "https://www.cityofbathmaine.gov/Departments/Parks-Recreation-Cemeteries/Parks-Facilities/Goddards-Pond",
+      "notes": "A 2.83-acre multi-use site used for skating and hockey in winter, with pond hockey goals, a warming hut, limited concessions, bathrooms and music. Limited parking. Skate sharpening ($5) and a free seasonal skate loaner program at Parks & Recreation, 4 Sheridan Road.",
+      "sources": [
+        {
+          "name": "City of Bath Parks, Recreation & Cemeteries — Goddards Pond Ice Skating",
+          "url": "https://www.cityofbathmaine.gov/Departments/Parks-Recreation-Cemeteries/Parks-Facilities/Goddards-Pond",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "City of Bath Parks, Recreation & Cemeteries — Parks Facilities",
+          "url": "https://www.cityofbathmaine.gov/Departments/Parks-Recreation-Cemeteries/Parks-Facilities",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-me-brunswick-coffin-pond",
       "name": "Coffin Pond Ice Skating Rink",
       "kind": "natural",
@@ -336,6 +375,135 @@
           "name": "City of Portland Parks, Recreation & Facilities — Ice Skating",
           "url": "https://portlandmaine.gov/ice-skating",
           "retrieved": "2026-11-21"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-me-rangeley-haley-pond-park",
+      "name": "Haley Pond Park",
+      "kind": "unknown",
+      "lat": 44.96468,
+      "lon": -70.64161,
+      "city": "Rangeley",
+      "region": "ME",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "207-864-3326",
+      "url": "https://www.townofrangeley.com/226/Parks-Recreation",
+      "notes": "The town lists ice skating among the park amenities. It publishes no hours, lighting or who makes the ice.",
+      "sources": [
+        {
+          "name": "Town of Rangeley — Parks & Recreation",
+          "url": "https://www.townofrangeley.com/226/Parks-Recreation",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-me-scarborough-municipal-pond",
+      "name": "Scarborough Municipal Skating Pond",
+      "kind": "unknown",
+      "lat": 43.59432,
+      "lon": -70.33891,
+      "address": "20 Municipal Drive",
+      "city": "Scarborough",
+      "region": "ME",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 2,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Last season: Mon–Fri 10 am–9 pm, Sat–Sun 9 am–9 pm, weather permitting; the pond lights go off at 9 pm. Status is posted daily on the town page and pinned on the Community Services Facebook page.",
+      "maintainer": "city",
+      "phone": "207-730-4150",
+      "url": "https://www.scarboroughmaine.org/departments/community-services/beaches-parks-trails/skating-ponds",
+      "notes": "Behind the brick maintenance building, between the high school fields and Wentworth School. The pond is split in two and the back section is mainly for hockey. Park at Wentworth School or along the high school fields and tennis courts. Benches for changing skates.",
+      "sources": [
+        {
+          "name": "Scarborough Community Services — Skating Ponds",
+          "url": "https://www.scarboroughmaine.org/departments/community-services/beaches-parks-trails/skating-ponds",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-me-scarborough-wentworth-rink",
+      "name": "Wentworth Drive Ice Rink",
+      "kind": "unknown",
+      "lat": 43.59578,
+      "lon": -70.33956,
+      "address": "Wentworth Drive",
+      "city": "Scarborough",
+      "region": "ME",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "207-730-4150",
+      "url": "https://www.scarboroughmaine.org/departments/community-services/beaches-parks-trails/skating-ponds",
+      "notes": "A 60 × 100 ft rink added for 2025–26 next to the tennis courts on Wentworth Drive. Skating only: the town says hockey is not permitted here and sends players to the back pond at 20 Municipal Drive.",
+      "sources": [
+        {
+          "name": "Scarborough Community Services — Skating Ponds",
+          "url": "https://www.scarboroughmaine.org/departments/community-services/beaches-parks-trails/skating-ponds",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-me-waterville-alfond-youth-center",
+      "name": "Alfond Youth & Community Center Outdoor Rink",
+      "kind": "unknown",
+      "lat": 44.56029,
+      "lon": -69.64401,
+      "address": "126 North Street",
+      "city": "Waterville",
+      "region": "ME",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "private",
+      "phone": "207-873-0684",
+      "url": "https://www.waterville-me.gov/m/faq?cat=17",
+      "notes": "The city says there is a seasonal outdoor skating rink at the Alfond Youth Center and Boys & Girls Club. Neither the city nor the center publishes hours, size or price.",
+      "sources": [
+        {
+          "name": "City of Waterville — Things to Do in Waterville FAQs",
+          "url": "https://www.waterville-me.gov/m/faq?cat=17",
+          "retrieved": "2026-11-22"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",

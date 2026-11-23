@@ -262,6 +262,14 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'ME/Kennebunk':
+    'The Waterhouse Center rink is sourced from the town Ice Rink page (kennebunkmaine.us/595) but parked in data/rinks/_pending.json: OpenStreetMap has no feature for it under any name tried, and the page gives no street address. Needs a geocodable venue name or an address from a town page. Checked 2026-11-22.',
+  'ME/Presque Isle':
+    'No rink added. University of Maine and Maine Tourism listings name a Riverside Park Ice Rink (Riverside Dr & Chapman St) run by Recreation & Parks, but neither presqueislemaine.gov (Recreation & Parks pages) nor the department site pirec.org (home, Riverside Bicentennial Park page) mentions ice or skating. Retry pirec.org in December, check the department Facebook page, or call 207-764-2545. Checked 2026-11-22.',
+  'ME/Rangeley':
+    'Haley Pond Park is in, from the town Parks & Recreation page, which lists only "ice skating". Search summaries say the Rangeley Skating Club runs the rink with a warming hut, lights and free loaner skates, but rangeleyskatingclub.com did not resolve, so none of that was read. Retry the club site or call 207-864-2771. Checked 2026-11-22.',
+  'ME/Waterville':
+    'The Alfond Youth & Community Center rink is in, from a one-line city FAQ. The center site (clubaycc.org) has no rink page and /programs returned 403; hours, size and price are unpublished. Checked 2026-11-22.',
   'IL/Naperville':
     'The five Park District rinks are in. The Rink at Block 59, a private refrigerated rink, appears only in a naperville.com news story; no operator page was read. Checked 2026-11-22.',
   'IL/Aurora':

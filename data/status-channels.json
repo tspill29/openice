@@ -1285,6 +1285,18 @@
       "source": "https://bangormaine.gov/714/Parks-Amenities"
     },
     {
+      "id": "us-me-bath-goddards-pond",
+      "name": "Goddards Pond",
+      "region": "ME",
+      "city": "Bath",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cityofbathmaine.gov/Departments/Parks-Recreation-Cemeteries/Parks-Facilities/Goddards-Pond"
+    },
+    {
       "id": "us-me-brunswick-coffin-pond",
       "name": "Coffin Pond Ice Skating Rink",
       "region": "ME",
@@ -1367,6 +1379,54 @@
       "verdict": "unknown",
       "why": "The operator page could not be read (TypeError: fetch failed).",
       "source": "https://portlandmaine.gov/ice-skating"
+    },
+    {
+      "id": "us-me-rangeley-haley-pond-park",
+      "name": "Haley Pond Park",
+      "region": "ME",
+      "city": "Rangeley",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.townofrangeley.com/226/Parks-Recreation"
+    },
+    {
+      "id": "us-me-scarborough-municipal-pond",
+      "name": "Scarborough Municipal Skating Pond",
+      "region": "ME",
+      "city": "Scarborough",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"ice conditions\".",
+      "source": "https://www.scarboroughmaine.org/departments/community-services/beaches-parks-trails/skating-ponds"
+    },
+    {
+      "id": "us-me-scarborough-wentworth-rink",
+      "name": "Wentworth Drive Ice Rink",
+      "region": "ME",
+      "city": "Scarborough",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"ice conditions\".",
+      "source": "https://www.scarboroughmaine.org/departments/community-services/beaches-parks-trails/skating-ponds"
+    },
+    {
+      "id": "us-me-waterville-alfond-youth-center",
+      "name": "Alfond Youth & Community Center Outdoor Rink",
+      "region": "ME",
+      "city": "Waterville",
+      "kind": "unknown",
+      "maintainer": "private",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.waterville-me.gov/m/faq?cat=17"
     },
     {
       "id": "us-mi-ann-arbor-buhr-park",
