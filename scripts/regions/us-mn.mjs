@@ -1091,6 +1091,189 @@ const hibbing = [
   }),
 ];
 
+// Batch 5 (read 2026-11-23): Mankato, Winona and Stillwater from each city's
+// own parks page, and Eveleth's one rink, parked because the city gives no
+// address. Bemidji's rink page is a 404 and Grand Rapids publishes no list;
+// both are in PARTIAL in scripts/places.mjs.
+const MANKATO = {
+  name: 'City of Mankato — Parks, Trails, and Recreation (Ice Rinks)',
+  url: 'https://www.mankatomn.gov/about-mankato/parks-trails-and-recreation',
+  retrieved: READ_1123,
+};
+
+function mkoRink(slug, park, address) {
+  return {
+    id: `us-mn-mankato-${slug}`,
+    name: `${park} Ice Rink`,
+    address,
+    city: 'Mankato',
+    q: `${address}, Mankato, MN`,
+    kind: 'unknown',
+    sheets: 1,
+    boards: 'unknown',
+    cost: 'unknown',
+    hours_note:
+      'The city aims to open the rinks by area schools’ winter break; it needs about two weeks of temperatures around zero to build six inches of base ice first.',
+    maintainer: 'city',
+    phone: '507-387-8600',
+    notes: 'One of four public winter ice rinks in city parks. The city page gives no sheet count, boards or hours.',
+    url: MANKATO.url,
+    sources: [MANKATO],
+    status: 'seasonal',
+  };
+}
+
+const mankato = [
+  mkoRink('alexander', 'Alexander Park', '900 East Main Street'),
+  mkoRink('dotson', 'Dotson Park', '101 Oak Knoll Boulevard'),
+  mkoRink('thomas', 'Thomas Park', '100 Thomas Park Court'),
+  mkoRink('stoltzman', 'Stoltzman Park', '521 West Pleasant Street'),
+];
+
+const WINONA = {
+  name: 'City of Winona Parks & Recreation — Outdoor Recreation (Ice Rinks)',
+  url: 'https://www.winonamn.gov/780/Outdoor-Recreation',
+  retrieved: READ_1123,
+};
+const WIN_HOURS = 'Most city rinks are lit dusk to 9:30 pm and are not staffed.';
+const WIN_UNDATED =
+  'The city page is undated; it says the city "intends to maintain ten sheets of ice at seven locations this winter".';
+
+function winRink({ slug, name, address, sheets = 1, boards = 'unknown', nets, lights, cost = 'free', extra = {}, notes, hours = WIN_HOURS }) {
+  return {
+    id: `us-mn-winona-${slug}`,
+    name,
+    address,
+    city: 'Winona',
+    q: `${address}, Winona, MN`,
+    kind: 'unknown',
+    sheets,
+    boards,
+    ...(nets ? { nets: true } : {}),
+    ...(lights ? { lights: true } : {}),
+    cost,
+    hours_note: hours,
+    maintainer: 'city',
+    phone: '507-457-8234',
+    notes: `${notes} ${WIN_UNDATED}`,
+    url: WINONA.url,
+    sources: [WINONA],
+    status: 'seasonal',
+    ...extra,
+  };
+}
+
+const winona = [
+  winRink({
+    slug: 'bud-king-outdoor',
+    name: 'Bud King Ice Arena — outdoor sheet',
+    address: '670 East Front Street',
+    cost: 'fee',
+    extra: {
+      kind: 'refrigerated',
+      skate_rental: true,
+      cost_note: 'Public skate and hockey $3; skate rental $2; sharpening $5/$10/$25.',
+    },
+    hours: 'Scheduled by the Winona Area Youth Hockey Association; see the calendar at winonahockey.com.',
+    notes:
+      'The arena has indoor and outdoor sheets of refrigerated ice with resurfacing; this record is the outdoor sheet. Maintained by the city, programmed by the youth hockey association.',
+  }),
+  winRink({
+    slug: 'lake-lodge',
+    name: 'Lake Lodge Rinks',
+    address: '113 Lake Park Drive',
+    sheets: 3,
+    extra: { skate_rental: true },
+    notes: 'Three rinks: open skating, hockey and broomball. Skates, snowshoes and hockey and broomball sticks for rent at the lodge.',
+  }),
+  winRink({ slug: 'tillman', name: 'Tillman Park Rink', address: '549 Kerry Drive', boards: 'full', nets: true, lights: true, notes: 'A neighborhood rink with hockey boards, goals and lights.' }),
+  winRink({ slug: 'knopp-valley', name: 'Knopp Valley Park Rink', address: '300 Knopp Valley Drive', nets: true, notes: 'A plowed neighborhood rink with goals.' }),
+  winRink({ slug: 'wincrest', name: 'Wincrest Park Rink', address: '1342 Woodpark Road', nets: true, notes: 'A large plowed neighborhood rink with goals.' }),
+  winRink({
+    slug: 'gilmore-valley',
+    name: 'Gilmore Valley Park Rink',
+    address: '175 Jay Bee Drive',
+    boards: 'full',
+    nets: true,
+    lights: true,
+    notes: 'A neighborhood rink with hockey boards, ice resurfacing, goals and lights.',
+  }),
+  winRink({ slug: 'valley-oaks', name: 'Valley Oaks Park Rink', address: '260 Valley Oaks Drive', boards: 'full', nets: true, lights: true, notes: 'A neighborhood rink with newly donated hockey boards, goals and lights.' }),
+];
+
+const STILLWATER = {
+  name: 'City of Stillwater — Parks (Skating Rinks)',
+  url: 'https://www.stillwatermn.gov/216/Parks',
+  retrieved: READ_1123,
+};
+
+function swRink({ slug, name, q, kind = 'unknown', notes }) {
+  return {
+    id: `us-mn-stillwater-${slug}`,
+    name,
+    city: 'Stillwater',
+    q,
+    kind,
+    sheets: 1,
+    boards: 'unknown',
+    cost: 'unknown',
+    maintainer: 'city',
+    phone: '651-430-8800',
+    notes:
+      notes ??
+      'One of the city’s outdoor winter skating rinks. The city page names the location only: no address, hours, boards or price.',
+    url: STILLWATER.url,
+    sources: [STILLWATER],
+    status: 'seasonal',
+  };
+}
+
+const stillwater = [
+  swRink({ slug: 'bergmann', name: 'Bergmann Park Rink', q: 'Bergmann Park, Stillwater, Minnesota' }),
+  swRink({
+    slug: 'lily-lake',
+    name: 'Lily Lake Park Rink',
+    q: 'Lily Lake Park, Stillwater, Minnesota',
+    kind: 'lake',
+    notes: 'An outdoor rink on Lily Lake itself, per the city. The page gives no hours, boards or price, and lake ice needs its own safety check.',
+  }),
+  swRink({ slug: 'northland', name: 'Northland Park Rink', q: 'Northland Park, Stillwater, Minnesota' }),
+  swRink({ slug: 'old-athletic-field', name: 'Old Athletic Field Rink', q: 'Old Athletic Field, Stillwater, Minnesota' }),
+  swRink({
+    slug: 'st-croix-rec-center',
+    name: 'St. Croix Rec Center Outdoor Rink',
+    q: '1675 Market Drive, Stillwater, MN',
+    notes:
+      'An outdoor rink at the St. Croix Valley Rec Center (1675 Market Dr., the address the same page gives the Rec Center). The page gives no hours, boards or price; the indoor arena sheets are not this record.',
+  }),
+];
+
+const EVELETH = {
+  name: 'City of Eveleth Parks and Recreation — Northside Skating Shack',
+  url: 'https://eveleth.gov/index.asp?SEC=12B905C1-1100-4ECA-8CE3-E5B02871E130&DE=5AC0FE8A-EB2D-48C0-A450-17FAABAADCA0',
+  retrieved: READ_1123,
+};
+
+const eveleth = [
+  {
+    id: 'us-mn-eveleth-northside',
+    name: 'Northside Skating Rink',
+    city: 'Eveleth',
+    q: 'Northside Skating Rink, Eveleth, Minnesota',
+    kind: 'unknown',
+    sheets: 1,
+    boards: 'unknown',
+    cost: 'unknown',
+    hours_note: 'Mon–Fri 4–9 pm, Sat–Sun noon–8 pm; subject to change with weather and use of the rinks.',
+    maintainer: 'city',
+    phone: '218-744-7444',
+    notes: 'A city rink with a skating shack. The page says "rinks" but gives no count, address or price.',
+    url: EVELETH.url,
+    sources: [EVELETH],
+    status: 'seasonal',
+  },
+];
+
 // Where the house number only got the street back (or nothing), ask for the
 // park by name instead. A street midpoint on a long road is not a rink.
 const BY_NAME = {
@@ -1109,8 +1292,10 @@ const BY_NAME = {
   'us-mn-moorhead-voll': 'Voll Park, Moorhead',
   'us-mn-moorhead-davy-memorial': 'Davy Memorial Park, Moorhead',
   'us-mn-hibbing-bryan-lake': 'Bryan Lake, Hibbing, Minnesota',
+  'us-mn-mankato-thomas': 'Thomas Park, Mankato, Minnesota',
+  'us-mn-winona-lake-lodge': 'Lake Lodge, Winona, Minnesota',
 };
-for (const r of [...woodbury, ...mapleGrove, ...burnsville, ...minnetonka, ...hopkins, ...roseville, ...whiteBearLake, ...moorhead, ...hibbing]) if (BY_NAME[r.id]) r.q = BY_NAME[r.id];
+for (const r of [...woodbury, ...mapleGrove, ...burnsville, ...minnetonka, ...hopkins, ...roseville, ...whiteBearLake, ...moorhead, ...hibbing, ...mankato, ...winona, ...stillwater]) if (BY_NAME[r.id]) r.q = BY_NAME[r.id];
 
 // Sourced, but nothing the geocoder returns is the rink. Parked, not guessed.
 const PARKED = {
@@ -1128,11 +1313,13 @@ const PARKED = {
     'The city gives only an intersection, "14th Ave E & 16th St"; that returns the East 16th Street midpoint, not the rink.',
   'us-mn-hibbing-greenhaven':
     'The two city pages disagree on where it is: the Winter page lists "Greenhaven Rink, 625 E 37th St" (the address the 2025 rec guide gives Cobb Cook Park), while the Greenhaven Playground facility page gives 400 East 23rd Street. Needs the city to say which site has the rinks.',
+  'us-mn-eveleth-northside':
+    'The city page names the rink and gives hours but no address or park; "Northside" is a part of town, not a place the geocoder can find. Needs the rink’s location from the city (218-744-7444).',
   'us-mn-minnetonka-boulder-creek':
     'The address "5948 Stoneybrook Road, Minnetonka" returns nothing; "Boulder Creek Park" returns nothing; "Boulder Creek, Minnetonka" returns Boulder Creek Drive, a street, not the park.',
 };
 const parkedOut = (list) => list.filter((r) => !PARKED[r.id]);
-const pending = [...burnsville, ...minnetonka, ...hopkins, ...roseville, ...whiteBearLake, ...moorhead, ...hibbing]
+const pending = [...burnsville, ...minnetonka, ...hopkins, ...roseville, ...whiteBearLake, ...moorhead, ...hibbing, ...eveleth]
   .filter((r) => PARKED[r.id])
   .map(({ q, url, status, ...r }) => ({ ...r, region: 'MN', country: 'US', blocked_on: PARKED[r.id] }));
 
@@ -1145,6 +1332,7 @@ export const region = {
     ...minneapolis, ...saintPaul, ...bloomington, ...edina, ...eagan, ...stCloud,
     ...woodbury, ...mapleGrove, ...brooklynPark, ...parkedOut(burnsville), ...parkedOut(minnetonka),
     ...parkedOut(hopkins), ...parkedOut(roseville), ...parkedOut(whiteBearLake), ...parkedOut(moorhead), ...parkedOut(hibbing),
+    ...mankato, ...winona, ...stillwater,
   ],
   pending,
 };

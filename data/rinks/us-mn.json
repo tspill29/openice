@@ -2125,6 +2125,138 @@
       "status": "seasonal"
     },
     {
+      "id": "us-mn-mankato-alexander",
+      "name": "Alexander Park Ice Rink",
+      "kind": "unknown",
+      "lat": 44.16164,
+      "lon": -93.99121,
+      "address": "900 East Main Street",
+      "city": "Mankato",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city aims to open the rinks by area schools’ winter break; it needs about two weeks of temperatures around zero to build six inches of base ice first.",
+      "maintainer": "city",
+      "phone": "507-387-8600",
+      "url": "https://www.mankatomn.gov/about-mankato/parks-trails-and-recreation",
+      "notes": "One of four public winter ice rinks in city parks. The city page gives no sheet count, boards or hours.",
+      "sources": [
+        {
+          "name": "City of Mankato — Parks, Trails, and Recreation (Ice Rinks)",
+          "url": "https://www.mankatomn.gov/about-mankato/parks-trails-and-recreation",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-mankato-dotson",
+      "name": "Dotson Park Ice Rink",
+      "kind": "unknown",
+      "lat": 44.15176,
+      "lon": -94.01866,
+      "address": "101 Oak Knoll Boulevard",
+      "city": "Mankato",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city aims to open the rinks by area schools’ winter break; it needs about two weeks of temperatures around zero to build six inches of base ice first.",
+      "maintainer": "city",
+      "phone": "507-387-8600",
+      "url": "https://www.mankatomn.gov/about-mankato/parks-trails-and-recreation",
+      "notes": "One of four public winter ice rinks in city parks. The city page gives no sheet count, boards or hours.",
+      "sources": [
+        {
+          "name": "City of Mankato — Parks, Trails, and Recreation (Ice Rinks)",
+          "url": "https://www.mankatomn.gov/about-mankato/parks-trails-and-recreation",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-mankato-stoltzman",
+      "name": "Stoltzman Park Ice Rink",
+      "kind": "unknown",
+      "lat": 44.15676,
+      "lon": -94.01415,
+      "address": "521 West Pleasant Street",
+      "city": "Mankato",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city aims to open the rinks by area schools’ winter break; it needs about two weeks of temperatures around zero to build six inches of base ice first.",
+      "maintainer": "city",
+      "phone": "507-387-8600",
+      "url": "https://www.mankatomn.gov/about-mankato/parks-trails-and-recreation",
+      "notes": "One of four public winter ice rinks in city parks. The city page gives no sheet count, boards or hours.",
+      "sources": [
+        {
+          "name": "City of Mankato — Parks, Trails, and Recreation (Ice Rinks)",
+          "url": "https://www.mankatomn.gov/about-mankato/parks-trails-and-recreation",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-mankato-thomas",
+      "name": "Thomas Park Ice Rink",
+      "kind": "unknown",
+      "lat": 44.15782,
+      "lon": -93.95641,
+      "address": "100 Thomas Park Court",
+      "city": "Mankato",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city aims to open the rinks by area schools’ winter break; it needs about two weeks of temperatures around zero to build six inches of base ice first.",
+      "maintainer": "city",
+      "phone": "507-387-8600",
+      "url": "https://www.mankatomn.gov/about-mankato/parks-trails-and-recreation",
+      "notes": "One of four public winter ice rinks in city parks. The city page gives no sheet count, boards or hours.",
+      "sources": [
+        {
+          "name": "City of Mankato — Parks, Trails, and Recreation (Ice Rinks)",
+          "url": "https://www.mankatomn.gov/about-mankato/parks-trails-and-recreation",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-mn-maple-grove-boundary-creek",
       "name": "Boundary Creek Park Rinks",
       "kind": "unknown",
@@ -4532,6 +4664,161 @@
       "status": "seasonal"
     },
     {
+      "id": "us-mn-stillwater-bergmann",
+      "name": "Bergmann Park Rink",
+      "kind": "unknown",
+      "lat": 45.04173,
+      "lon": -92.86053,
+      "city": "Stillwater",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "651-430-8800",
+      "url": "https://www.stillwatermn.gov/216/Parks",
+      "notes": "One of the city’s outdoor winter skating rinks. The city page names the location only: no address, hours, boards or price.",
+      "sources": [
+        {
+          "name": "City of Stillwater — Parks (Skating Rinks)",
+          "url": "https://www.stillwatermn.gov/216/Parks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-stillwater-lily-lake",
+      "name": "Lily Lake Park Rink",
+      "kind": "lake",
+      "lat": 45.04545,
+      "lon": -92.82112,
+      "city": "Stillwater",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "651-430-8800",
+      "url": "https://www.stillwatermn.gov/216/Parks",
+      "notes": "An outdoor rink on Lily Lake itself, per the city. The page gives no hours, boards or price, and lake ice needs its own safety check.",
+      "sources": [
+        {
+          "name": "City of Stillwater — Parks (Skating Rinks)",
+          "url": "https://www.stillwatermn.gov/216/Parks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-stillwater-northland",
+      "name": "Northland Park Rink",
+      "kind": "unknown",
+      "lat": 45.05718,
+      "lon": -92.84282,
+      "city": "Stillwater",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "651-430-8800",
+      "url": "https://www.stillwatermn.gov/216/Parks",
+      "notes": "One of the city’s outdoor winter skating rinks. The city page names the location only: no address, hours, boards or price.",
+      "sources": [
+        {
+          "name": "City of Stillwater — Parks (Skating Rinks)",
+          "url": "https://www.stillwatermn.gov/216/Parks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-stillwater-old-athletic-field",
+      "name": "Old Athletic Field Rink",
+      "kind": "unknown",
+      "lat": 45.04428,
+      "lon": -92.8018,
+      "city": "Stillwater",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "651-430-8800",
+      "url": "https://www.stillwatermn.gov/216/Parks",
+      "notes": "One of the city’s outdoor winter skating rinks. The city page names the location only: no address, hours, boards or price.",
+      "sources": [
+        {
+          "name": "City of Stillwater — Parks (Skating Rinks)",
+          "url": "https://www.stillwatermn.gov/216/Parks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-stillwater-st-croix-rec-center",
+      "name": "St. Croix Rec Center Outdoor Rink",
+      "kind": "unknown",
+      "lat": 45.04096,
+      "lon": -92.83981,
+      "city": "Stillwater",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "651-430-8800",
+      "url": "https://www.stillwatermn.gov/216/Parks",
+      "notes": "An outdoor rink at the St. Croix Valley Rec Center (1675 Market Dr., the address the same page gives the Rec Center). The page gives no hours, boards or price; the indoor arena sheets are not this record.",
+      "sources": [
+        {
+          "name": "City of Stillwater — Parks (Skating Rinks)",
+          "url": "https://www.stillwatermn.gov/216/Parks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-mn-white-bear-lake-mariner",
       "name": "Mariner Middle School Rink",
       "kind": "unknown",
@@ -4554,6 +4841,248 @@
         {
           "name": "White Bear Lake Area Schools Community Services — Outdoor Ice Information",
           "url": "https://communityed.isd624.org/facility-use/outdoor-ice-information",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-winona-bud-king-outdoor",
+      "name": "Bud King Ice Arena — outdoor sheet",
+      "kind": "refrigerated",
+      "lat": 44.04967,
+      "lon": -91.61862,
+      "address": "670 East Front Street",
+      "city": "Winona",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Public skate and hockey $3; skate rental $2; sharpening $5/$10/$25.",
+      "hours_note": "Scheduled by the Winona Area Youth Hockey Association; see the calendar at winonahockey.com.",
+      "maintainer": "city",
+      "phone": "507-457-8234",
+      "url": "https://www.winonamn.gov/780/Outdoor-Recreation",
+      "notes": "The arena has indoor and outdoor sheets of refrigerated ice with resurfacing; this record is the outdoor sheet. Maintained by the city, programmed by the youth hockey association. The city page is undated; it says the city \"intends to maintain ten sheets of ice at seven locations this winter\".",
+      "sources": [
+        {
+          "name": "City of Winona Parks & Recreation — Outdoor Recreation (Ice Rinks)",
+          "url": "https://www.winonamn.gov/780/Outdoor-Recreation",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-winona-gilmore-valley",
+      "name": "Gilmore Valley Park Rink",
+      "kind": "unknown",
+      "lat": 44.02732,
+      "lon": -91.69555,
+      "address": "175 Jay Bee Drive",
+      "city": "Winona",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "nets": true,
+      "lights": true,
+      "cost": "free",
+      "hours_note": "Most city rinks are lit dusk to 9:30 pm and are not staffed.",
+      "maintainer": "city",
+      "phone": "507-457-8234",
+      "url": "https://www.winonamn.gov/780/Outdoor-Recreation",
+      "notes": "A neighborhood rink with hockey boards, ice resurfacing, goals and lights. The city page is undated; it says the city \"intends to maintain ten sheets of ice at seven locations this winter\".",
+      "sources": [
+        {
+          "name": "City of Winona Parks & Recreation — Outdoor Recreation (Ice Rinks)",
+          "url": "https://www.winonamn.gov/780/Outdoor-Recreation",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-winona-knopp-valley",
+      "name": "Knopp Valley Park Rink",
+      "kind": "unknown",
+      "lat": 44.04499,
+      "lon": -91.7041,
+      "address": "300 Knopp Valley Drive",
+      "city": "Winona",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "nets": true,
+      "cost": "free",
+      "hours_note": "Most city rinks are lit dusk to 9:30 pm and are not staffed.",
+      "maintainer": "city",
+      "phone": "507-457-8234",
+      "url": "https://www.winonamn.gov/780/Outdoor-Recreation",
+      "notes": "A plowed neighborhood rink with goals. The city page is undated; it says the city \"intends to maintain ten sheets of ice at seven locations this winter\".",
+      "sources": [
+        {
+          "name": "City of Winona Parks & Recreation — Outdoor Recreation (Ice Rinks)",
+          "url": "https://www.winonamn.gov/780/Outdoor-Recreation",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-winona-lake-lodge",
+      "name": "Lake Lodge Rinks",
+      "kind": "unknown",
+      "lat": 44.04075,
+      "lon": -91.64487,
+      "address": "113 Lake Park Drive",
+      "city": "Winona",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 3,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "free",
+      "hours_note": "Most city rinks are lit dusk to 9:30 pm and are not staffed.",
+      "maintainer": "city",
+      "phone": "507-457-8234",
+      "url": "https://www.winonamn.gov/780/Outdoor-Recreation",
+      "notes": "Three rinks: open skating, hockey and broomball. Skates, snowshoes and hockey and broomball sticks for rent at the lodge. The city page is undated; it says the city \"intends to maintain ten sheets of ice at seven locations this winter\".",
+      "sources": [
+        {
+          "name": "City of Winona Parks & Recreation — Outdoor Recreation (Ice Rinks)",
+          "url": "https://www.winonamn.gov/780/Outdoor-Recreation",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-winona-tillman",
+      "name": "Tillman Park Rink",
+      "kind": "unknown",
+      "lat": 44.04995,
+      "lon": -91.69152,
+      "address": "549 Kerry Drive",
+      "city": "Winona",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "nets": true,
+      "lights": true,
+      "cost": "free",
+      "hours_note": "Most city rinks are lit dusk to 9:30 pm and are not staffed.",
+      "maintainer": "city",
+      "phone": "507-457-8234",
+      "url": "https://www.winonamn.gov/780/Outdoor-Recreation",
+      "notes": "A neighborhood rink with hockey boards, goals and lights. The city page is undated; it says the city \"intends to maintain ten sheets of ice at seven locations this winter\".",
+      "sources": [
+        {
+          "name": "City of Winona Parks & Recreation — Outdoor Recreation (Ice Rinks)",
+          "url": "https://www.winonamn.gov/780/Outdoor-Recreation",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-winona-valley-oaks",
+      "name": "Valley Oaks Park Rink",
+      "kind": "unknown",
+      "lat": 44.01342,
+      "lon": -91.62806,
+      "address": "260 Valley Oaks Drive",
+      "city": "Winona",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "nets": true,
+      "lights": true,
+      "cost": "free",
+      "hours_note": "Most city rinks are lit dusk to 9:30 pm and are not staffed.",
+      "maintainer": "city",
+      "phone": "507-457-8234",
+      "url": "https://www.winonamn.gov/780/Outdoor-Recreation",
+      "notes": "A neighborhood rink with newly donated hockey boards, goals and lights. The city page is undated; it says the city \"intends to maintain ten sheets of ice at seven locations this winter\".",
+      "sources": [
+        {
+          "name": "City of Winona Parks & Recreation — Outdoor Recreation (Ice Rinks)",
+          "url": "https://www.winonamn.gov/780/Outdoor-Recreation",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-winona-wincrest",
+      "name": "Wincrest Park Rink",
+      "kind": "unknown",
+      "lat": 44.0314,
+      "lon": -91.67407,
+      "address": "1342 Woodpark Road",
+      "city": "Winona",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "nets": true,
+      "cost": "free",
+      "hours_note": "Most city rinks are lit dusk to 9:30 pm and are not staffed.",
+      "maintainer": "city",
+      "phone": "507-457-8234",
+      "url": "https://www.winonamn.gov/780/Outdoor-Recreation",
+      "notes": "A large plowed neighborhood rink with goals. The city page is undated; it says the city \"intends to maintain ten sheets of ice at seven locations this winter\".",
+      "sources": [
+        {
+          "name": "City of Winona Parks & Recreation — Outdoor Recreation (Ice Rinks)",
+          "url": "https://www.winonamn.gov/780/Outdoor-Recreation",
           "retrieved": "2026-11-23"
         },
         {

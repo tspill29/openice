@@ -290,6 +290,29 @@
       "blocked_on": "The address \"12650 Parc Drive, Burnsville\" returns only the Parc Drive midpoint; \"Terrace Oaks East Park\" returns nothing; \"Terrace Oaks East\" returns a trail (\"Main Loop\") inside a large nature park, not the rink. Needs the rink’s spot in the park."
     },
     {
+      "id": "us-mn-eveleth-northside",
+      "name": "Northside Skating Rink",
+      "city": "Eveleth",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mon–Fri 4–9 pm, Sat–Sun noon–8 pm; subject to change with weather and use of the rinks.",
+      "maintainer": "city",
+      "phone": "218-744-7444",
+      "notes": "A city rink with a skating shack. The page says \"rinks\" but gives no count, address or price.",
+      "sources": [
+        {
+          "name": "City of Eveleth Parks and Recreation — Northside Skating Shack",
+          "url": "https://eveleth.gov/index.asp?SEC=12B905C1-1100-4ECA-8CE3-E5B02871E130&DE=5AC0FE8A-EB2D-48C0-A450-17FAABAADCA0",
+          "retrieved": "2026-11-23"
+        }
+      ],
+      "region": "MN",
+      "country": "US",
+      "blocked_on": "The city page names the rink and gives hours but no address or park; \"Northside\" is a part of town, not a place the geocoder can find. Needs the rink’s location from the city (218-744-7444)."
+    },
+    {
       "id": "us-mn-hibbing-brooklyn",
       "name": "Brooklyn Rink",
       "address": "14th Ave E & 16th St",

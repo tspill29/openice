@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 165,
-    "partial": 108,
+    "done": 168,
+    "partial": 111,
     "closed": 109,
-    "todo": 10,
-    "rinks": 476
+    "todo": 4,
+    "rinks": 492
   },
   "targets": [
     {
@@ -1517,31 +1517,31 @@
       "region": "MN",
       "place": "Eveleth",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink in the dataset yet. The city’s Northside Skating Shack page (eveleth.gov, Parks and Recreation) gives rink hours (Mon–Fri 4–9 pm, Sat–Sun noon–8 pm) but no address or park, so the rink is parked in data/rinks/_pending.json. The volunteer rink by Franklin Elementary appears only in Minnesota Hockey Magazine; the Hippodrome (413 Pierce St.) is indoor. Ask the city (218-744-7444) where Northside is. Checked 2026-11-23."
     },
     {
       "key": "MN/Bemidji",
       "region": "MN",
       "place": "Bemidji",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city’s outdoor rinks page (ci.bemidji.mn.us/?sec=3bfd1972-47c4-4dec-bf2e-0ae290902392) returns 404, and the Parks & Trails page (ci.bemidji.mn.us/parksandtrails) has nothing on rinks. Nymore Park (Wilson Ave SE) and City Park (23rd St NW), each with a hockey rink, a pleasure rink and a warming house, appear only on Visit Bemidji and in old Lakeland PBS stories. Find a current city page or call Parks & Trails (218-333-1861). Checked 2026-11-23."
     },
     {
       "key": "MN/Mankato",
       "region": "MN",
       "place": "Mankato",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 4,
+      "status": "done",
       "note": null
     },
     {
       "key": "MN/Winona",
       "region": "MN",
       "place": "Winona",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 7,
+      "status": "done",
       "note": null
     },
     {
@@ -1549,15 +1549,15 @@
       "region": "MN",
       "place": "Grand Rapids",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city’s Yanmar Arena & Parks page (cityofgrandrapidsmn.com/center) says only that parks include \"outdoor hockey and skating facilities\"; its City Parks link is an ArcGIS StoryMap with no rink list. Forest Lake/YMCA and the IRA Civic Center covered rink appear only in a 2021 capital plan and tourism copy (Visit Grand Rapids, Explore Minnesota). Needs a city rink list; Parks & Recreation 218-326-7604. Checked 2026-11-23."
     },
     {
       "key": "MN/Stillwater",
       "region": "MN",
       "place": "Stillwater",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 5,
+      "status": "done",
       "note": null
     },
     {
