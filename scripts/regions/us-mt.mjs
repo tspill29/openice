@@ -1,6 +1,7 @@
 // Montana. Three operator pages carry this state: Bozeman Parks and Recreation,
 // Helena Parks, Recreation & Open Lands, and Butte-Silver Bow Parks and
-// Recreation each list their rinks. Missoula's one city-page rink is Pineview,
+// Recreation each list their rinks, and Anaconda-Deer Lodge County lists The
+// Common. Missoula's one city-page rink is Pineview,
 // which volunteers build.
 //
 // Not here, and why:
@@ -31,6 +32,12 @@ const MISSOULA = {
   name: 'City of Missoula Parks & Recreation — Pineview Park',
   url: 'https://www.ci.missoula.mt.us/182/Pineview-Park',
   retrieved: READ,
+};
+
+const ANACONDA = {
+  name: 'Anaconda-Deer Lodge County Parks & Recreation — The Common',
+  url: 'https://www.adlc.us/Facilities/Facility/Details/The-Common-5',
+  retrieved: '2026-11-22',
 };
 
 const BUTTE = {
@@ -251,6 +258,26 @@ export const region = {
       address: 'South of Ramsay School',
       q: 'Ramsay School, Ramsay, Montana',
     }),
+
+    // ── Anaconda ───────────────────────────────────────────────────────────
+    {
+      id: 'us-mt-anaconda-the-common',
+      name: 'The Common',
+      address: '301 Main Street',
+      city: 'Anaconda',
+      q: '301 Main Street, Anaconda, MT',
+      kind: 'unknown',
+      sheets: 1,
+      boards: 'unknown',
+      cost: 'unknown',
+      maintainer: 'county',
+      phone: '406-563-3409',
+      notes:
+        'A circular downtown plaza that Anaconda-Deer Lodge County turns into a public ice skating rink in winter, with a giant evergreen decorated for the holidays. The county page gives no hours, season dates or prices.',
+      url: ANACONDA.url,
+      sources: [ANACONDA],
+      status: 'seasonal',
+    },
   ],
   pending: [],
 };

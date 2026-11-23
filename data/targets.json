@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 131,
-    "partial": 59,
-    "closed": 86,
-    "todo": 116,
-    "rinks": 285
+    "done": 132,
+    "partial": 61,
+    "closed": 89,
+    "todo": 110,
+    "rinks": 286
   },
   "targets": [
     {
@@ -1645,31 +1645,31 @@
       "region": "MT",
       "place": "Kalispell",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Flathead Beacon pieces (2008-2014) describe the volunteer Woodland Ice Center and pond skating at Woodland Park, but the city Woodland Park page (kalispell.com/830, read 2026-11-22) lists only pavilions, a skatepark and \"ponds with wildlife\", and the Flathead Valley Hockey Association sites (flatheadflames.org, fvha.org) no longer resolve. Retry with a current FVHA page or ask Kalispell Parks (406-758-7718)."
     },
     {
       "key": "MT/Whitefish",
       "region": "MT",
       "place": "Whitefish",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The City of Whitefish Parks Facilities page (cityofwhitefish.gov/568) lists the Stumptown Ice Den at Mountain Trails Park (715 Wisconsin Ave.) as an \"Indoor ice rink\", managed by the Whitefish Sports Facilities Foundation, and no other ice."
     },
     {
       "key": "MT/Havre",
       "region": "MT",
       "place": "Havre",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The City of Havre Parks & Recreation page (ci.havre.mt.us/parks-recreation) lists 20 parks with a pool, ball fields, courts and trails, no ice. The Havre Ice Dome (2585 5th Ave. SE) is indoor, per its tourism listings; no city page mentions it."
     },
     {
       "key": "MT/Anaconda",
       "region": "MT",
       "place": "Anaconda",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -1677,16 +1677,16 @@
       "region": "MT",
       "place": "Columbia Falls",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The City of Columbia Falls home page, Regional Recreation page and Rivers Edge Park page (cityofcolumbiafalls.org/1246) mention no ice rink or skating; Rivers Edge has a fishing pond with no skating listed. No outdoor ice found."
     },
     {
       "key": "MT/Livingston",
       "region": "MT",
       "place": "Livingston",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Livingston Ice (livingstonice.org, read 2026-11-22; linked from the Park County Fairgrounds page) runs a free rink \"inside the Steer Barn\" at the Park County Fairgrounds, reopening Thanksgiving Day 2026. The site says it has a roof but no chiller; it does not say whether the barn is open-sided, so it could not be confirmed as outdoor ice. City recreation pages list no rink."
     },
     {
       "key": "ND/Bismarck",

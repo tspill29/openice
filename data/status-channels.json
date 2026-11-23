@@ -1741,6 +1741,18 @@
       "source": "https://www.stpaul.gov/departments/parks-and-recreation/activities-events/winter-activities-events/ice-rinks"
     },
     {
+      "id": "us-mt-anaconda-the-common",
+      "name": "The Common",
+      "region": "MT",
+      "city": "Anaconda",
+      "kind": "unknown",
+      "maintainer": "county",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.adlc.us/Facilities/Facility/Details/The-Common-5"
+    },
+    {
       "id": "us-mt-bozeman-beall",
       "name": "Beall Park",
       "region": "MT",

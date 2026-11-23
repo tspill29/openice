@@ -246,10 +246,20 @@ export const CLOSED = {
     'Checked 2026-11-21. A danbury-ct.gov site search for "skating" returns only zoning and capital-budget documents, no rink or pond page. The Danbury Ice Arena (1 Independence Way) is indoor. No outdoor ice found.',
   'VT/Brattleboro':
     'Checked 2026-11-21. The town rink is the Nelson Withington Skating Facility in Living Memorial Park (61 Memorial Park Dr.); its page (brattleboro.gov/skating-facility) gives the 2026-27 season (Oct. 24 to Mar. 7), hours and prices but never says outdoor, and the town’s roof-replacement project and bid notices describe a roofed metal building. No other town page lists outdoor skating.',
+  'MT/Whitefish':
+    'Checked 2026-11-22. The City of Whitefish Parks Facilities page (cityofwhitefish.gov/568) lists the Stumptown Ice Den at Mountain Trails Park (715 Wisconsin Ave.) as an "Indoor ice rink", managed by the Whitefish Sports Facilities Foundation, and no other ice.',
+  'MT/Havre':
+    'Checked 2026-11-22. The City of Havre Parks & Recreation page (ci.havre.mt.us/parks-recreation) lists 20 parks with a pool, ball fields, courts and trails, no ice. The Havre Ice Dome (2585 5th Ave. SE) is indoor, per its tourism listings; no city page mentions it.',
+  'MT/Columbia Falls':
+    'Checked 2026-11-22. The City of Columbia Falls home page, Regional Recreation page and Rivers Edge Park page (cityofcolumbiafalls.org/1246) mention no ice rink or skating; Rivers Edge has a fishing pond with no skating listed. No outdoor ice found.',
 };
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'MT/Kalispell':
+    'No rink added. Flathead Beacon pieces (2008-2014) describe the volunteer Woodland Ice Center and pond skating at Woodland Park, but the city Woodland Park page (kalispell.com/830, read 2026-11-22) lists only pavilions, a skatepark and "ponds with wildlife", and the Flathead Valley Hockey Association sites (flatheadflames.org, fvha.org) no longer resolve. Retry with a current FVHA page or ask Kalispell Parks (406-758-7718).',
+  'MT/Livingston':
+    'No rink added. Livingston Ice (livingstonice.org, read 2026-11-22; linked from the Park County Fairgrounds page) runs a free rink "inside the Steer Barn" at the Park County Fairgrounds, reopening Thanksgiving Day 2026. The site says it has a roof but no chiller; it does not say whether the barn is open-sided, so it could not be confirmed as outdoor ice. City recreation pages list no rink.',
   'AK/Fairbanks':
     'No rink added. The Fairbanks North Star Borough Parks & Recreation "Your Facilities" page (fnsb.gov/1034, read 2026-11-22) lists Big Dipper Ice Arena (indoor) and reservable ice-fishing houses at Chena Lake and Tanana Lakes, but no outdoor rink. Only tourism listings (alaska.org) describe three outdoor rinks at the Hez Ray Sports Complex, with no address or operator page; the fnsb.gov site search returned nothing for "Hez Ray" or "skating". The borough points to a Park Finder GIS app that was not read. Ask FNSB Parks (907-459-1070).',
   'AK/Palmer':
