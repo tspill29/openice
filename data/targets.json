@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 141,
-    "partial": 81,
+    "done": 142,
+    "partial": 82,
     "closed": 100,
-    "todo": 70,
-    "rinks": 310
+    "todo": 68,
+    "rinks": 311
   },
   "targets": [
     {
@@ -1165,15 +1165,15 @@
       "region": "ME",
       "place": "Orono",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "The Orono Municipal Ice Rink is sourced from the town (Orono Observer Dec. 2026-Feb. 2027; orono.org/602 Parks and Open Areas) but parked in data/rinks/_pending.json: no town page says where it is. A Feb. 2023 i95rocks.com post puts it behind Orono High School and names a second Pop-Up rink across from the Public Safety Building, but it is too old to cite and no town page mentions the pop-up rink. orono.org has no rink page; check the Parks & Recreation Facebook page or call 207-889-6913. Checked 2026-11-23."
     },
     {
       "key": "ME/Carrabassett Valley",
       "region": "ME",
       "place": "Carrabassett Valley",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {

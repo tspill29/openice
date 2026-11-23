@@ -292,6 +292,8 @@ export const PARTIAL = {
     'Haley Pond Park is in, from the town Parks & Recreation page, which lists only "ice skating". Search summaries say the Rangeley Skating Club runs the rink with a warming hut, lights and free loaner skates, but rangeleyskatingclub.com did not resolve, so none of that was read. Retry the club site or call 207-864-2771. Checked 2026-11-22.',
   'ME/Waterville':
     'The Alfond Youth & Community Center rink is in, from a one-line city FAQ. The center site (clubaycc.org) has no rink page and /programs returned 403; hours, size and price are unpublished. Checked 2026-11-22.',
+  'ME/Orono':
+    'The Orono Municipal Ice Rink is sourced from the town (Orono Observer Dec. 2026-Feb. 2027; orono.org/602 Parks and Open Areas) but parked in data/rinks/_pending.json: no town page says where it is. A Feb. 2023 i95rocks.com post puts it behind Orono High School and names a second Pop-Up rink across from the Public Safety Building, but it is too old to cite and no town page mentions the pop-up rink. orono.org has no rink page; check the Parks & Recreation Facebook page or call 207-889-6913. Checked 2026-11-23.',
   'IL/Naperville':
     'The five Park District rinks are in. The Rink at Block 59, a private refrigerated rink, appears only in a naperville.com news story; no operator page was read. Checked 2026-11-22.',
   'IL/Aurora':

@@ -261,6 +261,45 @@
       "status": "seasonal"
     },
     {
+      "id": "us-me-carrabassett-valley-sugarloaf-outdoor-center",
+      "name": "Sugarloaf Outdoor Center Ice Rink",
+      "kind": "unknown",
+      "lat": 45.06884,
+      "lon": -70.28615,
+      "city": "Carrabassett Valley",
+      "region": "ME",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "pickup": true,
+      "cost": "fee",
+      "hours_note": "Typically open mid-December to mid-March, weather permitting. Extended hours on Saturday nights (Family Skate Night). Pick-up hockey Thursdays 5–7 pm, ages 16+, $11, registration in person on the day.",
+      "maintainer": "resort",
+      "phone": "207-237-6830",
+      "url": "https://www.sugarloaf.com/winter-activities/ice-skating",
+      "notes": "An NHL-sized outdoor rink at the Sugarloaf Outdoor Center, the resort’s Nordic center. Last posted prices: adult rink pass $15 ($20 weekends), juniors and seniors $10 ($15), children $5; skate rentals from $5; season pass $85. Sugarloaf says sticks and pucks are not allowed except at Thursday Hockey Night.",
+      "sources": [
+        {
+          "name": "Sugarloaf — Ice Skating",
+          "url": "https://www.sugarloaf.com/winter-activities/ice-skating",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "Sugarloaf — Sugarloaf Outdoor Center",
+          "url": "https://www.sugarloaf.com/experience/sugarloaf-outdoor-center",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-me-portland-deering-oaks-pond",
       "name": "Deering Oaks Pond",
       "kind": "pond",

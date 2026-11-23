@@ -158,6 +158,28 @@
       ]
     },
     {
+      "id": "us-me-orono-municipal-ice-rink",
+      "name": "Orono Municipal Ice Rink",
+      "city": "Orono",
+      "region": "ME",
+      "country": "US",
+      "kind": "unknown",
+      "blocked_on": "No town page says where the rink is. The Orono Observer and the Parks and Open Areas page name it but give no location. A Feb. 2023 i95rocks.com post says it is behind Orono High School, but that is a radio round-up three seasons old. Needs a location from a town page or the Parks & Recreation Facebook page.",
+      "notes": "The town says it will announce the opening date, hours and rink updates on the Orono Parks and Recreation Facebook page once ice conditions allow. Parks & Recreation 207-889-6913.",
+      "sources": [
+        {
+          "name": "Town of Orono — Orono Observer, Vol. 33.4 (December–January–February 2027)",
+          "url": "https://www.orono.org/ArchiveCenter/ViewFile/Item/244",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "Town of Orono — Parks and Open Areas",
+          "url": "https://www.orono.org/602/Parks-and-Open-Areas",
+          "retrieved": "2026-11-23"
+        }
+      ]
+    },
+    {
       "id": "us-mi-marquette-reynolds-field",
       "name": "Reynolds Athletic Field Ice Rink",
       "address": "Presque Isle Ave and Wright Street",

@@ -1333,6 +1333,18 @@
       "source": "https://brunswickme.gov/Facilities/Facility/Details/-47"
     },
     {
+      "id": "us-me-carrabassett-valley-sugarloaf-outdoor-center",
+      "name": "Sugarloaf Outdoor Center Ice Rink",
+      "region": "ME",
+      "city": "Carrabassett Valley",
+      "kind": "unknown",
+      "maintainer": "resort",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Closed For The Season\".",
+      "source": "https://www.sugarloaf.com/winter-activities/ice-skating"
+    },
+    {
       "id": "us-me-portland-deering-oaks-pond",
       "name": "Deering Oaks Pond",
       "region": "ME",

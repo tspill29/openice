@@ -16,8 +16,39 @@
 // each from the town's or city's own page. Rangeley and Waterville rest on
 // one-line town listings and are in PARTIAL. Presque Isle's city and Rec &
 // Parks pages mention no rink, so it is in PARTIAL with no record.
+//
+// Added 2026-11-23: the Sugarloaf Outdoor Center rink in Carrabassett Valley,
+// from Sugarloaf's own pages; it publishes prices, so `cost` is 'fee'. Orono's
+// Municipal Ice Rink is named in the town's Dec. 2026–Feb. 2027 Orono Observer
+// and on its Parks and Open Areas page, but no town page says where it is, so
+// it is parked in `pending`.
 const READ = '2026-11-21';
 const READ2 = '2026-11-22';
+const READ3 = '2026-11-23';
+
+const SUGARLOAF_SKATING = {
+  name: 'Sugarloaf — Ice Skating',
+  url: 'https://www.sugarloaf.com/winter-activities/ice-skating',
+  retrieved: READ3,
+};
+
+const SUGARLOAF_OC = {
+  name: 'Sugarloaf — Sugarloaf Outdoor Center',
+  url: 'https://www.sugarloaf.com/experience/sugarloaf-outdoor-center',
+  retrieved: READ3,
+};
+
+const ORONO_OBSERVER = {
+  name: 'Town of Orono — Orono Observer, Vol. 33.4 (December–January–February 2027)',
+  url: 'https://www.orono.org/ArchiveCenter/ViewFile/Item/244',
+  retrieved: READ3,
+};
+
+const ORONO_PARKS = {
+  name: 'Town of Orono — Parks and Open Areas',
+  url: 'https://www.orono.org/602/Parks-and-Open-Areas',
+  retrieved: READ3,
+};
 
 const SCARBOROUGH = {
   name: 'Scarborough Community Services — Skating Ponds',
@@ -368,8 +399,44 @@ export const region = {
       sources: [WATERVILLE],
       status: 'seasonal',
     },
+
+    {
+      id: 'us-me-carrabassett-valley-sugarloaf-outdoor-center',
+      name: 'Sugarloaf Outdoor Center Ice Rink',
+      city: 'Carrabassett Valley',
+      q: 'Sugarloaf Outdoor Center, Carrabassett Valley, Maine',
+      kind: 'unknown',
+      sheets: 1,
+      // Sugarloaf calls it an "NHL sized" skating rink, not a hockey rink.
+      boards: 'unknown',
+      cost: 'fee',
+      skate_rental: true,
+      pickup: true,
+      hours_note:
+        'Typically open mid-December to mid-March, weather permitting. Extended hours on Saturday nights (Family Skate Night). Pick-up hockey Thursdays 5–7 pm, ages 16+, $11, registration in person on the day.',
+      maintainer: 'resort',
+      phone: '207-237-6830',
+      notes:
+        'An NHL-sized outdoor rink at the Sugarloaf Outdoor Center, the resort’s Nordic center. Last posted prices: adult rink pass $15 ($20 weekends), juniors and seniors $10 ($15), children $5; skate rentals from $5; season pass $85. Sugarloaf says sticks and pucks are not allowed except at Thursday Hockey Night.',
+      url: SUGARLOAF_SKATING.url,
+      sources: [SUGARLOAF_SKATING, SUGARLOAF_OC],
+      status: 'seasonal',
+    },
   ],
   pending: [
+    {
+      id: 'us-me-orono-municipal-ice-rink',
+      name: 'Orono Municipal Ice Rink',
+      city: 'Orono',
+      region: 'ME',
+      country: 'US',
+      kind: 'unknown',
+      blocked_on:
+        'No town page says where the rink is. The Orono Observer and the Parks and Open Areas page name it but give no location. A Feb. 2023 i95rocks.com post says it is behind Orono High School, but that is a radio round-up three seasons old. Needs a location from a town page or the Parks & Recreation Facebook page.',
+      notes:
+        'The town says it will announce the opening date, hours and rink updates on the Orono Parks and Recreation Facebook page once ice conditions allow. Parks & Recreation 207-889-6913.',
+      sources: [ORONO_OBSERVER, ORONO_PARKS],
+    },
     {
       id: 'us-me-kennebunk-waterhouse-center',
       name: 'Waterhouse Center Ice Rink',
