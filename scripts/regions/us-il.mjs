@@ -1,5 +1,6 @@
-// Illinois: the Chicago Park District's six outdoor rinks plus the suburban
-// outdoor rinks the Sun-Times guide covers for the 2026-27 season.
+// Illinois: the Chicago Park District's six outdoor rinks, the suburban
+// outdoor rinks the Sun-Times guide covers for 2026-27, and (batch 2) the park
+// district rinks of Naperville, Rockford, Springfield and Aurora.
 //
 // `kind` is 'unknown' for most of these. None of the published pages says
 // whether the surface is refrigerated or flooded, and that matters to a skater
@@ -18,6 +19,88 @@ const SUNTIMES = {
   url: 'https://chicago.suntimes.com/things-to-do/2026/11/13/where-to-ice-skate-in-chicago-and-the-suburbs-2026',
   retrieved: RETRIEVED,
 };
+
+// Batch 2 (2026-11-22): downstate and the western suburbs, each from the
+// operator's own page.
+const READ_1122 = '2026-11-22';
+
+const NAPERVILLE = {
+  name: 'Naperville Park District — Winter Sports Facilities',
+  url: 'https://napervilleparks.org/wintersportsfacilities',
+  retrieved: READ_1122,
+};
+
+const ROCKFORD = {
+  name: 'Nicholas Conservatory & Gardens (Rockford Park District) — Eclipse Lagoon',
+  url: 'https://nicholasconservatory.com/lagoon',
+  retrieved: READ_1122,
+};
+
+const SPRINGFIELD = {
+  name: 'Springfield Park District — Outdoor Ice Skating',
+  url: 'https://www.springfieldparks.org/locations/80/outdoor-ice-skating/springfield/location-details',
+  retrieved: READ_1122,
+};
+
+const FVPD = {
+  name: 'Fox Valley Park District — Winter Recreation and Operations (posted 2025-12-02)',
+  url: 'https://www.foxvalleyparkdistrict.org/winter-recreation-and-operations/',
+  retrieved: READ_1122,
+};
+
+const NAPER_HOURS =
+  'Typically opens on or after Dec. 15, and only after 72 hours at 15°F or below. Green flag open, red flag closed; status on the Rainout Line, 630-883-4242, or napervilleparks.org/cancellations.';
+
+/** A Naperville Park District natural rink. The page gives no price. */
+function naperville({ slug, name, address, q, lights, sheets = 1, boards = 'none', stickAndPuck, notes }) {
+  return {
+    id: `us-il-naperville-${slug}`,
+    name,
+    address,
+    city: 'Naperville',
+    q: q ?? `${address}, Naperville, IL`,
+    // The page calls them "natural rinks that are dependent on weather conditions".
+    kind: 'natural',
+    sheets,
+    boards,
+    lights,
+    stick_and_puck: stickAndPuck,
+    cost: 'unknown',
+    season: { opens: '12-15', closes: '02-15' },
+    hours_note: NAPER_HOURS,
+    maintainer: 'district',
+    notes,
+    url: NAPERVILLE.url,
+    sources: [NAPERVILLE],
+    status: 'seasonal',
+  };
+}
+
+const SPRINGFIELD_HOURS =
+  'Park District staff check the ice; skating is allowed once the "No Skating" signs come down. Obey them when posted.';
+
+/** A Springfield Park District lagoon. No price, hours or amenities published. */
+function springfield({ slug, name, park, notes }) {
+  return {
+    id: `us-il-springfield-${slug}`,
+    name,
+    city: 'Springfield',
+    q: `${park}, Springfield, IL`,
+    kind: 'pond',
+    sheets: 1,
+    boards: 'none',
+    cost: 'unknown',
+    hours_note: SPRINGFIELD_HOURS,
+    maintainer: 'district',
+    notes,
+    url: SPRINGFIELD.url,
+    sources: [SPRINGFIELD],
+    status: 'seasonal',
+  };
+}
+
+const FVPD_NOTE =
+  'The Fox Valley Park District lays this rink out each December and waits for it to freeze. Informal and unsupervised; bring your own skates. The newest district page is from the 2025-26 season.';
 
 const CPD_FREE = 'Admission is free. Skate rental is $7, any age.';
 const CPD_REGISTER =
@@ -194,6 +277,144 @@ const records = [
     notes:
       'Refrigerated, so the ice holds when the weather will not — the park district says as much. Three acres at Watts Park, and a good beginner sheet.',
     sources: [SUNTIMES],
+    status: 'seasonal',
+  },
+
+  // ── Naperville ──
+  naperville({
+    slug: 'centennial-hockey',
+    name: 'Centennial Park Hockey Rinks',
+    address: '500 W. Jackson Ave.',
+    // The house number returns the whole of Jackson Ave.; ask for the park.
+    q: 'Centennial Park, Naperville, IL',
+    lights: true,
+    sheets: 2,
+    // The page's "two boarded rinks", the only Naperville ice where hockey and
+    // broomball are allowed.
+    boards: 'full',
+    stickAndPuck: true,
+    notes:
+      'The two boarded rinks at Centennial Park, the only place in the Naperville Park District where hockey and broomball are allowed. Lit until 10 pm by a push-button at the rink.',
+  }),
+  naperville({
+    slug: 'centennial-skate',
+    name: 'Centennial Park Free-Skate Rink',
+    address: '500 W. Jackson Ave.',
+    // The house number returns the whole of Jackson Ave.; ask for the park.
+    q: 'Centennial Park, Naperville, IL',
+    lights: true,
+    stickAndPuck: false,
+    notes: 'The third rink at Centennial Park, for free skating only: no sticks or pucks. Lit until 10 pm.',
+  }),
+  naperville({
+    slug: 'nike-sports-complex',
+    name: 'Nike Sports Complex Ice Rink',
+    address: '288 W. Diehl Rd.',
+    lights: true,
+    stickAndPuck: false,
+    notes: 'A lit Park District free-skating rink, open until 10 pm. No sticks or pucks — hockey is Centennial only.',
+  }),
+  naperville({
+    slug: 'wolfs-crossing',
+    name: "Wolf's Crossing Community Park Ice Rink",
+    address: "3252 Wolf's Crossing Rd.",
+    q: "Wolf's Crossing Community Park, Naperville, IL",
+    lights: true,
+    stickAndPuck: false,
+    notes: 'A lit Park District free-skating rink on the south side, open until 10 pm. No sticks or pucks.',
+  }),
+  naperville({
+    slug: 'gartner',
+    name: 'Gartner Park Ice Rink',
+    address: '524 W. Gartner Rd.',
+    lights: false,
+    stickAndPuck: false,
+    notes: 'The one unlit Park District rink; it closes an hour after sunset. No sticks or pucks.',
+  }),
+
+  // ── Rockford ──
+  {
+    id: 'us-il-rockford-eclipse-lagoon',
+    name: 'Eclipse Lagoon',
+    city: 'Rockford',
+    // The page gives no street address; ask for the conservatory it sits beside.
+    q: 'Nicholas Conservatory & Gardens, Rockford, IL',
+    kind: 'pond',
+    sheets: 1,
+    boards: 'none',
+    nets: true,
+    restrooms: true,
+    skate_rental: true,
+    pickup: true,
+    stick_and_puck: true,
+    cost: 'free',
+    cost_note: 'Skating and hockey are free. Skate rental is $5 inside the conservatory, Tuesday–Sunday daytime only.',
+    hours_note:
+      'Daily 9 am–10 pm once the ice is 4–5 inches thick; staff check it every day. Status: 815-987-8858 (press 9 after hours).',
+    maintainer: 'district',
+    phone: '815-987-8858',
+    notes:
+      'A 500-foot lagoon in Sinnissippi Gardens. Hockey is allowed on the north end only, with goals first come, first served; heated restrooms in the pavilion. Unsupervised.',
+    url: ROCKFORD.url,
+    sources: [ROCKFORD],
+    status: 'seasonal',
+  },
+
+  // ── Springfield ──
+  springfield({
+    slug: 'lincoln-park-lagoon',
+    name: 'Lincoln Park Lagoon',
+    park: 'Lincoln Park',
+    notes: 'One of three Park District lagoons opened for skating when the ice is safe. Nothing published about sticks or amenities.',
+  }),
+  springfield({
+    slug: 'southwind-park-lagoon',
+    name: 'Southwind Park Lagoon',
+    park: 'Southwind Park',
+    notes: 'One of three Park District lagoons opened for skating when the ice is safe. Nothing published about sticks or amenities.',
+  }),
+  springfield({
+    slug: 'washington-park-lagoon',
+    name: 'Washington Park Lower Lagoon',
+    park: 'Washington Park',
+    notes: 'The lower lagoon at Washington Park, opened for skating when the ice is safe. Nothing published about sticks or amenities.',
+  }),
+
+  // ── Aurora ──
+  {
+    id: 'us-il-aurora-eola',
+    name: 'Eola Community Center Ice Rink',
+    address: '555 S. Eola Rd.',
+    city: 'Aurora',
+    q: '555 S Eola Rd, Aurora, IL',
+    kind: 'unknown',
+    sheets: 1,
+    boards: 'none',
+    skate_rental: false,
+    cost: 'unknown',
+    hours_note: 'Green flag open, red flag closed; the district posts each rink\'s status online.',
+    maintainer: 'district',
+    notes: FVPD_NOTE,
+    url: FVPD.url,
+    sources: [FVPD],
+    status: 'seasonal',
+  },
+  {
+    id: 'us-il-aurora-prisco',
+    name: 'Prisco Community Center Ice Rink',
+    address: '100 W. Illinois Ave.',
+    city: 'Aurora',
+    q: '100 W Illinois Ave, Aurora, IL',
+    kind: 'unknown',
+    sheets: 1,
+    boards: 'none',
+    skate_rental: false,
+    cost: 'unknown',
+    hours_note: 'Green flag open, red flag closed; the district posts each rink\'s status online.',
+    maintainer: 'district',
+    notes: `In McCullough Park. ${FVPD_NOTE}`,
+    url: FVPD.url,
+    sources: [FVPD],
     status: 'seasonal',
   },
 ];

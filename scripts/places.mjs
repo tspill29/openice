@@ -74,6 +74,10 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'IL/Peoria':
+    'Checked 2026-11-22. The Peoria Park District Hockey & Skating page (peoriaparks.org/programs/hockey-skating/) lists only Owens Ice Center (1019 W. Lake Ave.), two indoor NHL sheets. The downtown PNC Winterfest outdoor rink by City Hall turns up only in 2015-2017 coverage; nothing current was found. Nothing to add.',
+  'IL/Champaign':
+    'Checked 2026-11-22. A search of champaignparks.org for "ice skating" returns no results. The University of Illinois Ice Arena (406 E. Armory Ave.) is indoor, and its own page calls it the only ice arena in Champaign-Urbana. Nothing to add.',
   'AK/Sitka':
     'Checked 2026-11-22. The City and Borough of Sitka Parks & Recreation page (cityofsitka.com/Government/City-Departments/Parks-Recreation) lists its parks and fields (Moller, Kimsham, Vilandre, Crescent, Pioneer, Swan Lake Peninsula, Whale Park, Turnaround Skate Park), the school buildings it rents and Blatchley Pool; none is an outdoor rink and the page does not mention ice skating. Nothing to add.',
   'AK/Juneau':
@@ -258,6 +262,10 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'IL/Naperville':
+    'The five Park District rinks are in. The Rink at Block 59, a private refrigerated rink, appears only in a naperville.com news story; no operator page was read. Checked 2026-11-22.',
+  'IL/Aurora':
+    'The two Fox Valley Park District rinks (Eola, Prisco) are in, but the newest district page is from Dec. 2, 2025; no 2026-27 notice yet. Oakhurst Forest Preserve, which Kane County is said to allow skating on, has not been read. Checked 2026-11-22.',
   'AK/Kenai':
     'Kenai Multi-Purpose Facility Ice Rink (9775 Kenai Spur Hwy) is sourced from the city page but parked in data/rinks/_pending.json: OpenStreetMap has no feature for it under any name tried (retried 2026-11-22), and the house number returns only the highway midpoint. Needs a geocodable venue name or an operator-published coordinate.',
   'AK/Eagle River':

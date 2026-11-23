@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 133,
-    "partial": 63,
-    "closed": 90,
-    "todo": 106,
-    "rinks": 287
+    "done": 135,
+    "partial": 65,
+    "closed": 92,
+    "todo": 100,
+    "rinks": 298
   },
   "targets": [
     {
@@ -740,16 +740,16 @@
       "key": "IL/Naperville",
       "region": "IL",
       "place": "Naperville",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 5,
+      "status": "partial",
+      "note": "The five Park District rinks are in. The Rink at Block 59, a private refrigerated rink, appears only in a naperville.com news story; no operator page was read. Checked 2026-11-22."
     },
     {
       "key": "IL/Rockford",
       "region": "IL",
       "place": "Rockford",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -765,32 +765,32 @@
       "region": "IL",
       "place": "Peoria",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The Peoria Park District Hockey & Skating page (peoriaparks.org/programs/hockey-skating/) lists only Owens Ice Center (1019 W. Lake Ave.), two indoor NHL sheets. The downtown PNC Winterfest outdoor rink by City Hall turns up only in 2015-2017 coverage; nothing current was found. Nothing to add."
     },
     {
       "key": "IL/Champaign",
       "region": "IL",
       "place": "Champaign",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. A search of champaignparks.org for \"ice skating\" returns no results. The University of Illinois Ice Arena (406 E. Armory Ave.) is indoor, and its own page calls it the only ice arena in Champaign-Urbana. Nothing to add."
     },
     {
       "key": "IL/Springfield",
       "region": "IL",
       "place": "Springfield",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 3,
+      "status": "done",
       "note": null
     },
     {
       "key": "IL/Aurora",
       "region": "IL",
       "place": "Aurora",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 2,
+      "status": "partial",
+      "note": "The two Fox Valley Park District rinks (Eola, Prisco) are in, but the newest district page is from Dec. 2, 2025; no 2026-27 notice yet. Oakhurst Forest Preserve, which Kane County is said to allow skating on, has not been read. Checked 2026-11-22."
     },
     {
       "key": "IL/Schaumburg",

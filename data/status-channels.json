@@ -817,6 +817,30 @@
       "source": "https://www.sunvalley.com/things-to-do/ice-skating/"
     },
     {
+      "id": "us-il-aurora-eola",
+      "name": "Eola Community Center Ice Rink",
+      "region": "IL",
+      "city": "Aurora",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"check the status\".",
+      "source": "https://www.foxvalleyparkdistrict.org/winter-recreation-and-operations/"
+    },
+    {
+      "id": "us-il-aurora-prisco",
+      "name": "Prisco Community Center Ice Rink",
+      "region": "IL",
+      "city": "Aurora",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"check the status\".",
+      "source": "https://www.foxvalleyparkdistrict.org/winter-recreation-and-operations/"
+    },
+    {
       "id": "us-il-chicago-gallagher",
       "name": "Gallagher Ice Rink",
       "region": "IL",
@@ -925,6 +949,78 @@
       "source": null
     },
     {
+      "id": "us-il-naperville-centennial-hockey",
+      "name": "Centennial Park Hockey Rinks",
+      "region": "IL",
+      "city": "Naperville",
+      "kind": "natural",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Rink Status\".",
+      "source": "https://napervilleparks.org/wintersportsfacilities"
+    },
+    {
+      "id": "us-il-naperville-centennial-skate",
+      "name": "Centennial Park Free-Skate Rink",
+      "region": "IL",
+      "city": "Naperville",
+      "kind": "natural",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Rink Status\".",
+      "source": "https://napervilleparks.org/wintersportsfacilities"
+    },
+    {
+      "id": "us-il-naperville-gartner",
+      "name": "Gartner Park Ice Rink",
+      "region": "IL",
+      "city": "Naperville",
+      "kind": "natural",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Rink Status\".",
+      "source": "https://napervilleparks.org/wintersportsfacilities"
+    },
+    {
+      "id": "us-il-naperville-nike-sports-complex",
+      "name": "Nike Sports Complex Ice Rink",
+      "region": "IL",
+      "city": "Naperville",
+      "kind": "natural",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Rink Status\".",
+      "source": "https://napervilleparks.org/wintersportsfacilities"
+    },
+    {
+      "id": "us-il-naperville-wolfs-crossing",
+      "name": "Wolf's Crossing Community Park Ice Rink",
+      "region": "IL",
+      "city": "Naperville",
+      "kind": "natural",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Rink Status\".",
+      "source": "https://napervilleparks.org/wintersportsfacilities"
+    },
+    {
+      "id": "us-il-rockford-eclipse-lagoon",
+      "name": "Eclipse Lagoon",
+      "region": "IL",
+      "city": "Rockford",
+      "kind": "pond",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://nicholasconservatory.com/lagoon"
+    },
+    {
       "id": "us-il-rosemont-wolves",
       "name": "Chicago Wolves Ice Rink",
       "region": "IL",
@@ -935,6 +1031,42 @@
       "verdict": "unknown",
       "why": "No operator page in the dataset, so nothing was checked. Not a finding either way.",
       "source": null
+    },
+    {
+      "id": "us-il-springfield-lincoln-park-lagoon",
+      "name": "Lincoln Park Lagoon",
+      "region": "IL",
+      "city": "Springfield",
+      "kind": "pond",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.springfieldparks.org/locations/80/outdoor-ice-skating/springfield/location-details"
+    },
+    {
+      "id": "us-il-springfield-southwind-park-lagoon",
+      "name": "Southwind Park Lagoon",
+      "region": "IL",
+      "city": "Springfield",
+      "kind": "pond",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.springfieldparks.org/locations/80/outdoor-ice-skating/springfield/location-details"
+    },
+    {
+      "id": "us-il-springfield-washington-park-lagoon",
+      "name": "Washington Park Lower Lagoon",
+      "region": "IL",
+      "city": "Springfield",
+      "kind": "pond",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.springfieldparks.org/locations/80/outdoor-ice-skating/springfield/location-details"
     },
     {
       "id": "us-in-carmel-ice-at-carter-green",
