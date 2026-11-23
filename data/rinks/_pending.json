@@ -588,6 +588,23 @@
       "blocked_on": "Geocoder returned nothing for \"Sam Davey Park, Eau Claire, Wisconsin\"."
     },
     {
+      "id": "us-wi-hayward-tot-lot",
+      "name": "Tot Lot Skating Rink",
+      "city": "Hayward",
+      "region": "WI",
+      "country": "US",
+      "kind": "flooded",
+      "blocked_on": "Not in OpenStreetMap under any name tried (\"Tot Lot, Hayward, Wisconsin\", \"Tot Lot Park, Hayward\", \"Tot Lot, Hayward, WI\"). The city gives only a corner, Fourth Street and Minnesota Avenue, which the geocoder cannot resolve. Needs a geocodable name or a street address.",
+      "notes": "The city floods the Tot Lot field each winter for public skating. Nothing published on boards, lights, a warming house, hours or price. City Hall 715-634-2311.",
+      "sources": [
+        {
+          "name": "City of Hayward — Parks (Tot Lot)",
+          "url": "https://cityofhaywardwi.gov/parks/",
+          "retrieved": "2026-11-23"
+        }
+      ]
+    },
+    {
       "id": "us-wi-stevens-point-east-oaks",
       "name": "East Oaks Park",
       "city": "Stevens Point",

@@ -1138,6 +1138,215 @@
       "status": "seasonal"
     },
     {
+      "id": "us-wi-middleton-esser-pond",
+      "name": "Esser Pond",
+      "kind": "flooded",
+      "lat": 43.09289,
+      "lon": -89.52267,
+      "city": "Middleton",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": false,
+      "restrooms": false,
+      "skate_rental": false,
+      "cost": "unknown",
+      "hours_note": "Park hours 5 am–10 pm. No rink hours or season dates published.",
+      "maintainer": "city",
+      "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
+      "notes": "Flooded and cleared by the city as the weather permits. No restrooms and no skate rental at any Middleton rink. Nothing published on boards, hockey, a warming house or price.",
+      "sources": [
+        {
+          "name": "City of Middleton — Parks, Facilities & Trails (Ice Rinks)",
+          "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-middleton-meadows",
+      "name": "Meadows Park",
+      "kind": "flooded",
+      "lat": 43.09156,
+      "lon": -89.49475,
+      "address": "6415 South Avenue",
+      "city": "Middleton",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "restrooms": false,
+      "skate_rental": false,
+      "cost": "unknown",
+      "hours_note": "Park hours 5 am–10 pm. No rink hours or season dates published.",
+      "maintainer": "city",
+      "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
+      "notes": "Flooded and cleared by the city as the weather permits. No restrooms and no skate rental at any Middleton rink. Nothing published on boards, hockey, a warming house or price.",
+      "sources": [
+        {
+          "name": "City of Middleton — Parks, Facilities & Trails (Ice Rinks)",
+          "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-middleton-middleton-hills-pond",
+      "name": "Middleton Hills Pond",
+      "kind": "flooded",
+      "lat": 43.11045,
+      "lon": -89.49769,
+      "address": "6867 Frank Lloyd Wright Avenue",
+      "city": "Middleton",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": false,
+      "restrooms": false,
+      "skate_rental": false,
+      "cost": "unknown",
+      "hours_note": "Park hours 5 am–10 pm. No rink hours or season dates published.",
+      "maintainer": "city",
+      "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
+      "notes": "Flooded and cleared by the city as the weather permits. No restrooms and no skate rental at any Middleton rink. Nothing published on boards, hockey, a warming house or price.",
+      "sources": [
+        {
+          "name": "City of Middleton — Parks, Facilities & Trails (Ice Rinks)",
+          "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-middleton-parkside-heights",
+      "name": "Parkside Heights Park",
+      "kind": "flooded",
+      "lat": 43.1094,
+      "lon": -89.50634,
+      "address": "3300 Northbrook Drive",
+      "city": "Middleton",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "restrooms": false,
+      "skate_rental": false,
+      "cost": "unknown",
+      "hours_note": "Park hours 5 am–10 pm. No rink hours or season dates published.",
+      "maintainer": "city",
+      "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
+      "notes": "Flooded and cleared by the city as the weather permits. No restrooms and no skate rental at any Middleton rink. Nothing published on boards, hockey, a warming house or price.",
+      "sources": [
+        {
+          "name": "City of Middleton — Parks, Facilities & Trails (Ice Rinks)",
+          "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-middleton-stricker-pond",
+      "name": "Stricker Pond",
+      "kind": "flooded",
+      "lat": 43.08678,
+      "lon": -89.50968,
+      "address": "7605 Voss Parkway",
+      "city": "Middleton",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": false,
+      "restrooms": false,
+      "skate_rental": false,
+      "cost": "unknown",
+      "hours_note": "Park hours 5 am–10 pm. No rink hours or season dates published.",
+      "maintainer": "city",
+      "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
+      "notes": "Flooded and cleared by the city as the weather permits. No restrooms and no skate rental at any Middleton rink. Nothing published on boards, hockey, a warming house or price.",
+      "sources": [
+        {
+          "name": "City of Middleton — Parks, Facilities & Trails (Ice Rinks)",
+          "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-middleton-tiedeman-pond",
+      "name": "Tiedeman Pond",
+      "kind": "flooded",
+      "lat": 43.09056,
+      "lon": -89.50394,
+      "address": "1500 N Gammon Road",
+      "city": "Middleton",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": false,
+      "restrooms": false,
+      "skate_rental": false,
+      "cost": "unknown",
+      "hours_note": "Park hours 5 am–10 pm. No rink hours or season dates published.",
+      "maintainer": "city",
+      "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
+      "notes": "Flooded and cleared by the city as the weather permits. No restrooms and no skate rental at any Middleton rink. Nothing published on boards, hockey, a warming house or price.",
+      "sources": [
+        {
+          "name": "City of Middleton — Parks, Facilities & Trails (Ice Rinks)",
+          "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-wi-milwaukee-red-arrow",
       "name": "Slice of Ice at Red Arrow Park",
       "kind": "unknown",
@@ -1166,6 +1375,39 @@
           "name": "Milwaukee County Parks — Slice of Ice opens for the season (press release)",
           "url": "https://urbanmilwaukee.com/pressrelease/milwaukee-county-parks-opens-slice-of-ice-at-red-arrow-park-for-2025-26-season/",
           "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-rhinelander-pioneer-park",
+      "name": "Pioneer Park",
+      "kind": "unknown",
+      "lat": 45.62983,
+      "lon": -89.40749,
+      "city": "Rhinelander",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "715-490-6841",
+      "url": "https://cms3.revize.com/revize/rhinelander/document_center/Parks%20Buildings%20&%20Grounds/2-Rhinelander_ORP_2023-2027-ADOPTED-Online.pdf",
+      "notes": "A winter skating rink with a restroom/warming room, in the Pioneer Park and Historical Complex on Oneida Avenue. The only city source is the adopted 2023-2027 outdoor recreation plan; no current-season page, hours or price.",
+      "sources": [
+        {
+          "name": "City of Rhinelander — Comprehensive Outdoor Recreation Plan 2023-2027 (Pioneer Park and Historical Complex)",
+          "url": "https://cms3.revize.com/revize/rhinelander/document_center/Parks%20Buildings%20&%20Grounds/2-Rhinelander_ORP_2023-2027-ADOPTED-Online.pdf",
+          "retrieved": "2026-11-23"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",
@@ -1239,6 +1481,124 @@
         {
           "name": "City of Stevens Point — Iverson Park Winter Sports Area",
           "url": "https://stevenspoint.com/163/Winter-Sports-Area",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-sun-prairie-renstone",
+      "name": "Renstone Park",
+      "kind": "unknown",
+      "lat": 43.19124,
+      "lon": -89.24131,
+      "address": "1695 Steven Street",
+      "city": "Sun Prairie",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Weather permitting, 10 am–9 pm; lights on until 9 pm. Conditions and closures are posted on the department’s Facebook page and Statusfy.",
+      "maintainer": "city",
+      "phone": "608-837-3449",
+      "url": "https://rec.cityofsunprairie.com/1893/Winter-Recreation",
+      "notes": "A free-skate rink (not a hockey rink) on a liner system. Nothing published on price, restrooms or rentals.",
+      "sources": [
+        {
+          "name": "City of Sun Prairie Parks, Recreation & Forestry — Winter Recreation",
+          "url": "https://rec.cityofsunprairie.com/1893/Winter-Recreation",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Sun Prairie — Rink Rangers",
+          "url": "https://rec.cityofsunprairie.com/1933/Rink-Rangers",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-sun-prairie-wetmore-east",
+      "name": "Wetmore Park Hockey Rink (East)",
+      "kind": "unknown",
+      "lat": 43.19,
+      "lon": -89.21323,
+      "address": "555 North Street",
+      "city": "Sun Prairie",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Weather permitting, 10 am–9 pm; lights on until 9 pm. Conditions and closures are posted on the department’s Facebook page and Statusfy. The Wetmore Park East shelter is a warming house in January and February, Wed–Fri 4–8 pm, Sat–Sun noon–4 pm, once the ice is skateable.",
+      "maintainer": "city",
+      "phone": "608-837-3449",
+      "url": "https://rec.cityofsunprairie.com/1893/Winter-Recreation",
+      "notes": "The city’s hockey rink. One Wetmore rink is lined and one is flooded bare ground; the city does not say which. No price published.",
+      "sources": [
+        {
+          "name": "City of Sun Prairie Parks, Recreation & Forestry — Winter Recreation",
+          "url": "https://rec.cityofsunprairie.com/1893/Winter-Recreation",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Sun Prairie — Rink Rangers",
+          "url": "https://rec.cityofsunprairie.com/1933/Rink-Rangers",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-sun-prairie-wetmore-west",
+      "name": "Wetmore Park Free-Skate Rink (West)",
+      "kind": "unknown",
+      "lat": 43.19,
+      "lon": -89.21323,
+      "address": "555 North Street",
+      "city": "Sun Prairie",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Weather permitting, 10 am–9 pm; lights on until 9 pm. Conditions and closures are posted on the department’s Facebook page and Statusfy. The warming house is the Wetmore Park East shelter in January and February.",
+      "maintainer": "city",
+      "phone": "608-837-3449",
+      "url": "https://rec.cityofsunprairie.com/1893/Winter-Recreation",
+      "notes": "A free-skate rink (not the hockey rink). One Wetmore rink is lined and one is flooded bare ground; the city does not say which. No price published.",
+      "sources": [
+        {
+          "name": "City of Sun Prairie Parks, Recreation & Forestry — Winter Recreation",
+          "url": "https://rec.cityofsunprairie.com/1893/Winter-Recreation",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Sun Prairie — Rink Rangers",
+          "url": "https://rec.cityofsunprairie.com/1933/Rink-Rangers",
           "retrieved": "2026-11-23"
         },
         {
@@ -1498,6 +1858,83 @@
         {
           "name": "City of Superior Parks, Recreation & Forestry — Outdoor Skating Rinks & Warming Sheds",
           "url": "https://www.superiorwi.gov/220/Outdoor-Skating-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-waukesha-buchner",
+      "name": "Buchner Park",
+      "kind": "unknown",
+      "lat": 43.00433,
+      "lon": -88.21594,
+      "city": "Waukesha",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": false,
+      "cost": "unknown",
+      "hours_note": "Park hours 6 am–10 pm. Weather closures on 262-522-9356.",
+      "maintainer": "city",
+      "phone": "262-522-9356",
+      "url": "https://www.waukesha-wi.gov/government/departments/ice-skating-rinks.php",
+      "notes": "Weather permitting; the rinks are not monitored. When read, the city page still said the rinks were \"closed for the season\", with no date, which looks like last winter’s notice. Nothing published on boards, lights, surface or price. The rink page gives 231 Oakland Avenue and the park page 223, so no address is recorded.",
+      "sources": [
+        {
+          "name": "City of Waukesha Parks, Recreation & Forestry — Ice Skating Rinks",
+          "url": "https://www.waukesha-wi.gov/government/departments/ice-skating-rinks.php",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Waukesha — Buchner Park",
+          "url": "https://www.waukesha-wi.gov/_T10_R23.php",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-wi-waukesha-lowell",
+      "name": "Lowell Park",
+      "kind": "unknown",
+      "lat": 43.01511,
+      "lon": -88.26292,
+      "address": "2201 Michigan Avenue",
+      "city": "Waukesha",
+      "region": "WI",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": false,
+      "cost": "unknown",
+      "hours_note": "Park hours 6 am–10 pm. Weather closures on 262-522-9356.",
+      "maintainer": "city",
+      "phone": "262-522-9356",
+      "url": "https://www.waukesha-wi.gov/government/departments/ice-skating-rinks.php",
+      "notes": "Weather permitting; the rinks are not monitored. When read, the city page still said the rinks were \"closed for the season\", with no date, which looks like last winter’s notice. Nothing published on boards, lights, surface or price. Parking at Lowell Elementary.",
+      "sources": [
+        {
+          "name": "City of Waukesha Parks, Recreation & Forestry — Ice Skating Rinks",
+          "url": "https://www.waukesha-wi.gov/government/departments/ice-skating-rinks.php",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Waukesha — Lowell Park",
+          "url": "https://www.waukesha-wi.gov/_T10_R43.php",
           "retrieved": "2026-11-23"
         },
         {

@@ -290,6 +290,8 @@ export const CLOSED = {
     'Checked 2026-11-23. The Village of Lake George site (villagelakegeorge.digitaltowpathny.gov) mentions no skating. The village’s Beach Road rink at Lights at the Lake is synthetic ice (lakegeorge.com tourism listing, 2024-25 season), so it is not ice. The Lake George Recreation Center listing names no rink. The nearby outdoor rinks (Warrensburg, Chestertown, Glens Falls Crandall Park) are in other towns.',
   'WI/Janesville':
     'Checked 2026-11-23. The city Parks General Information page (janesvillewi.gov/departments-services/public-works/parks-division/parks-general-information) says ice skating is available indoors at the Janesville Ice Arena (821 Beloit Ave.) during public skate hours and names no outdoor rink or pond. Search found no other city page with outdoor ice.',
+  'WI/Fond du Lac':
+    'Checked 2026-11-23. The city parks pages (fdl.wi.gov/parks, /parks/parks) list no ice rink, and the site search for rink, ice rink and skating turns up only the McDermott Park rink (Johnson St. at Coffman Ave.), which is synthetic ice: the city bid notice (fdl.wi.gov/administration/2024-029-mcdermott-park-synthetic-ice-rink, Jan. 2024) and the 2025-2029 outdoor recreation plan both call it a synthetic ice rink, so it does not belong in an ice dataset. The Lakeside Park master plan proposes another synthetic rink on Oven Island. Blue Line Family Ice Center is indoor.',
 };
 
 /** Places whose rinks are in the dataset but which are not finished. */
@@ -304,6 +306,12 @@ export const PARTIAL = {
     'No rink added. sheboyganwi.gov served a bot-verification page (HTTP 403) on 2026-11-23, so no parks page was read. Search over that site turned up only facility pages (Kiwanis, Evergreen, Voigt, Grace parks) with no ice listed in their snippets. The nearby Rochester Park rink is Sheboygan Falls, a different city; Blue Line Ice Arena is indoor.',
   'WI/Racine':
     'No rink added. Checked 2026-11-23: City of Racine Parks pages (cityofracinewi.gov park listings, Pershing Park) name no outdoor ice. The only outdoor rink found is the Downtown Racine Corporation rink on Monument Square, described in a Racine County Eye article from Jan. 2019 (updated Feb. 2020); racinedowntown.com search has nothing current, so it is not confirmed for 2026-27.',
+  'WI/Hayward':
+    'No rink added. The city parks page (cityofhaywardwi.gov/parks) says the Tot Lot field at Fourth St. and Minnesota Ave. is flooded for public skating; that rink is parked in data/rinks/_pending.json because OSM has no Tot Lot and the city gives only a corner. A Hayward Sports Center outdoor rink (10475 Sutliff Dr.) appears only in a Jan. 2025 Chamber guide; the Sports Center pages do not mention it, so it is not added. Checked 2026-11-23.',
+  'WI/Rhinelander':
+    'Pioneer Park is in, but its only city source is the adopted 2023-2027 outdoor recreation plan; the city parks pages (rhinelanderwi.us parks_and_facilities, pioneer_park) say nothing about a rink, and no 2026-27 season notice, hours or price was found. Confirm with Parks, Buildings & Grounds (715-490-6841). Checked 2026-11-23.',
+  'WI/Waukesha':
+    'Lowell and Buchner are in. The city rink page (waukesha-wi.gov/government/departments/ice-skating-rinks.php) still said both were "closed for the season" when read, undated, so nothing confirms the 2026-27 season yet. Recheck in December. Checked 2026-11-23.',
   'WI/Stevens Point':
     'Goerke and Iverson are in; East Oaks Park is parked (no geocode). The city rink table (stevenspoint.com/164) also lists a lighted, unstaffed "Downtown" rink but gives no location; tourism listings place it in the Mathias Mitchell Public Square (820 Main St.), but that page returned 403, so it is not added.',
   'CO/Steamboat Springs':

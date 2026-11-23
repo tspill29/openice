@@ -4657,6 +4657,78 @@
       "source": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating"
     },
     {
+      "id": "us-wi-middleton-esser-pond",
+      "name": "Esser Pond",
+      "region": "WI",
+      "city": "Middleton",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://cityofmiddleton.us/734/Parks-Facilities-Trails"
+    },
+    {
+      "id": "us-wi-middleton-meadows",
+      "name": "Meadows Park",
+      "region": "WI",
+      "city": "Middleton",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://cityofmiddleton.us/734/Parks-Facilities-Trails"
+    },
+    {
+      "id": "us-wi-middleton-middleton-hills-pond",
+      "name": "Middleton Hills Pond",
+      "region": "WI",
+      "city": "Middleton",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://cityofmiddleton.us/734/Parks-Facilities-Trails"
+    },
+    {
+      "id": "us-wi-middleton-parkside-heights",
+      "name": "Parkside Heights Park",
+      "region": "WI",
+      "city": "Middleton",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://cityofmiddleton.us/734/Parks-Facilities-Trails"
+    },
+    {
+      "id": "us-wi-middleton-stricker-pond",
+      "name": "Stricker Pond",
+      "region": "WI",
+      "city": "Middleton",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://cityofmiddleton.us/734/Parks-Facilities-Trails"
+    },
+    {
+      "id": "us-wi-middleton-tiedeman-pond",
+      "name": "Tiedeman Pond",
+      "region": "WI",
+      "city": "Middleton",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://cityofmiddleton.us/734/Parks-Facilities-Trails"
+    },
+    {
       "id": "us-wi-milwaukee-red-arrow",
       "name": "Slice of Ice at Red Arrow Park",
       "region": "WI",
@@ -4667,6 +4739,18 @@
       "verdict": "unknown",
       "why": "The operator page could not be read (HTTP 404).",
       "source": "https://county.milwaukee.gov/EN/Parks/Explore/Slice-of-Ice"
+    },
+    {
+      "id": "us-wi-rhinelander-pioneer-park",
+      "name": "Pioneer Park",
+      "region": "WI",
+      "city": "Rhinelander",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "The operator page could not be read (HTTP 406).",
+      "source": "https://cms3.revize.com/revize/rhinelander/document_center/Parks%20Buildings%20&%20Grounds/2-Rhinelander_ORP_2023-2027-ADOPTED-Online.pdf"
     },
     {
       "id": "us-wi-stevens-point-goerke",
@@ -4691,6 +4775,42 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://stevenspoint.com/164/Outdoor-Ice-Rinks"
+    },
+    {
+      "id": "us-wi-sun-prairie-renstone",
+      "name": "Renstone Park",
+      "region": "WI",
+      "city": "Sun Prairie",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "The rink's own record records a channel: \"Statusfy\".",
+      "source": "https://rec.cityofsunprairie.com/1893/Winter-Recreation"
+    },
+    {
+      "id": "us-wi-sun-prairie-wetmore-east",
+      "name": "Wetmore Park Hockey Rink (East)",
+      "region": "WI",
+      "city": "Sun Prairie",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "The rink's own record records a channel: \"Statusfy\".",
+      "source": "https://rec.cityofsunprairie.com/1893/Winter-Recreation"
+    },
+    {
+      "id": "us-wi-sun-prairie-wetmore-west",
+      "name": "Wetmore Park Free-Skate Rink (West)",
+      "region": "WI",
+      "city": "Sun Prairie",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "The rink's own record records a channel: \"Statusfy\".",
+      "source": "https://rec.cityofsunprairie.com/1893/Winter-Recreation"
     },
     {
       "id": "us-wi-superior-allouez",
@@ -4775,6 +4895,30 @@
       "verdict": "yes",
       "why": "Operator page says \"open for the season\".",
       "source": "https://www.superiorwi.gov/220/Outdoor-Skating-Rinks"
+    },
+    {
+      "id": "us-wi-waukesha-buchner",
+      "name": "Buchner Park",
+      "region": "WI",
+      "city": "Waukesha",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"closed for the season\".",
+      "source": "https://www.waukesha-wi.gov/government/departments/ice-skating-rinks.php"
+    },
+    {
+      "id": "us-wi-waukesha-lowell",
+      "name": "Lowell Park",
+      "region": "WI",
+      "city": "Waukesha",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"closed for the season\".",
+      "source": "https://www.waukesha-wi.gov/government/departments/ice-skating-rinks.php"
     },
     {
       "id": "us-wi-wausau-400-block",

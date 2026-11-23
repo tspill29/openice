@@ -531,11 +531,181 @@ const BATCH_3 = [
   }),
 ];
 
+// ---------------------------------------------------------------------------
+// Batch 4 (2026-11-23): Waukesha, Rhinelander, Hayward, Middleton and Sun
+// Prairie, each from the operator's own page read that day. Fond du Lac's only
+// outdoor rink is synthetic ice (see places.mjs CLOSED).
+const READ_4 = '2026-11-23';
+
+const WAUK = {
+  name: 'City of Waukesha Parks, Recreation & Forestry — Ice Skating Rinks',
+  url: 'https://www.waukesha-wi.gov/government/departments/ice-skating-rinks.php',
+  retrieved: READ_4,
+};
+const WAUK_LOWELL = {
+  name: 'City of Waukesha — Lowell Park',
+  url: 'https://www.waukesha-wi.gov/_T10_R43.php',
+  retrieved: READ_4,
+};
+const WAUK_BUCHNER = {
+  name: 'City of Waukesha — Buchner Park',
+  url: 'https://www.waukesha-wi.gov/_T10_R23.php',
+  retrieved: READ_4,
+};
+const RHI_ORP = {
+  name: 'City of Rhinelander — Comprehensive Outdoor Recreation Plan 2023-2027 (Pioneer Park and Historical Complex)',
+  url: 'https://cms3.revize.com/revize/rhinelander/document_center/Parks%20Buildings%20&%20Grounds/2-Rhinelander_ORP_2023-2027-ADOPTED-Online.pdf',
+  retrieved: READ_4,
+};
+const HAY = {
+  name: 'City of Hayward — Parks (Tot Lot)',
+  url: 'https://cityofhaywardwi.gov/parks/',
+  retrieved: READ_4,
+};
+const MID = {
+  name: 'City of Middleton — Parks, Facilities & Trails (Ice Rinks)',
+  url: 'https://cityofmiddleton.us/734/Parks-Facilities-Trails',
+  retrieved: READ_4,
+};
+const SPR = {
+  name: 'City of Sun Prairie Parks, Recreation & Forestry — Winter Recreation',
+  url: 'https://rec.cityofsunprairie.com/1893/Winter-Recreation',
+  retrieved: READ_4,
+};
+const SPR_RANGERS = {
+  name: 'City of Sun Prairie — Rink Rangers',
+  url: 'https://rec.cityofsunprairie.com/1933/Rink-Rangers',
+  retrieved: READ_4,
+};
+
+const WAUK_NOTE =
+  'Weather permitting; the rinks are not monitored. When read, the city page still said the rinks were "closed for the season", with no date, which looks like last winter’s notice. Nothing published on boards, lights, surface or price.';
+const MID_NOTE =
+  'Flooded and cleared by the city as the weather permits. No restrooms and no skate rental at any Middleton rink. Nothing published on boards, hockey, a warming house or price.';
+const SPR_HOURS =
+  'Weather permitting, 10 am–9 pm; lights on until 9 pm. Conditions and closures are posted on the department’s Facebook page and Statusfy.';
+
+function mid({ slug, name, address, q, lights }) {
+  return wi({
+    city: 'Middleton',
+    slug,
+    name,
+    ...(address ? { address } : {}),
+    q,
+    kind: 'flooded',
+    lights,
+    restrooms: false,
+    skate_rental: false,
+    hours_note: 'Park hours 5 am–10 pm. No rink hours or season dates published.',
+    notes: MID_NOTE,
+    sources: [MID],
+  });
+}
+
+const BATCH_4 = [
+  wi({
+    city: 'Waukesha',
+    slug: 'lowell',
+    name: 'Lowell Park',
+    address: '2201 Michigan Avenue',
+    q: 'Lowell Park, Waukesha, Wisconsin',
+    skate_rental: false,
+    phone: '262-522-9356',
+    hours_note: 'Park hours 6 am–10 pm. Weather closures on 262-522-9356.',
+    notes: `${WAUK_NOTE} Parking at Lowell Elementary.`,
+    sources: [WAUK, WAUK_LOWELL],
+  }),
+  wi({
+    city: 'Waukesha',
+    slug: 'buchner',
+    name: 'Buchner Park',
+    q: 'Buchner Park, Waukesha, Wisconsin',
+    skate_rental: false,
+    phone: '262-522-9356',
+    hours_note: 'Park hours 6 am–10 pm. Weather closures on 262-522-9356.',
+    notes: `${WAUK_NOTE} The rink page gives 231 Oakland Avenue and the park page 223, so no address is recorded.`,
+    sources: [WAUK, WAUK_BUCHNER],
+  }),
+
+  wi({
+    city: 'Rhinelander',
+    slug: 'pioneer-park',
+    name: 'Pioneer Park',
+    q: 'Pioneer Park, Rhinelander, Wisconsin',
+    warming_house: true,
+    restrooms: true,
+    phone: '715-490-6841',
+    notes:
+      'A winter skating rink with a restroom/warming room, in the Pioneer Park and Historical Complex on Oneida Avenue. The only city source is the adopted 2023-2027 outdoor recreation plan; no current-season page, hours or price.',
+    sources: [RHI_ORP],
+  }),
+
+  mid({ slug: 'parkside-heights', name: 'Parkside Heights Park', address: '3300 Northbrook Drive', q: 'Parkside Heights Park, Middleton, Wisconsin', lights: true }),
+  mid({ slug: 'meadows', name: 'Meadows Park', address: '6415 South Avenue', q: '6415 South Avenue, Middleton, Wisconsin', lights: true }),
+  mid({ slug: 'stricker-pond', name: 'Stricker Pond', address: '7605 Voss Parkway', q: 'Stricker Pond, Middleton, Wisconsin', lights: false }),
+  mid({ slug: 'tiedeman-pond', name: 'Tiedeman Pond', address: '1500 N Gammon Road', q: 'Tiedeman Pond, Middleton, Wisconsin', lights: false }),
+  mid({ slug: 'middleton-hills-pond', name: 'Middleton Hills Pond', address: '6867 Frank Lloyd Wright Avenue', q: '6867 Frank Lloyd Wright Avenue, Middleton, Wisconsin', lights: false }),
+  mid({ slug: 'esser-pond', name: 'Esser Pond', q: 'Esser Pond, Middleton, Wisconsin', lights: false }),
+
+  wi({
+    city: 'Sun Prairie',
+    slug: 'renstone',
+    name: 'Renstone Park',
+    address: '1695 Steven Street',
+    q: 'Renstone Park, Sun Prairie, Wisconsin',
+    lights: true,
+    phone: '608-837-3449',
+    hours_note: SPR_HOURS,
+    notes: 'A free-skate rink (not a hockey rink) on a liner system. Nothing published on price, restrooms or rentals.',
+    sources: [SPR, SPR_RANGERS],
+  }),
+  wi({
+    city: 'Sun Prairie',
+    slug: 'wetmore-east',
+    name: 'Wetmore Park Hockey Rink (East)',
+    address: '555 North Street',
+    q: 'Wetmore Park, Sun Prairie, Wisconsin',
+    boards: 'full',
+    lights: true,
+    warming_house: true,
+    phone: '608-837-3449',
+    hours_note: `${SPR_HOURS} The Wetmore Park East shelter is a warming house in January and February, Wed–Fri 4–8 pm, Sat–Sun noon–4 pm, once the ice is skateable.`,
+    notes: 'The city’s hockey rink. One Wetmore rink is lined and one is flooded bare ground; the city does not say which. No price published.',
+    sources: [SPR, SPR_RANGERS],
+  }),
+  wi({
+    city: 'Sun Prairie',
+    slug: 'wetmore-west',
+    name: 'Wetmore Park Free-Skate Rink (West)',
+    address: '555 North Street',
+    q: 'Wetmore Park, Sun Prairie, Wisconsin',
+    lights: true,
+    phone: '608-837-3449',
+    hours_note: `${SPR_HOURS} The warming house is the Wetmore Park East shelter in January and February.`,
+    notes: 'A free-skate rink (not the hockey rink). One Wetmore rink is lined and one is flooded bare ground; the city does not say which. No price published.',
+    sources: [SPR, SPR_RANGERS],
+  }),
+];
+
 export const region = {
   file: 'us-wi',
   region: 'WI',
   country: 'US',
   timezone: 'America/Chicago',
-  records: [...records, ...BATCH_2, ...BATCH_3],
-  pending: [],
+  records: [...records, ...BATCH_2, ...BATCH_3, ...BATCH_4],
+  pending: [
+    {
+      id: 'us-wi-hayward-tot-lot',
+      name: 'Tot Lot Skating Rink',
+      city: 'Hayward',
+      region: 'WI',
+      country: 'US',
+      kind: 'flooded',
+      blocked_on:
+        'Not in OpenStreetMap under any name tried ("Tot Lot, Hayward, Wisconsin", "Tot Lot Park, Hayward", "Tot Lot, Hayward, WI"). The city gives only a corner, Fourth Street and Minnesota Avenue, which the geocoder cannot resolve. Needs a geocodable name or a street address.',
+      notes:
+        'The city floods the Tot Lot field each winter for public skating. Nothing published on boards, lights, a warming house, hours or price. City Hall 715-634-2311.',
+      sources: [HAY],
+    },
+  ],
 };

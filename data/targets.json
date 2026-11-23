@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 159,
-    "partial": 97,
-    "closed": 108,
-    "todo": 28,
-    "rinks": 405
+    "done": 161,
+    "partial": 100,
+    "closed": 109,
+    "todo": 22,
+    "rinks": 417
   },
   "targets": [
     {
@@ -3020,48 +3020,48 @@
       "key": "WI/Waukesha",
       "region": "WI",
       "place": "Waukesha",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 2,
+      "status": "partial",
+      "note": "Lowell and Buchner are in. The city rink page (waukesha-wi.gov/government/departments/ice-skating-rinks.php) still said both were \"closed for the season\" when read, undated, so nothing confirms the 2026-27 season yet. Recheck in December. Checked 2026-11-23."
     },
     {
       "key": "WI/Fond du Lac",
       "region": "WI",
       "place": "Fond du Lac",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-23. The city parks pages (fdl.wi.gov/parks, /parks/parks) list no ice rink, and the site search for rink, ice rink and skating turns up only the McDermott Park rink (Johnson St. at Coffman Ave.), which is synthetic ice: the city bid notice (fdl.wi.gov/administration/2024-029-mcdermott-park-synthetic-ice-rink, Jan. 2024) and the 2025-2029 outdoor recreation plan both call it a synthetic ice rink, so it does not belong in an ice dataset. The Lakeside Park master plan proposes another synthetic rink on Oven Island. Blue Line Family Ice Center is indoor."
     },
     {
       "key": "WI/Rhinelander",
       "region": "WI",
       "place": "Rhinelander",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "Pioneer Park is in, but its only city source is the adopted 2023-2027 outdoor recreation plan; the city parks pages (rhinelanderwi.us parks_and_facilities, pioneer_park) say nothing about a rink, and no 2026-27 season notice, hours or price was found. Confirm with Parks, Buildings & Grounds (715-490-6841). Checked 2026-11-23."
     },
     {
       "key": "WI/Hayward",
       "region": "WI",
       "place": "Hayward",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city parks page (cityofhaywardwi.gov/parks) says the Tot Lot field at Fourth St. and Minnesota Ave. is flooded for public skating; that rink is parked in data/rinks/_pending.json because OSM has no Tot Lot and the city gives only a corner. A Hayward Sports Center outdoor rink (10475 Sutliff Dr.) appears only in a Jan. 2025 Chamber guide; the Sports Center pages do not mention it, so it is not added. Checked 2026-11-23."
     },
     {
       "key": "WI/Middleton",
       "region": "WI",
       "place": "Middleton",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 6,
+      "status": "done",
       "note": null
     },
     {
       "key": "WI/Sun Prairie",
       "region": "WI",
       "place": "Sun Prairie",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 3,
+      "status": "done",
       "note": null
     },
     {
