@@ -260,6 +260,12 @@ export const CLOSED = {
     'Checked 2026-11-22. The City of Havre Parks & Recreation page (ci.havre.mt.us/parks-recreation) lists 20 parks with a pool, ball fields, courts and trails, no ice. The Havre Ice Dome (2585 5th Ave. SE) is indoor, per its tourism listings; no city page mentions it.',
   'MT/Columbia Falls':
     'Checked 2026-11-22. The City of Columbia Falls home page, Regional Recreation page and Rivers Edge Park page (cityofcolumbiafalls.org/1246) mention no ice rink or skating; Rivers Edge has a fishing pond with no skating listed. No outdoor ice found.',
+  'NY/Ithaca':
+    'Checked 2026-11-23. The city rink is Cass Park Rink (701 Taughannock Blvd.). It opened in 1972 as open-air but was fully enclosed in 2022: the Friends of the Ithaca Youth Bureau page (friendsiyb.squarespace.com/cass) records its Nov. 5, 2022 re-opening "as an enclosed facility". The city facility page for the rink returned a 404. No other public outdoor ice found in Ithaca.',
+  'NY/Potsdam':
+    'Checked 2026-11-23. The village rink is Pine Street Arena, an indoor arena run by Potsdam Recreation (per NorthCountryNow schedule stories). The Village of Potsdam home page (villageofpotsdamny.gov) mentions no outdoor rink or skating. The nearby outdoor rinks found (Parishville, Madrid, Canton Pavilion) are in other towns.',
+  'NY/Plattsburgh':
+    'Checked 2026-11-23. The City of Plattsburgh Recreation page (cityofplattsburgh-ny.gov/node/1161) mentions no ice or skating. The city\'s resident ideas board (my.cityofplattsburgh-ny.gov/ideas/ice-rink) is a suggestion to revive a paved rink by the Oval gazebo that a resident says has not been used in decades. Public skating found is indoor (Ameri-Can North Sports Center, SUNY Plattsburgh Stafford Arena). The Town of Plattsburgh parks page did not render as text and was not read.',
 };
 
 /** Places whose rinks are in the dataset but which are not finished. */
@@ -405,4 +411,10 @@ export const PARTIAL = {
     'The Olympic speed skating oval is in. Mirror Lake skating and any village rinks were not checked. Checked 2026-11-21.',
   'NY/Albany':
     'Empire State Plaza (state-run) is in. City of Albany parks (e.g. Washington Park) were not checked. Checked 2026-11-21.',
+  'NY/Utica':
+    'No rink added. The city runs an outdoor rink on Memorial Parkway (220 Memorial Pkwy, per a Lite 98.7 listing), but the newest city page found is last season\'s release (cityofutica.com/newsroom/press-releases/2025/outdoor-ice-skating-rink-on-the-parkway-opens-friday-november-28-2025: opened Nov. 28, 2025, $5 skate, $5 rental). As read on 2026-11-23 the city newsroom has nothing for 2026-27. The city parks page lists an ice rink at the Val Bialas winter sports complex (Roscoe Conkling Park) without saying outdoor or indoor. Retry the newsroom after Thanksgiving. Checked 2026-11-23.',
+  'NY/Watertown':
+    'No rink added. Watertown Daily Times / NNY360 pieces from 2015-2019 describe an outdoor rink at Casey Park (124 Watertown St.), supervised by a park ranger when weather allows. No city page read mentions it: the Parks & Recreation FAQ (watertown-ny.gov/parksandrecFAQ) covers only the indoor Northern Credit Union Community Arena, and watertown-ny.gov/CaseyPark does not exist. Ask Parks & Rec (315-785-7775) or find a current city notice. Checked 2026-11-23.',
+  'NY/Saranac Lake':
+    'No rink added. The Civic Center (213 Ampersand Ave.) rink is indoor. Two outdoor rinks are mentioned only by non-operators: a volunteer-maintained rink behind the Civic Center softball field (Historic Saranac Lake wiki) and a Lake Flower rink in front of the waterfront lodge (saranaclake.com tourism story, 2023). The village Parks & Recreation page (saranaclakeny.gov/parks-recreation) lists no rink. Find a village, Civic Center or lodge page for either. Checked 2026-11-23.',
 };

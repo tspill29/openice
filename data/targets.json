@@ -2,9 +2,9 @@
   "summary": {
     "places": 392,
     "done": 138,
-    "partial": 72,
-    "closed": 93,
-    "todo": 89,
+    "partial": 75,
+    "closed": 96,
+    "todo": 83,
     "rinks": 305
   },
   "targets": [
@@ -2093,48 +2093,48 @@
       "region": "NY",
       "place": "Saranac Lake",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The Civic Center (213 Ampersand Ave.) rink is indoor. Two outdoor rinks are mentioned only by non-operators: a volunteer-maintained rink behind the Civic Center softball field (Historic Saranac Lake wiki) and a Lake Flower rink in front of the waterfront lodge (saranaclake.com tourism story, 2023). The village Parks & Recreation page (saranaclakeny.gov/parks-recreation) lists no rink. Find a village, Civic Center or lodge page for either. Checked 2026-11-23."
     },
     {
       "key": "NY/Potsdam",
       "region": "NY",
       "place": "Potsdam",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-23. The village rink is Pine Street Arena, an indoor arena run by Potsdam Recreation (per NorthCountryNow schedule stories). The Village of Potsdam home page (villageofpotsdamny.gov) mentions no outdoor rink or skating. The nearby outdoor rinks found (Parishville, Madrid, Canton Pavilion) are in other towns."
     },
     {
       "key": "NY/Watertown",
       "region": "NY",
       "place": "Watertown",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Watertown Daily Times / NNY360 pieces from 2015-2019 describe an outdoor rink at Casey Park (124 Watertown St.), supervised by a park ranger when weather allows. No city page read mentions it: the Parks & Recreation FAQ (watertown-ny.gov/parksandrecFAQ) covers only the indoor Northern Credit Union Community Arena, and watertown-ny.gov/CaseyPark does not exist. Ask Parks & Rec (315-785-7775) or find a current city notice. Checked 2026-11-23."
     },
     {
       "key": "NY/Utica",
       "region": "NY",
       "place": "Utica",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city runs an outdoor rink on Memorial Parkway (220 Memorial Pkwy, per a Lite 98.7 listing), but the newest city page found is last season's release (cityofutica.com/newsroom/press-releases/2025/outdoor-ice-skating-rink-on-the-parkway-opens-friday-november-28-2025: opened Nov. 28, 2025, $5 skate, $5 rental). As read on 2026-11-23 the city newsroom has nothing for 2026-27. The city parks page lists an ice rink at the Val Bialas winter sports complex (Roscoe Conkling Park) without saying outdoor or indoor. Retry the newsroom after Thanksgiving. Checked 2026-11-23."
     },
     {
       "key": "NY/Ithaca",
       "region": "NY",
       "place": "Ithaca",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-23. The city rink is Cass Park Rink (701 Taughannock Blvd.). It opened in 1972 as open-air but was fully enclosed in 2022: the Friends of the Ithaca Youth Bureau page (friendsiyb.squarespace.com/cass) records its Nov. 5, 2022 re-opening \"as an enclosed facility\". The city facility page for the rink returned a 404. No other public outdoor ice found in Ithaca."
     },
     {
       "key": "NY/Plattsburgh",
       "region": "NY",
       "place": "Plattsburgh",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-23. The City of Plattsburgh Recreation page (cityofplattsburgh-ny.gov/node/1161) mentions no ice or skating. The city's resident ideas board (my.cityofplattsburgh-ny.gov/ideas/ice-rink) is a suggestion to revive a paved rink by the Oval gazebo that a resident says has not been used in decades. Public skating found is indoor (Ameri-Can North Sports Center, SUNY Plattsburgh Stafford Arena). The Town of Plattsburgh parks page did not render as text and was not read."
     },
     {
       "key": "NY/Binghamton",
