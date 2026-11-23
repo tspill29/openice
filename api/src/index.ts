@@ -12,16 +12,13 @@
  */
 import snapshotMeta from './snapshot-meta.json';
 
-export interface Env {
-  DB: D1Database;
-  /** Condition photos. Not public: everything is served through /v1/photos/:key. */
-  PHOTOS: R2Bucket;
-  /** The published dataset. Separate from PHOTOS on purpose: the nightly photo
-   *  sweep deletes R2 objects it does not recognise, and would eat this. */
-  DATA: R2Bucket;
-  /** Comma-separated origins allowed to call this from a browser. The app doesn't need it. */
-  ALLOWED_ORIGINS?: string;
-}
+// `Env` is generated from wrangler.jsonc into worker-configuration.d.ts by
+// `npm run types`, and `npm run typecheck` fails if it is stale. It used to be
+// written out here as well, which is two copies of one list: a binding added to
+// the config and not here would type-check as missing, and worse, a comment here
+// could contradict the config. What each binding is for is explained in
+// wrangler.jsonc, next to the binding itself -- including why the dataset and
+// the photos are in separate buckets.
 
 /**
  * Counts and the etag — not the rinks.
@@ -239,7 +236,15 @@ async function listRinks(url: URL, env: Env): Promise<Response> {
   let box: number[] = [];
 
   if (near) {
-    const [latRaw, lonRaw] = near.split(',');
+    // Both halves must actually be there. `Number('')` is 0, not NaN, so a
+    // truncated coordinate -- "44.9," from a client that lost its longitude --
+    // used to pass this check as (44.9, 0) and quietly return rinks near the
+    // Gulf of Guinea instead of saying no.
+    const parts = near.split(',');
+    const [latRaw, lonRaw] = parts;
+    if (parts.length !== 2 || !latRaw?.trim() || !lonRaw?.trim()) {
+      throw new HttpError(400, 'near must be "lat,lon"');
+    }
     const lat = Number(latRaw);
     const lon = Number(lonRaw);
     if (!Number.isFinite(lat) || !Number.isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) {
@@ -610,7 +615,11 @@ async function route(request: Request, env: Env): Promise<Response> {
   if (path === '/v1/rinks' && method === 'GET') return listRinks(url, env);
   if (path === '/v1/submissions' && method === 'POST') return postSubmission(request, env);
 
-  if (path === '/v1/contributor-terms' && isRead) {
+  // Same family as `/` and `/v1/health`: a static JSON read. It answered a POST
+  // with 404 while those two answered 405, which tells a client its endpoint is
+  // wrong when really its method is.
+  if (path === '/v1/contributor-terms') {
+    if (!isRead) throw new HttpError(405, `${method} not allowed here`);
     return json({
       version: TERMS_VERSION,
       url: 'https://github.com/fjallout/openice/blob/main/data/CONTRIBUTOR-TERMS.md',

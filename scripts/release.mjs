@@ -26,6 +26,10 @@ function run(label, cmd, args, cwd) {
   execFileSync(cmd, args, { cwd, stdio: 'inherit', shell: process.platform === 'win32' });
 }
 
+// Tests before anything leaves the machine. The release used to validate the
+// dataset and then deploy whatever code happened to be in the tree.
+run('typecheck the Worker', 'npm', ['run', 'typecheck'], api);
+run('test the Worker', 'npm', ['test'], api);
 run('validate the dataset', 'npm', ['run', 'validate'], root);
 run('build the snapshot', 'npm', ['run', 'snapshot'], root);
 run('seed remote D1', 'npm', ['run', 'seed:remote'], api);

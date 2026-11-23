@@ -81,6 +81,39 @@ Two buckets, deliberately: `openice-photos` for user photos and `openice-data`
 for the dataset. The nightly cron deletes any photo it cannot tie to a visible
 condition report, and a shared bucket would mean it deleted the dataset.
 
+## Tests
+
+```powershell
+npm test
+```
+
+71 tests, run inside workerd with real D1 and R2 bindings rather than stubs
+(`@cloudflare/vitest-plugin`). That is deliberate: the two things that have
+actually bitten this Worker were SQL that local SQLite accepts and remote D1
+rejects, and an R2 object that was not there. A mock has an opinion about
+neither.
+
+`npm run release` runs these before it deploys anything.
+
+What they cover, and why those things and not others — each group exists because
+something in it broke or could break silently:
+
+| Group | The failure it is there to catch |
+|-------|----------------------------------|
+| `snapshot` | A deploy with no R2 object behind it (503), and the 304 that must not need R2 at all |
+| `rinks` | The SQL distance: true distance, ordering, radius, and the bind order under every filter |
+| `moderation` | A flagged report that stays readable, or a hidden report whose photo still serves |
+| `writes` | A write with no device id, a rating outside 1–5, a submission under terms we never showed |
+| `routing` | A wrong method answering 200, and the nightly sweep deleting the dataset |
+
+Storage is shared within a test file — this plugin version has no per-test reset
+and silently ignores a request for one — so the tests isolate themselves:
+`seedRinks` is idempotent and anything touching the per-hour write budgets uses
+a fresh device id, since the budget is keyed by device.
+
+`Env` is generated from `wrangler.jsonc` by `npm run types`; `npm run typecheck`
+fails if it has gone stale. Rerun it after changing a binding.
+
 ## Endpoints
 
 | Method | Path                       | Notes |

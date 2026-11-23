@@ -66,7 +66,7 @@ cd app; npm run typecheck; if ($?) { npm test }
 ```
 
 ```powershell
-cd api; npm run typecheck
+cd api; npm run typecheck; if ($?) { npm test }
 ```
 
 ## Where things are
