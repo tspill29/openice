@@ -63,12 +63,22 @@ export type Snapshot = {
   count: number;
   regions: string[];
   /**
-   * Interned values, present from version 2. A rink's pooled fields hold an
-   * index into these arrays; `src/data/rinks.ts` puts them back. Absent in
-   * version 1, where the rinks carry their values directly.
+   * How the bundle is packed. `src/data/rinks.ts` undoes all of it.
+   *
+   * - `pool` (v2+): repeated values, referenced from a rink by index.
+   * - `sourcePool` (v3+): each citation interned on its own; a rink's
+   *   `sources` is then a list of indices into this.
+   * - `columns` (v3+): the key names, hoisted out. Each rink is a row of
+   *   values in this order, with null where the rink has no such field.
+   *
+   * All three are absent in version 1, where the rinks carry their own values.
+   * The served copy at GET /v1/snapshot is always plain.
    */
   pool?: Record<string, unknown[]>;
-  rinks: Rink[];
+  sourcePool?: Source[];
+  columns?: string[];
+  /** Plain objects in v1/v2, rows of values in v3. */
+  rinks: Rink[] | unknown[];
 };
 
 export type Ice = 'great' | 'good' | 'fair' | 'rough' | 'unskateable' | 'no_ice';

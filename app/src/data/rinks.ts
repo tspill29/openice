@@ -10,25 +10,48 @@ import type { Rink, Snapshot } from './types';
 const data = snapshot as unknown as Snapshot;
 
 /**
- * The bundle interns its repeated values — one parks department page is the
- * source for every rink it runs — so those fields arrive as an index into a
- * pool. Rebuilding them costs one pass at startup and halves what ships and
- * what has to be parsed on a cold start.
+ * The bundle is packed, not plain. Three things happen to it, and this undoes
+ * all three in one pass at startup:
  *
- * Nothing downstream knows about this: `allRinks` is ordinary `Rink[]`.
+ *  - repeated values (notes, urls, hours) are stored once in a pool and
+ *    referenced by index, because one parks department page is the source for
+ *    every rink it runs;
+ *  - each citation is interned on its own, so two rinks sharing one source of
+ *    three still share it;
+ *  - the key names are gone, and each rink is a row against a shared column
+ *    list — `"country":` is ten bytes on every rink, and that was 22% of the
+ *    file.
+ *
+ * Together that is 55% off the plain form. Nothing downstream knows: `allRinks`
+ * is ordinary `Rink[]`.
+ *
+ * The column list travels with the data, so a field the builder starts using
+ * needs no change here. Older formats (plain rows, version 1 and 2) still load.
  */
 function rehydrate(raw: Snapshot): Rink[] {
-  if (!raw.pool) return raw.rinks as Rink[];
+  const pool = (raw.pool ?? {}) as Record<string, unknown[]>;
+  const sourcePool = raw.sourcePool;
+  const columns = raw.columns;
 
-  const pool = raw.pool as Record<string, unknown[]>;
-  const fields = Object.keys(pool);
+  return (raw.rinks as unknown[]).map((packed) => {
+    const rink: Record<string, unknown> = columns
+      ? Object.fromEntries(
+          (packed as unknown[])
+            .map((value, i) => [columns[i], value] as const)
+            // A null is a field this rink does not have, not a null value.
+            .filter(([, value]) => value !== null),
+        )
+      : { ...(packed as Record<string, unknown>) };
 
-  return (raw.rinks as unknown as Record<string, unknown>[]).map((packed) => {
-    const rink = { ...packed };
-    for (const field of fields) {
+    for (const field of Object.keys(pool)) {
       const index = rink[field];
       if (typeof index === 'number') rink[field] = pool[field][index];
     }
+
+    if (sourcePool && Array.isArray(rink.sources)) {
+      rink.sources = (rink.sources as number[]).map((i) => sourcePool[i]);
+    }
+
     return rink as unknown as Rink;
   });
 }

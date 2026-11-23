@@ -45,41 +45,77 @@ const snapshot = {
  * Chosen by measurement, not instinct: short enums like `kind` were left out
  * because the index costs about what the value does.
  */
-const POOLED = ['sources', 'notes', 'url', 'hours_note', 'cost_note', 'timezone'];
+/**
+ * Fields worth interning. These repeat hard: one parks department page is the
+ * source for every rink it runs, and the notes carry shared boilerplate.
+ *
+ * `sources` is handled separately and more finely. Interning whole source
+ * ARRAYS only helps when two rinks cite exactly the same set; interning each
+ * source OBJECT helps whenever they share even one, which at 399 rinks is 911
+ * citations drawn from 269 distinct pages.
+ */
+const POOLED = ['notes', 'url', 'hours_note', 'cost_note', 'timezone'];
 
-/** Replace repeated values with an index into a pool. Lossless; the app rebuilds it. */
-function intern(all) {
+/**
+ * Pack for the app: intern the repeated values, then drop the key names by
+ * writing each rink as a row against a shared column list.
+ *
+ * The key names were 22% of the file — `"country":` costs ten bytes on every
+ * rink forever. The column list is built from the data rather than written
+ * down here, so a field the builder starts using is packed automatically and
+ * there is no second list to keep in step with the first.
+ */
+function pack(all) {
   const pool = Object.fromEntries(POOLED.map((f) => [f, []]));
   const seen = Object.fromEntries(POOLED.map((f) => [f, new Map()]));
+  const sourcePool = [];
+  const sourceSeen = new Map();
 
-  const packed = all.map((rink) => {
-    const copy = { ...rink };
-    for (const field of POOLED) {
-      if (!(field in copy)) continue;
-      const key = JSON.stringify(copy[field]);
-      let index = seen[field].get(key);
-      if (index === undefined) {
-        index = pool[field].length;
-        pool[field].push(copy[field]);
-        seen[field].set(key, index);
-      }
-      copy[field] = index;
+  const columns = [];
+  for (const rink of all) for (const key of Object.keys(rink)) {
+    if (!columns.includes(key)) columns.push(key);
+  }
+
+  const intern = (field, value) => {
+    const key = JSON.stringify(value);
+    let index = seen[field].get(key);
+    if (index === undefined) {
+      index = pool[field].length;
+      pool[field].push(value);
+      seen[field].set(key, index);
     }
-    return copy;
+    return index;
+  };
+
+  const rows = all.map((rink) => {
+    const copy = { ...rink };
+    copy.sources = rink.sources.map((source) => {
+      const key = JSON.stringify(source);
+      let index = sourceSeen.get(key);
+      if (index === undefined) {
+        index = sourcePool.length;
+        sourcePool.push(source);
+        sourceSeen.set(key, index);
+      }
+      return index;
+    });
+    for (const field of POOLED) if (field in copy) copy[field] = intern(field, copy[field]);
+    // null, not undefined: JSON drops undefined and the row would lose its shape.
+    return columns.map((c) => (c in copy ? copy[c] : null));
   });
 
-  return { pool, packed };
+  return { columns, pool, sourcePool, rows };
 }
 
 for (const target of targets) {
   if (!existsSync(dirname(target))) mkdirSync(dirname(target), { recursive: true });
 }
 
-const { pool, packed } = intern(rinks);
+const { columns, pool, sourcePool, rows } = pack(rinks);
 
-// The app's copy is interned and minified: it is parsed on every cold start and
+// The app's copy is packed and minified: it is parsed on every cold start and
 // counts against the download size, and nobody reads it by hand.
-const bundled = JSON.stringify({ ...snapshot, version: 2, pool, rinks: packed });
+const bundled = JSON.stringify({ ...snapshot, version: 3, columns, pool, sourcePool, rinks: rows });
 
 // The Worker's copy stays plain. GET /v1/snapshot is a public format for an open
 // dataset, so it should be readable without knowing our packing scheme, and it is
@@ -91,7 +127,7 @@ writeFileSync(targets[1], served + '\n');
 
 const plain = JSON.stringify(snapshot, null, 2).length;
 const saved = ((1 - bundled.length / plain) * 100).toFixed(0);
-console.log(`snapshot etag ${etag}: ${rinks.length} rinks across ${snapshot.regions.join(', ')}`);
-console.log(`  bundle  ${(bundled.length / 1024).toFixed(0)} KB  (${saved}% off the plain form)`);
+console.log(`snapshot etag ${etag}: ${rinks.length} rinks across ${snapshot.regions.length} regions`);
+console.log(`  bundle  ${(bundled.length / 1024).toFixed(0)} KB  (${saved}% off the plain form, ${columns.length} columns, ${sourcePool.length} distinct sources)`);
 console.log(`  served  ${(served.length / 1024).toFixed(0)} KB  plain, gzipped on the wire`);
 for (const t of targets) console.log(`  -> ${t.replace(root, '.')}`);
