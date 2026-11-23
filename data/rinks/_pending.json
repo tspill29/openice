@@ -290,6 +290,82 @@
       "blocked_on": "The address \"12650 Parc Drive, Burnsville\" returns only the Parc Drive midpoint; \"Terrace Oaks East Park\" returns nothing; \"Terrace Oaks East\" returns a trail (\"Main Loop\") inside a large nature park, not the rink. Needs the rink’s spot in the park."
     },
     {
+      "id": "us-mn-hibbing-brooklyn",
+      "name": "Brooklyn Rink",
+      "address": "14th Ave E & 16th St",
+      "city": "Hibbing",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": false,
+      "cost": "free",
+      "hours_note": "Maintained and open to the public November–March.",
+      "maintainer": "city",
+      "notes": "No building access or concessions at this site.",
+      "sources": [
+        {
+          "name": "City of Hibbing Parks & Recreation — Winter",
+          "url": "https://hibbingmn.gov/472/Winter",
+          "retrieved": "2026-11-23"
+        }
+      ],
+      "region": "MN",
+      "country": "US",
+      "blocked_on": "The city gives only an intersection, \"14th Ave E & 16th St\"; that returns the East 16th Street midpoint, not the rink."
+    },
+    {
+      "id": "us-mn-hibbing-bryan-lake",
+      "name": "Bryan Lake (Jefferson) Rink",
+      "address": "19th Ave E & 28th St",
+      "city": "Hibbing",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Maintained and open to the public November–March.",
+      "maintainer": "city",
+      "notes": "A small staffed building for putting on skates; no concessions.",
+      "sources": [
+        {
+          "name": "City of Hibbing Parks & Recreation — Winter",
+          "url": "https://hibbingmn.gov/472/Winter",
+          "retrieved": "2026-11-23"
+        }
+      ],
+      "region": "MN",
+      "country": "US",
+      "blocked_on": "The city gives only an intersection, \"19th Ave E & 28th St\"; that returns nothing. \"Bryan Lake, Hibbing\" returns the centroid of the lake, which is not necessarily where the rink is."
+    },
+    {
+      "id": "us-mn-hibbing-greenhaven",
+      "name": "Greenhaven Rinks",
+      "address": "625 E 37th St",
+      "city": "Hibbing",
+      "kind": "unknown",
+      "sheets": 3,
+      "boards": "full",
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Maintained and open to the public November–March.",
+      "maintainer": "city",
+      "notes": "Two hockey rinks and an open skating area. Warming shack Mon–Fri 3–9 pm, Sat–Sun noon–9 pm; concessions.",
+      "sources": [
+        {
+          "name": "City of Hibbing Parks & Recreation — Winter",
+          "url": "https://hibbingmn.gov/472/Winter",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Hibbing — Greenhaven Playground facility page",
+          "url": "https://hibbingmn.gov/Facilities/Facility/Details/Greenhaven-Playground-8",
+          "retrieved": "2026-11-23"
+        }
+      ],
+      "region": "MN",
+      "country": "US",
+      "blocked_on": "The two city pages disagree on where it is: the Winter page lists \"Greenhaven Rink, 625 E 37th St\" (the address the 2025 rec guide gives Cobb Cook Park), while the Greenhaven Playground facility page gives 400 East 23rd Street. Needs the city to say which site has the rinks."
+    },
+    {
       "id": "us-mn-minnetonka-boulder-creek",
       "name": "Boulder Creek Park Rink",
       "address": "5948 Stoneybrook Road",
@@ -316,6 +392,77 @@
       "region": "MN",
       "country": "US",
       "blocked_on": "The address \"5948 Stoneybrook Road, Minnetonka\" returns nothing; \"Boulder Creek Park\" returns nothing; \"Boulder Creek, Minnetonka\" returns Boulder Creek Drive, a street, not the park."
+    },
+    {
+      "id": "us-mn-moorhead-davy-memorial",
+      "name": "Davy Memorial Park Rink",
+      "city": "Moorhead",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "2026-27 rink hours: Mon–Fri 4–8 pm, Sat–Sun 1–8 pm; Dec. 23–31, Jan. 18 and Feb. 15 1–8 pm; closed Dec. 24, 25 and Jan. 1. Closed at −10°F, wind chill −30, or unsafe ice.",
+      "maintainer": "city",
+      "phone": "218-299-5340",
+      "notes": "A general skating rink. The cabin is used as a warming house for events only.",
+      "sources": [
+        {
+          "name": "City of Moorhead Parks & Rec — Winter Activities",
+          "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+          "retrieved": "2026-11-23"
+        }
+      ],
+      "region": "MN",
+      "country": "US",
+      "blocked_on": "The city page gives no address, only a map pin. \"W.H. Davy Memorial Park, Moorhead, Minnesota\" and \"Davy Memorial Park, Moorhead\" both return nothing."
+    },
+    {
+      "id": "us-mn-moorhead-riverview-estates",
+      "name": "Riverview Estates Park Rink",
+      "city": "Moorhead",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "2026-27 rink and warming house hours: Mon–Fri 4–8 pm, Sat–Sun 1–8 pm; Dec. 23–31, Jan. 18 and Feb. 15 1–8 pm; closed Dec. 24, 25 and Jan. 1. Closed at −10°F, wind chill −30, or unsafe ice.",
+      "maintainer": "city",
+      "phone": "218-299-5340",
+      "notes": "An outdoor rink with a warming house and lights. The city does not say which are hockey rinks.",
+      "sources": [
+        {
+          "name": "City of Moorhead Parks & Rec — Winter Activities",
+          "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+          "retrieved": "2026-11-23"
+        }
+      ],
+      "region": "MN",
+      "country": "US",
+      "blocked_on": "The city page gives no address, only a map pin. \"Riverview Estates Park, Moorhead, Minnesota\" and \"Riverview Estates Park, Moorhead\" both return nothing."
+    },
+    {
+      "id": "us-mn-moorhead-voll",
+      "name": "Voll Park Rink",
+      "city": "Moorhead",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "2026-27 rink hours: Mon–Fri 4–8 pm, Sat–Sun 1–8 pm; Dec. 23–31, Jan. 18 and Feb. 15 1–8 pm; closed Dec. 24, 25 and Jan. 1. Closed at −10°F, wind chill −30, or unsafe ice.",
+      "maintainer": "city",
+      "phone": "218-299-5340",
+      "notes": "A general skating rink; no warming house listed.",
+      "sources": [
+        {
+          "name": "City of Moorhead Parks & Rec — Winter Activities",
+          "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+          "retrieved": "2026-11-23"
+        }
+      ],
+      "region": "MN",
+      "country": "US",
+      "blocked_on": "The city page gives no address, only a map pin. \"Voll Park, Moorhead, Minnesota\" and \"Voll Park, Moorhead\" both return nothing."
     },
     {
       "id": "us-mt-butte-centerville-park",

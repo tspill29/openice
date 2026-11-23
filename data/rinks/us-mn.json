@@ -1873,6 +1873,258 @@
       "status": "seasonal"
     },
     {
+      "id": "us-mn-hopkins-burnes",
+      "name": "Burnes Park Skating Rink",
+      "kind": "unknown",
+      "lat": 44.92877,
+      "lon": -93.40354,
+      "address": "301 2nd Street North",
+      "city": "Hopkins",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19"
+      },
+      "hours_note": "Joint Hopkins–Minnetonka program: 2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "maintainer": "city",
+      "phone": "952-548-6379",
+      "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
+      "notes": "An open skating rink with a warming house; the city lists no hockey rink here.",
+      "sources": [
+        {
+          "name": "City of Hopkins — Ice Skating Rinks",
+          "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Minnetonka — Outdoor Ice Rinks",
+          "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-hopkins-central",
+      "name": "Central Park Rinks",
+      "kind": "unknown",
+      "lat": 44.92102,
+      "lon": -93.41916,
+      "address": "11000 Excelsior Boulevard",
+      "city": "Hopkins",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19"
+      },
+      "hours_note": "Joint Hopkins–Minnetonka program: 2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "maintainer": "city",
+      "phone": "952-548-6379",
+      "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
+      "notes": "An open skating rink and a hockey rink, with a warming house.",
+      "sources": [
+        {
+          "name": "City of Hopkins — Ice Skating Rinks",
+          "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Minnetonka — Outdoor Ice Rinks",
+          "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-hopkins-harley-hopkins",
+      "name": "Harley Hopkins Park Rinks",
+      "kind": "unknown",
+      "lat": 44.92137,
+      "lon": -93.39462,
+      "address": "108 Jackson Avenue South",
+      "city": "Hopkins",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19"
+      },
+      "hours_note": "Joint Hopkins–Minnetonka program: 2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "maintainer": "city",
+      "phone": "952-548-6379",
+      "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
+      "notes": "An open skating rink and a hockey rink, with a warming house.",
+      "sources": [
+        {
+          "name": "City of Hopkins — Ice Skating Rinks",
+          "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Minnetonka — Outdoor Ice Rinks",
+          "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-hopkins-interlachen",
+      "name": "Interlachen Park Rinks",
+      "kind": "unknown",
+      "lat": 44.92184,
+      "lon": -93.37836,
+      "address": "230 Homedale Road",
+      "city": "Hopkins",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19"
+      },
+      "hours_note": "Joint Hopkins–Minnetonka program: 2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "maintainer": "city",
+      "phone": "952-548-6379",
+      "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
+      "notes": "An open skating rink and a hockey rink, with a warming house.",
+      "sources": [
+        {
+          "name": "City of Hopkins — Ice Skating Rinks",
+          "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Minnetonka — Outdoor Ice Rinks",
+          "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-hopkins-oakes",
+      "name": "Oakes Park Skating Rink",
+      "kind": "unknown",
+      "lat": 44.93135,
+      "lon": -93.39051,
+      "address": "900 Lake Street Northeast",
+      "city": "Hopkins",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19"
+      },
+      "hours_note": "Joint Hopkins–Minnetonka program: 2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "maintainer": "city",
+      "phone": "952-548-6379",
+      "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
+      "notes": "An open skating rink with a warming house; the city lists no hockey rink here.",
+      "sources": [
+        {
+          "name": "City of Hopkins — Ice Skating Rinks",
+          "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Minnetonka — Outdoor Ice Rinks",
+          "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-hopkins-valley",
+      "name": "Valley Park Rinks",
+      "kind": "unknown",
+      "lat": 44.90897,
+      "lon": -93.40273,
+      "address": "700 8th Street South",
+      "city": "Hopkins",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-19"
+      },
+      "hours_note": "Joint Hopkins–Minnetonka program: 2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "maintainer": "city",
+      "phone": "952-548-6379",
+      "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
+      "notes": "An open skating rink and a hockey rink, with a warming house.",
+      "sources": [
+        {
+          "name": "City of Hopkins — Ice Skating Rinks",
+          "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Minnetonka — Outdoor Ice Rinks",
+          "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-mn-maple-grove-boundary-creek",
       "name": "Boundary Creek Park Rinks",
       "kind": "unknown",
@@ -3122,6 +3374,494 @@
       "status": "seasonal"
     },
     {
+      "id": "us-mn-moorhead-alm",
+      "name": "Alm Park Rink",
+      "kind": "unknown",
+      "lat": 46.8609,
+      "lon": -96.77866,
+      "city": "Moorhead",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "2026-27 rink hours: Mon–Fri 4–8 pm, Sat–Sun 1–8 pm; Dec. 23–31, Jan. 18 and Feb. 15 1–8 pm; closed Dec. 24, 25 and Jan. 1. Closed at −10°F, wind chill −30, or unsafe ice.",
+      "maintainer": "city",
+      "phone": "218-299-5340",
+      "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+      "notes": "A lighted general skating rink; no warming house listed.",
+      "sources": [
+        {
+          "name": "City of Moorhead Parks & Rec — Winter Activities",
+          "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-moorhead-hansmann",
+      "name": "Hansmann Park Rink",
+      "kind": "unknown",
+      "lat": 46.88828,
+      "lon": -96.75834,
+      "city": "Moorhead",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "2026-27 rink and warming house hours: Mon–Fri 4–8 pm, Sat–Sun 1–8 pm; Dec. 23–31, Jan. 18 and Feb. 15 1–8 pm; closed Dec. 24, 25 and Jan. 1. Closed at −10°F, wind chill −30, or unsafe ice.",
+      "maintainer": "city",
+      "phone": "218-299-5340",
+      "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+      "notes": "An outdoor rink with a warming house and lights. The city does not say which are hockey rinks.",
+      "sources": [
+        {
+          "name": "City of Moorhead Parks & Rec — Winter Activities",
+          "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-moorhead-lamb",
+      "name": "Lamb Park Rink",
+      "kind": "unknown",
+      "lat": 46.86109,
+      "lon": -96.75892,
+      "city": "Moorhead",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "2026-27 rink and warming house hours: Mon–Fri 4–8 pm, Sat–Sun 1–8 pm; Dec. 23–31, Jan. 18 and Feb. 15 1–8 pm; closed Dec. 24, 25 and Jan. 1. Closed at −10°F, wind chill −30, or unsafe ice.",
+      "maintainer": "city",
+      "phone": "218-299-5340",
+      "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+      "notes": "An outdoor rink with a warming house and lights. The city does not say which are hockey rinks.",
+      "sources": [
+        {
+          "name": "City of Moorhead Parks & Rec — Winter Activities",
+          "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-moorhead-morningside",
+      "name": "Morningside Park Rink",
+      "kind": "unknown",
+      "lat": 46.8684,
+      "lon": -96.74447,
+      "city": "Moorhead",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "2026-27 rink and warming house hours: Mon–Fri 4–8 pm, Sat–Sun 1–8 pm; Dec. 23–31, Jan. 18 and Feb. 15 1–8 pm; closed Dec. 24, 25 and Jan. 1. Closed at −10°F, wind chill −30, or unsafe ice.",
+      "maintainer": "city",
+      "phone": "218-299-5340",
+      "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+      "notes": "An outdoor rink with a warming house and lights. The city does not say which are hockey rinks.",
+      "sources": [
+        {
+          "name": "City of Moorhead Parks & Rec — Winter Activities",
+          "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-moorhead-ridgewood",
+      "name": "Ridgewood Park Rink",
+      "kind": "unknown",
+      "lat": 46.85717,
+      "lon": -96.72987,
+      "city": "Moorhead",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "2026-27 rink and warming house hours: Mon–Fri 4–8 pm, Sat–Sun 1–8 pm; Dec. 23–31, Jan. 18 and Feb. 15 1–8 pm; closed Dec. 24, 25 and Jan. 1. Closed at −10°F, wind chill −30, or unsafe ice.",
+      "maintainer": "city",
+      "phone": "218-299-5340",
+      "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+      "notes": "An outdoor rink with a warming house and lights. The city does not say which are hockey rinks.",
+      "sources": [
+        {
+          "name": "City of Moorhead Parks & Rec — Winter Activities",
+          "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-moorhead-south",
+      "name": "South Park Rink",
+      "kind": "unknown",
+      "lat": 46.85406,
+      "lon": -96.75797,
+      "city": "Moorhead",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "2026-27 rink and warming house hours: Mon–Fri 4–8 pm, Sat–Sun 1–8 pm; Dec. 23–31, Jan. 18 and Feb. 15 1–8 pm; closed Dec. 24, 25 and Jan. 1. Closed at −10°F, wind chill −30, or unsafe ice.",
+      "maintainer": "city",
+      "phone": "218-299-5340",
+      "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+      "notes": "An outdoor rink with a warming house and lights. The city does not say which are hockey rinks.",
+      "sources": [
+        {
+          "name": "City of Moorhead Parks & Rec — Winter Activities",
+          "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-moorhead-stonemill",
+      "name": "Trails at Stonemill Park Rinks",
+      "kind": "unknown",
+      "lat": 46.82747,
+      "lon": -96.76669,
+      "city": "Moorhead",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "2026-27 rink hours: Mon–Fri 4–8 pm, Sat–Sun 1–8 pm; Dec. 23–31, Jan. 18 and Feb. 15 1–8 pm; closed Dec. 24, 25 and Jan. 1. Closed at −10°F, wind chill −30, or unsafe ice.",
+      "maintainer": "city",
+      "phone": "218-299-5340",
+      "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+      "notes": "A lighted general rink and a hockey rink; no warming house listed.",
+      "sources": [
+        {
+          "name": "City of Moorhead Parks & Rec — Winter Activities",
+          "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-moorhead-village-green",
+      "name": "Village Green Park Rink",
+      "kind": "unknown",
+      "lat": 46.84185,
+      "lon": -96.74176,
+      "city": "Moorhead",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "2026-27 rink and warming house hours: Mon–Fri 4–8 pm, Sat–Sun 1–8 pm; Dec. 23–31, Jan. 18 and Feb. 15 1–8 pm; closed Dec. 24, 25 and Jan. 1. Closed at −10°F, wind chill −30, or unsafe ice.",
+      "maintainer": "city",
+      "phone": "218-299-5340",
+      "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+      "notes": "An outdoor rink with a warming house and lights. The city does not say which are hockey rinks.",
+      "sources": [
+        {
+          "name": "City of Moorhead Parks & Rec — Winter Activities",
+          "url": "https://www.moorheadmn.gov/parks-rec/winter-activities/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-roseville-acorn",
+      "name": "Acorn Park Rinks",
+      "kind": "unknown",
+      "lat": 45.01945,
+      "lon": -93.11221,
+      "address": "286 West County Road C",
+      "city": "Roseville",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming house, as posted for last season (the page still carries the Feb. 13 closure): holidays Dec. 20–Jan. 4 noon–8 pm (noon–4 pm Dec. 31; closed Dec. 24, 25 and Jan. 1); then Mon, Wed, Fri 4:30–8:30 pm, Sat noon–8 pm, Sun 1–7 pm. Closed in blizzard warnings, at −15°F or wind chill −25.",
+      "maintainer": "city",
+      "phone": "651-792-7006",
+      "url": "https://www.cityofroseville.com/1433/Neighborhood-Ice-Rinks",
+      "notes": "A hockey rink and a pleasure rink with a warming house. User-operated push-button rink lights.",
+      "sources": [
+        {
+          "name": "City of Roseville — Neighborhood Ice Rinks",
+          "url": "https://www.cityofroseville.com/1433/Neighborhood-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-roseville-autumn-grove",
+      "name": "Autumn Grove Park Rinks",
+      "kind": "unknown",
+      "lat": 45.03155,
+      "lon": -93.15799,
+      "address": "1395 Lydia Avenue West",
+      "city": "Roseville",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming house, as posted for last season (the page still carries the Feb. 13 closure): holidays Dec. 20–Jan. 4 noon–8 pm (noon–4 pm Dec. 31; closed Dec. 24, 25 and Jan. 1); then Mon, Thu, Fri 4:30–8:30 pm, Sat noon–8 pm, Sun 1–7 pm. Closed in blizzard warnings, at −15°F or wind chill −25.",
+      "maintainer": "city",
+      "phone": "651-792-7006",
+      "url": "https://www.cityofroseville.com/1433/Neighborhood-Ice-Rinks",
+      "notes": "A hockey rink and a pleasure rink with a warming house. User-operated push-button rink lights.",
+      "sources": [
+        {
+          "name": "City of Roseville — Neighborhood Ice Rinks",
+          "url": "https://www.cityofroseville.com/1433/Neighborhood-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-roseville-john-rose-oval",
+      "name": "John Rose MN OVAL",
+      "kind": "refrigerated",
+      "lat": 45.0209,
+      "lon": -93.14936,
+      "address": "2661 Civic Center Drive",
+      "city": "Roseville",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "Public skating $9; 10-session punch card $70; skate rental $5; sharpening $6.",
+      "season": {
+        "opens": "11-14"
+      },
+      "hours_note": "Refrigerated ice November to March. Opens for 2026-27 at 7:30 pm Nov. 14. Weather hotline 651-792-7191.",
+      "maintainer": "city",
+      "phone": "651-792-7007",
+      "url": "https://www.cityofroseville.com/3560/John-Rose-MN-OVAL",
+      "notes": "110,000 square feet of refrigerated outdoor ice at the Roseville Skating Center.",
+      "sources": [
+        {
+          "name": "City of Roseville — John Rose MN OVAL",
+          "url": "https://www.cityofroseville.com/3560/John-Rose-MN-OVAL",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "City of Roseville — Parks & Recreation (OVAL opening notice)",
+          "url": "https://www.cityofroseville.com/3762/Parks-Recreation",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-roseville-lexington",
+      "name": "Lexington Park Rinks",
+      "kind": "unknown",
+      "lat": 45.00508,
+      "lon": -93.14652,
+      "address": "2131 Lexington Avenue North",
+      "city": "Roseville",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming house, as posted for last season (the page still carries the Feb. 13 closure): holidays Dec. 20–Jan. 4 noon–8 pm (noon–4 pm Dec. 31; closed Dec. 24, 25 and Jan. 1); then Mon, Tue, Thu, Fri 4:30–8:30 pm, Sat noon–8 pm, Sun 1–7 pm. Closed in blizzard warnings, at −15°F or wind chill −25.",
+      "maintainer": "city",
+      "phone": "651-792-7006",
+      "url": "https://www.cityofroseville.com/1433/Neighborhood-Ice-Rinks",
+      "notes": "A hockey/broomball rink and a pleasure rink with a warming house. User-operated push-button rink lights.",
+      "sources": [
+        {
+          "name": "City of Roseville — Neighborhood Ice Rinks",
+          "url": "https://www.cityofroseville.com/1433/Neighborhood-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-roseville-sandcastle",
+      "name": "Sandcastle Park Rinks",
+      "kind": "unknown",
+      "lat": 45.03314,
+      "lon": -93.20468,
+      "address": "3060 Patton Road",
+      "city": "Roseville",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming house, as posted for last season (the page still carries the Feb. 13 closure): holidays Dec. 20–Jan. 4 noon–8 pm (noon–4 pm Dec. 31; closed Dec. 24, 25 and Jan. 1); then Mon, Tue, Fri 4:30–8:30 pm, Sat noon–8 pm, Sun 1–7 pm. Closed in blizzard warnings, at −15°F or wind chill −25.",
+      "maintainer": "city",
+      "phone": "651-792-7006",
+      "url": "https://www.cityofroseville.com/1433/Neighborhood-Ice-Rinks",
+      "notes": "A hockey rink and a pleasure rink with a warming house. User-operated push-button rink lights.",
+      "sources": [
+        {
+          "name": "City of Roseville — Neighborhood Ice Rinks",
+          "url": "https://www.cityofroseville.com/1433/Neighborhood-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-roseville-villa",
+      "name": "Villa Park Rinks",
+      "kind": "unknown",
+      "lat": 45.00273,
+      "lon": -93.1199,
+      "address": "2055 Cohansey Boulevard",
+      "city": "Roseville",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Warming house, as posted for last season (the page still carries the Feb. 13 closure): holidays Dec. 20–Jan. 4 noon–8 pm (noon–4 pm Dec. 31; closed Dec. 24, 25 and Jan. 1); then Tue, Wed, Fri 4:30–8:30 pm, Sat noon–8 pm, Sun 1–7 pm. Closed in blizzard warnings, at −15°F or wind chill −25.",
+      "maintainer": "city",
+      "phone": "651-792-7006",
+      "url": "https://www.cityofroseville.com/1433/Neighborhood-Ice-Rinks",
+      "notes": "A hockey rink and a pleasure rink with a warming house. User-operated push-button rink lights.",
+      "sources": [
+        {
+          "name": "City of Roseville — Neighborhood Ice Rinks",
+          "url": "https://www.cityofroseville.com/1433/Neighborhood-Ice-Rinks",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-mn-saint-paul-battle-creek",
       "name": "Battle Creek Recreation Center",
       "kind": "flooded",
@@ -3781,6 +4521,39 @@
         {
           "name": "City of St. Cloud Park & Recreation — Skating, Sledding, and Skiing",
           "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-mn-white-bear-lake-mariner",
+      "name": "Mariner Middle School Rink",
+      "kind": "unknown",
+      "lat": 45.04848,
+      "lon": -93.00773,
+      "address": "551 McKnight Road",
+      "city": "White Bear Lake",
+      "region": "MN",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Mon–Fri 5–8 pm, Sat–Sun noon–6 pm, non-school days noon–8 pm. Closed at wind chill −15 or colder.",
+      "maintainer": "district",
+      "url": "https://communityed.isd624.org/facility-use/outdoor-ice-information",
+      "notes": "A school-district rink with a warming house. The district page gives 551 McKnight Road; the school itself geocodes at 3551 McKnight Road North.",
+      "sources": [
+        {
+          "name": "White Bear Lake Area Schools Community Services — Outdoor Ice Information",
+          "url": "https://communityed.isd624.org/facility-use/outdoor-ice-information",
           "retrieved": "2026-11-23"
         },
         {

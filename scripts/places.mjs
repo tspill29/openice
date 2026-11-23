@@ -500,4 +500,14 @@ export const PARTIAL = {
     'Ten of the eleven rinks on burnsvillemn.gov/455/Outdoor-Ice-Rinks are in, with addresses from each park facility page. Terrace Oaks East is parked in data/rinks/_pending.json (no geocode for the park; only a trail inside it). The page still carries the 2025-26 closure notice and says nothing on sheet counts or which rinks are hockey, except Paha Sapa. Checked 2026-11-23.',
   'MN/Minnetonka':
     'Seven of the eight Minnetonka sites on the city page (2026-27, opens Dec. 19) are in. Boulder Creek Park is parked in data/rinks/_pending.json (geocodes only to Boulder Creek Drive). The page also lists six Hopkins rinks; those were left for the Hopkins entry. Checked 2026-11-23.',
+  'MN/Roseville':
+    'The John Rose MN OVAL (cityofroseville.com/3560, opens Nov. 14, 2026) and the five neighborhood park rinks with warming houses (cityofroseville.com/1433) are in. The neighborhood page says there is an "additional rink" at Mapleview Park but gives no address or details; not added. That page still carries last season’s Feb. 13 closure and hours. Checked 2026-11-23.',
+  'MN/White Bear Lake':
+    'Only the Mariner Middle School rink is in, from the school district’s outdoor ice page (communityed.isd624.org). The city’s park pages for Spruce and Podvin parks, which search results say list ice rinks, now return 404 (whitebearlakemn.gov/parksrec/park/...), and the city Facilities directory lists only City Hall and the Public Safety Facility. The district’s other rink (Transition Education Center) is in Hugo, not White Bear Lake. Checked 2026-11-23.',
+  'MN/Hibbing':
+    'No rink in the dataset yet. hibbingmn.gov/472/Winter lists three free rinks; all three are parked in data/rinks/_pending.json: Greenhaven (the Winter page gives 625 E 37th St, the facility page 400 E 23rd St), Bryan Lake/Jefferson and Brooklyn (intersections only, which do not geocode to the rink). Kelly Lake and Cobb Cook appear only in the 2024/2025 rec guides, not on the current page. Checked 2026-11-23.',
+  'MN/Warroad':
+    'No rink added. No City of Warroad page for outdoor rinks was found. The Riverbend Skate Path and the Doc’s Harbor Inn rink appear only in tourism (Explore Minnesota, Visit Warroad) and news coverage; the path is volunteer-built along the river and has no single geocodable spot. The outdoor rink behind the Olympic arena is likewise known only from tourism copy. Needs an operator page. Checked 2026-11-23.',
+  'MN/Moorhead':
+    'Eight of the eleven rinks on moorheadmn.gov/parks-rec/winter-activities/ (2026-27 hours) are in. Riverview Estates, Voll and Davy Memorial are parked in data/rinks/_pending.json: the page gives only map pins, and none of the park names geocode. The page does not say which rinks are hockey rinks except Trails at Stonemill. Checked 2026-11-23.',
 };

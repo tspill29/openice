@@ -845,6 +845,252 @@ const minnetonka = [
   mtkaRink('glen-lake', 'Glen Lake Elementary Rink', '4801 Woodridge Road'),
 ];
 
+// ---- Batch 4 (read 2026-11-23): Hopkins, Roseville, White Bear Lake, Moorhead, Hibbing.
+
+const HOPKINS = {
+  name: 'City of Hopkins — Ice Skating Rinks',
+  url: 'https://www.hopkinsmn.com/400/Ice-Skating-Rinks',
+  retrieved: READ_1123,
+};
+
+// Hopkins and Minnetonka run their rinks jointly; the Minnetonka page lists the
+// six Hopkins sites with the shared 2026-27 opening date and hours. The Hopkins
+// page itself still says "closed for the season" and gives no hours.
+function hopkinsRink(slug, park, address, hockey) {
+  return {
+    id: `us-mn-hopkins-${slug}`,
+    name: `${park} Park ${hockey ? 'Rinks' : 'Skating Rink'}`,
+    address,
+    city: 'Hopkins',
+    q: `${address}, Hopkins, MN`,
+    kind: 'unknown',
+    sheets: hockey ? 2 : 1,
+    boards: hockey ? 'full' : 'unknown',
+    warming_house: true,
+    cost: 'unknown',
+    season: { opens: '12-19' },
+    hours_note: `Joint Hopkins–Minnetonka program: 2026-27 season opens Dec. 19, weather permitting. ${MTKA_HOURS}`,
+    maintainer: 'city',
+    phone: '952-548-6379',
+    notes: hockey
+      ? 'An open skating rink and a hockey rink, with a warming house.'
+      : 'An open skating rink with a warming house; the city lists no hockey rink here.',
+    url: HOPKINS.url,
+    sources: [HOPKINS, MINNETONKA],
+    status: 'seasonal',
+  };
+}
+
+const hopkins = [
+  hopkinsRink('burnes', 'Burnes', '301 2nd Street North', false),
+  hopkinsRink('central', 'Central', '11000 Excelsior Boulevard', true),
+  hopkinsRink('harley-hopkins', 'Harley Hopkins', '108 Jackson Avenue South', true),
+  hopkinsRink('interlachen', 'Interlachen', '230 Homedale Road', true),
+  hopkinsRink('oakes', 'Oakes', '900 Lake Street Northeast', false),
+  hopkinsRink('valley', 'Valley', '700 8th Street South', true),
+];
+
+const ROSEVILLE_RINKS = {
+  name: 'City of Roseville — Neighborhood Ice Rinks',
+  url: 'https://www.cityofroseville.com/1433/Neighborhood-Ice-Rinks',
+  retrieved: READ_1123,
+};
+const ROSEVILLE_OVAL = {
+  name: 'City of Roseville — John Rose MN OVAL',
+  url: 'https://www.cityofroseville.com/3560/John-Rose-MN-OVAL',
+  retrieved: READ_1123,
+};
+const ROSEVILLE_PR = {
+  name: 'City of Roseville — Parks & Recreation (OVAL opening notice)',
+  url: 'https://www.cityofroseville.com/3762/Parks-Recreation',
+  retrieved: READ_1123,
+};
+
+function rvRink({ slug, park, address, weekdays, hockeyLabel = 'hockey rink' }) {
+  return {
+    id: `us-mn-roseville-${slug}`,
+    name: `${park} Park Rinks`,
+    address,
+    city: 'Roseville',
+    q: `${address}, Roseville, MN`,
+    kind: 'unknown',
+    sheets: 2,
+    boards: 'full',
+    lights: true,
+    warming_house: true,
+    cost: 'unknown',
+    hours_note: `Warming house, as posted for last season (the page still carries the Feb. 13 closure): holidays Dec. 20–Jan. 4 noon–8 pm (noon–4 pm Dec. 31; closed Dec. 24, 25 and Jan. 1); then ${weekdays}, Sat noon–8 pm, Sun 1–7 pm. Closed in blizzard warnings, at −15°F or wind chill −25.`,
+    maintainer: 'city',
+    phone: '651-792-7006',
+    notes: `A ${hockeyLabel} and a pleasure rink with a warming house. User-operated push-button rink lights.`,
+    url: ROSEVILLE_RINKS.url,
+    sources: [ROSEVILLE_RINKS],
+    status: 'seasonal',
+  };
+}
+
+const roseville = [
+  {
+    id: 'us-mn-roseville-john-rose-oval',
+    name: 'John Rose MN OVAL',
+    address: '2661 Civic Center Drive',
+    city: 'Roseville',
+    q: '2661 Civic Center Drive, Roseville, MN',
+    kind: 'refrigerated',
+    sheets: 1,
+    boards: 'unknown',
+    skate_rental: true,
+    cost: 'fee',
+    cost_note: 'Public skating $9; 10-session punch card $70; skate rental $5; sharpening $6.',
+    season: { opens: '11-14' },
+    hours_note: 'Refrigerated ice November to March. Opens for 2026-27 at 7:30 pm Nov. 14. Weather hotline 651-792-7191.',
+    maintainer: 'city',
+    phone: '651-792-7007',
+    notes: '110,000 square feet of refrigerated outdoor ice at the Roseville Skating Center.',
+    url: ROSEVILLE_OVAL.url,
+    sources: [ROSEVILLE_OVAL, ROSEVILLE_PR],
+    status: 'seasonal',
+  },
+  rvRink({ slug: 'acorn', park: 'Acorn', address: '286 West County Road C', weekdays: 'Mon, Wed, Fri 4:30–8:30 pm' }),
+  rvRink({ slug: 'autumn-grove', park: 'Autumn Grove', address: '1395 Lydia Avenue West', weekdays: 'Mon, Thu, Fri 4:30–8:30 pm' }),
+  rvRink({ slug: 'lexington', park: 'Lexington', address: '2131 Lexington Avenue North', weekdays: 'Mon, Tue, Thu, Fri 4:30–8:30 pm', hockeyLabel: 'hockey/broomball rink' }),
+  rvRink({ slug: 'sandcastle', park: 'Sandcastle', address: '3060 Patton Road', weekdays: 'Mon, Tue, Fri 4:30–8:30 pm' }),
+  rvRink({ slug: 'villa', park: 'Villa', address: '2055 Cohansey Boulevard', weekdays: 'Tue, Wed, Fri 4:30–8:30 pm' }),
+];
+
+const ISD624 = {
+  name: 'White Bear Lake Area Schools Community Services — Outdoor Ice Information',
+  url: 'https://communityed.isd624.org/facility-use/outdoor-ice-information',
+  retrieved: READ_1123,
+};
+
+const whiteBearLake = [
+  {
+    id: 'us-mn-white-bear-lake-mariner',
+    name: 'Mariner Middle School Rink',
+    address: '551 McKnight Road',
+    city: 'White Bear Lake',
+    q: '551 McKnight Road, White Bear Lake, MN',
+    kind: 'unknown',
+    sheets: 1,
+    boards: 'unknown',
+    warming_house: true,
+    cost: 'unknown',
+    hours_note: 'Mon–Fri 5–8 pm, Sat–Sun noon–6 pm, non-school days noon–8 pm. Closed at wind chill −15 or colder.',
+    maintainer: 'district',
+    notes: 'A school-district rink with a warming house. The district page gives 551 McKnight Road; the school itself geocodes at 3551 McKnight Road North.',
+    url: ISD624.url,
+    sources: [ISD624],
+    status: 'seasonal',
+  },
+];
+
+const MOORHEAD = {
+  name: 'City of Moorhead Parks & Rec — Winter Activities',
+  url: 'https://www.moorheadmn.gov/parks-rec/winter-activities/',
+  retrieved: READ_1123,
+};
+
+const MHD_HOURS =
+  'Mon–Fri 4–8 pm, Sat–Sun 1–8 pm; Dec. 23–31, Jan. 18 and Feb. 15 1–8 pm; closed Dec. 24, 25 and Jan. 1. Closed at −10°F, wind chill −30, or unsafe ice.';
+
+function mhdRink({ slug, park, q, warming = false, lights, hockey = false, note }) {
+  return {
+    id: `us-mn-moorhead-${slug}`,
+    name: `${park} Rink${hockey ? 's' : ''}`,
+    city: 'Moorhead',
+    q: q ?? `${park}, Moorhead, Minnesota`,
+    kind: 'unknown',
+    sheets: hockey ? 2 : 1,
+    boards: hockey ? 'full' : 'unknown',
+    ...(lights ? { lights: true } : {}),
+    ...(warming ? { warming_house: true } : {}),
+    cost: 'unknown',
+    hours_note: `2026-27 rink${warming ? ' and warming house' : ''} hours: ${MHD_HOURS}`,
+    maintainer: 'city',
+    phone: '218-299-5340',
+    notes: note,
+    url: MOORHEAD.url,
+    sources: [MOORHEAD],
+    status: 'seasonal',
+  };
+}
+
+const MHD_WH = 'An outdoor rink with a warming house and lights. The city does not say which are hockey rinks.';
+const moorhead = [
+  mhdRink({ slug: 'hansmann', park: 'Hansmann Park', warming: true, lights: true, note: MHD_WH }),
+  mhdRink({ slug: 'lamb', park: 'Lamb Park', warming: true, lights: true, note: MHD_WH }),
+  mhdRink({ slug: 'morningside', park: 'Morningside Park', warming: true, lights: true, note: MHD_WH }),
+  mhdRink({ slug: 'ridgewood', park: 'Ridgewood Park', warming: true, lights: true, note: MHD_WH }),
+  mhdRink({ slug: 'riverview-estates', park: 'Riverview Estates Park', warming: true, lights: true, note: MHD_WH }),
+  mhdRink({ slug: 'village-green', park: 'Village Green Park', q: '2601 Village Green Boulevard, Moorhead, MN', warming: true, lights: true, note: MHD_WH }),
+  mhdRink({ slug: 'south', park: 'South Park', warming: true, lights: true, note: MHD_WH }),
+  mhdRink({ slug: 'alm', park: 'Alm Park', lights: true, note: 'A lighted general skating rink; no warming house listed.' }),
+  mhdRink({ slug: 'voll', park: 'Voll Park', note: 'A general skating rink; no warming house listed.' }),
+  mhdRink({ slug: 'stonemill', park: 'Trails at Stonemill Park', lights: true, hockey: true, note: 'A lighted general rink and a hockey rink; no warming house listed.' }),
+  mhdRink({ slug: 'davy-memorial', park: 'Davy Memorial Park', q: 'W.H. Davy Memorial Park, Moorhead, Minnesota', note: 'A general skating rink. The cabin is used as a warming house for events only.' }),
+];
+
+const HIBBING = {
+  name: 'City of Hibbing Parks & Recreation — Winter',
+  url: 'https://hibbingmn.gov/472/Winter',
+  retrieved: READ_1123,
+};
+const HIBBING_GREENHAVEN = {
+  name: 'City of Hibbing — Greenhaven Playground facility page',
+  url: 'https://hibbingmn.gov/Facilities/Facility/Details/Greenhaven-Playground-8',
+  retrieved: READ_1123,
+};
+
+function hibRink({ slug, name, address, q, sheets = 1, boards = 'unknown', warming, note, sources = [HIBBING] }) {
+  return {
+    id: `us-mn-hibbing-${slug}`,
+    name,
+    address,
+    city: 'Hibbing',
+    q: q ?? `${address}, Hibbing, MN`,
+    kind: 'unknown',
+    sheets,
+    boards,
+    ...(warming === undefined ? {} : { warming_house: warming }),
+    cost: 'free',
+    hours_note: 'Maintained and open to the public November–March.',
+    maintainer: 'city',
+    notes: note,
+    url: HIBBING.url,
+    sources,
+    status: 'seasonal',
+  };
+}
+
+const hibbing = [
+  hibRink({
+    slug: 'greenhaven',
+    name: 'Greenhaven Rinks',
+    address: '625 E 37th St',
+    sheets: 3,
+    boards: 'full',
+    warming: true,
+    note: 'Two hockey rinks and an open skating area. Warming shack Mon–Fri 3–9 pm, Sat–Sun noon–9 pm; concessions.',
+    sources: [HIBBING, HIBBING_GREENHAVEN],
+  }),
+  hibRink({
+    slug: 'bryan-lake',
+    name: 'Bryan Lake (Jefferson) Rink',
+    address: '19th Ave E & 28th St',
+    q: '19th Avenue East & 28th Street, Hibbing, MN',
+    note: 'A small staffed building for putting on skates; no concessions.',
+  }),
+  hibRink({
+    slug: 'brooklyn',
+    name: 'Brooklyn Rink',
+    address: '14th Ave E & 16th St',
+    q: '14th Avenue East & 16th Street, Hibbing, MN',
+    warming: false,
+    note: 'No building access or concessions at this site.',
+  }),
+];
+
 // Where the house number only got the street back (or nothing), ask for the
 // park by name instead. A street midpoint on a long road is not a rink.
 const BY_NAME = {
@@ -853,18 +1099,40 @@ const BY_NAME = {
   'us-mn-maple-grove-kerber': 'Kerber Park, Maple Grove, Minnesota',
   'us-mn-burnsville-paha-sapa': 'Paha Sapa Park, Burnsville, Minnesota',
   'us-mn-minnetonka-covington': 'Covington Park, Minnetonka, Minnesota',
+  'us-mn-hopkins-burnes': 'Burnes Park, Hopkins, Minnesota',
+  'us-mn-hopkins-harley-hopkins': 'Harley Hopkins Park, Hopkins, Minnesota',
+  'us-mn-hopkins-valley': 'Valley Park, Hopkins, Minnesota',
+  'us-mn-roseville-acorn': 'Acorn Park, Roseville, Minnesota',
+  'us-mn-white-bear-lake-mariner': 'Mariner Middle School, White Bear Lake, Minnesota',
+  'us-mn-moorhead-village-green': 'Village Green Park, Moorhead, Minnesota',
+  'us-mn-moorhead-riverview-estates': 'Riverview Estates Park, Moorhead',
+  'us-mn-moorhead-voll': 'Voll Park, Moorhead',
+  'us-mn-moorhead-davy-memorial': 'Davy Memorial Park, Moorhead',
+  'us-mn-hibbing-bryan-lake': 'Bryan Lake, Hibbing, Minnesota',
 };
-for (const r of [...woodbury, ...mapleGrove, ...burnsville, ...minnetonka]) if (BY_NAME[r.id]) r.q = BY_NAME[r.id];
+for (const r of [...woodbury, ...mapleGrove, ...burnsville, ...minnetonka, ...hopkins, ...roseville, ...whiteBearLake, ...moorhead, ...hibbing]) if (BY_NAME[r.id]) r.q = BY_NAME[r.id];
 
 // Sourced, but nothing the geocoder returns is the rink. Parked, not guessed.
 const PARKED = {
   'us-mn-burnsville-terrace-oaks-east':
     'The address "12650 Parc Drive, Burnsville" returns only the Parc Drive midpoint; "Terrace Oaks East Park" returns nothing; "Terrace Oaks East" returns a trail ("Main Loop") inside a large nature park, not the rink. Needs the rink’s spot in the park.',
+  'us-mn-moorhead-riverview-estates':
+    'The city page gives no address, only a map pin. "Riverview Estates Park, Moorhead, Minnesota" and "Riverview Estates Park, Moorhead" both return nothing.',
+  'us-mn-moorhead-voll':
+    'The city page gives no address, only a map pin. "Voll Park, Moorhead, Minnesota" and "Voll Park, Moorhead" both return nothing.',
+  'us-mn-moorhead-davy-memorial':
+    'The city page gives no address, only a map pin. "W.H. Davy Memorial Park, Moorhead, Minnesota" and "Davy Memorial Park, Moorhead" both return nothing.',
+  'us-mn-hibbing-bryan-lake':
+    'The city gives only an intersection, "19th Ave E & 28th St"; that returns nothing. "Bryan Lake, Hibbing" returns the centroid of the lake, which is not necessarily where the rink is.',
+  'us-mn-hibbing-brooklyn':
+    'The city gives only an intersection, "14th Ave E & 16th St"; that returns the East 16th Street midpoint, not the rink.',
+  'us-mn-hibbing-greenhaven':
+    'The two city pages disagree on where it is: the Winter page lists "Greenhaven Rink, 625 E 37th St" (the address the 2025 rec guide gives Cobb Cook Park), while the Greenhaven Playground facility page gives 400 East 23rd Street. Needs the city to say which site has the rinks.',
   'us-mn-minnetonka-boulder-creek':
     'The address "5948 Stoneybrook Road, Minnetonka" returns nothing; "Boulder Creek Park" returns nothing; "Boulder Creek, Minnetonka" returns Boulder Creek Drive, a street, not the park.',
 };
 const parkedOut = (list) => list.filter((r) => !PARKED[r.id]);
-const pending = [...burnsville, ...minnetonka]
+const pending = [...burnsville, ...minnetonka, ...hopkins, ...roseville, ...whiteBearLake, ...moorhead, ...hibbing]
   .filter((r) => PARKED[r.id])
   .map(({ q, url, status, ...r }) => ({ ...r, region: 'MN', country: 'US', blocked_on: PARKED[r.id] }));
 
@@ -876,6 +1144,7 @@ export const region = {
   records: [
     ...minneapolis, ...saintPaul, ...bloomington, ...edina, ...eagan, ...stCloud,
     ...woodbury, ...mapleGrove, ...brooklynPark, ...parkedOut(burnsville), ...parkedOut(minnetonka),
+    ...parkedOut(hopkins), ...parkedOut(roseville), ...parkedOut(whiteBearLake), ...parkedOut(moorhead), ...parkedOut(hibbing),
   ],
   pending,
 };
