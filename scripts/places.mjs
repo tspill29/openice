@@ -296,6 +296,10 @@ export const PARTIAL = {
     'The Orono Municipal Ice Rink is sourced from the town (Orono Observer Dec. 2026-Feb. 2027; orono.org/602 Parks and Open Areas) but parked in data/rinks/_pending.json: no town page says where it is. A Feb. 2023 i95rocks.com post puts it behind Orono High School and names a second Pop-Up rink across from the Public Safety Building, but it is too old to cite and no town page mentions the pop-up rink. orono.org has no rink page; check the Parks & Recreation Facebook page or call 207-889-6913. Checked 2026-11-23.',
   'IL/Naperville':
     'The five Park District rinks are in. The Rink at Block 59, a private refrigerated rink, appears only in a naperville.com news story; no operator page was read. Checked 2026-11-22.',
+  'IL/Skokie':
+    "No rink added; Westfield Old Orchard Ice Rink parked in data/rinks/_pending.json. The only Skokie Park District page for it is an undated news post whose 'Friday, November 25' opening places it in 2022; no 2026-27 page found on skokieparks.org. Skatium is indoor. Re-check for a current Old Orchard notice or call Skatium, 847-929-7901. Checked 2026-11-23.",
+  'IL/Wilmette':
+    'Mallinckrodt and Thornwood are in. Gillson Park, the third district rink, is parked: the page marks it not available in 2025 and says nothing yet about 2026-27. Checked 2026-11-23.',
   'IL/Aurora':
     'The two Fox Valley Park District rinks (Eola, Prisco) are in, but the newest district page is from Dec. 2, 2025; no 2026-27 notice yet. Oakhurst Forest Preserve, which Kane County is said to allow skating on, has not been read. Checked 2026-11-22.',
   'AK/Kenai':

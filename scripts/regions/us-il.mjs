@@ -1,6 +1,7 @@
 // Illinois: the Chicago Park District's six outdoor rinks, the suburban
 // outdoor rinks the Sun-Times guide covers for 2026-27, and (batch 2) the park
-// district rinks of Naperville, Rockford, Springfield and Aurora.
+// district rinks of Naperville, Rockford, Springfield and Aurora, and (batch 3)
+// Schaumburg, Arlington Heights, Oak Park, Wilmette and Highland Park.
 //
 // `kind` is 'unknown' for most of these. None of the published pages says
 // whether the surface is refrigerated or flooded, and that matters to a skater
@@ -47,6 +48,106 @@ const FVPD = {
   url: 'https://www.foxvalleyparkdistrict.org/winter-recreation-and-operations/',
   retrieved: READ_1122,
 };
+
+// Batch 3 (2026-11-23): the north and northwest suburbs, each from the park
+// district's own page.
+const READ_1123 = '2026-11-23';
+
+const SCHAUMBURG = {
+  name: 'Schaumburg Park District — Ice Skating',
+  url: 'https://parkfun.com/parks/ice-skating',
+  retrieved: READ_1123,
+};
+
+const AHPD = {
+  name: 'Arlington Heights Park District — Ice Rinks & Sled Hills',
+  url: 'https://www.ahpd.org/ice-rinks-sled-hills/',
+  retrieved: READ_1123,
+};
+
+const PDOP = {
+  name: 'Park District of Oak Park — Outdoor Rinks',
+  url: 'https://pdop.org/rinks-outdoor/',
+  retrieved: READ_1123,
+};
+
+const WILMETTE = {
+  name: 'Wilmette Park District — Outdoor Ice Rinks',
+  url: 'https://wilmettepark.org/ice-skating-and-hockey/outdoor-ice-rinks/',
+  retrieved: READ_1123,
+};
+
+const PDHP = {
+  name: 'Park District of Highland Park — Outdoor Skating & Sledding',
+  url: 'https://pdhp.org/?p=2149',
+  retrieved: READ_1123,
+};
+
+const SKOKIE_2022 = {
+  name: 'Skokie Park District — Old Orchard skating rink open for the winter (undated; its Friday, November 25 opening places it in 2022)',
+  url: 'https://skokieparks.org/old-orchard-skating-rink-open-for-the-winter',
+  retrieved: READ_1123,
+};
+
+const SCHAUMBURG_HOURS =
+  "Sun.–Thu. 7 am–9 pm, Fri.–Sat. 7 am–11 pm when open. Skate only on a green flag, never a red one; the district posts each rink's status online.";
+
+const AHPD_HOURS =
+  'The district makes ice Dec. 15 to Feb. 15, weather permitting, and needs a long spell below freezing day and night with several inches of frost in the ground. Status is posted on the district page.';
+
+/** An Arlington Heights Park District rink. No price is published. */
+function ahpd({ slug, name, park, q, sheets = 1, boards = 'none', hockey, lights, notes }) {
+  return {
+    id: `us-il-arlington-heights-${slug}`,
+    name,
+    city: 'Arlington Heights',
+    q: q ?? `${park}, Arlington Heights, IL`,
+    // The district says it uses no refrigerant coils, but not how the ice is
+    // laid down, so the method stays a question.
+    kind: 'unknown',
+    sheets,
+    boards,
+    ...(lights === undefined ? {} : { lights }),
+    stick_and_puck: hockey,
+    cost: 'unknown',
+    season: { opens: '12-15', closes: '02-15' },
+    hours_note: AHPD_HOURS,
+    maintainer: 'district',
+    notes,
+    url: AHPD.url,
+    sources: [AHPD],
+    status: 'seasonal',
+  };
+}
+
+const PDOP_NOTE =
+  'The Park District fills the rink liner with water and waits for a stretch of below-20-degree days to freeze it; above freezing the ice cracks and the rink closes. Status is posted on the district page.';
+
+/** A Park District of Oak Park liner rink. No price, hours or hockey rules published. */
+function pdop({ slug, name, address, notes }) {
+  return {
+    id: `us-il-oak-park-${slug}`,
+    name,
+    address,
+    city: 'Oak Park',
+    q: `${address}, Oak Park, IL`,
+    // "We fill the rink liners with a large layer of water": a flooded rink.
+    kind: 'flooded',
+    sheets: 1,
+    boards: 'none',
+    cost: 'unknown',
+    hours_note: PDOP_NOTE,
+    maintainer: 'district',
+    phone: '708-725-2000',
+    notes,
+    url: PDOP.url,
+    sources: [PDOP],
+    status: 'seasonal',
+  };
+}
+
+const WILMETTE_HOURS =
+  'Ice-making needs ground frozen six inches deep and a week in the low teens, then takes up to a week. Work stops after Feb. 1 once the forecast says the ice cannot be kept.';
 
 const NAPER_HOURS =
   'Typically opens on or after Dec. 15, and only after 72 hours at 15°F or below. Green flag open, red flag closed; status on the Rainout Line, 630-883-4242, or napervilleparks.org/cancellations.';
@@ -417,6 +518,167 @@ const records = [
     sources: [FVPD],
     status: 'seasonal',
   },
+  // ── Schaumburg ──
+  {
+    id: 'us-il-schaumburg-volkening-lake',
+    name: 'Volkening Lake',
+    address: '900 W. Schaumburg Rd.',
+    city: 'Schaumburg',
+    q: 'Volkening Lake, Schaumburg, IL',
+    // The district's "one outdoor ice skating area that is inspected": the lake itself.
+    kind: 'lake',
+    sheets: 1,
+    boards: 'none',
+    cost: 'unknown',
+    hours_note: SCHAUMBURG_HOURS,
+    maintainer: 'district',
+    notes:
+      'Skating on the lake once the Park District has inspected the ice. Unsupervised; the warming shelter was closed when the page was last updated.',
+    url: SCHAUMBURG.url,
+    sources: [SCHAUMBURG],
+    status: 'seasonal',
+  },
+  {
+    id: 'us-il-schaumburg-timbercrest',
+    name: 'Timbercrest Park Ice Rinks',
+    address: '120 W. Beech Dr.',
+    city: 'Schaumburg',
+    q: 'Timbercrest Park, Schaumburg, IL',
+    // "Man-made ice rinks that are made when conditions are favorable" — the
+    // page does not say flooded or refrigerated.
+    kind: 'unknown',
+    sheets: 2,
+    boards: 'none',
+    cost: 'unknown',
+    hours_note: SCHAUMBURG_HOURS,
+    maintainer: 'district',
+    notes:
+      'Two rinks the Park District builds when the weather allows, with bleachers for spectators. Parking at Dirksen School and the north-side lot. Nothing published about hockey.',
+    url: SCHAUMBURG.url,
+    sources: [SCHAUMBURG],
+    status: 'seasonal',
+  },
+
+  // ── Arlington Heights ──
+  ahpd({
+    slug: 'legacy-park',
+    name: 'Legacy Park Ice Rink',
+    park: 'Arlington Ridge Center',
+    hockey: false,
+    notes: 'A free-skate liner rink at Legacy Park, by the Arlington Ridge Center. The district designates every rink free skate or hockey; this one is free skate.',
+  }),
+  ahpd({
+    slug: 'camelot',
+    name: 'Camelot Park Hockey Rink',
+    park: 'Camelot Park',
+    hockey: true,
+    lights: true,
+    notes: 'A lit liner rink the district designates for hockey.',
+  }),
+  ahpd({
+    slug: 'heritage',
+    name: 'Heritage Park Ice Rinks',
+    park: 'Heritage Park',
+    sheets: 2,
+    // "Free Skate/Hockey with Boards & Lights", "both rinks": a boarded hockey
+    // rink beside a free-skate rink.
+    boards: 'full',
+    hockey: true,
+    lights: true,
+    notes: "Two lit rinks, free skate and a boarded hockey rink — the district's only boarded ice.",
+  }),
+  ahpd({
+    slug: 'hickory-meadows',
+    name: 'Hickory Meadows Hockey Rink',
+    park: 'Hickory Meadows Park',
+    hockey: true,
+    lights: true,
+    notes: 'A lit liner rink the district designates for hockey.',
+  }),
+  ahpd({
+    slug: 'pioneer',
+    name: 'Pioneer Park Ice Rink',
+    park: 'Pioneer Park',
+    hockey: false,
+    lights: true,
+    notes: 'A lit free-skate rink. The district designates every rink free skate or hockey; this one is free skate.',
+  }),
+
+  // ── Oak Park ──
+  pdop({
+    slug: 'longfellow',
+    name: 'Longfellow Park Outdoor Rink',
+    address: '610 S. Ridgeland Ave.',
+    notes: "One of the Park District's two outdoor liner rinks. Nothing published about sticks or amenities.",
+  }),
+  pdop({
+    slug: 'taylor',
+    name: 'Taylor Park Outdoor Rink',
+    address: '400 Division St.',
+    notes: "One of the Park District's two outdoor liner rinks. Nothing published about sticks or amenities.",
+  }),
+
+  // ── Wilmette ──
+  {
+    id: 'us-il-wilmette-mallinckrodt',
+    name: 'Mallinckrodt Park Ice Rink',
+    city: 'Wilmette',
+    q: 'Mallinckrodt Park, Wilmette, IL',
+    // "The water being put down" on frozen ground: a flooded rink.
+    kind: 'flooded',
+    sheets: 1,
+    boards: 'none',
+    lights: true,
+    stick_and_puck: false,
+    cost: 'unknown',
+    hours_note: `Lights on Mon.–Thu. sunset–8 pm, Fri.–Sun. sunset–9:30 pm. ${WILMETTE_HOURS}`,
+    maintainer: 'district',
+    notes: 'North of the building on Elmwood Ave., parking in the north lot. Recreational skating only — no hockey.',
+    url: WILMETTE.url,
+    sources: [WILMETTE],
+    status: 'seasonal',
+  },
+  {
+    id: 'us-il-wilmette-thornwood',
+    name: 'Thornwood Park Ice Rink',
+    city: 'Wilmette',
+    q: 'Thornwood Park, Wilmette, IL',
+    kind: 'flooded',
+    sheets: 1,
+    boards: 'none',
+    lights: true,
+    stick_and_puck: true,
+    cost: 'unknown',
+    hours_note: `Lights on Sun.–Thu. sunset–7:30 pm, Fri.–Sat. sunset–9 pm. ${WILMETTE_HOURS}`,
+    maintainer: 'district',
+    notes: 'Off Thornwood Ave., parking along Dartmouth Ave. The one Wilmette rink open to pond hockey as well as skating.',
+    url: WILMETTE.url,
+    sources: [WILMETTE],
+    status: 'seasonal',
+  },
+
+  // ── Highland Park ──
+  {
+    id: 'us-il-highland-park-sunset-woods',
+    name: 'Sunset Woods Park Open Ice',
+    address: '1801 Sunset Rd.',
+    city: 'Highland Park',
+    q: 'Sunset Woods Park, Highland Park, IL',
+    // The page: "Park District staff will begin flooding the open ice."
+    kind: 'flooded',
+    sheets: 1,
+    boards: 'none',
+    lights: true,
+    skate_rental: false,
+    cost: 'free',
+    hours_note:
+      '9 am–9 pm daily, lit by the park lights. Flooding starts after five days averaging 20°F or colder with 5–6 inches of ground frost, then takes four days. May close for snow removal or unsafe ice.',
+    maintainer: 'district',
+    notes: 'Free open skating, unsupervised, no skate rental. Nothing published about hockey.',
+    url: PDHP.url,
+    sources: [PDHP],
+    status: 'seasonal',
+  },
 ];
 
 export const region = {
@@ -426,6 +688,30 @@ export const region = {
   timezone: 'America/Chicago',
   records,
   pending: [
+    {
+      id: 'us-il-wilmette-gillson',
+      name: 'Gillson Park Ice Rink',
+      city: 'Wilmette',
+      region: 'IL',
+      country: 'US',
+      kind: 'unknown',
+      blocked_on:
+        'The district page lists it but marks it "NOT AVAILABLE IN 2025" (a Gillson Park construction project); nothing yet says whether it returns for 2026-27.',
+      notes: 'West of the tennis courts, lit sunset to 10 pm, recreational skating only (no hockey); upper-floor restrooms open 7 am–5 pm.',
+      sources: [WILMETTE],
+    },
+    {
+      id: 'us-il-skokie-old-orchard',
+      name: 'Westfield Old Orchard Ice Rink',
+      city: 'Skokie',
+      region: 'IL',
+      country: 'US',
+      kind: 'unknown',
+      blocked_on:
+        'The only operator page is an undated Skokie Park District news post whose "Friday, November 25" opening places it in 2022. No current-season page was found, so its prices and dates cannot be cited for 2026-27.',
+      notes: "At the northwest end of the mall by Bloomingdale's east entrance; Skatium staff supervised it, open between 17°F and 50°F with wind chill above -5°F. Weather hotline 847-929-7999.",
+      sources: [SKOKIE_2022],
+    },
     {
       id: 'us-il-chicago-peninsula-sky-rink',
       name: 'Peninsula Sky Rink',

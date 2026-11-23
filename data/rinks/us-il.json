@@ -1,6 +1,190 @@
 {
   "rinks": [
     {
+      "id": "us-il-arlington-heights-camelot",
+      "name": "Camelot Park Hockey Rink",
+      "kind": "unknown",
+      "lat": 42.12066,
+      "lon": -87.96962,
+      "city": "Arlington Heights",
+      "region": "IL",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-15",
+        "closes": "02-15"
+      },
+      "hours_note": "The district makes ice Dec. 15 to Feb. 15, weather permitting, and needs a long spell below freezing day and night with several inches of frost in the ground. Status is posted on the district page.",
+      "maintainer": "district",
+      "url": "https://www.ahpd.org/ice-rinks-sled-hills/",
+      "notes": "A lit liner rink the district designates for hockey.",
+      "sources": [
+        {
+          "name": "Arlington Heights Park District — Ice Rinks & Sled Hills",
+          "url": "https://www.ahpd.org/ice-rinks-sled-hills/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-il-arlington-heights-heritage",
+      "name": "Heritage Park Ice Rinks",
+      "kind": "unknown",
+      "lat": 42.05611,
+      "lon": -87.98987,
+      "city": "Arlington Heights",
+      "region": "IL",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-15",
+        "closes": "02-15"
+      },
+      "hours_note": "The district makes ice Dec. 15 to Feb. 15, weather permitting, and needs a long spell below freezing day and night with several inches of frost in the ground. Status is posted on the district page.",
+      "maintainer": "district",
+      "url": "https://www.ahpd.org/ice-rinks-sled-hills/",
+      "notes": "Two lit rinks, free skate and a boarded hockey rink — the district's only boarded ice.",
+      "sources": [
+        {
+          "name": "Arlington Heights Park District — Ice Rinks & Sled Hills",
+          "url": "https://www.ahpd.org/ice-rinks-sled-hills/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-il-arlington-heights-hickory-meadows",
+      "name": "Hickory Meadows Hockey Rink",
+      "kind": "unknown",
+      "lat": 42.1005,
+      "lon": -87.97485,
+      "city": "Arlington Heights",
+      "region": "IL",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-15",
+        "closes": "02-15"
+      },
+      "hours_note": "The district makes ice Dec. 15 to Feb. 15, weather permitting, and needs a long spell below freezing day and night with several inches of frost in the ground. Status is posted on the district page.",
+      "maintainer": "district",
+      "url": "https://www.ahpd.org/ice-rinks-sled-hills/",
+      "notes": "A lit liner rink the district designates for hockey.",
+      "sources": [
+        {
+          "name": "Arlington Heights Park District — Ice Rinks & Sled Hills",
+          "url": "https://www.ahpd.org/ice-rinks-sled-hills/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-il-arlington-heights-legacy-park",
+      "name": "Legacy Park Ice Rink",
+      "kind": "unknown",
+      "lat": 42.08931,
+      "lon": -87.99075,
+      "city": "Arlington Heights",
+      "region": "IL",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-15",
+        "closes": "02-15"
+      },
+      "hours_note": "The district makes ice Dec. 15 to Feb. 15, weather permitting, and needs a long spell below freezing day and night with several inches of frost in the ground. Status is posted on the district page.",
+      "maintainer": "district",
+      "url": "https://www.ahpd.org/ice-rinks-sled-hills/",
+      "notes": "A free-skate liner rink at Legacy Park, by the Arlington Ridge Center. The district designates every rink free skate or hockey; this one is free skate.",
+      "sources": [
+        {
+          "name": "Arlington Heights Park District — Ice Rinks & Sled Hills",
+          "url": "https://www.ahpd.org/ice-rinks-sled-hills/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-il-arlington-heights-pioneer",
+      "name": "Pioneer Park Ice Rink",
+      "kind": "unknown",
+      "lat": 42.07495,
+      "lon": -87.99353,
+      "city": "Arlington Heights",
+      "region": "IL",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-15",
+        "closes": "02-15"
+      },
+      "hours_note": "The district makes ice Dec. 15 to Feb. 15, weather permitting, and needs a long spell below freezing day and night with several inches of frost in the ground. Status is posted on the district page.",
+      "maintainer": "district",
+      "url": "https://www.ahpd.org/ice-rinks-sled-hills/",
+      "notes": "A lit free-skate rink. The district designates every rink free skate or hockey; this one is free skate.",
+      "sources": [
+        {
+          "name": "Arlington Heights Park District — Ice Rinks & Sled Hills",
+          "url": "https://www.ahpd.org/ice-rinks-sled-hills/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-il-aurora-eola",
       "name": "Eola Community Center Ice Rink",
       "kind": "unknown",
@@ -439,6 +623,40 @@
       "status": "seasonal"
     },
     {
+      "id": "us-il-highland-park-sunset-woods",
+      "name": "Sunset Woods Park Open Ice",
+      "kind": "flooded",
+      "lat": 42.18638,
+      "lon": -87.8069,
+      "address": "1801 Sunset Rd.",
+      "city": "Highland Park",
+      "region": "IL",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "skate_rental": false,
+      "cost": "free",
+      "hours_note": "9 am–9 pm daily, lit by the park lights. Flooding starts after five days averaging 20°F or colder with 5–6 inches of ground frost, then takes four days. May close for snow removal or unsafe ice.",
+      "maintainer": "district",
+      "url": "https://pdhp.org/?p=2149",
+      "notes": "Free open skating, unsupervised, no skate rental. Nothing published about hockey.",
+      "sources": [
+        {
+          "name": "Park District of Highland Park — Outdoor Skating & Sledding",
+          "url": "https://pdhp.org/?p=2149",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-il-naperville-centennial-hockey",
       "name": "Centennial Park Hockey Rinks",
       "kind": "natural",
@@ -629,6 +847,72 @@
       "status": "seasonal"
     },
     {
+      "id": "us-il-oak-park-longfellow",
+      "name": "Longfellow Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 41.87761,
+      "lon": -87.78396,
+      "address": "610 S. Ridgeland Ave.",
+      "city": "Oak Park",
+      "region": "IL",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "The Park District fills the rink liner with water and waits for a stretch of below-20-degree days to freeze it; above freezing the ice cracks and the rink closes. Status is posted on the district page.",
+      "maintainer": "district",
+      "phone": "708-725-2000",
+      "url": "https://pdop.org/rinks-outdoor/",
+      "notes": "One of the Park District's two outdoor liner rinks. Nothing published about sticks or amenities.",
+      "sources": [
+        {
+          "name": "Park District of Oak Park — Outdoor Rinks",
+          "url": "https://pdop.org/rinks-outdoor/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-il-oak-park-taylor",
+      "name": "Taylor Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 41.90195,
+      "lon": -87.78504,
+      "address": "400 Division St.",
+      "city": "Oak Park",
+      "region": "IL",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "The Park District fills the rink liner with water and waits for a stretch of below-20-degree days to freeze it; above freezing the ice cracks and the rink closes. Status is posted on the district page.",
+      "maintainer": "district",
+      "phone": "708-725-2000",
+      "url": "https://pdop.org/rinks-outdoor/",
+      "notes": "One of the Park District's two outdoor liner rinks. Nothing published about sticks or amenities.",
+      "sources": [
+        {
+          "name": "Park District of Oak Park — Outdoor Rinks",
+          "url": "https://pdop.org/rinks-outdoor/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-il-rockford-eclipse-lagoon",
       "name": "Eclipse Lagoon",
       "kind": "pond",
@@ -694,6 +978,70 @@
           "name": "Chicago Sun-Times — Where to ice skate in Chicago and the suburbs 2026",
           "url": "https://chicago.suntimes.com/things-to-do/2026/11/13/where-to-ice-skate-in-chicago-and-the-suburbs-2026",
           "retrieved": "2026-11-20"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-il-schaumburg-timbercrest",
+      "name": "Timbercrest Park Ice Rinks",
+      "kind": "unknown",
+      "lat": 42.02207,
+      "lon": -88.08199,
+      "address": "120 W. Beech Dr.",
+      "city": "Schaumburg",
+      "region": "IL",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 2,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "Sun.–Thu. 7 am–9 pm, Fri.–Sat. 7 am–11 pm when open. Skate only on a green flag, never a red one; the district posts each rink's status online.",
+      "maintainer": "district",
+      "url": "https://parkfun.com/parks/ice-skating",
+      "notes": "Two rinks the Park District builds when the weather allows, with bleachers for spectators. Parking at Dirksen School and the north-side lot. Nothing published about hockey.",
+      "sources": [
+        {
+          "name": "Schaumburg Park District — Ice Skating",
+          "url": "https://parkfun.com/parks/ice-skating",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-il-schaumburg-volkening-lake",
+      "name": "Volkening Lake",
+      "kind": "lake",
+      "lat": 42.02806,
+      "lon": -88.10167,
+      "address": "900 W. Schaumburg Rd.",
+      "city": "Schaumburg",
+      "region": "IL",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "Sun.–Thu. 7 am–9 pm, Fri.–Sat. 7 am–11 pm when open. Skate only on a green flag, never a red one; the district posts each rink's status online.",
+      "maintainer": "district",
+      "url": "https://parkfun.com/parks/ice-skating",
+      "notes": "Skating on the lake once the Park District has inspected the ice. Unsupervised; the warming shelter was closed when the page was last updated.",
+      "sources": [
+        {
+          "name": "Schaumburg Park District — Ice Skating",
+          "url": "https://parkfun.com/parks/ice-skating",
+          "retrieved": "2026-11-23"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",
@@ -787,6 +1135,72 @@
           "name": "Springfield Park District — Outdoor Ice Skating",
           "url": "https://www.springfieldparks.org/locations/80/outdoor-ice-skating/springfield/location-details",
           "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-il-wilmette-mallinckrodt",
+      "name": "Mallinckrodt Park Ice Rink",
+      "kind": "flooded",
+      "lat": 42.0812,
+      "lon": -87.72549,
+      "city": "Wilmette",
+      "region": "IL",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Lights on Mon.–Thu. sunset–8 pm, Fri.–Sun. sunset–9:30 pm. Ice-making needs ground frozen six inches deep and a week in the low teens, then takes up to a week. Work stops after Feb. 1 once the forecast says the ice cannot be kept.",
+      "maintainer": "district",
+      "url": "https://wilmettepark.org/ice-skating-and-hockey/outdoor-ice-rinks/",
+      "notes": "North of the building on Elmwood Ave., parking in the north lot. Recreational skating only — no hockey.",
+      "sources": [
+        {
+          "name": "Wilmette Park District — Outdoor Ice Rinks",
+          "url": "https://wilmettepark.org/ice-skating-and-hockey/outdoor-ice-rinks/",
+          "retrieved": "2026-11-23"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-il-wilmette-thornwood",
+      "name": "Thornwood Park Ice Rink",
+      "kind": "flooded",
+      "lat": 42.08571,
+      "lon": -87.73489,
+      "city": "Wilmette",
+      "region": "IL",
+      "country": "US",
+      "timezone": "America/Chicago",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "Lights on Sun.–Thu. sunset–7:30 pm, Fri.–Sat. sunset–9 pm. Ice-making needs ground frozen six inches deep and a week in the low teens, then takes up to a week. Work stops after Feb. 1 once the forecast says the ice cannot be kept.",
+      "maintainer": "district",
+      "url": "https://wilmettepark.org/ice-skating-and-hockey/outdoor-ice-rinks/",
+      "notes": "Off Thornwood Ave., parking along Dartmouth Ave. The one Wilmette rink open to pond hockey as well as skating.",
+      "sources": [
+        {
+          "name": "Wilmette Park District — Outdoor Ice Rinks",
+          "url": "https://wilmettepark.org/ice-skating-and-hockey/outdoor-ice-rinks/",
+          "retrieved": "2026-11-23"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",

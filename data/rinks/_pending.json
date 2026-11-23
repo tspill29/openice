@@ -115,6 +115,40 @@
       ]
     },
     {
+      "id": "us-il-skokie-old-orchard",
+      "name": "Westfield Old Orchard Ice Rink",
+      "city": "Skokie",
+      "region": "IL",
+      "country": "US",
+      "kind": "unknown",
+      "blocked_on": "The only operator page is an undated Skokie Park District news post whose \"Friday, November 25\" opening places it in 2022. No current-season page was found, so its prices and dates cannot be cited for 2026-27.",
+      "notes": "At the northwest end of the mall by Bloomingdale's east entrance; Skatium staff supervised it, open between 17°F and 50°F with wind chill above -5°F. Weather hotline 847-929-7999.",
+      "sources": [
+        {
+          "name": "Skokie Park District — Old Orchard skating rink open for the winter (undated; its Friday, November 25 opening places it in 2022)",
+          "url": "https://skokieparks.org/old-orchard-skating-rink-open-for-the-winter",
+          "retrieved": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": "us-il-wilmette-gillson",
+      "name": "Gillson Park Ice Rink",
+      "city": "Wilmette",
+      "region": "IL",
+      "country": "US",
+      "kind": "unknown",
+      "blocked_on": "The district page lists it but marks it \"NOT AVAILABLE IN 2025\" (a Gillson Park construction project); nothing yet says whether it returns for 2026-27.",
+      "notes": "West of the tennis courts, lit sunset to 10 pm, recreational skating only (no hockey); upper-floor restrooms open 7 am–5 pm.",
+      "sources": [
+        {
+          "name": "Wilmette Park District — Outdoor Ice Rinks",
+          "url": "https://wilmettepark.org/ice-skating-and-hockey/outdoor-ice-rinks/",
+          "retrieved": "2026-11-23"
+        }
+      ]
+    },
+    {
       "id": "us-ma-brookline-larz-anderson",
       "name": "Kirrane Rink at Larz Anderson Park",
       "city": "Brookline",

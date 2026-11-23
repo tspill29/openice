@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 146,
-    "partial": 84,
+    "done": 150,
+    "partial": 86,
     "closed": 100,
-    "todo": 62,
-    "rinks": 332
+    "todo": 56,
+    "rinks": 344
   },
   "targets": [
     {
@@ -796,24 +796,24 @@
       "key": "IL/Schaumburg",
       "region": "IL",
       "place": "Schaumburg",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {
       "key": "IL/Arlington Heights",
       "region": "IL",
       "place": "Arlington Heights",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 5,
+      "status": "done",
       "note": null
     },
     {
       "key": "IL/Oak Park",
       "region": "IL",
       "place": "Oak Park",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {
@@ -836,16 +836,16 @@
       "key": "IL/Wilmette",
       "region": "IL",
       "place": "Wilmette",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 2,
+      "status": "partial",
+      "note": "Mallinckrodt and Thornwood are in. Gillson Park, the third district rink, is parked: the page marks it not available in 2025 and says nothing yet about 2026-27. Checked 2026-11-23."
     },
     {
       "key": "IL/Highland Park",
       "region": "IL",
       "place": "Highland Park",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -853,8 +853,8 @@
       "region": "IL",
       "place": "Skokie",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added; Westfield Old Orchard Ice Rink parked in data/rinks/_pending.json. The only Skokie Park District page for it is an undated news post whose 'Friday, November 25' opening places it in 2022; no 2026-27 page found on skokieparks.org. Skatium is indoor. Re-check for a current Old Orchard notice or call Skatium, 847-929-7901. Checked 2026-11-23."
     },
     {
       "key": "IN/Indianapolis",

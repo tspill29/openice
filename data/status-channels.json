@@ -817,6 +817,66 @@
       "source": "https://www.sunvalley.com/things-to-do/ice-skating/"
     },
     {
+      "id": "us-il-arlington-heights-camelot",
+      "name": "Camelot Park Hockey Rink",
+      "region": "IL",
+      "city": "Arlington Heights",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"RINK STATUS\".",
+      "source": "https://www.ahpd.org/ice-rinks-sled-hills/"
+    },
+    {
+      "id": "us-il-arlington-heights-heritage",
+      "name": "Heritage Park Ice Rinks",
+      "region": "IL",
+      "city": "Arlington Heights",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"RINK STATUS\".",
+      "source": "https://www.ahpd.org/ice-rinks-sled-hills/"
+    },
+    {
+      "id": "us-il-arlington-heights-hickory-meadows",
+      "name": "Hickory Meadows Hockey Rink",
+      "region": "IL",
+      "city": "Arlington Heights",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"RINK STATUS\".",
+      "source": "https://www.ahpd.org/ice-rinks-sled-hills/"
+    },
+    {
+      "id": "us-il-arlington-heights-legacy-park",
+      "name": "Legacy Park Ice Rink",
+      "region": "IL",
+      "city": "Arlington Heights",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"RINK STATUS\".",
+      "source": "https://www.ahpd.org/ice-rinks-sled-hills/"
+    },
+    {
+      "id": "us-il-arlington-heights-pioneer",
+      "name": "Pioneer Park Ice Rink",
+      "region": "IL",
+      "city": "Arlington Heights",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"RINK STATUS\".",
+      "source": "https://www.ahpd.org/ice-rinks-sled-hills/"
+    },
+    {
       "id": "us-il-aurora-eola",
       "name": "Eola Community Center Ice Rink",
       "region": "IL",
@@ -949,6 +1009,18 @@
       "source": null
     },
     {
+      "id": "us-il-highland-park-sunset-woods",
+      "name": "Sunset Woods Park Open Ice",
+      "region": "IL",
+      "city": "Highland Park",
+      "kind": "flooded",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"ice conditions\".",
+      "source": "https://pdhp.org/?p=2149"
+    },
+    {
       "id": "us-il-naperville-centennial-hockey",
       "name": "Centennial Park Hockey Rinks",
       "region": "IL",
@@ -1009,6 +1081,30 @@
       "source": "https://napervilleparks.org/wintersportsfacilities"
     },
     {
+      "id": "us-il-oak-park-longfellow",
+      "name": "Longfellow Park Outdoor Rink",
+      "region": "IL",
+      "city": "Oak Park",
+      "kind": "flooded",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"closed for the season\".",
+      "source": "https://pdop.org/rinks-outdoor/"
+    },
+    {
+      "id": "us-il-oak-park-taylor",
+      "name": "Taylor Park Outdoor Rink",
+      "region": "IL",
+      "city": "Oak Park",
+      "kind": "flooded",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"closed for the season\".",
+      "source": "https://pdop.org/rinks-outdoor/"
+    },
+    {
       "id": "us-il-rockford-eclipse-lagoon",
       "name": "Eclipse Lagoon",
       "region": "IL",
@@ -1031,6 +1127,30 @@
       "verdict": "unknown",
       "why": "No operator page in the dataset, so nothing was checked. Not a finding either way.",
       "source": null
+    },
+    {
+      "id": "us-il-schaumburg-timbercrest",
+      "name": "Timbercrest Park Ice Rinks",
+      "region": "IL",
+      "city": "Schaumburg",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Rink Status\".",
+      "source": "https://parkfun.com/parks/ice-skating"
+    },
+    {
+      "id": "us-il-schaumburg-volkening-lake",
+      "name": "Volkening Lake",
+      "region": "IL",
+      "city": "Schaumburg",
+      "kind": "lake",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Rink Status\".",
+      "source": "https://parkfun.com/parks/ice-skating"
     },
     {
       "id": "us-il-springfield-lincoln-park-lagoon",
@@ -1067,6 +1187,30 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://www.springfieldparks.org/locations/80/outdoor-ice-skating/springfield/location-details"
+    },
+    {
+      "id": "us-il-wilmette-mallinckrodt",
+      "name": "Mallinckrodt Park Ice Rink",
+      "region": "IL",
+      "city": "Wilmette",
+      "kind": "flooded",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://wilmettepark.org/ice-skating-and-hockey/outdoor-ice-rinks/"
+    },
+    {
+      "id": "us-il-wilmette-thornwood",
+      "name": "Thornwood Park Ice Rink",
+      "region": "IL",
+      "city": "Wilmette",
+      "kind": "flooded",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://wilmettepark.org/ice-skating-and-hockey/outdoor-ice-rinks/"
     },
     {
       "id": "us-in-carmel-ice-at-carter-green",
