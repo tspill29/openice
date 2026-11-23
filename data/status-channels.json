@@ -2689,6 +2689,30 @@
       "source": "https://www.laconianh.gov/1041/Memorial-Park"
     },
     {
+      "id": "us-nh-lebanon-pat-walsh-park-hockey",
+      "name": "Pat Walsh Park Rink (pick-up hockey)",
+      "region": "NH",
+      "city": "Lebanon",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Rink Status\".",
+      "source": "https://lebanonnh.gov/IceRinks"
+    },
+    {
+      "id": "us-nh-lebanon-pat-walsh-park-learn-to-skate",
+      "name": "Pat Walsh Park Rink (new and beginner skaters)",
+      "region": "NH",
+      "city": "Lebanon",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Rink Status\".",
+      "source": "https://lebanonnh.gov/IceRinks"
+    },
+    {
       "id": "us-nh-manchester-dorrs-pond",
       "name": "Dorrs Pond",
       "region": "NH",

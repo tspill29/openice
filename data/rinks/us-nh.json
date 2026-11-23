@@ -193,6 +193,91 @@
       "status": "seasonal"
     },
     {
+      "id": "us-nh-lebanon-pat-walsh-park-hockey",
+      "name": "Pat Walsh Park Rink (pick-up hockey)",
+      "kind": "unknown",
+      "lat": 43.64361,
+      "lon": -72.23612,
+      "address": "Bank Street Extension",
+      "city": "Lebanon",
+      "region": "NH",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "warming_house": true,
+      "skate_rental": true,
+      "pickup": true,
+      "cost": "free",
+      "cost_note": "The city lists admission as free, or donate to Lebanon Recreation (603-448-5121). Loaner skates are free.",
+      "hours_note": "When open, every day 8 am–10 pm.",
+      "maintainer": "city",
+      "phone": "603-448-5121",
+      "url": "https://lebanonnh.gov/IceRinks",
+      "notes": "The city sets this rink aside for pick-up ice hockey and advanced skaters. Two outdoor rinks side by side in Pat Walsh Park, with parking and lighting for evening skating, a warming hut and free loaner skates from Lebanon Recreation, Arts & Parks. For rink status text \"icerinks\" to 38276 or see LebanonNH.gov/Cancellations.",
+      "sources": [
+        {
+          "name": "City of Lebanon Recreation, Arts & Parks — Pat Walsh Ice Rinks",
+          "url": "https://lebanonnh.gov/IceRinks",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "City of Lebanon Facilities — Pat Walsh Park (Ice Rinks)",
+          "url": "https://lebanonnh.gov/Facilities/Facility/Details/Pat-Walsh-Park-Garden-Ice-Rinks-8",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "us-nh-lebanon-pat-walsh-park-learn-to-skate",
+      "name": "Pat Walsh Park Rink (new and beginner skaters)",
+      "kind": "unknown",
+      "lat": 43.64361,
+      "lon": -72.23612,
+      "address": "Bank Street Extension",
+      "city": "Lebanon",
+      "region": "NH",
+      "country": "US",
+      "timezone": "America/New_York",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "warming_house": true,
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "The city lists admission as free, or donate to Lebanon Recreation (603-448-5121). Loaner skates are free.",
+      "hours_note": "When open, every day 8 am–10 pm.",
+      "maintainer": "city",
+      "phone": "603-448-5121",
+      "url": "https://lebanonnh.gov/IceRinks",
+      "notes": "The city sets this rink aside for new and beginner skaters. Two outdoor rinks side by side in Pat Walsh Park, with parking and lighting for evening skating, a warming hut and free loaner skates from Lebanon Recreation, Arts & Parks. For rink status text \"icerinks\" to 38276 or see LebanonNH.gov/Cancellations.",
+      "sources": [
+        {
+          "name": "City of Lebanon Recreation, Arts & Parks — Pat Walsh Ice Rinks",
+          "url": "https://lebanonnh.gov/IceRinks",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "City of Lebanon Facilities — Pat Walsh Park (Ice Rinks)",
+          "url": "https://lebanonnh.gov/Facilities/Facility/Details/Pat-Walsh-Park-Garden-Ice-Rinks-8",
+          "retrieved": "2026-11-22"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "us-nh-manchester-dorrs-pond",
       "name": "Dorrs Pond",
       "kind": "pond",

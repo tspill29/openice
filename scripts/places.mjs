@@ -118,6 +118,8 @@ export const CLOSED = {
     'Checked 2026-11-22. The Parks & Recreation pages (michigancityin.gov/city-departments/parks-recreation, parks.michigancityin.gov, its Washington Park page) list no ice, and a parks-site search for "ice skating" returns only the skate park. The free community rink at 5th and Pine appears only in a parks department release on greatnews.life last updated Jan. 8, 2015, so it was not added.',
   'IN/Lafayette':
     'Checked 2026-11-22. The Parks & Recreation, Parks & Trails, Columbian Park and Riverfront Parks pages (lafayette.in.gov/3525, /408, /447, /444) list no ice rink or skating, and the city site search for "ice skating" returned no results. The Visit Lafayette-West Lafayette homepage (homeofpurdue.com, read in part) listed no rink.',
+  'NH/North Conway':
+    'Checked 2026-11-22. The town rink is Schouler Park (2806 White Mountain Hwy). Conway selectmen decided in Sept. 2025 there would be no rink there that winter, citing warm winters, staffing and an insurance rule that it be staffed when open (Conway Daily Sun, Sept. 22, 2025); the tourism site northconwaynh.com still says "Temporarily closed this season". The town MyRec facility page (conwaynh.myrec.com, FacilityID=14699) still describes a winter rink but is undated and stale. The town runs no other outdoor ice; Ham Arena is indoor. Recheck if the town announces a reopening.',
   'NH/Dover':
     'Checked 2026-11-22. The Recreation pages (dover.nh.gov/government/city-operations/recreation and /arena) list one ice facility, the Dover Ice Arena (110 Portland Ave.), a year-round indoor twin-sheet arena with public skate. No outdoor rink is listed. A dover.nh.gov search for outdoor skating found only master-plan ideas (a temporary rink at Guppey Park, Willand Pond in the 2000 plan), nothing the city runs.',
   'ID/Moscow':
@@ -262,6 +264,12 @@ export const CLOSED = {
 
 /** Places whose rinks are in the dataset but which are not finished. */
 export const PARTIAL = {
+  'NH/Hanover':
+    'No rink added. Dartmouth runs both public outdoor rinks: a 70 x 120 ft rink on the north side of the Green (President’s Office, open to the public since winter 2023-24, per president.dartmouth.edu, Dec. 18, 2023) and Occom Pond (Outdoor Programs Office). The newest Dartmouth pages found are from Jan.-Feb. 2025; the outdoors.dartmouth.edu site has no skating page and its Winter.pdf was not readable as text. Nothing for 2025-26 or 2026-27 was read. Find a current Dartmouth page for either rink. Checked 2026-11-22.',
+  'NH/Berlin':
+    'No rink added. A Berlin Sun story (conwaydailysun.com, undated, returned HTTP 429) reportedly says the city keeps five outdoor rinks, the largest by the recreation center on Green Street, but the city Recreation & Parks pages (berlinnh.gov/189, /344 Parks & Athletic Facilities) list no rink or ice. The printable facilities list (berlinnh.gov/DocumentCenter/View/632) was not read. Call Recreation & Parks (603-752-2010). Checked 2026-11-22.',
+  'NH/Jackson':
+    'No rink added. Nestlenook Farm (Dinsmore Rd.) is widely listed for a natural-ice skating park on Emerald Pond, but nestlenook.com is now a parked domain-for-sale page and visitnh.gov returned 403, so no operator page was read; addresses in listings conflict (66 vs. 70 Dinsmore Rd.). Find the farm’s current site or call 603-383-7101. Checked 2026-11-22.',
   'ME/Kennebunk':
     'The Waterhouse Center rink is sourced from the town Ice Rink page (kennebunkmaine.us/595) but parked in data/rinks/_pending.json: OpenStreetMap has no feature for it under any name tried, and the page gives no street address. Needs a geocodable venue name or an address from a town page. Checked 2026-11-22.',
   'ME/Presque Isle':

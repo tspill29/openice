@@ -8,6 +8,10 @@
 // Batch 2 (read 2026-11-22) adds Manchester, Nashua, Keene, Portsmouth and
 // Laconia from each operator's own page. None of those pages describes boards,
 // so the records say 'none' where a page is silent, as in us-ia, us-ct and us-wa.
+//
+// Batch 3 (read 2026-11-22) adds Lebanon's two Pat Walsh Park rinks from the
+// city's own Ice Rinks and facility pages. North Conway, Hanover, Berlin and
+// Jackson are recorded in scripts/places.mjs (closed or partial) instead.
 const READ = '2026-11-21';
 const READ2 = '2026-11-22';
 
@@ -66,6 +70,45 @@ const LACONIA = {
   url: 'https://www.laconianh.gov/1041/Memorial-Park',
   retrieved: READ2,
 };
+
+const LEBANON = {
+  name: 'City of Lebanon Recreation, Arts & Parks — Pat Walsh Ice Rinks',
+  url: 'https://lebanonnh.gov/IceRinks',
+  retrieved: READ2,
+};
+const LEBANON_FACILITY = {
+  name: 'City of Lebanon Facilities — Pat Walsh Park (Ice Rinks)',
+  url: 'https://lebanonnh.gov/Facilities/Facility/Details/Pat-Walsh-Park-Garden-Ice-Rinks-8',
+  retrieved: READ2,
+};
+
+const LEBANON_ALL =
+  'Two outdoor rinks side by side in Pat Walsh Park, with parking and lighting for evening skating, a warming hut and free loaner skates from Lebanon Recreation, Arts & Parks. For rink status text "icerinks" to 38276 or see LebanonNH.gov/Cancellations.';
+
+/** One of the two Pat Walsh Park rinks. The city does not say how the ice is made or describe boards. */
+function lebanon(record) {
+  return {
+    city: 'Lebanon',
+    address: 'Bank Street Extension',
+    q: 'Pat Walsh Park, Lebanon, New Hampshire',
+    kind: 'unknown',
+    sheets: 1,
+    boards: 'none',
+    lights: true,
+    warming_house: true,
+    skate_rental: true,
+    cost: 'free',
+    cost_note: 'The city lists admission as free, or donate to Lebanon Recreation (603-448-5121). Loaner skates are free.',
+    hours_note: 'When open, every day 8 am–10 pm.',
+    maintainer: 'city',
+    phone: '603-448-5121',
+    url: LEBANON.url,
+    sources: [LEBANON, LEBANON_FACILITY],
+    status: 'seasonal',
+    ...record,
+    id: `us-nh-lebanon-${record.slug}`,
+  };
+}
 
 const NASHUA_ALL =
   'Nashua says all its rinks are outdoor, no rentals are provided, and an open rink may close for a while in warm weather.';
@@ -274,6 +317,17 @@ export const region = {
       sources: [LACONIA],
       status: 'seasonal',
     },
+    lebanon({
+      slug: 'pat-walsh-park-learn-to-skate',
+      name: 'Pat Walsh Park Rink (new and beginner skaters)',
+      notes: `The city sets this rink aside for new and beginner skaters. ${LEBANON_ALL}`,
+    }),
+    lebanon({
+      slug: 'pat-walsh-park-hockey',
+      name: 'Pat Walsh Park Rink (pick-up hockey)',
+      pickup: true,
+      notes: `The city sets this rink aside for pick-up ice hockey and advanced skaters. ${LEBANON_ALL}`,
+    }),
   ],
   pending: [],
 };

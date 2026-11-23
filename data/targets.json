@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 137,
-    "partial": 69,
-    "closed": 92,
-    "todo": 94,
-    "rinks": 303
+    "done": 138,
+    "partial": 72,
+    "closed": 93,
+    "todo": 89,
+    "rinks": 305
   },
   "targets": [
     {
@@ -1909,39 +1909,39 @@
       "region": "NH",
       "place": "North Conway",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-22. The town rink is Schouler Park (2806 White Mountain Hwy). Conway selectmen decided in Sept. 2025 there would be no rink there that winter, citing warm winters, staffing and an insurance rule that it be staffed when open (Conway Daily Sun, Sept. 22, 2025); the tourism site northconwaynh.com still says \"Temporarily closed this season\". The town MyRec facility page (conwaynh.myrec.com, FacilityID=14699) still describes a winter rink but is undated and stale. The town runs no other outdoor ice; Ham Arena is indoor. Recheck if the town announces a reopening."
     },
     {
       "key": "NH/Hanover",
       "region": "NH",
       "place": "Hanover",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Dartmouth runs both public outdoor rinks: a 70 x 120 ft rink on the north side of the Green (President’s Office, open to the public since winter 2023-24, per president.dartmouth.edu, Dec. 18, 2023) and Occom Pond (Outdoor Programs Office). The newest Dartmouth pages found are from Jan.-Feb. 2025; the outdoors.dartmouth.edu site has no skating page and its Winter.pdf was not readable as text. Nothing for 2025-26 or 2026-27 was read. Find a current Dartmouth page for either rink. Checked 2026-11-22."
     },
     {
       "key": "NH/Berlin",
       "region": "NH",
       "place": "Berlin",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. A Berlin Sun story (conwaydailysun.com, undated, returned HTTP 429) reportedly says the city keeps five outdoor rinks, the largest by the recreation center on Green Street, but the city Recreation & Parks pages (berlinnh.gov/189, /344 Parks & Athletic Facilities) list no rink or ice. The printable facilities list (berlinnh.gov/DocumentCenter/View/632) was not read. Call Recreation & Parks (603-752-2010). Checked 2026-11-22."
     },
     {
       "key": "NH/Jackson",
       "region": "NH",
       "place": "Jackson",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Nestlenook Farm (Dinsmore Rd.) is widely listed for a natural-ice skating park on Emerald Pond, but nestlenook.com is now a parked domain-for-sale page and visitnh.gov returned 403, so no operator page was read; addresses in listings conflict (66 vs. 70 Dinsmore Rd.). Find the farm’s current site or call 603-383-7101. Checked 2026-11-22."
     },
     {
       "key": "NH/Lebanon",
       "region": "NH",
       "place": "Lebanon",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {
