@@ -13,6 +13,11 @@ Read `docs/SPEC.md` first. It is short and it is the contract.
   agree. Use it rather than the individual steps: they have drifted apart
   before, silently, for days. The hourly builder is deliberately told not to
   deploy, so nothing a builder commits is live until somebody releases.
+- A **schema** change is not part of that. Add a file to `api/migrations/` and
+  apply it with `api: npm run migrate:remote`. `npm run release` refuses to
+  deploy while production is behind, because it did not used to check and
+  production spent days missing two migrations: photo lookups scanned the whole
+  table and `POST /v1/submissions` answered 500.
 - A new state is a new module in `scripts/regions/`, a line in
   `scripts/regions/index.mjs`, and a bounding box in `scripts/boxes.mjs`. The
   seed refuses to geocode a region with no box.

@@ -14,7 +14,6 @@ Live since 2026-11-20 on the Tspill29 account:
   <https://openice-api.tspill29.workers.dev>. The custom domain created its own
   DNS record on the Fjallout zone; nothing to add by hand.
 - D1 database `openice`, id `732d3e3c-fc1a-418d-bd18-70b1a12440e7`, region WNAM.
-  Both migrations applied.
 
 So first-time setup is only:
 
@@ -37,6 +36,21 @@ Local dev uses its own SQLite under `.wrangler/`, so set it up once:
 ```powershell
 npm run migrate:local; if ($?) { npm run seed:local }
 ```
+
+## Migrations
+
+`npm run release` does **not** run them — a schema change should be a decision,
+not a side effect of publishing a dataset. So after adding one:
+
+```powershell
+npm run migrate:remote
+```
+
+`migrations/` is append-only and every statement is `IF NOT EXISTS` or
+`IF EXISTS`, so re-running is safe. `wrangler d1 migrations list openice --remote`
+says what production actually has. Seeding never drops the `rink` table — it is
+a `DELETE` of rinks no longer in the dataset plus an upsert of the rest — so
+indexes survive every release.
 
 ## Releasing
 
@@ -93,7 +107,7 @@ condition report, and a shared bucket would mean it deleted the dataset.
 npm test
 ```
 
-80 tests, run inside workerd with real D1 and R2 bindings rather than stubs
+82 tests, run inside workerd with real D1 and R2 bindings rather than stubs
 (`@cloudflare/vitest-plugin`). That is deliberate: the two things that have
 actually bitten this Worker were SQL that local SQLite accepts and remote D1
 rejects, and an R2 object that was not there. A mock has an opinion about

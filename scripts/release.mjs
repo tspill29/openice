@@ -12,8 +12,8 @@
 // old seed, and /v1/rinks quietly served a quarter of the directory for days.
 // Nothing was broken, so nothing complained. Hence this: the steps in order,
 // from one snapshot build, with a check at the end that the live answers match.
-import { execFileSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
+import { execFileSync, execSync } from 'node:child_process';
+import { readdirSync, readFileSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -32,6 +32,57 @@ run('typecheck the Worker', 'npm', ['run', 'typecheck'], api);
 run('test the Worker', 'npm', ['test'], api);
 run('validate the dataset', 'npm', ['run', 'validate'], root);
 run('build the snapshot', 'npm', ['run', 'snapshot'], root);
+/**
+ * One read against remote D1, returning its rows.
+ *
+ * execSync with a whole command line rather than execFileSync with an argument
+ * array: `npx` is a .cmd on Windows, so it needs a shell, and a shell re-splits
+ * the arguments -- which turned `--command "SELECT name FROM d1_migrations"`
+ * into four unknown arguments. The SQL below is a fixed literal with nothing
+ * interpolated into it, so quoting it here is the end of the problem.
+ */
+function d1(sql) {
+  const out = execSync(`npx wrangler d1 execute openice --remote --json --command "${sql}"`, {
+    cwd: api,
+    encoding: 'utf8',
+  });
+  // wrangler may print a banner before the JSON.
+  const start = out.indexOf('[');
+  if (start < 0) throw new Error(`no JSON in wrangler output: ${out.slice(0, 200)}`);
+  return JSON.parse(out.slice(start))[0].results ?? [];
+}
+
+// Production's schema must not be behind the migrations in the tree.
+//
+// It was, and nothing said so. 0003 and 0004 were committed and never applied,
+// because nothing in this file ever looked: GET /v1/photos/:key scanned
+// condition_report on every image request, and POST /v1/submissions -- the
+// app's entire Add a rink flow -- answered 500, "no such column:
+// terms_version". This script deployed happily over the top of it every time,
+// because it checked the data and never the shape the data goes into.
+//
+// It refuses rather than applying them. A schema change should be somebody's
+// decision, not a side effect of publishing a dataset.
+process.stdout.write('\n== check production migrations\n');
+const onDisk = readdirSync(resolve(api, 'migrations'))
+  .filter((file) => file.endsWith('.sql'))
+  .sort();
+let appliedMigrations;
+try {
+  appliedMigrations = new Set(d1('SELECT name FROM d1_migrations').map((row) => row.name));
+} catch {
+  // No d1_migrations table at all means none of them have been applied.
+  appliedMigrations = new Set();
+}
+const unapplied = onDisk.filter((file) => !appliedMigrations.has(file));
+if (unapplied.length > 0) {
+  process.stdout.write(`  BAD  ${unapplied.length} migration(s) not applied to production:\n`);
+  for (const file of unapplied) process.stdout.write(`       ${file}\n`);
+  process.stdout.write('\n  Apply them first:  cd api; npm run migrate:remote\n');
+  process.exit(1);
+}
+process.stdout.write(`  ok   all ${onDisk.length} migrations applied\n`);
+
 run('seed remote D1', 'npm', ['run', 'seed:remote'], api);
 run('publish the R2 object', 'npm', ['run', 'publish:snapshot'], api);
 run('deploy the Worker', 'npx', ['wrangler', 'deploy'], api);

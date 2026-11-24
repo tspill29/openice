@@ -1,4 +1,4 @@
-import { SELF } from 'cloudflare:test';
+import { env, SELF } from 'cloudflare:test';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { distanceMiles, seedRinks } from './helpers';
 
@@ -139,5 +139,38 @@ describe('GET /v1/rinks without near', () => {
     const full = await (await SELF.fetch('https://t/v1/rinks?region=US-SD')).json() as { count: number };
     expect(bare.count).toBe(1);
     expect(full.count).toBe(1);
+  });
+});
+
+// The listing is `ORDER BY name LIMIT ?`, and before migration 0005 nothing
+// could satisfy that order: SQLite scanned, then built a temp B-tree to sort
+// what it had read, so the work was proportional to the table rather than to
+// the 50 rows asked for. Production reported 1042 rows read to return 50 of
+// 521 rinks, and D1 bills rows read.
+//
+// Nothing about the ANSWERS changed, which is why this is a test about the
+// plan. Dropping the index, or ordering by a column that has none, would leave
+// every assertion in this file passing and quietly put the cost back.
+describe('the listing orders from an index, not a sort', () => {
+  async function planFor(sql: string): Promise<string> {
+    const { results } = await env.DB.prepare(`EXPLAIN QUERY PLAN ${sql}`).all<{
+      detail: string;
+    }>();
+    return (results ?? []).map((row) => row.detail).join(' | ');
+  }
+
+  it('walks rink_name_idx for an unfiltered page', async () => {
+    const plan = await planFor('SELECT doc FROM rink ORDER BY name LIMIT 50');
+    expect(plan).toContain('rink_name_idx');
+    expect(plan).not.toContain('TEMP B-TREE');
+  });
+
+  it('gets the region filter and the order from one index', async () => {
+    // rink_region_idx carries `name` as its last column for exactly this.
+    const plan = await planFor(
+      "SELECT doc FROM rink WHERE country = 'US' AND region = 'MN' ORDER BY name LIMIT 50",
+    );
+    expect(plan).toContain('rink_region_idx');
+    expect(plan).not.toContain('TEMP B-TREE');
   });
 });
