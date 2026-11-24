@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 392,
-    "done": 168,
+    "done": 172,
     "partial": 111,
     "closed": 109,
-    "todo": 4,
-    "rinks": 492
+    "todo": 0,
+    "rinks": 521
   },
   "targets": [
     {
@@ -1564,32 +1564,32 @@
       "key": "MN/Shoreview",
       "region": "MN",
       "place": "Shoreview",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 7,
+      "status": "done",
       "note": null
     },
     {
       "key": "MN/Apple Valley",
       "region": "MN",
       "place": "Apple Valley",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 7,
+      "status": "done",
       "note": null
     },
     {
       "key": "MN/Blaine",
       "region": "MN",
       "place": "Blaine",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 8,
+      "status": "done",
       "note": null
     },
     {
       "key": "MN/Richfield",
       "region": "MN",
       "place": "Richfield",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 7,
+      "status": "done",
       "note": null
     },
     {

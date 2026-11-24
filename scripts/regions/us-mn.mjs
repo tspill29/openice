@@ -1274,6 +1274,190 @@ const eveleth = [
   },
 ];
 
+// Batch 6 (read 2026-11-23): Shoreview, Apple Valley, Blaine and Richfield
+// from each city's own rink page. Richfield's rink page links to a facility
+// list that loads dynamically, so its rinks come from the Park Amenities page.
+const SHOREVIEW = {
+  name: 'City of Shoreview — Outdoor skating rinks',
+  url: 'https://www.shoreviewmn.gov/Parks-rec/Parks/Outdoor-skating-rinks',
+  retrieved: READ_1123,
+};
+const SHV_HOURS =
+  'Warming houses Mon–Fri 4:30–8:30 pm, Sat–Sun and District 621 school-out days noon–8:30 pm; closed Christmas Eve and Day. The city says rinks open Dec. 20 – Feb. 22, weather permitting (the page still carries last season’s Feb. 17 closure notice). Weather hotline 651-490-4765.';
+
+function shvRink({ slug, park, address, hockey = true }) {
+  return {
+    id: `us-mn-shoreview-${slug}`,
+    name: `${park} Rink${hockey ? 's' : ''}`,
+    address,
+    city: 'Shoreview',
+    q: `${address}, Shoreview, MN`,
+    kind: 'unknown',
+    sheets: hockey ? 2 : 1,
+    boards: hockey ? 'full' : 'unknown',
+    lights: true,
+    warming_house: true,
+    cost: 'unknown',
+    hours_note: SHV_HOURS,
+    maintainer: 'city',
+    notes: hockey
+      ? 'A lighted hockey rink and a general skating rink with a staffed warming house.'
+      : 'A lighted rink for open skating only, no hockey, with a staffed warming house.',
+    url: SHOREVIEW.url,
+    sources: [SHOREVIEW],
+    status: 'seasonal',
+  };
+}
+
+const shoreview = [
+  shvRink({ slug: 'bucher', park: 'Bucher Park', address: '5900 Mackubin Street' }),
+  shvRink({ slug: 'mccullough', park: 'McCullough Park', address: '915 County Road I' }),
+  shvRink({ slug: 'shamrock', park: 'Shamrock Park', address: '5623 Snelling Avenue' }),
+  shvRink({ slug: 'shoreview-commons', park: 'Shoreview Commons', address: '4580 Victoria Street North', hockey: false }),
+  shvRink({ slug: 'sitzer', park: 'Sitzer Park', address: '4344 Hodgson Road' }),
+  shvRink({ slug: 'wilson', park: 'Wilson Park', address: '815 County Road F' }),
+  shvRink({ slug: 'bobby-theisen', park: 'Bobby Theisen Park', address: '3575 Vivian Avenue' }),
+];
+
+const APPLE_VALLEY = {
+  name: 'City of Apple Valley — Outdoor Rinks',
+  url: 'https://www.applevalleymn.gov/1228/Outdoor-Rinks',
+  retrieved: READ_1123,
+};
+
+function avRink({ slug, park, address, warming, lights, hockey }) {
+  return {
+    id: `us-mn-apple-valley-${slug}`,
+    name: `${park} Rinks`,
+    address,
+    city: 'Apple Valley',
+    q: `${address}, Apple Valley, MN`,
+    kind: 'unknown',
+    sheets: hockey + 1,
+    boards: 'full',
+    ...(lights ? { lights: true } : {}),
+    warming_house: warming,
+    cost: 'unknown',
+    hours_note: warming
+      ? 'Rinks and warming houses open as ice-making conditions allow. Last season’s warming house hours were Mon–Fri 4–9 pm, Sat 10:30 am–9 pm, Sun noon–9 pm; 2026-27 hours not yet posted. Weather hotline 952-953-2399, option 5.'
+      : 'Open as ice-making conditions allow. Weather hotline 952-953-2399, option 5.',
+    maintainer: 'city',
+    notes: `${hockey === 2 ? 'Two hockey rinks' : 'A hockey rink'} and a pleasure rink${lights ? ', with user-activated lights' : ''}${warming ? ', and a warming house' : '; no warming house'}.`,
+    url: APPLE_VALLEY.url,
+    sources: [APPLE_VALLEY],
+    status: 'seasonal',
+  };
+}
+
+const appleValley = [
+  avRink({ slug: 'johnny-cake-ridge', park: 'Johnny Cake Ridge Park', address: '14255 Johnny Cake Ridge Road', warming: true, lights: false, hockey: 2 }),
+  avRink({ slug: 'galaxie', park: 'Galaxie Park', address: '13900 Galaxie Avenue', warming: true, lights: false, hockey: 1 }),
+  avRink({ slug: 'apple-valley-east', park: 'Apple Valley East Park', address: '15335 Dodd Boulevard', warming: true, lights: true, hockey: 1 }),
+  avRink({ slug: 'huntington', park: 'Huntington Park', address: '12960 Diamond Path', warming: false, lights: true, hockey: 1 }),
+  avRink({ slug: 'hagemeister', park: 'Hagemeister Park', address: '13000 Johnny Cake Ridge Road', warming: false, lights: true, hockey: 1 }),
+  avRink({ slug: 'valley-middle', park: 'Valley Middle Park', address: '900 Garden View Drive', warming: false, lights: true, hockey: 1 }),
+  avRink({ slug: 'delaney', park: 'Delaney Park', address: '4745 147th Street West', warming: false, lights: true, hockey: 1 }),
+];
+
+const BLAINE = {
+  name: 'City of Blaine Parks & Recreation — Ice Skating Rinks',
+  url: 'https://www.blainemn.gov/429/Ice-Skating-Rinks',
+  retrieved: READ_1123,
+};
+const BLN_SEASON = 'Typically open late December to mid-February, weather permitting.';
+const BLN_WH_HOURS = `${BLN_SEASON} Warming house Mon–Fri 4–9 pm, Sat noon–9 pm, Sun noon–7 pm; closed Christmas Eve and Day; New Year’s Eve and Day noon–5 pm.`;
+
+function blnRink({ slug, park, address, q, sheets = 1, hockey = true, lights, warming, hours, notes }) {
+  return {
+    id: `us-mn-blaine-${slug}`,
+    name: `${park} Rink${sheets > 1 ? 's' : ''}`,
+    address,
+    city: 'Blaine',
+    q: q ?? `${address}, Blaine, MN`,
+    kind: 'unknown',
+    sheets,
+    boards: hockey ? 'full' : 'unknown',
+    lights,
+    warming_house: warming,
+    cost: 'unknown',
+    hours_note: hours,
+    maintainer: 'city',
+    phone: '763-785-6164',
+    notes,
+    url: BLAINE.url,
+    sources: [BLAINE],
+    status: 'seasonal',
+  };
+}
+
+const BLN_WH = 'A lighted hockey/general rink with a staffed warming house. Scheduled hockey-association use and rentals take priority.';
+const BLN_VAC = ' School vacation days noon–9 pm.';
+const blaine = [
+  blnRink({ slug: 'aurelia', park: 'Aurelia Park', address: '91st Avenue at Jefferson Street', q: 'Aurelia Park, Blaine, Minnesota', lights: true, warming: true, hours: BLN_WH_HOURS, notes: BLN_WH }),
+  blnRink({
+    slug: 'happy-acres',
+    park: 'Happy Acres Park',
+    address: '119th Avenue and 7th Street',
+    q: 'Happy Acres Park, Blaine, Minnesota',
+    sheets: 3,
+    lights: true,
+    warming: true,
+    hours: BLN_WH_HOURS + BLN_VAC,
+    notes: 'Three lighted hockey/general rinks with a staffed warming house. Scheduled hockey-association use and rentals take priority.',
+  }),
+  blnRink({ slug: 'lexington', park: 'Lexington Athletic Complex', address: '4286 121st Avenue', lights: true, warming: true, hours: BLN_WH_HOURS + BLN_VAC, notes: BLN_WH }),
+  blnRink({ slug: 'ostmans', park: 'Ostmans Park', address: '130th Avenue and Buchanan Street', q: 'Ostmans Park, Blaine, Minnesota', lights: true, warming: true, hours: BLN_WH_HOURS, notes: BLN_WH }),
+  blnRink({ slug: 'jim-peterson', park: 'Jim Peterson Athletic Complex', address: '12302 Cloud Drive', lights: true, warming: true, hours: BLN_WH_HOURS, notes: BLN_WH }),
+  blnRink({ slug: 'quincy', park: 'Quincy Park', address: '10601 Quincy Boulevard', lights: true, warming: false, hours: BLN_SEASON, notes: 'A lighted hockey/general rink with no warming house or staff.' }),
+  blnRink({ slug: 'carrara-east', park: 'Carrara East Park', address: '13129 Eldorado Street NE', hockey: false, lights: false, warming: false, hours: BLN_SEASON, notes: 'A general rink without lights or a warming house.' }),
+  blnRink({ slug: 'xylite', park: 'Xylite Park', address: '9033 Xylite Street NE', hockey: false, lights: false, warming: false, hours: BLN_SEASON, notes: 'A general rink without lights or a warming house.' }),
+];
+
+const RICHFIELD = {
+  name: 'City of Richfield — Park Amenities',
+  url: 'https://www.richfieldmn.gov/631/Park-Amenities',
+  retrieved: READ_1123,
+};
+const RICHFIELD_RINKS = {
+  name: 'City of Richfield — Outdoor Ice Rinks / Warming Houses',
+  url: 'https://www.richfieldmn.gov/622/Outdoor-Ice-Rinks-Warming-Houses',
+  retrieved: READ_1123,
+};
+const RCH_HOURS =
+  'Ice is built by city water trucks over about ten days once it is cold enough, and maintained Mon–Fri, weather permitting. The city page does not say which parks have warming houses or lights.';
+
+function rchRink({ slug, park, address, hockey = 0 }) {
+  return {
+    id: `us-mn-richfield-${slug}`,
+    name: `${park} Park Rink${hockey ? 's' : ''}`,
+    address,
+    city: 'Richfield',
+    q: `${address}, Richfield, MN`,
+    kind: 'unknown',
+    sheets: hockey + 1,
+    boards: hockey ? 'full' : 'unknown',
+    cost: 'unknown',
+    hours_note: RCH_HOURS,
+    maintainer: 'city',
+    notes: hockey
+      ? `${hockey === 2 ? 'Two hockey rinks' : 'A hockey rink'} and a pleasure rink. Hockey and broomball are not allowed on the pleasure rink; rink reservations 612-861-9396.`
+      : 'A pleasure rink; hockey and broomball are not allowed.',
+    url: RICHFIELD_RINKS.url,
+    sources: [RICHFIELD, RICHFIELD_RINKS],
+    status: 'seasonal',
+  };
+}
+
+const richfield = [
+  rchRink({ slug: 'augsburg', park: 'Augsburg', address: '7145 Wentworth Avenue', hockey: 1 }),
+  rchRink({ slug: 'christian', park: 'Christian', address: '6900 Bloomington Avenue', hockey: 1 }),
+  rchRink({ slug: 'donaldson', park: 'Donaldson', address: '7434 Humboldt Avenue', hockey: 2 }),
+  rchRink({ slug: 'fremont', park: 'Fremont', address: '7445 Fremont Avenue' }),
+  rchRink({ slug: 'jefferson', park: 'Jefferson', address: '6700 Thomas Avenue' }),
+  rchRink({ slug: 'madison', park: 'Madison', address: '6244 Knox Avenue' }),
+  rchRink({ slug: 'taft', park: 'Taft', address: '1800 East 63rd Street', hockey: 1 }),
+];
+
 // Where the house number only got the street back (or nothing), ask for the
 // park by name instead. A street midpoint on a long road is not a rink.
 const BY_NAME = {
@@ -1294,8 +1478,11 @@ const BY_NAME = {
   'us-mn-hibbing-bryan-lake': 'Bryan Lake, Hibbing, Minnesota',
   'us-mn-mankato-thomas': 'Thomas Park, Mankato, Minnesota',
   'us-mn-winona-lake-lodge': 'Lake Lodge, Winona, Minnesota',
+  'us-mn-blaine-jim-peterson': 'Jim Peterson Athletic Complex, Blaine, Minnesota',
+  'us-mn-richfield-augsburg': 'Augsburg Park, Richfield, Minnesota',
+  'us-mn-richfield-madison': 'Madison Park, Richfield, Minnesota',
 };
-for (const r of [...woodbury, ...mapleGrove, ...burnsville, ...minnetonka, ...hopkins, ...roseville, ...whiteBearLake, ...moorhead, ...hibbing, ...mankato, ...winona, ...stillwater]) if (BY_NAME[r.id]) r.q = BY_NAME[r.id];
+for (const r of [...woodbury, ...mapleGrove, ...burnsville, ...minnetonka, ...hopkins, ...roseville, ...whiteBearLake, ...moorhead, ...hibbing, ...mankato, ...winona, ...stillwater, ...shoreview, ...appleValley, ...blaine, ...richfield]) if (BY_NAME[r.id]) r.q = BY_NAME[r.id];
 
 // Sourced, but nothing the geocoder returns is the rink. Parked, not guessed.
 const PARKED = {
@@ -1333,6 +1520,7 @@ export const region = {
     ...woodbury, ...mapleGrove, ...brooklynPark, ...parkedOut(burnsville), ...parkedOut(minnetonka),
     ...parkedOut(hopkins), ...parkedOut(roseville), ...parkedOut(whiteBearLake), ...parkedOut(moorhead), ...parkedOut(hibbing),
     ...mankato, ...winona, ...stillwater,
+    ...shoreview, ...appleValley, ...blaine, ...richfield,
   ],
   pending,
 };
