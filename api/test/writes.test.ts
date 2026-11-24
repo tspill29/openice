@@ -234,3 +234,34 @@ describe('write budgets', () => {
     ).toBe(201);
   });
 });
+
+// Validation runs before the rink lookup so a malformed body costs no D1 round
+// trip. That makes 400 win over 404 when both apply, which these pin down --
+// the body is wrong whichever rink it names, and that is the more useful answer.
+describe('400 beats 404 when the body is also wrong', () => {
+  beforeEach(seed);
+
+  it('answers 400 for a bad condition against a rink that does not exist', async () => {
+    const res = await SELF.fetch(
+      'https://t/v1/rinks/no-such-rink/conditions',
+      json({ ice: 'lovely' }),
+    );
+    expect(res.status).toBe(400);
+  });
+
+  it('answers 400 for a bad rating against a rink that does not exist', async () => {
+    const res = await SELF.fetch('https://t/v1/rinks/no-such-rink/rating', json({ stars: 99 }));
+    expect(res.status).toBe(400);
+  });
+
+  // Still 404 when the body itself is fine, which is the common case.
+  it('still answers 404 when only the rink is missing', async () => {
+    expect(
+      (await SELF.fetch('https://t/v1/rinks/no-such-rink/conditions', json({ ice: 'good' })))
+        .status,
+    ).toBe(404);
+    expect(
+      (await SELF.fetch('https://t/v1/rinks/no-such-rink/rating', json({ stars: 3 }))).status,
+    ).toBe(404);
+  });
+});

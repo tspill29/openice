@@ -308,11 +308,19 @@ async function listRinks(url: URL, env: Env): Promise<Response> {
   return json({ count: rinks.length, rinks });
 }
 
+/**
+ * All three reads go in one batch rather than fetching the rink first and then
+ * its reports. This is the app's hottest endpoint -- every detail screen -- and
+ * a D1 round trip from the Worker measured ~40 ms, so the second trip cost more
+ * than the queries did.
+ *
+ * Asking for reports before knowing the rink exists is not wasted work: both
+ * are indexed lookups that return nothing for an id that is not there, and the
+ * 404 is decided from the first result either way.
+ */
 async function getRink(id: string, env: Env): Promise<Response> {
-  const row = await env.DB.prepare('SELECT doc FROM rink WHERE id = ?').bind(id).first<{ doc: string }>();
-  if (!row) throw new HttpError(404, 'No such rink');
-
-  const [reports, rating] = await env.DB.batch<Record<string, unknown>>([
+  const [rink, reports, rating] = await env.DB.batch<Record<string, unknown>>([
+    env.DB.prepare('SELECT doc FROM rink WHERE id = ?').bind(id),
     env.DB.prepare(
       `SELECT id, ice, crowd, cleared, note, photo_url, created_at
          FROM condition_report WHERE rink_id = ? AND hidden = 0
@@ -323,10 +331,13 @@ async function getRink(id: string, env: Env): Promise<Response> {
     ).bind(id),
   ]);
 
+  const doc = (rink.results?.[0] as { doc?: string } | undefined)?.doc;
+  if (!doc) throw new HttpError(404, 'No such rink');
+
   const summary = (rating.results?.[0] ?? {}) as { n?: number; avg?: number | null };
 
   return json({
-    rink: JSON.parse(row.doc),
+    rink: JSON.parse(doc),
     conditions: reports.results ?? [],
     rating: { count: summary.n ?? 0, average: summary.avg ?? null },
   });
@@ -364,20 +375,25 @@ async function flagReport(reportId: string, request: Request, env: Env): Promise
 
   await spendWrite(env, device, 'flag');
 
-  await env.DB.prepare(
-    `INSERT INTO flag (report_id, device_id, reason) VALUES (?, ?, ?)
-     ON CONFLICT (report_id, device_id) DO UPDATE SET reason = excluded.reason`,
-  )
-    .bind(reportId, device, reason)
-    .run();
-
-  const tally = await env.DB.prepare('SELECT COUNT(*) AS n FROM flag WHERE report_id = ?')
-    .bind(reportId)
-    .first<{ n: number }>();
-
-  if ((tally?.n ?? 0) >= FLAG_THRESHOLD) {
-    await env.DB.prepare('UPDATE condition_report SET hidden = 1 WHERE id = ?').bind(reportId).run();
-  }
+  // Record the flag and hide the report in one batch. This replaces an
+  // insert, then a count, then a conditional update -- three round trips, and a
+  // race: two flags arriving together could both read a tally of 1 and leave an
+  // offensive report visible at the threshold. A batch is one transaction, so
+  // the count below always includes the insert above it.
+  await env.DB.batch([
+    env.DB
+      .prepare(
+        `INSERT INTO flag (report_id, device_id, reason) VALUES (?, ?, ?)
+         ON CONFLICT (report_id, device_id) DO UPDATE SET reason = excluded.reason`,
+      )
+      .bind(reportId, device, reason),
+    env.DB
+      .prepare(
+        `UPDATE condition_report SET hidden = 1
+          WHERE id = ? AND (SELECT COUNT(*) FROM flag WHERE report_id = ?) >= ?`,
+      )
+      .bind(reportId, reportId, FLAG_THRESHOLD),
+  ]);
 
   return json({ ok: true, message: 'Thanks — we’ll look at it.' });
 }
@@ -386,13 +402,17 @@ async function postCondition(id: string, request: Request, env: Env): Promise<Re
   const device = deviceId(request);
   const body = await readJson<Record<string, unknown>>(request);
 
-  const exists = await env.DB.prepare('SELECT 1 FROM rink WHERE id = ?').bind(id).first();
-  if (!exists) throw new HttpError(404, 'No such rink');
-
+  // Validate before touching D1: a malformed body is rejected without paying a
+  // round trip. Order matters when both are wrong -- a bad field against a rink
+  // that does not exist now answers 400 rather than 404, which is the more
+  // useful of the two, since the body is wrong whichever rink it names.
   const ice = oneOf(body.ice, ICE, 'ice', true)!;
   const crowd = oneOf(body.crowd, CROWD, 'crowd');
   const note = str(body.note, 'note');
   const cleared = body.cleared === undefined || body.cleared === null ? null : body.cleared ? 1 : 0;
+
+  const exists = await env.DB.prepare('SELECT 1 FROM rink WHERE id = ?').bind(id).first();
+  if (!exists) throw new HttpError(404, 'No such rink');
 
   await spendWrite(env, device, 'condition');
 
@@ -411,14 +431,15 @@ async function putRating(id: string, request: Request, env: Env): Promise<Respon
   const device = deviceId(request);
   const body = await readJson<Record<string, unknown>>(request);
 
-  const exists = await env.DB.prepare('SELECT 1 FROM rink WHERE id = ?').bind(id).first();
-  if (!exists) throw new HttpError(404, 'No such rink');
-
+  // Validated before the lookup, for the reason given in postCondition.
   const stars = Number(body.stars);
   if (!Number.isInteger(stars) || stars < 1 || stars > 5) {
     throw new HttpError(400, 'stars must be a whole number from 1 to 5');
   }
   const review = str(body.review, 'review');
+
+  const exists = await env.DB.prepare('SELECT 1 FROM rink WHERE id = ?').bind(id).first();
+  if (!exists) throw new HttpError(404, 'No such rink');
 
   await spendWrite(env, device, 'rating');
 
