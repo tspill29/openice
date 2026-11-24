@@ -60,6 +60,16 @@ export type NearbyRink = Rink & { distance_mi: number };
 export type Snapshot = {
   version: number;
   etag: string;
+  /**
+   * ISO-8601, when `npm run snapshot` built this copy.
+   *
+   * This is what orders two copies of the dataset. The app adopts a snapshot
+   * only if this is later than the one it is already showing, which is the one
+   * thing stopping a production copy that is behind the bundle from walking a
+   * phone backwards onto a smaller directory. Absent on any snapshot built
+   * before the refresh path existed, and such a copy is never adopted.
+   */
+  generated?: string;
   count: number;
   regions: string[];
   /**

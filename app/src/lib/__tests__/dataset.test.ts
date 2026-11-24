@@ -1,7 +1,18 @@
-import { allRinks, DATASET_REGIONS, getRink, regionSummary, rehydrate } from '@/data/rinks';
+import { bundledSnapshot, regionSummary, rehydrate } from '@/data/rinks';
 import type { Snapshot } from '@/data/types';
 
+// The copy in the build, unpacked the same way the app unpacks it. Which copy a
+// skater is actually looking at is a runtime question now, and lives in
+// refresh.test.ts; this file is about the bundle and the unpacking.
+const allRinks = rehydrate(bundledSnapshot);
+
 describe('the bundled dataset', () => {
+  it('carries the stamp that orders it against a fetched copy', () => {
+    // Without this the builder has stopped stamping, and a phone would have no
+    // way to tell a newer snapshot from an older one. Nothing else would fail.
+    expect(bundledSnapshot.generated).toMatch(/^\d{4}-\d{2}-\d{2}T/);
+  });
+
   it('rehydrates the interned fields', () => {
     // The bundle stores `sources` and friends as an index into a pool, because
     // one parks department page is the source for every rink it runs. If the
@@ -28,16 +39,11 @@ describe('the bundled dataset', () => {
     }
   });
 
-  it('can find every rink by id', () => {
-    expect(getRink(allRinks[0].id)).toBe(allRinks[0]);
-    expect(getRink('us-zz-nowhere')).toBeUndefined();
-  });
-
   it('names every region it ships', () => {
     // This caught a real bug: the name map held only Colorado while the dataset
     // had grown to nine states, so the More tab listed them as "US-MN".
-    const summary = regionSummary();
-    expect(summary.length).toBe(DATASET_REGIONS.length);
+    const summary = regionSummary(allRinks);
+    expect(summary.length).toBe(bundledSnapshot.regions.length);
     for (const region of summary) {
       expect(region.label).not.toMatch(/^US-/);
       expect(region.count).toBeGreaterThan(0);
@@ -47,10 +53,10 @@ describe('the bundled dataset', () => {
 
 describe('rehydrate, on each packed format', () => {
   // The real bundle is version 3, so the tests above only ever walk that path.
-  // Version 1 and 2 bundles still exist in the wild — an app that has not been
-  // updated holds one in its cache — and the slower branch that reads them is
-  // otherwise never run. These two cases are the only thing standing between a
-  // change to the fast path and a silent regression on the slow one.
+  // Version 1 is not a museum piece: GET /v1/snapshot serves the plain form, so
+  // every dataset the app fetches at runtime comes through that branch. Version
+  // 2 is the one nothing exercises any more, and it stays because a cache
+  // written by an older build can still hold one.
   const source = { url: 'https://example.gov/rinks', title: 'Parks' };
 
   it('reads a version 3 bundle: rows against a column list', () => {

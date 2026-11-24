@@ -39,7 +39,7 @@ run('deploy the Worker', 'npx', ['wrangler', 'deploy'], api);
 // The point of the whole exercise: prove the three copies agree, from outside.
 process.stdout.write('\n== verify\n');
 const meta = JSON.parse(readFileSync(resolve(api, 'src/snapshot-meta.json'), 'utf8'));
-const expected = { count: meta.count, etag: meta.etag };
+const expected = { count: meta.count, etag: meta.etag, generated: meta.generated };
 
 const health = await (await fetch(`${BASE}/v1/health`)).json();
 const snapshot = await (await fetch(`${BASE}/v1/snapshot`)).json();
@@ -50,6 +50,12 @@ const checks = [
   ['health etag', health.etag, expected.etag],
   ['snapshot count', snapshot.rinks.length, expected.count],
   ['snapshot etag', snapshot.etag, expected.etag],
+  // The stamp the app orders its copies by. If production's is older than the
+  // one just built, a phone would refuse the download -- correctly, but it
+  // would mean the release did not take, which is the failure this file exists
+  // to catch.
+  ['health built', health.generated, expected.generated],
+  ['snapshot built', snapshot.generated, expected.generated],
 ];
 
 let bad = 0;
@@ -71,4 +77,4 @@ if (bad > 0) {
   process.stdout.write(`\n${bad} check(s) failed. Production does not match what was just built.\n`);
   process.exit(1);
 }
-process.stdout.write(`\nAll three copies agree: ${expected.count} rinks, etag ${expected.etag}.\n`);
+process.stdout.write(`\nAll three copies agree: ${expected.count} rinks, etag ${expected.etag}, built ${expected.generated}.\n`);

@@ -9,7 +9,7 @@ import { FlatList, Pressable, StyleSheet, Text, TextInput, View } from 'react-na
 import { Empty, Screen, Small } from '@/components/ui';
 import { RinkCard } from '@/components/RinkCard';
 import { RinkMap } from '@/components/RinkMap';
-import { allRinks } from '@/data/rinks';
+import { useDataset } from '@/data/dataset';
 import { prepare, search, type Filter, type Searchable } from '@/lib/browse';
 import { currentLocation, type Coords } from '@/lib/geo';
 import { useSaved } from '@/lib/saved';
@@ -25,6 +25,9 @@ const FILTERS: { key: Filter; label: string }[] = [
 type View_ = 'list' | 'map';
 
 export default function BrowseScreen() {
+  // The dataset is live: a snapshot fetched since launch replaces the bundled
+  // one under us, and this screen re-renders with it.
+  const { rinks: allRinks } = useDataset();
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<Filter>('all');
   const [view, setView] = useState<View_>('list');
@@ -70,7 +73,7 @@ export default function BrowseScreen() {
    * src/lib/browse.ts — the per-keystroke path is a single filter over an
    * already-sorted array, which is 11x cheaper at the size this is heading for.
    */
-  const prepared = useMemo(() => prepare(allRinks, here), [here]);
+  const prepared = useMemo(() => prepare(allRinks, here), [allRinks, here]);
   const rinks = useMemo(() => search(prepared, query, filter), [prepared, query, filter]);
 
   const savedSet = useMemo(() => new Set(saved), [saved]);

@@ -110,7 +110,7 @@ device and per IP, and every write lands as reviewable data, never straight live
 | POST   | `/conditions/:id/photo`     | attach a JPEG to your own report, once |
 | GET    | `/photos/:key`              | serve a photo, only while its report is visible |
 | POST   | `/submissions`              | new rink or correction |
-| GET    | `/snapshot`                 | whole dataset, plain, `ETag` — streamed from R2, not compiled into the Worker |
+| GET    | `/snapshot`                 | whole dataset, plain, `ETag` — streamed from R2, not compiled into the Worker. What the app refreshes itself from |
 | GET    | `/health`                   | |
 
 ## 4. Moderation, and why it is in v1
@@ -185,12 +185,17 @@ v1 ships outside the EU.
 ## 6. Non-negotiables
 
 1. **Every rink cites a source.** No rink enters the dataset from memory.
-2. **Offline works.** The snapshot ships in the build, so a rink detail page
-   renders with no network. It does *not* refresh at runtime: the app imports
-   `app/assets/data/rinks.json` and never fetches `/v1/snapshot`, so new rinks
-   reach skaters only in an App Store release. The Worker's ETag and 304 are
-   real and tested, but today they serve other people's clients, not ours. See
-   the note in `app/src/data/rinks.ts` for why that is worth revisiting.
+2. **Offline works, and does not stand still.** The snapshot ships in the
+   build, so a rink detail page renders with no network on the day the app is
+   installed — that copy is the floor and is never discarded. It also refreshes:
+   the app asks `GET /v1/snapshot` every few hours, conditional on the etag it
+   holds, and adopts the answer only if the snapshot's `generated` stamp is
+   later than the copy on screen. Ordering by the stamp and not by "newest
+   download" is the point: production is seeded by `npm run release` while the
+   hourly builder only commits, so production has sat behind the bundle for
+   days, and adopting it would have deleted rinks off a skater's map. A fetched
+   copy lives in the cache directory, so losing it costs nothing. See
+   `app/src/data/dataset.ts`.
 3. **No alcohol in media** (Fjallout house rule, applies here too).
 4. **No accounts, no personal data, in v1.** `device_id` only.
 5. **The model never outranks a person.** A human report always displays above

@@ -66,10 +66,24 @@ describe('GET /v1/health', () => {
   it('reports the built-in count and etag without touching R2 or D1', async () => {
     const res = await SELF.fetch('https://t/v1/health');
     expect(res.status).toBe(200);
-    const body = (await res.json()) as { ok: boolean; rinks: number; etag: string };
+    const body = (await res.json()) as {
+      ok: boolean;
+      rinks: number;
+      etag: string;
+      generated: string;
+    };
     expect(body.ok).toBe(true);
     // The database is empty here, so a count read from D1 would be 0.
     expect(body.rinks).toBeGreaterThan(0);
     expect(body.etag).toMatch(/^[0-9a-f]{8,}$/);
+  });
+
+  it('reports when the dataset was built', async () => {
+    // The app orders its copies of the dataset by this stamp and refuses one it
+    // cannot order, so a build that stopped emitting it would quietly freeze
+    // every phone on whatever it already held -- with nothing failing anywhere.
+    const res = await SELF.fetch('https://t/v1/health');
+    const { generated } = (await res.json()) as { generated: string };
+    expect(generated).toMatch(/^\d{4}-\d{2}-\d{2}T[\d:.]+Z$/);
   });
 });

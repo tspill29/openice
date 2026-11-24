@@ -7,10 +7,12 @@ Read `docs/SPEC.md` first. It is short and it is the contract.
 - `data/` is the **source of truth** for rinks. `api/`'s D1 table and
   `app/assets/data/rinks.json` are both caches of it. Never edit either by hand.
 - Change a rink → edit its module in `scripts/regions/` → `npm run seed`
-  (or `npm run seed us-mn` for one region) → `npm run validate` →
-  `npm run snapshot` → `api: npm run seed:remote` → `api: npm run deploy`.
-  The Worker carries the snapshot in its own source, so a dataset change is not
-  live until the Worker is redeployed.
+  (or `npm run seed us-mn` for one region) → `npm run validate` → then
+  `npm run release`, which rebuilds the snapshot, re-seeds D1, publishes the R2
+  object, deploys the Worker and checks from outside that the three copies
+  agree. Use it rather than the individual steps: they have drifted apart
+  before, silently, for days. The hourly builder is deliberately told not to
+  deploy, so nothing a builder commits is live until somebody releases.
 - A new state is a new module in `scripts/regions/`, a line in
   `scripts/regions/index.mjs`, and a bounding box in `scripts/boxes.mjs`. The
   seed refuses to geocode a region with no box.
@@ -46,7 +48,11 @@ Read `docs/SPEC.md` first. It is short and it is the contract.
 4. **A human report outranks the model.** The ice outlook never renders above the
    newest condition report, and the copy says which is which.
 5. **The directory works offline.** Anything that makes the rink list, the map or
-   a rink page depend on the network is a bug.
+   a rink page depend on the network is a bug. The bundled snapshot is the floor
+   and is never discarded; the app refreshes it from `/v1/snapshot` on top of
+   that, and every failure on that path is silent by design. A refresh is only
+   ever adopted when its `generated` stamp is later than the copy on screen —
+   see `app/src/data/dataset.ts` for why ordering by content hash cannot work.
 6. **No raw hex outside `src/theme`.**
 7. **Moderation is not optional** — see SPEC §4. If you touch condition reports,
    you keep the flag path working.
@@ -80,5 +86,6 @@ cd api; npm run typecheck; if ($?) { npm test }
 | `scripts/validate.mjs`      | schema + the rules a schema can't say |
 | `scripts/snapshot.mjs`      | merge regions into the app bundle and the Worker |
 | `api/src/index.ts`          | the whole Worker |
+| `app/src/data/dataset.ts`   | which copy of the dataset is on screen, and when it changes |
 | `app/src/lib/outlook.ts`    | the ice model (pure, tested) |
 | `app/src/theme/index.ts`    | every colour and type style |

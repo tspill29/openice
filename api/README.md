@@ -59,6 +59,12 @@ and they drift independently:
 | R2 `openice-data/snapshot.json` | `/v1/snapshot` | `npm run publish:snapshot` |
 | `src/snapshot-meta.json` in the Worker | `/`, `/v1/health`, the 304 | `wrangler deploy` |
 
+Every copy also carries a `generated` stamp from the snapshot build, and the app
+adopts a snapshot only if that stamp is later than the copy it is already
+showing. That is what stops a phone being walked backwards onto a smaller
+directory when production is behind the bundle — the drift described next.
+`npm run release` checks the stamp from outside along with the count and the etag.
+
 `npm run deploy` does the last two and **not** the first, which is how this went
 wrong once already: the hourly builder is deliberately told not to deploy, so it
 only commits. The dataset reached 401 rinks while production's D1 still held 95
@@ -87,7 +93,7 @@ condition report, and a shared bucket would mean it deleted the dataset.
 npm test
 ```
 
-71 tests, run inside workerd with real D1 and R2 bindings rather than stubs
+75 tests, run inside workerd with real D1 and R2 bindings rather than stubs
 (`@cloudflare/vitest-plugin`). That is deliberate: the two things that have
 actually bitten this Worker were SQL that local SQLite accepts and remote D1
 rejects, and an R2 object that was not there. A mock has an opinion about
@@ -119,7 +125,7 @@ fails if it has gone stale. Rerun it after changing a binding.
 | Method | Path                       | Notes |
 |--------|----------------------------|-------|
 | GET    | `/v1/health`               | |
-| GET    | `/v1/snapshot`             | whole dataset + `ETag`, streamed from R2. **Not** what the app reads — it bundles its own copy — so this serves other people's clients |
+| GET    | `/v1/snapshot`             | whole dataset + `ETag`, streamed from R2. The app bundles its own copy and refreshes from here every few hours, conditional on the etag it holds, so the usual answer is a 304 |
 | GET    | `/v1/rinks`                | `?near=lat,lon&radius=&region=&kind=&cost=&q=&pickup=1&lights=1&limit=` |
 | GET    | `/v1/rinks/:id`            | rink + recent reports + rating summary |
 | GET    | `/v1/rinks/:id/conditions` | |

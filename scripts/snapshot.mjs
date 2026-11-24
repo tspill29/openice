@@ -34,9 +34,33 @@ rinks.sort((a, b) => a.id.localeCompare(b.id));
 // that hasn't changed doesn't force every phone to re-download.
 const body = JSON.stringify({ rinks });
 const etag = createHash('sha256').update(body).digest('hex').slice(0, 16);
+
+/**
+ * When this snapshot was built.
+ *
+ * The app holds up to three copies of the dataset -- the one in its build, one
+ * it fetched earlier and kept, and whatever GET /v1/snapshot answers now -- and
+ * adopts a copy only if this stamp is later than the one it is already showing.
+ * The etag cannot do that job: it is a content hash, so it tells you two copies
+ * differ but not which came first, and production has legitimately been behind
+ * the bundle for days at a time. Without an order, a refresh could delete rinks
+ * off a skater's map.
+ *
+ * Kept byte-stable when the dataset has not changed. The etag is
+ * content-addressed on purpose, so that an unchanged build does not make every
+ * phone re-download what it already holds; a timestamp that moved on every run
+ * would undo exactly that.
+ */
+const previousMeta = existsSync(targets[1]) ? JSON.parse(readFileSync(targets[1], 'utf8')) : null;
+const generated =
+  previousMeta && previousMeta.etag === etag && typeof previousMeta.generated === 'string'
+    ? previousMeta.generated
+    : new Date().toISOString();
+
 const snapshot = {
   version: 1,
   etag,
+  generated,
   count: rinks.length,
   regions: [...new Set(rinks.map((r) => `${r.country}-${r.region}`))].sort(),
   rinks,
@@ -132,7 +156,7 @@ const served = JSON.stringify(snapshot);
 // What the Worker imports: a few hundred bytes, so its upload stops growing
 // with the dataset. The rinks themselves are in D1 and in R2.
 const meta = JSON.stringify(
-  { version: snapshot.version, etag, count: snapshot.count, regions: snapshot.regions },
+  { version: snapshot.version, etag, generated, count: snapshot.count, regions: snapshot.regions },
   null,
   2,
 );
@@ -144,6 +168,7 @@ writeFileSync(targets[2], served + '\n');
 const plain = JSON.stringify(snapshot, null, 2).length;
 const saved = ((1 - bundled.length / plain) * 100).toFixed(0);
 console.log(`snapshot etag ${etag}: ${rinks.length} rinks across ${snapshot.regions.length} regions`);
+console.log(`  built   ${generated}${generated === previousMeta?.generated ? '  (unchanged)' : ''}`);
 console.log(`  bundle  ${(bundled.length / 1024).toFixed(0)} KB  (${saved}% off the plain form, ${columns.length} columns, ${sourcePool.length} distinct sources)`);
 console.log(`  served  ${(served.length / 1024).toFixed(0)} KB  plain, for R2 — upload with: cd api; npm run publish:snapshot`);
 console.log(`  meta    ${(meta.length / 1024).toFixed(1)} KB  compiled into the Worker`);

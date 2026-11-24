@@ -40,6 +40,23 @@ export const config = {
 
   /** Network calls give up rather than hang on a bad connection at a cold rink. */
   timeoutMs: 8000,
+
+  /**
+   * The dataset download gets its own, longer budget. 8 seconds is right for a
+   * handful of condition reports and wrong for half a megabyte on one bar --
+   * and it is 2.9 MB gzipped at the size the builder is heading for.
+   */
+  snapshotTimeoutMs: 30 * 1000,
+
+  /**
+   * How often the phone asks whether the directory has moved on.
+   *
+   * The dataset changes a few times a day at most, and production only moves
+   * when somebody runs `npm run release`, so this is about battery rather than
+   * freshness. The check itself is a conditional request the Worker answers 304
+   * without touching R2, so the usual cost is a few hundred bytes.
+   */
+  datasetMaxAgeMs: 6 * 60 * 60 * 1000,
 } as const;
 
 export type AppConfig = typeof config;

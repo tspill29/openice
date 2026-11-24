@@ -1,13 +1,19 @@
-// The bundled dataset. This ships inside the build, which is the whole point:
-// a skater in a parking lot with no signal still gets the directory, the map pins
-// and every rink's detail page. The API only adds what can't be bundled — other
-// people's condition reports and ratings.
+// The bundled dataset, and how to unpack it.
+//
+// This copy ships inside the build, which is the whole point: a skater in a
+// parking lot with no signal still gets the directory, the map pins and every
+// rink's detail page. It is the floor and it is never thrown away.
+//
+// It is not necessarily the copy on screen. `./dataset.ts` owns that, and will
+// put a newer snapshot in front of this one when it has fetched one. Nothing
+// here knows or cares — this module's job is the bundle and the unpacking.
 //
 // Regenerate with `npm run sync-data` after any change under data/rinks/.
 import snapshot from '@/assets/data/rinks.json';
 import type { Rink, Snapshot } from './types';
 
-const data = snapshot as unknown as Snapshot;
+/** The copy compiled into the build. Always valid, possibly not the newest. */
+export const bundledSnapshot = snapshot as unknown as Snapshot;
 
 /**
  * The bundle is packed, not plain. Three things happen to it, and this undoes
@@ -62,8 +68,10 @@ const data = snapshot as unknown as Snapshot;
  *
  * The thing that will actually matter is the size of this bundle: 310 KB today,
  * but 13.6 MB raw (2.9 MB gzipped) at the 20,000 rinks the builder is aimed at,
- * all of it shipped in the binary and none of it refreshable without an App
- * Store release. Packing does not fix that; not bundling all of it does.
+ * all of it shipped in the binary. Packing does not fix that; not bundling all
+ * of it does. Refreshing at runtime, which `./dataset.ts` now does, fixes the
+ * staleness but not the size — the build still carries a whole national
+ * directory so that the app works with no signal on the day it is installed.
  */
 export function rehydrate(raw: Snapshot): Rink[] {
   const pool = (raw.pool ?? {}) as Record<string, unknown[]>;
@@ -112,22 +120,15 @@ export function rehydrate(raw: Snapshot): Rink[] {
   return out;
 }
 
-export const DATASET_ETAG = data.etag;
-export const DATASET_REGIONS = data.regions;
-
-/** Every rink, name-sorted. Stable across launches, so list order never jumps. */
-export const allRinks: Rink[] = rehydrate(data).sort((a, b) => a.name.localeCompare(b.name));
-
-const byId = new Map(allRinks.map((rink) => [rink.id, rink]));
-
-export function getRink(id: string): Rink | undefined {
-  return byId.get(id);
-}
-
-/** Regions present in the bundle, as `{ code: 'US-CO', label: 'Colorado', count }`. */
-export function regionSummary(): { code: string; label: string; count: number }[] {
+/**
+ * Regions present in a dataset, as `{ code: 'US-CO', label: 'Colorado', count }`.
+ *
+ * Takes the rinks rather than reading a module-level list, because which rinks
+ * are on screen is now a runtime question — see `./dataset.ts`.
+ */
+export function regionSummary(rinks: Rink[]): { code: string; label: string; count: number }[] {
   const counts = new Map<string, number>();
-  for (const rink of allRinks) {
+  for (const rink of rinks) {
     const code = `${rink.country}-${rink.region}`;
     counts.set(code, (counts.get(code) ?? 0) + 1);
   }

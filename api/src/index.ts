@@ -34,6 +34,17 @@ import snapshotMeta from './snapshot-meta.json';
 type SnapshotMeta = {
   version: number;
   etag: string;
+  /**
+   * When `npm run snapshot` built this dataset, ISO-8601.
+   *
+   * The app holds up to three copies -- the one in its build, one it fetched
+   * earlier, and whatever /v1/snapshot answers now -- and adopts a copy only if
+   * this stamp is later than the one it is already showing. The etag cannot do
+   * that job: it is a content hash, so it says two copies differ but not which
+   * came first, and production has legitimately sat behind the bundle for days.
+   * Echoed on /v1/health so the drift can be seen without downloading 552 KB.
+   */
+  generated: string;
   count: number;
   regions: string[];
 };
@@ -630,7 +641,12 @@ async function route(request: Request, env: Env): Promise<Response> {
 
   if (path === '/v1/health') {
     if (!isRead) throw new HttpError(405, `${method} not allowed here`);
-    return json({ ok: true, rinks: snapshot.count, etag: snapshot.etag });
+    return json({
+      ok: true,
+      rinks: snapshot.count,
+      etag: snapshot.etag,
+      generated: snapshot.generated,
+    });
   }
   if (path === '/v1/snapshot' && method === 'GET') return getSnapshot(request, env);
   if (path === '/v1/rinks' && method === 'GET') return listRinks(url, env);

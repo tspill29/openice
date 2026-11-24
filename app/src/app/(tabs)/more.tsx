@@ -1,13 +1,39 @@
+import { useCallback, useState } from 'react';
 import { Linking, Pressable, StyleSheet, Text, View } from 'react-native';
 import { Link } from 'expo-router';
 import * as WebBrowser from 'expo-web-browser';
 import { Body, Card, Label, ScreenScroll, Small } from '@/components/ui';
-import { allRinks, DATASET_ETAG, regionSummary } from '@/data/rinks';
+import { refreshDataset, useDataset, type RefreshOutcome } from '@/data/dataset';
+import { regionSummary } from '@/data/rinks';
 import { config } from '@/lib/config';
+import { timeAgo } from '@/lib/format';
 import { colors, HIT, space, type } from '@/theme';
 
+/** What a manual check turned up. Said plainly, including when it found nothing. */
+const CHECK_RESULT: Record<RefreshOutcome, string> = {
+  updated: 'Updated. The list you are looking at is current.',
+  unchanged: 'Already up to date.',
+  rejected: "That didn't come through properly, so nothing changed.",
+  offline: 'No connection. The rinks you have still work offline.',
+};
+
 export default function MoreScreen() {
-  const regions = regionSummary();
+  const { rinks, etag, generated, source } = useDataset();
+  const regions = regionSummary(rinks);
+  const [checking, setChecking] = useState(false);
+  const [result, setResult] = useState<RefreshOutcome | null>(null);
+
+  // The app checks for itself every few hours. This is for the skater who knows
+  // a rink went in last week and wants it now, and for us when a release needs
+  // proving on a real phone.
+  const check = useCallback(() => {
+    setChecking(true);
+    setResult(null);
+    void refreshDataset().then((outcome) => {
+      setResult(outcome);
+      setChecking(false);
+    });
+  }, []);
 
   return (
     <ScreenScroll>
@@ -30,7 +56,7 @@ export default function MoreScreen() {
         <Card style={styles.card}>
           <Label>What's in here</Label>
           <Body>
-            {allRinks.length} rinks{regions.length ? ` across ${regions.map((r) => r.label).join(', ')}` : ''}.
+            {rinks.length} rinks{regions.length ? ` across ${regions.map((r) => r.label).join(', ')}` : ''}.
             The list is open data — anyone can read it, correct it or reuse it.
           </Body>
           {regions.map((region) => (
@@ -39,6 +65,8 @@ export default function MoreScreen() {
               <Text style={styles.regionCount}>{region.count}</Text>
             </View>
           ))}
+          <Row label={checking ? 'Checking…' : 'Check for new rinks'} onPress={check} />
+          {result ? <Small style={styles.note}>{CHECK_RESULT[result]}</Small> : null}
           <Row label="See the dataset" onPress={() => void WebBrowser.openBrowserAsync(config.datasetUrl)} />
           <Row label="How to add or fix a rink" onPress={() => void WebBrowser.openBrowserAsync(config.contributeUrl)} />
         </Card>
@@ -76,7 +104,9 @@ export default function MoreScreen() {
         </Card>
 
         <Small style={styles.footer}>
-          Open Ice — a Fjallout product. Dataset build {DATASET_ETAG}.
+          Open Ice — a Fjallout product. Dataset build {etag}
+          {generated ? `, made ${timeAgo(generated)}` : ''}
+          {source === 'bundled' ? ' and shipped with the app' : ' and fetched since'}.
         </Small>
       </View>
     </ScreenScroll>
@@ -134,6 +164,10 @@ const styles = StyleSheet.create({
   regionCount: {
     ...type.mono,
     color: colors.textMuted,
+  },
+  note: {
+    color: colors.textMuted,
+    marginTop: space.xs,
   },
   footer: {
     marginTop: space.lg,

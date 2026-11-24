@@ -1,0 +1,295 @@
+// What the phone does with a second copy of the dataset.
+//
+// This is the part that can lose rinks. The directory used to be fixed at build
+// time and therefore could only be wrong by being old; now a snapshot off the
+// network or off mockDisk can replace it, and a bad one would replace a working
+// directory with a broken or a smaller one. So the rules worth pinning here are
+// mostly refusals: what the app declines to adopt, and that declining leaves it
+// showing exactly what it had.
+//
+// The whole path is under test -- the conditional request, the decision, and the
+// file -- with only the filesystem, AsyncStorage and `fetch` standing in. Those
+// three are the parts jest cannot have.
+import type { Rink } from '@/data/types';
+
+// The `mock` prefix is not decoration: jest forbids a mock factory from
+// touching an outer variable unless it is named this way, since a factory runs
+// before the file's own initialisers.
+/** The one file `data/cache.ts` writes, in memory. */
+let mockDisk: string | null = null;
+
+jest.mock('expo-file-system', () => ({
+  Paths: { cache: 'file:///cache/' },
+  File: class {
+    get exists() {
+      return mockDisk !== null;
+    }
+    create() {
+      mockDisk ??= '';
+    }
+    write(text: string) {
+      mockDisk = text;
+    }
+    delete() {
+      mockDisk = null;
+    }
+    async text() {
+      if (mockDisk === null) throw new Error('no such file');
+      return mockDisk;
+    }
+  },
+}));
+
+let mockStored: Record<string, string> = {};
+
+jest.mock('@react-native-async-storage/async-storage', () => ({
+  __esModule: true,
+  default: {
+    getItem: async (key: string) => mockStored[key] ?? null,
+    setItem: async (key: string, value: string) => {
+      mockStored[key] = value;
+    },
+  },
+}));
+
+const CHECKED_AT = 'openice.dataset.checkedAt';
+
+// Deliberately absurd, so these never depend on when the bundle was built.
+const LATER = '2099-01-01T00:00:00.000Z';
+const EARLIER = '2000-01-01T00:00:00.000Z';
+
+type DatasetModule = typeof import('@/data/dataset');
+
+/**
+ * A fresh copy of the module under test.
+ *
+ * The current dataset is module state, unpacked from the bundle the moment the
+ * module is first imported — which is the right shape for the app and means
+ * every test here needs its own instance.
+ */
+function load(): DatasetModule {
+  let module!: DatasetModule;
+  jest.isolateModules(() => {
+    // isolateModules hands back a fresh module graph synchronously; an import
+    // would be hoisted out of it and every test would share one dataset.
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    module = require('@/data/dataset') as DatasetModule;
+  });
+  return module;
+}
+
+function rink(id: string, over: Partial<Rink> = {}): Partial<Rink> {
+  return {
+    id,
+    name: id.toUpperCase(),
+    kind: 'flooded',
+    lat: 44.9,
+    lon: -93.2,
+    city: 'Nowhere',
+    region: 'MN',
+    country: 'US',
+    timezone: 'America/Chicago',
+    sheets: 1,
+    boards: 'none',
+    cost: 'free',
+    maintainer: 'city',
+    sources: [],
+    status: 'active',
+    ...over,
+  };
+}
+
+/** A served snapshot: version 1 and plain, which is what /v1/snapshot returns. */
+function snapshot(generated: string, rinks: Partial<Rink>[] = [rink('a'), rink('b')]) {
+  return {
+    version: 1,
+    etag: `etag-${generated}`,
+    generated,
+    count: rinks.length,
+    regions: ['US-MN'],
+    rinks,
+  };
+}
+
+function reply(status: number, body?: unknown) {
+  const text = body === undefined ? '' : JSON.stringify(body);
+  return { status, ok: status >= 200 && status < 300, text: async () => text };
+}
+
+function serve(...replies: ReturnType<typeof reply>[]) {
+  const fetchMock = jest.fn();
+  for (const r of replies) fetchMock.mockResolvedValueOnce(r);
+  globalThis.fetch = fetchMock as unknown as typeof fetch;
+  return fetchMock;
+}
+
+beforeEach(() => {
+  mockDisk = null;
+  mockStored = {};
+  // The default is a dead network, so a test that does not care about the
+  // request cannot accidentally depend on one.
+  globalThis.fetch = jest.fn().mockRejectedValue(new Error('no network')) as unknown as typeof fetch;
+});
+
+describe('a snapshot off the network', () => {
+  it('adopts one built after the copy in the build, and keeps it', async () => {
+    const api = load();
+    const fresh = snapshot(LATER);
+    serve(reply(200, fresh));
+
+    await expect(api.refreshDataset()).resolves.toBe('updated');
+
+    const dataset = api.getDataset();
+    expect(dataset.source).toBe('fetched');
+    expect(dataset.rinks.map((r) => r.id)).toEqual(['a', 'b']);
+    // The exact bytes that arrived, so the next launch starts from them.
+    expect(JSON.parse(mockDisk as string)).toEqual(fresh);
+  });
+
+  it('refuses one built before the copy in the build', async () => {
+    // The case this whole mechanism exists for. The hourly builder commits but
+    // does not deploy, so production can sit behind the bundle for days —
+    // adopting it would delete rinks off a skater's map.
+    const api = load();
+    const before = api.getDataset();
+    serve(reply(200, snapshot(EARLIER)));
+
+    await expect(api.refreshDataset()).resolves.toBe('unchanged');
+    expect(api.getDataset()).toBe(before);
+    expect(mockDisk).toBeNull();
+  });
+
+  it('refuses one with no build stamp at all', async () => {
+    // Any snapshot built before the stamp existed. There is no way to order it
+    // against what we hold, so it is not adopted rather than guessed about.
+    const api = load();
+    const unstamped = { ...snapshot(LATER), generated: undefined };
+    serve(reply(200, unstamped));
+
+    await expect(api.refreshDataset()).resolves.toBe('rejected');
+    expect(api.getDataset().source).toBe('bundled');
+  });
+
+  it('refuses a body that was cut off mid-download', async () => {
+    // A truncated stream usually fails to parse. One that happens to end on a
+    // row boundary does not, and would quietly delete half the directory —
+    // which is why the count travels with the rinks and is checked against them.
+    const api = load();
+    const truncated = { ...snapshot(LATER), count: 3 };
+    serve(reply(200, truncated));
+
+    await expect(api.refreshDataset()).resolves.toBe('rejected');
+    expect(api.getDataset().source).toBe('bundled');
+  });
+
+  it('refuses rinks that could not be put on a map', async () => {
+    const api = load();
+    serve(reply(200, snapshot(LATER, [rink('a'), rink('b', { lat: undefined })])));
+
+    await expect(api.refreshDataset()).resolves.toBe('rejected');
+    expect(api.getDataset().source).toBe('bundled');
+  });
+
+  it('asks conditionally, with the etag quoted the way the Worker expects', async () => {
+    // An unquoted tag never matches, so every check would download the whole
+    // dataset and the 304 would be dead code.
+    const api = load();
+    const fetchMock = serve(reply(304));
+
+    await expect(api.refreshDataset()).resolves.toBe('unchanged');
+
+    const [url, init] = fetchMock.mock.calls[0] as [string, RequestInit];
+    expect(url).toMatch(/\/v1\/snapshot$/);
+    expect((init.headers as Record<string, string>)['if-none-match']).toBe(
+      `"${api.getDataset().etag}"`,
+    );
+  });
+
+  it('leaves the dataset alone when there is no signal', async () => {
+    const api = load();
+    const before = api.getDataset();
+
+    await expect(api.refreshDataset()).resolves.toBe('offline');
+    expect(api.getDataset()).toBe(before);
+    // Nothing was learned, so the clock does not restart.
+    expect(mockStored[CHECKED_AT]).toBeUndefined();
+  });
+
+  it('shares one request between callers that arrive together', async () => {
+    // Startup checks, and the skater taps Check for new rinks. Two downloads of
+    // the same half-megabyte would be a waste of somebody's data.
+    const api = load();
+    const fetchMock = serve(reply(304));
+
+    const [first, second] = await Promise.all([api.refreshDataset(), api.refreshDataset()]);
+    expect(first).toBe('unchanged');
+    expect(second).toBe('unchanged');
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe('the snapshot left on disk by an earlier launch', () => {
+  it('is adopted when it is newer than the build', async () => {
+    mockDisk = JSON.stringify(snapshot(LATER));
+    const api = load();
+
+    await api.startDataset();
+
+    expect(api.getDataset().source).toBe('cached');
+    expect(api.getDataset().rinks).toHaveLength(2);
+  });
+
+  it('is thrown away when the build has overtaken it', async () => {
+    // The app was updated since this file was written, so the bundle is the
+    // better copy and the file is megabytes of dead weight.
+    mockDisk = JSON.stringify(snapshot(EARLIER));
+    const api = load();
+
+    await api.startDataset();
+
+    expect(api.getDataset().source).toBe('bundled');
+    expect(mockDisk).toBeNull();
+  });
+
+  it('is thrown away when it is damaged', async () => {
+    // The write is one call and is not atomic, so a crash mid-write leaves a
+    // half-written file. It must read as "no cache", not as a crash on launch.
+    mockDisk = '{"version":1,"etag":"x","gener';
+    const api = load();
+
+    await api.startDataset();
+
+    expect(api.getDataset().source).toBe('bundled');
+    expect(mockDisk).toBeNull();
+  });
+
+  it('does not ask the Worker again within the check interval', async () => {
+    const fetchMock = serve(reply(304));
+    mockStored[CHECKED_AT] = String(Date.now());
+    const api = load();
+
+    await api.startDataset();
+
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+});
+
+describe('finding a rink in whatever copy is current', () => {
+  it('looks up by id, and says so when there is no such rink', () => {
+    const api = load();
+    const first = api.getDataset().rinks[0];
+    expect(api.getRink(first.id)).toBe(first);
+    expect(api.getRink('us-zz-nowhere')).toBeUndefined();
+  });
+
+  it('looks in the copy that replaced the bundle, not the bundle', async () => {
+    const api = load();
+    const wasThere = api.getDataset().rinks[0].id;
+    serve(reply(200, snapshot(LATER)));
+
+    await api.refreshDataset();
+
+    expect(api.getRink('a')?.name).toBe('A');
+    expect(api.getRink(wasThere)).toBeUndefined();
+  });
+});

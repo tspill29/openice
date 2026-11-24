@@ -9,7 +9,7 @@ import { Image } from 'expo-image';
 import { Body, Button, Card, Chip, Empty, Label, ScreenScroll, Small } from '@/components/ui';
 import { OutlookPanel } from '@/components/OutlookPanel';
 import { ReportSheet } from '@/components/ReportSheet';
-import { getRink } from '@/data/rinks';
+import { useDataset } from '@/data/dataset';
 import { fetchRinkLive, flagCondition, photoUrl } from '@/lib/api';
 import { fetchOutlook, type Outlook } from '@/lib/outlook';
 import { useSaved } from '@/lib/saved';
@@ -47,7 +47,8 @@ const ICE_TONE: Record<Ice, 'good' | 'fair' | 'poor'> = {
 export default function RinkScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const navigation = useNavigation();
-  const rink = id ? getRink(id) : undefined;
+  const { byId } = useDataset();
+  const rink = id ? byId.get(id) : undefined;
 
   const { saved, toggle } = useSaved();
   const isSaved = useMemo(() => saved.includes(id ?? ''), [saved, id]);

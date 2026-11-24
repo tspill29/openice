@@ -58,6 +58,48 @@ async function request<T>(
   }
 }
 
+export type SnapshotResult =
+  | { kind: 'changed'; text: string; body: unknown }
+  | { kind: 'unchanged' }
+  | { kind: 'error' };
+
+/**
+ * The whole dataset, conditional on the copy the phone already holds.
+ *
+ * Deliberately not routed through `request` above. This body is half a megabyte
+ * today and megabytes later, so it needs its own timeout; a 304 -- which is the
+ * normal answer, since the dataset changes a few times a day at most -- has no
+ * body for that function to parse; and the text is kept as it arrived so
+ * `data/cache.ts` can write the exact bytes to disk without re-serialising them.
+ *
+ * The quotes around the etag are not decoration: the Worker compares the header
+ * against its own quoted tag, so an unquoted one never matches and every check
+ * would download the lot.
+ */
+export async function fetchSnapshot(etag: string): Promise<SnapshotResult> {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), config.snapshotTimeoutMs);
+
+  try {
+    const res = await fetch(`${config.apiBase}/v1/snapshot`, {
+      signal: controller.signal,
+      headers: { accept: 'application/json', 'if-none-match': `"${etag}"` },
+    });
+
+    if (res.status === 304) return { kind: 'unchanged' };
+    if (!res.ok) return { kind: 'error' };
+
+    const text = await res.text();
+    return { kind: 'changed', text, body: JSON.parse(text) as unknown };
+  } catch {
+    // No signal, a timeout, or a body that is not JSON at all. The caller keeps
+    // showing the dataset it has, which is the whole point of having one.
+    return { kind: 'error' };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 /** Reports and ratings for a rink. The rink itself comes from the bundle. */
 export function fetchRinkLive(id: string) {
   return request<{ conditions: ConditionReport[]; rating: RatingSummary }>(`/v1/rinks/${id}`);

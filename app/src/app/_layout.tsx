@@ -12,6 +12,7 @@ import {
   Inter_700Bold,
 } from '@expo-google-fonts/inter';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { startDataset } from '@/data/dataset';
 import { colors, fonts } from '@/theme';
 
 void SplashScreen.preventAutoHideAsync();
@@ -32,6 +33,13 @@ export default function RootLayout() {
     // falls back to the system face and everything still reads.
     if (fontsReady || fontError) void SplashScreen.hideAsync();
   }, [fontsReady, fontError]);
+
+  // Pick up a newer directory if there is one. Nothing waits on this: the
+  // bundled dataset is already unpacked and on screen, so this runs behind a
+  // working app and says nothing when it fails.
+  useEffect(() => {
+    void startDataset();
+  }, []);
 
   if (!fontsReady && !fontError) return null;
 

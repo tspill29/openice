@@ -2,19 +2,21 @@ import { useMemo } from 'react';
 import { FlatList, StyleSheet, Text, View } from 'react-native';
 import { Empty, Screen, Small } from '@/components/ui';
 import { RinkCard } from '@/components/RinkCard';
-import { getRink } from '@/data/rinks';
+import { useDataset } from '@/data/dataset';
 import { useSaved } from '@/lib/saved';
 import { space, type } from '@/theme';
 import type { Rink } from '@/data/types';
 
 export default function SavedScreen() {
+  const { byId } = useDataset();
   const { saved, ready, toggle } = useSaved();
 
   // A saved id can outlive its rink if the dataset drops one; skip quietly
-  // rather than rendering a hole.
+  // rather than rendering a hole. More likely now than it was: the dataset can
+  // change under the app, not only between App Store releases.
   const rinks = useMemo(
-    () => saved.map((id) => getRink(id)).filter((rink): rink is Rink => rink !== undefined),
-    [saved],
+    () => saved.map((id) => byId.get(id)).filter((rink): rink is Rink => rink !== undefined),
+    [saved, byId],
   );
 
   const savedSet = useMemo(() => new Set(saved), [saved]);
