@@ -72,9 +72,14 @@ export type SnapshotResult =
  * body for that function to parse; and the text is kept as it arrived so
  * `data/cache.ts` can write the exact bytes to disk without re-serialising them.
  *
- * The quotes around the etag are not decoration: the Worker compares the header
- * against its own quoted tag, so an unquoted one never matches and every check
- * would download the lot.
+ * The quotes around the etag are not decoration. The Worker compares against a
+ * quoted tag — strong or weak, both match since it does the comparison RFC 9110
+ * specifies — and an unquoted one never matches, so every check would download
+ * the lot. Verified against production, not only in a test.
+ *
+ * The tag is rebuilt from the `etag` field inside the snapshot rather than kept
+ * from the response header, because we need one before the first request has
+ * ever happened: the bundled copy carries its own.
  */
 export async function fetchSnapshot(etag: string): Promise<SnapshotResult> {
   const controller = new AbortController();

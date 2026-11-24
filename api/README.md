@@ -93,7 +93,7 @@ condition report, and a shared bucket would mean it deleted the dataset.
 npm test
 ```
 
-75 tests, run inside workerd with real D1 and R2 bindings rather than stubs
+80 tests, run inside workerd with real D1 and R2 bindings rather than stubs
 (`@cloudflare/vitest-plugin`). That is deliberate: the two things that have
 actually bitten this Worker were SQL that local SQLite accepts and remote D1
 rejects, and an R2 object that was not there. A mock has an opinion about
@@ -106,7 +106,7 @@ something in it broke or could break silently:
 
 | Group | The failure it is there to catch |
 |-------|----------------------------------|
-| `snapshot` | A deploy with no R2 object behind it (503), and the 304 that must not need R2 at all |
+| `snapshot` | A deploy with no R2 object behind it (503), the 304 that must not need R2 at all, and the `If-None-Match` forms a real client sends — Cloudflare hands out a *weak* tag once it compresses the body, and comparing against our strong one meant only our own app ever got a 304 |
 | `rinks` | The SQL distance: true distance, ordering, radius, and the bind order under every filter |
 | `moderation` | A flagged report that stays readable, or a hidden report whose photo still serves |
 | `writes` | A write with no device id, a rating outside 1–5, a submission under terms we never showed |

@@ -43,8 +43,12 @@ export const config = {
 
   /**
    * The dataset download gets its own, longer budget. 8 seconds is right for a
-   * handful of condition reports and wrong for half a megabyte on one bar --
-   * and it is 2.9 MB gzipped at the size the builder is heading for.
+   * handful of condition reports and wrong for a whole directory.
+   *
+   * Measured off production: 80 KB gzipped today against 552 KB plain, so the
+   * wire cost is much smaller than the file suggests. It is the size the
+   * builder is heading for that this budget is really for — about 2.9 MB
+   * gzipped at 20,000 rinks, on whatever signal a cold rink has.
    */
   snapshotTimeoutMs: 30 * 1000,
 

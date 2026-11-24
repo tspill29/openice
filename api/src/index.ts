@@ -513,16 +513,52 @@ async function postSubmission(request: Request, env: Env): Promise<Response> {
 }
 
 /**
+ * Does this request's `If-None-Match` cover the dataset we are holding?
+ *
+ * This used to be `header === tag`, and that was wrong in a way nothing here
+ * could see. Cloudflare rewrites a strong ETag to a weak one — `W/"..."` —
+ * whenever it compresses the response, which is every real request, because
+ * every real client asks for gzip. So the tag a client is handed is not the tag
+ * we sent, and a client doing the obvious thing (keep the ETag header, send it
+ * back) never matched. The only client that ever got a 304 was one that rebuilt
+ * the tag from the `etag` field inside the JSON body. Ours does. Nobody else's
+ * would, and this endpoint exists for other people's clients.
+ *
+ * Measured against production before the fix, each with `accept-encoding: gzip`:
+ *
+ *   "<etag>"                 304
+ *   W/"<etag>"               200, 80 KB   <- the header Cloudflare had just sent
+ *   *                        200, 80 KB   <- RFC 9110 says this must match
+ *   "other", "<etag>"        200, 80 KB   <- a list match must match too
+ *
+ * Stripping `W/` is not leniency: RFC 9110 §13.1.2 specifies the weak
+ * comparison function for `If-None-Match`, so a weak tag is the correct thing
+ * to accept. An unquoted tag stays a miss — that one really is malformed.
+ */
+function etagMatches(header: string | null, tag: string): boolean {
+  if (!header) return false;
+  const value = header.trim();
+  if (value === '*') return true;
+  return value.split(',').some((candidate) => candidate.trim().replace(/^W\//, '') === tag);
+}
+
+/**
  * The whole dataset, streamed from R2.
  *
  * The etag comes from the meta compiled into the Worker, so a conditional
  * request is answered without touching R2 at all — which is most requests,
- * since the dataset changes a few times a day at most.
+ * since the dataset changes a few times a day at most. Over the wire the body
+ * is about 80 KB gzipped against 552 KB plain, so the 304 saves a client its
+ * data and saves us an R2 read.
  */
 async function getSnapshot(request: Request, env: Env): Promise<Response> {
   const tag = `"${snapshot.etag}"`;
-  if (request.headers.get('If-None-Match') === tag) {
-    return new Response(null, { status: 304, headers: { etag: tag } });
+  if (etagMatches(request.headers.get('If-None-Match'), tag)) {
+    // Repeat the caching headers a 200 would have carried, as a 304 should.
+    return new Response(null, {
+      status: 304,
+      headers: { etag: tag, 'cache-control': 'public, max-age=3600' },
+    });
   }
 
   const object = await env.DATA.get(SNAPSHOT_KEY);

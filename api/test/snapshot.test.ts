@@ -42,6 +42,48 @@ describe('GET /v1/snapshot', () => {
       expect(await res.text()).toBe('');
     });
 
+    // Cloudflare hands clients `W/"<etag>"` once it has compressed the body, so
+    // this is the tag a well-behaved client actually sends back. It used to be
+    // answered with the whole 80 KB; see etagMatches in src/index.ts.
+    it('returns 304 for the weak tag Cloudflare hands out', async () => {
+      const res = await SELF.fetch('https://t/v1/snapshot', {
+        headers: { 'If-None-Match': `W/"${etag}"` },
+      });
+      expect(res.status).toBe(304);
+    });
+
+    it('returns 304 for a list that contains the tag', async () => {
+      const res = await SELF.fetch('https://t/v1/snapshot', {
+        headers: { 'If-None-Match': `"stale", W/"${etag}"` },
+      });
+      expect(res.status).toBe(304);
+    });
+
+    it('returns 304 for If-None-Match: *, which matches any existing resource', async () => {
+      const res = await SELF.fetch('https://t/v1/snapshot', {
+        headers: { 'If-None-Match': '*' },
+      });
+      expect(res.status).toBe(304);
+    });
+
+    it('repeats the caching headers on the 304', async () => {
+      // A 304 is a cache validation, so it carries what the 200 would have.
+      const res = await SELF.fetch('https://t/v1/snapshot', {
+        headers: { 'If-None-Match': `"${etag}"` },
+      });
+      expect(res.headers.get('etag')).toBe(`"${etag}"`);
+      expect(res.headers.get('cache-control')).toBe('public, max-age=3600');
+    });
+
+    it('returns the body for an unquoted tag, which is malformed', async () => {
+      // Not leniency we want: accepting it would mean guessing at a header the
+      // client got wrong, and the cost of guessing wrong is a stale directory.
+      const res = await SELF.fetch('https://t/v1/snapshot', {
+        headers: { 'If-None-Match': etag },
+      });
+      expect(res.status).toBe(200);
+    });
+
     it('returns the body again for a stale If-None-Match', async () => {
       const res = await SELF.fetch('https://t/v1/snapshot', {
         headers: { 'If-None-Match': '"something-else"' },

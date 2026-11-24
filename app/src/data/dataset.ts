@@ -199,6 +199,26 @@ async function run(): Promise<RefreshOutcome> {
  * time it runs, so the disk read and the request happen behind a working app,
  * and a failure is silent by design -- a skater with no signal should see the
  * directory, not an error about our not having been able to improve it.
+ *
+ * It does cost something, and the cost scales badly. A cached snapshot means
+ * the dataset is unpacked twice on a cold start: the bundle at import, and then
+ * this copy, with the bundle's work thrown away. Measured on desktop V8 against
+ * the real dataset and against a grown one:
+ *
+ *            bundle only   added here   of which JSON.parse
+ *      521       2.9 ms       2.5 ms          2.4 ms
+ *    5,000      27.3 ms      32.2 ms         20.4 ms
+ *   20,000     126.3 ms     156.0 ms        107.0 ms
+ *
+ * So it is free today and roughly doubles cold start at the size the builder is
+ * aimed at -- call it 600-800 ms of blocked JS thread on a phone, after the
+ * first screen rather than before it, which means a freeze mid-scroll instead
+ * of a slow launch. Deliberately not optimised now: the dominant term is
+ * parsing a 21 MB plain file, so the fixes are to cache the packed form (which
+ * means a second copy of the packer in the app) or to stop holding the whole
+ * country at once. Both are the same answer `./rinks.ts` gives about the bundle
+ * size, and neither is worth doing at 521 rinks. Revisit when the dataset
+ * passes a few thousand.
  */
 export async function startDataset(): Promise<void> {
   const stored = await readCachedSnapshot();
