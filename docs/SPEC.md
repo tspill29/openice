@@ -185,8 +185,12 @@ v1 ships outside the EU.
 ## 6. Non-negotiables
 
 1. **Every rink cites a source.** No rink enters the dataset from memory.
-2. **Offline works.** The snapshot ships in the build and refreshes by ETag. A
-   rink detail page renders with no network.
+2. **Offline works.** The snapshot ships in the build, so a rink detail page
+   renders with no network. It does *not* refresh at runtime: the app imports
+   `app/assets/data/rinks.json` and never fetches `/v1/snapshot`, so new rinks
+   reach skaters only in an App Store release. The Worker's ETag and 304 are
+   real and tested, but today they serve other people's clients, not ours. See
+   the note in `app/src/data/rinks.ts` for why that is worth revisiting.
 3. **No alcohol in media** (Fjallout house rule, applies here too).
 4. **No accounts, no personal data, in v1.** `device_id` only.
 5. **The model never outranks a person.** A human report always displays above

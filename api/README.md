@@ -119,7 +119,7 @@ fails if it has gone stale. Rerun it after changing a binding.
 | Method | Path                       | Notes |
 |--------|----------------------------|-------|
 | GET    | `/v1/health`               | |
-| GET    | `/v1/snapshot`             | whole dataset + `ETag`, streamed from R2; what the app caches |
+| GET    | `/v1/snapshot`             | whole dataset + `ETag`, streamed from R2. **Not** what the app reads — it bundles its own copy — so this serves other people's clients |
 | GET    | `/v1/rinks`                | `?near=lat,lon&radius=&region=&kind=&cost=&q=&pickup=1&lights=1&limit=` |
 | GET    | `/v1/rinks/:id`            | rink + recent reports + rating summary |
 | GET    | `/v1/rinks/:id/conditions` | |

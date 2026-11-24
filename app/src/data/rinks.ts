@@ -45,6 +45,25 @@ const data = snapshot as unknown as Snapshot;
  * The column list travels with the data, so a field the builder starts using
  * needs no change here. Older formats (plain rows, version 1 and 2) still load
  * by the slower path, which is fine: they are small.
+ *
+ * Two further packings were prototyped against the real 521-rink dataset and
+ * rejected on the numbers, so that nobody spends the afternoon again:
+ *
+ *  - Column-major, with every low-cardinality string pooled and sparse columns
+ *    stored as `{index: value}` instead of padded with nulls. The nulls really
+ *    are 21% of the row block, and `size_ft` really does occupy 2.6 KB to say
+ *    something about three rinks. But it came out only 12% smaller raw and 3%
+ *    smaller gzipped, with rehydrate no faster, which does not pay for a fourth
+ *    format in both the packer and this function. It stayed 12% at 5,000 and
+ *    20,000 rinks too, so it does not improve with scale.
+ *  - Folding `byDistance`'s map into `prepare`'s, saving one full object copy
+ *    per rink. Real, and 23% of that step at 20,000 rinks — but 0.1 ms at 521,
+ *    and it couples `geo` to `browse` to get it.
+ *
+ * The thing that will actually matter is the size of this bundle: 310 KB today,
+ * but 13.6 MB raw (2.9 MB gzipped) at the 20,000 rinks the builder is aimed at,
+ * all of it shipped in the binary and none of it refreshable without an App
+ * Store release. Packing does not fix that; not bundling all of it does.
  */
 export function rehydrate(raw: Snapshot): Rink[] {
   const pool = (raw.pool ?? {}) as Record<string, unknown[]>;
