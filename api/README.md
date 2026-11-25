@@ -65,6 +65,12 @@ entries from the schema — and it predicts that 11,545 to within 19 rows.
 | 5,000 rinks | 46,000 | 10,200 | 10,000 |
 | 20,000 rinks | 204,000 | 40,200 | 40,000 |
 
+The release that shipped this reported **2,525** rows written, with nothing in
+the dataset changed since the previous one — so 2,506 of them were the search
+index and 19 were `ANALYZE` writing its statistics. That is the floor a release
+cannot go below, and it is the same 19-row residual the model left against the
+11,545.
+
 So what is left is almost entirely the `rink_fts` rebuild, which deletes and
 rewrites a row per rink however little changed. That moves the ceiling from about
 10,900 rinks to about 50,000, which is past where this is going. Making it
