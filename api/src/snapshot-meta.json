@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "etag": "fe916cb61f6e35d8",
-  "generated": "2026-11-25T14:22:38.095Z",
-  "count": 1211,
+  "etag": "cf7fe568ffd1884d",
+  "generated": "2026-11-25T15:20:47.104Z",
+  "count": 1223,
   "regions": [
     "CA-AB",
     "CA-BC",
@@ -11,6 +11,7 @@
     "CA-NL",
     "CA-NS",
     "CA-ON",
+    "CA-PE",
     "CA-QC",
     "CA-SK",
     "US-AK",

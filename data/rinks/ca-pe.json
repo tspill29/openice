@@ -1,0 +1,522 @@
+{
+  "rinks": [
+    {
+      "id": "ca-pe-charlottetown-elmer-macfadyen",
+      "name": "Elmer MacFadyen Memorial Recreational Complex Rink",
+      "kind": "natural",
+      "lat": 46.27841,
+      "lon": -63.10956,
+      "address": "55 MacRae Dr",
+      "city": "Charlottetown",
+      "region": "PE",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "size_ft": {
+        "length": 150,
+        "width": 60
+      },
+      "boards": "full",
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "Open ice except Sundays 2–4 p.m., which is recreational skating only (2026 season). The city posts conditions on its Winter Recreation page.",
+      "maintainer": "city",
+      "phone": "902-368-1025",
+      "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
+      "notes": "A rink with boards that depends on steady cold of about -6 °C (21 °F). Sticks and pucks are allowed outside the recreational skating times. Everyone on the ice must wear a CSA-approved helmet.",
+      "sources": [
+        {
+          "name": "City of Charlottetown — Winter Recreation (updated Mar. 25, 2026)",
+          "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Charlottetown — Outdoor Rinks Now Open for the Season (Jan. 28, 2026)",
+          "url": "https://www.charlottetown.ca/news/current_news/outdoor_rinks_now_open_for_the_season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-pe-charlottetown-founders-hall",
+      "name": "Founders’ Hall Greenspace Rink",
+      "kind": "refrigerated",
+      "lat": 46.2337,
+      "lon": -63.12067,
+      "address": "8 Lower Prince St",
+      "city": "Charlottetown",
+      "region": "PE",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "size_ft": {
+        "length": 140,
+        "width": 60
+      },
+      "boards": "none",
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Daily 10 a.m. to 10 p.m. (2026 season). The city posts conditions on its Winter Recreation page.",
+      "maintainer": "city",
+      "phone": "902-368-1025",
+      "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
+      "notes": "A portable artificial-ice rink without boards, for recreational skating only: no sticks or pucks. Everyone on the ice must wear a CSA-approved helmet. \"Free\" is from the city’s January 2025 opening notice. The map pin is the food hall beside the greenspace.",
+      "sources": [
+        {
+          "name": "City of Charlottetown — Winter Recreation (updated Mar. 25, 2026)",
+          "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Charlottetown — Outdoor Rinks Now Open for the Season (Jan. 28, 2026)",
+          "url": "https://www.charlottetown.ca/news/current_news/outdoor_rinks_now_open_for_the_season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Charlottetown — Founders’ Hall Rink Open for Public Skating (Jan. 3, 2025)",
+          "url": "https://www.charlottetown.ca/news/current_news/founders__hall_rink_open_for_public_skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-pe-charlottetown-gordie-griffin",
+      "name": "Gordie Griffin Multi-Sport Facility Rink",
+      "kind": "natural",
+      "lat": 46.26378,
+      "lon": -63.10271,
+      "address": "199 Patterson Dr",
+      "city": "Charlottetown",
+      "region": "PE",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "size_ft": {
+        "length": 140,
+        "width": 60
+      },
+      "boards": "full",
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "Open ice except 1–3 p.m. and 6–7 p.m. daily, which is recreational skating only (2026 season). The city posts conditions on its Winter Recreation page.",
+      "maintainer": "city",
+      "phone": "902-368-1025",
+      "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
+      "notes": "A rink with boards that depends on steady cold of about -6 °C (21 °F). Sticks and pucks are allowed outside the recreational skating times. Everyone on the ice must wear a CSA-approved helmet.",
+      "sources": [
+        {
+          "name": "City of Charlottetown — Winter Recreation (updated Mar. 25, 2026)",
+          "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Charlottetown — Outdoor Rinks Now Open for the Season (Jan. 28, 2026)",
+          "url": "https://www.charlottetown.ca/news/current_news/outdoor_rinks_now_open_for_the_season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-pe-charlottetown-mulberry-park",
+      "name": "Mulberry Park Multi-Sport Facility Rink",
+      "kind": "natural",
+      "lat": 46.27239,
+      "lon": -63.13191,
+      "address": "7 Mulberry Ave",
+      "city": "Charlottetown",
+      "region": "PE",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "size_ft": {
+        "length": 140,
+        "width": 60
+      },
+      "boards": "full",
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "Open ice except 1–3 p.m. and 6–7 p.m. daily, which is recreational skating only (2026 season). The city posts conditions on its Winter Recreation page.",
+      "maintainer": "city",
+      "phone": "902-368-1025",
+      "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
+      "notes": "A rink with boards that depends on steady cold of about -6 °C (21 °F). Sticks and pucks are allowed outside the recreational skating times. Everyone on the ice must wear a CSA-approved helmet. The boards are a dasher board system.",
+      "sources": [
+        {
+          "name": "City of Charlottetown — Winter Recreation (updated Mar. 25, 2026)",
+          "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Charlottetown — Outdoor Rinks Now Open for the Season (Jan. 28, 2026)",
+          "url": "https://www.charlottetown.ca/news/current_news/outdoor_rinks_now_open_for_the_season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-pe-charlottetown-west-royalty",
+      "name": "West Royalty Community Centre Multi-Sport Facility Rink",
+      "kind": "natural",
+      "lat": 46.26625,
+      "lon": -63.15998,
+      "address": "1 Kirkdale Rd",
+      "city": "Charlottetown",
+      "region": "PE",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "size_ft": {
+        "length": 140,
+        "width": 60
+      },
+      "boards": "full",
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "Open ice except 1–3 p.m. and 6–7 p.m. daily, which is recreational skating only (2026 season). The city posts conditions on its Winter Recreation page.",
+      "maintainer": "city",
+      "phone": "902-368-1025",
+      "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
+      "notes": "A rink with boards that depends on steady cold of about -6 °C (21 °F). Sticks and pucks are allowed outside the recreational skating times. Everyone on the ice must wear a CSA-approved helmet. The map pin is the community centre.",
+      "sources": [
+        {
+          "name": "City of Charlottetown — Winter Recreation (updated Mar. 25, 2026)",
+          "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Charlottetown — Outdoor Rinks Now Open for the Season (Jan. 28, 2026)",
+          "url": "https://www.charlottetown.ca/news/current_news/outdoor_rinks_now_open_for_the_season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-pe-charlottetown-winsloe-lions-club",
+      "name": "Winsloe Lions Club Multi-Sport Facility Rink",
+      "kind": "natural",
+      "lat": 46.29359,
+      "lon": -63.17349,
+      "address": "14 Campbell Rd",
+      "city": "Charlottetown",
+      "region": "PE",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "size_ft": {
+        "length": 140,
+        "width": 60
+      },
+      "boards": "full",
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "Open ice except 11 a.m.–1 p.m. and 7–9 p.m. daily, which is recreational skating only (2026 season). The city posts conditions on its Winter Recreation page.",
+      "maintainer": "city",
+      "phone": "902-368-1025",
+      "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
+      "notes": "A rink with boards that depends on steady cold of about -6 °C (21 °F). Sticks and pucks are allowed outside the recreational skating times. Everyone on the ice must wear a CSA-approved helmet. The city lists it as an operational partnership.",
+      "sources": [
+        {
+          "name": "City of Charlottetown — Winter Recreation (updated Mar. 25, 2026)",
+          "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Charlottetown — Outdoor Rinks Now Open for the Season (Jan. 28, 2026)",
+          "url": "https://www.charlottetown.ca/news/current_news/outdoor_rinks_now_open_for_the_season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-pe-cornwall-terry-fox",
+      "name": "Terry Fox Sports Complex Rinks",
+      "kind": "natural",
+      "lat": 46.22377,
+      "lon": -63.22842,
+      "address": "Terry Fox Sports Complex",
+      "city": "Cornwall",
+      "region": "PE",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 2,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Daily 1–9 p.m. in the Winter 2025 guide; an older town page says 1–10 p.m., weather permitting.",
+      "maintainer": "city",
+      "phone": "902-566-2354",
+      "url": "https://cornwallpe.ca/wp-content/uploads/2019/06/Program-Activity-Guide-WInter-2025.pdf",
+      "notes": "Two rinks next to Eliot River School. The Winter 2025 guide says one is for hockey and one for skating, and lists shinny here; the older town page says the rinks are for hockey. The map pin is the middle of the complex.",
+      "sources": [
+        {
+          "name": "Town of Cornwall — Program Activity Guide, Winter 2025 (PDF)",
+          "url": "https://cornwallpe.ca/wp-content/uploads/2019/06/Program-Activity-Guide-WInter-2025.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Cornwall — Program & Event Guide, Fall 2026 (PDF)",
+          "url": "https://cornwallpe.ca/wp-content/uploads/2019/06/Fall-2026-Program-Event-Guide-final.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Cornwall — Snowfest 2026 flyer (PDF)",
+          "url": "https://cornwallpe.ca/wp-content/uploads/2019/06/SNOWFEST-FLYER-2026.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Cornwall — Outdoor Rinks (page last changed January 2020)",
+          "url": "https://cornwallpe.ca/outdoorrinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-pe-stratford-bunbury",
+      "name": "Bunbury Outdoor Rink",
+      "kind": "flooded",
+      "lat": 46.23401,
+      "lon": -63.09477,
+      "address": "Off Bunbury Rd, north of Cotton Park",
+      "city": "Stratford",
+      "region": "PE",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Closed 10 p.m. to 6 a.m. daily. Stay off until the town posts that it is open; a closure sign at the rink overrides the website.",
+      "maintainer": "city",
+      "phone": "902-569-6250",
+      "url": "https://townofstratford.ca/recreation-and-culture/recreational-facilities/outdoor-rinks/",
+      "notes": "Hockey, ringette and skating share the ice at all times. CBC (Jan. 2025) describes the town’s rinks as a plastic liner surrounded by boards, then flooded; the town calls the ice natural. Helmets are required. Unsupervised. The rink is on the walking trail between Cotton Park and Mason Road; the map pin is Cotton Park, just south of it.",
+      "sources": [
+        {
+          "name": "Town of Stratford — Outdoor Rinks (conditions as of Mar. 13, 2026)",
+          "url": "https://townofstratford.ca/recreation-and-culture/recreational-facilities/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Stratford — Sports Fields & Courts",
+          "url": "https://townofstratford.ca/recreation-and-culture/recreational-facilities/sports-fields-courts/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "CBC News — Stay off town’s outdoor rinks, Stratford tells P.E.I. skaters (Jan. 4, 2025)",
+          "url": "https://www.cbc.ca/lite/story/1.7422837",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-pe-stratford-pondside-park-multi-use",
+      "name": "Pondside Park Multi-Use Court Rink",
+      "kind": "flooded",
+      "lat": 46.21447,
+      "lon": -63.09975,
+      "address": "Pondside Park, off Keppoch Rd",
+      "city": "Stratford",
+      "region": "PE",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Closed 10 p.m. to 6 a.m. daily. Stay off until the town posts that it is open; a closure sign at the rink overrides the website.",
+      "maintainer": "city",
+      "phone": "902-569-6250",
+      "url": "https://townofstratford.ca/recreation-and-culture/recreational-facilities/outdoor-rinks/",
+      "notes": "For hockey and ringette. CBC (Jan. 2025) describes the town’s rinks as a plastic liner surrounded by boards, then flooded; the town calls the ice natural. Helmets are required. Unsupervised. The map pin is the park, not the court.",
+      "sources": [
+        {
+          "name": "Town of Stratford — Outdoor Rinks (conditions as of Mar. 13, 2026)",
+          "url": "https://townofstratford.ca/recreation-and-culture/recreational-facilities/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "CBC News — Stay off town’s outdoor rinks, Stratford tells P.E.I. skaters (Jan. 4, 2025)",
+          "url": "https://www.cbc.ca/lite/story/1.7422837",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-pe-stratford-pondside-park-tennis-courts",
+      "name": "Pondside Park Tennis Court Rink",
+      "kind": "flooded",
+      "lat": 46.21447,
+      "lon": -63.09975,
+      "address": "Pondside Park, off Keppoch Rd",
+      "city": "Stratford",
+      "region": "PE",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Closed 10 p.m. to 6 a.m. daily. Stay off until the town posts that it is open; a closure sign at the rink overrides the website.",
+      "maintainer": "city",
+      "phone": "902-569-6250",
+      "url": "https://townofstratford.ca/recreation-and-culture/recreational-facilities/outdoor-rinks/",
+      "notes": "Skating only, no hockey. CBC (Jan. 2025) describes the town’s rinks as a plastic liner surrounded by boards, then flooded; the town calls the ice natural. Helmets are required. Unsupervised. The map pin is the park, not the courts.",
+      "sources": [
+        {
+          "name": "Town of Stratford — Outdoor Rinks (conditions as of Mar. 13, 2026)",
+          "url": "https://townofstratford.ca/recreation-and-culture/recreational-facilities/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "CBC News — Stay off town’s outdoor rinks, Stratford tells P.E.I. skaters (Jan. 4, 2025)",
+          "url": "https://www.cbc.ca/lite/story/1.7422837",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-pe-summerside-queen-elizabeth-park-oval",
+      "name": "Queen Elizabeth Park Oval",
+      "kind": "natural",
+      "lat": 46.39893,
+      "lon": -63.78743,
+      "address": "Queen Elizabeth Park, 195 Summer St",
+      "city": "Summerside",
+      "region": "PE",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Opening depends on the weather; updates are on the Active Living Summerside Facebook page.",
+      "maintainer": "city",
+      "phone": "902-432-1234",
+      "url": "https://exploresummerside.com/event/outdoor-skating-at-schurman-park-qep-oval/",
+      "notes": "An open skating oval beside the Schurman Park rink, listed for free public skating in February 2026. During the February 2025 festival, skates could be borrowed at Credit Union Place for a deposit. The map pin is the middle of the park.",
+      "sources": [
+        {
+          "name": "Explore Summerside — Outdoor Skating at Schurman Park & QEP Oval (February 2026)",
+          "url": "https://exploresummerside.com/event/outdoor-skating-at-schurman-park-qep-oval/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Explore Summerside — Skate Under the Stars (February 2025)",
+          "url": "https://exploresummerside.com/event/skate-under-the-stars/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-pe-summerside-schurman-park",
+      "name": "Schurman Park Rink",
+      "kind": "flooded",
+      "lat": 46.39995,
+      "lon": -63.78803,
+      "address": "Schurman Park",
+      "city": "Summerside",
+      "region": "PE",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "boards": "full",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Opening depends on the weather; updates are on the Active Living Summerside Facebook page.",
+      "maintainer": "city",
+      "phone": "902-432-1234",
+      "url": "https://exploresummerside.com/event/outdoor-skating-at-schurman-park-qep-oval/",
+      "notes": "Beside the Queen Elizabeth Park oval. Listed for free public skating in February 2026. CBC (2017) calls it an outdoor hockey rink, flooded, with retired boards from Eastlink Arena. The map pin is the middle of the park.",
+      "sources": [
+        {
+          "name": "Explore Summerside — Outdoor Skating at Schurman Park & QEP Oval (February 2026)",
+          "url": "https://exploresummerside.com/event/outdoor-skating-at-schurman-park-qep-oval/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "CBC News — Summerside residents flock to new outdoor hockey rink (December 2017)",
+          "url": "https://www.cbc.ca/lite/story/1.4468385",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

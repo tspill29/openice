@@ -2399,6 +2399,42 @@
       ]
     },
     {
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "status": "seasonal",
+      "url": "https://cornwallpe.ca/wp-content/uploads/2019/06/Program-Activity-Guide-WInter-2025.pdf",
+      "sources": [
+        {
+          "name": "Town of Cornwall — Program Activity Guide, Winter 2025 (PDF)",
+          "url": "https://cornwallpe.ca/wp-content/uploads/2019/06/Program-Activity-Guide-WInter-2025.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Cornwall — Snowfest 2026 flyer (PDF)",
+          "url": "https://cornwallpe.ca/wp-content/uploads/2019/06/SNOWFEST-FLYER-2026.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Cornwall — Outdoor Rinks (page last changed January 2020)",
+          "url": "https://cornwallpe.ca/outdoorrinks/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "id": "ca-pe-cornwall-town-hall",
+      "name": "Cornwall Town Hall Rink",
+      "address": "Cornwall Town Hall, 15 Mercedes Dr",
+      "city": "Cornwall",
+      "pickup": false,
+      "phone": "902-566-2354",
+      "notes": "Skating only. The Snowfest 2026 flyer lists a skate at Town Hall.",
+      "region": "PE",
+      "country": "CA",
+      "blocked_on": "The town hall’s current address, 15 Mercedes Drive, comes back as a whole street, and OpenStreetMap still has the town hall at 39 Lowther Drive, its earlier address. The town says only \"Town Hall\" for the rink."
+    },
+    {
       "id": "ca-qc-longueuil-parc-catherine-primot",
       "name": "Parc Catherine-Primot",
       "city": "Longueuil",

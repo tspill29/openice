@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 184,
-    "partial": 149,
+    "done": 186,
+    "partial": 153,
     "closed": 113,
-    "todo": 121,
-    "rinks": 1211
+    "todo": 115,
+    "rinks": 1223
   },
   "targets": [
     {
@@ -4412,49 +4412,49 @@
       "key": "PE/Charlottetown",
       "region": "PE",
       "place": "Charlottetown",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 6,
+      "status": "done",
       "note": null
     },
     {
       "key": "PE/Summerside",
       "region": "PE",
       "place": "Summerside",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 2,
+      "status": "partial",
+      "note": "The Schurman Park rink and the Queen Elizabeth Park oval are in, from Explore Summerside (Feb. 2026 listing) and CBC. Missing: the city’s own Skating page (summerside.hosted.civiclive.com/i_want_to_go___/skating), which answered 403 with a Cloudflare block on 2026-11-25; its summerside.ca address is 404. Search listings say it also names outdoor ice at Green’s Shore and the bantam soccer field at Credit Union Place. Have a person read it, or ask Credit Union Place, 902-432-1234."
     },
     {
       "key": "PE/Stratford",
       "region": "PE",
       "place": "Stratford",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 3,
+      "status": "done",
       "note": null
     },
     {
       "key": "PE/Cornwall",
       "region": "PE",
       "place": "Cornwall",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "The two Terry Fox Sports Complex rinks are in, from the town’s Winter 2025 and Fall 2026 guides, the Snowfest 2026 flyer and the 2020 Outdoor Rinks page. The Town Hall rink is parked in data/rinks/_pending.json (the new address is a whole street in OpenStreetMap). The sources disagree on whether one Terry Fox rink is for skating. Boards and price not given. Recheck when a Winter 2027 guide is posted. Checked 2026-11-25."
     },
     {
       "key": "PE/Montague",
       "region": "PE",
       "place": "Montague",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Montague is part of Three Rivers, whose recreation, programs, community services and parks, trails and facilities pages name only indoor rinks (Cavendish Farms Wellness Centre, Three Rivers Sportsplex, Montague Curling Rink). CBC (Dec. 22, 2021) says the town would have outdoor rinks in Montague and Cardigan that winter, with no address. Search listings show a Community Outdoor Rink application for 2024; the PDF answered 404. Ask the town. Checked 2026-11-25."
     },
     {
       "key": "PE/Kensington",
       "region": "PE",
       "place": "Kensington",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. kensington.ca answered 403 with a Cloudflare challenge on 2026-11-25 (home, news, parks-and-playgrounds), so nothing was read. Searches found only the indoor arena. Have a person read the town’s recreation pages."
     },
     {
       "key": "YT/Whitehorse",
