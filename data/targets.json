@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 188,
+    "done": 190,
     "partial": 161,
-    "closed": 118,
-    "todo": 100,
-    "rinks": 1253
+    "closed": 120,
+    "todo": 96,
+    "rinks": 1256
   },
   "targets": [
     {
@@ -4166,7 +4166,7 @@
       "place": "Halifax",
       "rinks": 1,
       "status": "partial",
-      "note": "The Emera Oval is in. Missing: the volunteer rinks. The city’s Outdoor Community Rink Program page took 2026 applications until Oct. 11, 2026 and lists no rinks; add them if a list is posted. The city no longer tests lake ice and asks residents to stay off frozen lakes, so no lakes were added. Boards unknown. Checked 2026-11-25."
+      "note": "The Emera Oval is in. Missing: the volunteer rinks. The city’s Outdoor Community Rink Program page took 2026 applications until Oct. 11, 2026 and lists no rinks, and neither does its 2026 handbook; add them if a list is posted. The city no longer tests lake ice and asks residents to stay off frozen lakes, so no lakes were added. Boards unknown. Checked 2026-11-25."
     },
     {
       "key": "NS/Sydney",
@@ -4188,9 +4188,9 @@
       "key": "NS/New Glasgow",
       "region": "NS",
       "place": "New Glasgow",
-      "rinks": 0,
-      "status": "partial",
-      "note": "No rink added. Search listings (the cioc.ca community directory, 2024) give the West Side Community Centre, 181 Lavinia St, an outdoor ice rink for hockey, skating and broomball, but the directory’s certificate had expired on 2026-11-25 and it was not read. The centre’s home, rentals and events pages (westsidecommunitycentre.ca) and the town’s community centres and programs pages mention no outdoor ice. Ask the centre, 902-752-6554."
+      "rinks": 2,
+      "status": "done",
+      "note": null
     },
     {
       "key": "NS/Kentville",
@@ -4213,15 +4213,15 @@
       "region": "NS",
       "place": "Bridgewater",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-25. The town’s recreation services, parks and trails, sport and rec facilities and Bridgewater Borrows pages and its Pijinuiskaq, Generations, Shipyards Landing, LaHave and Michelin park pages (bridgewater.ca) mention no skating or rink, and the February 2026 Frost Fair notice has none. The old Memorial Arena at 123 Empire St is no longer an arena. The county’s rink is indoor, at the Lifestyle Centre. A search listing of a 2016 directory entry mentions an outdoor rink and a Pine Grove skating party; the directory’s certificate had expired and it was not read."
     },
     {
       "key": "NS/Amherst",
       "region": "NS",
       "place": "Amherst",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -4229,16 +4229,16 @@
       "region": "NS",
       "place": "Antigonish",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The town’s recreation, facilities, programming and equipment pages (townofantigonish.ca) name no outdoor ice; its open skates are in the Antigonish Arena. A temporary rink on a ballfield at Dr. John Hugh Gillis High School was flooded in January 2018 (yourquadcounties.ca); nothing newer was found. The county’s sites (antigonishcounty.ca, recreation.antigonishcounty.ns.ca) answered 403 and were not read. Ask town recreation, 902-863-7612. Checked 2026-11-25."
     },
     {
       "key": "NS/Yarmouth",
       "region": "NS",
       "place": "Yarmouth",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-25. The town’s parks and trails and recreation pages name no outdoor ice; its active living guide mentions skating in winter and names only the Mariners Centre. A yarmouthrecreation.ca search for “rink” and “skating” finds the Play On ball hockey rink (Mariners Centre), which is not ice. The town’s 2025 draft master plan names no outdoor rink. A volunteer rink at the former South Centennial School was flooded in Feb. 2022 (yourtricounties.ca); nothing newer was found. The outdoor rink in Clare is synthetic, and in another municipality."
     },
     {
       "key": "NB/Moncton",

@@ -2317,6 +2317,18 @@
       "source": "https://www.stjohns.ca/recreation-culture/outdoor-recreation-opportunities/the-loop/"
     },
     {
+      "id": "ca-ns-amherst-downtown-outdoor-rink",
+      "name": "Amherst Downtown Outdoor Rink",
+      "region": "NS",
+      "city": "Amherst",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://amherst.ca/skating.html"
+    },
+    {
       "id": "ca-ns-bible-hill-meadowland-park",
       "name": "Meadowland Park Outdoor Rink",
       "region": "NS",
@@ -2375,6 +2387,30 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://kentville.ca/parks-and-recreation/ice-hockey-and-skating"
+    },
+    {
+      "id": "ca-ns-new-glasgow-north-end-recreation-centre",
+      "name": "North End Recreation Centre Outdoor Rink",
+      "region": "NS",
+      "city": "New Glasgow",
+      "kind": "unknown",
+      "maintainer": "volunteer",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://newglasgow.ca/2026-new-glasgow-now/1156-new-glasgownow-february-2026/file.html"
+    },
+    {
+      "id": "ca-ns-new-glasgow-west-side-community-centre",
+      "name": "West Side Community Centre Outdoor Rink",
+      "region": "NS",
+      "city": "New Glasgow",
+      "kind": "unknown",
+      "maintainer": "volunteer",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://newglasgow.ca/2026-new-glasgow-now/1156-new-glasgownow-february-2026/file.html"
     },
     {
       "id": "ca-ns-truro-civic-square",

@@ -1,6 +1,52 @@
 {
   "rinks": [
     {
+      "id": "ca-ns-amherst-downtown-outdoor-rink",
+      "name": "Amherst Downtown Outdoor Rink",
+      "kind": "flooded",
+      "lat": 45.83272,
+      "lon": -64.21325,
+      "address": "31 Victoria St E",
+      "city": "Amherst",
+      "region": "NS",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "November to March, weather dependent. Call Town Hall or see the town’s Facebook page for updates.",
+      "maintainer": "city",
+      "phone": "902-667-3352",
+      "url": "https://amherst.ca/skating.html",
+      "notes": "Built and flooded by the town’s Public Works staff at the corner of Victoria and Maple streets. Skating only, no hockey or other games; helmets are strongly recommended. The flooding, lights and rules come from a January 2024 town notice, and the street number from the February 2026 carnival schedule. The town lends skates and helmets free: 902-694-0371.",
+      "sources": [
+        {
+          "name": "Town of Amherst — Skating",
+          "url": "https://amherst.ca/skating.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Amherst — Amherst’s Downtown Outdoor Rink Ready for Another Season of Fun (Jan. 15, 2024)",
+          "url": "https://www.amherst.ca/amhersts-downtown-outdoor-rink-ready-for-another-season-of-fun.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Amherst — Winter Carnival (schedule of February 2026)",
+          "url": "https://amherst.ca/winter-carnival.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-ns-bible-hill-meadowland-park",
       "name": "Meadowland Park Outdoor Rink",
       "kind": "pond",
@@ -180,6 +226,84 @@
         {
           "name": "Town of Kentville — Oakdene Park",
           "url": "https://kentville.ca/parks-and-recreation/parks/oakdene-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ns-new-glasgow-north-end-recreation-centre",
+      "name": "North End Recreation Centre Outdoor Rink",
+      "kind": "unknown",
+      "lat": 45.59973,
+      "lon": -62.63712,
+      "address": "534 High St",
+      "city": "New Glasgow",
+      "region": "NS",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "cost_note": "The town’s February 2026 newsletter says public skating is free.",
+      "hours_note": "Depends on the weather; the town says to check the centre’s Facebook page for availability before heading out.",
+      "maintainer": "volunteer",
+      "phone": "902-616-6296",
+      "url": "https://newglasgow.ca/2026-new-glasgow-now/1156-new-glasgownow-february-2026/file.html",
+      "notes": "A rink at a town-owned community centre run by a volunteer board. The map pin is the centre. The town does not say how the ice is made or whether there are boards.",
+      "sources": [
+        {
+          "name": "Town of New Glasgow — New GlasgowNOW, February 2026 (pdf, “Outdoor Rinks”, page 12)",
+          "url": "https://newglasgow.ca/2026-new-glasgow-now/1156-new-glasgownow-february-2026/file.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of New Glasgow — Community Centres",
+          "url": "https://www.newglasgow.ca/community-centres.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ns-new-glasgow-west-side-community-centre",
+      "name": "West Side Community Centre Outdoor Rink",
+      "kind": "unknown",
+      "lat": 45.59362,
+      "lon": -62.64895,
+      "address": "181 Lavinia St",
+      "city": "New Glasgow",
+      "region": "NS",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "cost_note": "The town’s February 2026 newsletter says public skating is free.",
+      "hours_note": "Depends on the weather; the town says to check the centre’s Facebook page for availability before heading out.",
+      "maintainer": "volunteer",
+      "phone": "902-752-6554",
+      "url": "https://newglasgow.ca/2026-new-glasgow-now/1156-new-glasgownow-february-2026/file.html",
+      "notes": "A rink at a town-owned community centre run by a volunteer board. The map pin is the centre. The town does not say how the ice is made or whether there are boards.",
+      "sources": [
+        {
+          "name": "Town of New Glasgow — New GlasgowNOW, February 2026 (pdf, “Outdoor Rinks”, page 12)",
+          "url": "https://newglasgow.ca/2026-new-glasgow-now/1156-new-glasgownow-february-2026/file.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of New Glasgow — Community Centres",
+          "url": "https://www.newglasgow.ca/community-centres.html",
           "retrieved": "2026-11-25"
         },
         {

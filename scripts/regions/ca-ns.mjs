@@ -1,7 +1,8 @@
 // Nova Scotia. Started 2026-11-25 with the six largest places on the list.
 //
 // Few rinks: Halifax no longer tests lake ice, and the towns publish little.
-// Sydney, New Glasgow and Wolfville are written up in scripts/places.mjs.
+// Amherst and New Glasgow were added in a second run the same day. The places
+// with nothing to add are written up in scripts/places.mjs.
 const READ = '2026-11-25';
 
 const src = (name, url) => ({ name, url, retrieved: READ });
@@ -25,6 +26,19 @@ const BIBLE_HILL = src('Village of Bible Hill — Parks', 'https://biblehill.ca/
 const KENTVILLE = src('Town of Kentville — Ice Hockey and Skating', 'https://kentville.ca/parks-and-recreation/ice-hockey-and-skating');
 const kentvillePark = (name, page) => src(`Town of Kentville — ${name}`, `https://kentville.ca/parks-and-recreation/parks/${page}`);
 
+const AMHERST = src('Town of Amherst — Skating', 'https://amherst.ca/skating.html');
+const AMHERST_2024 = src(
+  'Town of Amherst — Amherst’s Downtown Outdoor Rink Ready for Another Season of Fun (Jan. 15, 2024)',
+  'https://www.amherst.ca/amhersts-downtown-outdoor-rink-ready-for-another-season-of-fun.html',
+);
+const AMHERST_CARNIVAL = src('Town of Amherst — Winter Carnival (schedule of February 2026)', 'https://amherst.ca/winter-carnival.html');
+
+const NG_NOW = src(
+  'Town of New Glasgow — New GlasgowNOW, February 2026 (pdf, “Outdoor Rinks”, page 12)',
+  'https://newglasgow.ca/2026-new-glasgow-now/1156-new-glasgownow-february-2026/file.html',
+);
+const NG_CENTRES = src('Town of New Glasgow — Community Centres', 'https://www.newglasgow.ca/community-centres.html');
+
 /** Everything not passed is unknown or absent. */
 function rink({ sources, ...rest }) {
   return {
@@ -43,6 +57,18 @@ function rink({ sources, ...rest }) {
 const THICK = 'Only when the ice is thick enough; the town says skaters go at their own risk and should check conditions first.';
 
 const kentvillePond = (rest) => rink({ city: 'Kentville', kind: 'pond', hours_note: THICK, ...rest });
+
+// The newsletter gives the two rinks one paragraph and says nothing about the ice.
+const newGlasgow = (rest) =>
+  rink({
+    city: 'New Glasgow',
+    sources: [NG_NOW, NG_CENTRES],
+    cost: 'free',
+    cost_note: 'The town’s February 2026 newsletter says public skating is free.',
+    maintainer: 'volunteer',
+    hours_note: 'Depends on the weather; the town says to check the centre’s Facebook page for availability before heading out.',
+    ...rest,
+  });
 
 const RINKS = [
   rink({
@@ -108,6 +134,38 @@ const RINKS = [
     q: "Miner's Marsh, Kentville, Nova Scotia",
     sources: [KENTVILLE, kentvillePark('Miner’s Marsh', 'miners-marsh')],
     notes: 'A Ducks Unlimited marsh the town lists as one of its three outdoor skating ponds. Reach it from the Harvest Moon Trail at Leverett Avenue, or from the parking area behind the Law Courts on Bridge Street.',
+  }),
+  rink({
+    id: 'ca-ns-amherst-downtown-outdoor-rink',
+    name: 'Amherst Downtown Outdoor Rink',
+    address: '31 Victoria St E',
+    city: 'Amherst',
+    q: '31 Victoria Street East, Amherst, Nova Scotia',
+    sources: [AMHERST, AMHERST_2024, AMHERST_CARNIVAL],
+    kind: 'flooded',
+    cost: 'free',
+    lights: true,
+    pickup: false,
+    stick_and_puck: false,
+    phone: '902-667-3352',
+    hours_note: 'November to March, weather dependent. Call Town Hall or see the town’s Facebook page for updates.',
+    notes: 'Built and flooded by the town’s Public Works staff at the corner of Victoria and Maple streets. Skating only, no hockey or other games; helmets are strongly recommended. The flooding, lights and rules come from a January 2024 town notice, and the street number from the February 2026 carnival schedule. The town lends skates and helmets free: 902-694-0371.',
+  }),
+  newGlasgow({
+    id: 'ca-ns-new-glasgow-west-side-community-centre',
+    name: 'West Side Community Centre Outdoor Rink',
+    address: '181 Lavinia St',
+    q: '181 Lavinia Street, New Glasgow, Nova Scotia',
+    phone: '902-752-6554',
+    notes: 'A rink at a town-owned community centre run by a volunteer board. The map pin is the centre. The town does not say how the ice is made or whether there are boards.',
+  }),
+  newGlasgow({
+    id: 'ca-ns-new-glasgow-north-end-recreation-centre',
+    name: 'North End Recreation Centre Outdoor Rink',
+    address: '534 High St',
+    q: 'North End Recreation Centre, New Glasgow, Nova Scotia',
+    phone: '902-616-6296',
+    notes: 'A rink at a town-owned community centre run by a volunteer board. The map pin is the centre. The town does not say how the ice is made or whether there are boards.',
   }),
 ];
 
