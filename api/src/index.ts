@@ -209,6 +209,45 @@ const CROWD = ['empty', 'light', 'busy', 'packed'] as const;
 const PROVINCES = new Set(['AB', 'BC', 'MB', 'NB', 'NL', 'NS', 'NT', 'NU', 'ON', 'PE', 'QC', 'SK', 'YT']);
 const countryOf = (code: string): string => (PROVINCES.has(code.toUpperCase()) ? 'CA' : 'US');
 
+/**
+ * Turn what somebody typed into an FTS5 MATCH expression, or null.
+ *
+ * Nothing typed into a search box can go to MATCH as it stands. `"`, `*`, `(`,
+ * `:`, `^` and the bare words AND, OR and NOT are all FTS5 query syntax, so
+ * "Smith-Jones" would ask for Smith but NOT Jones, and a lone `"` is a syntax
+ * error -- which is to say a 500 from a search box, the kind of thing a user
+ * finds before a test does. So the input is tokenised rather than escaped:
+ * letters and digits are kept and everything else is a separator, which is
+ * exactly what the unicode61 tokenizer did to the names when it indexed them.
+ *
+ * Each token becomes a quoted prefix term. The quotes are what stop AND and OR
+ * being read as operators; the trailing `*` is why "mem par" finds Memorial
+ * Park. Juxtaposed terms are ANDed by FTS5, so every word has to match
+ * something, which means a second word narrows a search rather than widening
+ * it -- and unlike the `LIKE '%memorial park%'` this replaced, the words no
+ * longer have to be in that order or next to each other.
+ *
+ * The one behaviour a user could notice: this matches the START of a word,
+ * where `LIKE '%ark%'` also matched the middle of "Park". Substring search
+ * cannot use an index at all, which is the problem being fixed, and word
+ * prefixes are what people type.
+ *
+ * Null when nothing is left to search for: "???" is not a query for
+ * everything. Eight tokens is more than a rink name needs and keeps a pasted
+ * paragraph from becoming a 400-term MATCH.
+ *
+ * Exported for api/test/rinks.test.ts, which is the only reason it is not
+ * private: the endpoint cannot show what it sent.
+ */
+export function matchQuery(typed: string): string | null {
+  const tokens = typed.toLowerCase().match(/[\p{L}\p{N}]+/gu);
+  if (!tokens) return null;
+  return tokens
+    .slice(0, 8)
+    .map((token) => `"${token}"*`)
+    .join(' ');
+}
+
 async function listRinks(url: URL, env: Env): Promise<Response> {
   const params = url.searchParams;
   const limit = Math.min(Number(params.get('limit') ?? DEFAULT_LIMIT) || DEFAULT_LIMIT, MAX_LIMIT);
@@ -239,11 +278,14 @@ async function listRinks(url: URL, env: Env): Promise<Response> {
   if (params.get('pickup') === '1') where.push('pickup = 1');
   if (params.get('lights') === '1') where.push('lights = 1');
 
+  // What `q=` compiles to depends on which of the two queries below runs, so it
+  // is only turned into a MATCH expression here and spent further down.
   const q = params.get('q')?.trim();
-  if (q) {
-    where.push('(name LIKE ? OR city LIKE ?)');
-    binds.push(`%${q}%`, `%${q}%`);
-  }
+  const match = q ? matchQuery(q) : null;
+  // Typed something, but nothing that can be searched for. The old LIKE form
+  // answered this with an empty list after reading the whole table; this
+  // answers it without asking D1 anything.
+  if (q && match === null) return json({ count: 0, rinks: [] });
 
   const near = params.get('near');
   let origin: { lat: number; lon: number } | null = null;
@@ -277,6 +319,26 @@ async function listRinks(url: URL, env: Env): Promise<Response> {
   let rinks: Rink[];
 
   if (origin) {
+    // `q=` stays a substring scan in THIS branch, on purpose. The bounding box
+    // has already cut the candidates to the tens -- 21 rows read for a 50-mile
+    // box on production -- and at that size a scan is free: measured on 20,319
+    // rinks, the box alone is 0.57 ms and the box with the LIKE 0.59 ms.
+    //
+    // The FTS index would make it worse, not better. SQLite drives the join
+    // from whichever side looks cheaper, and a MATCH looks very cheap, so it
+    // reads every match in the country and then throws away everything outside
+    // the box: 69.93 ms for a term matching 13,806 rinks, against 0.59. Forcing
+    // it the other way needs an integer key on `rink` joining the index's
+    // rowid, which is a column and an invariant to keep for a path that is
+    // already fast.
+    //
+    // So the same `q=` is a shade more forgiving with `near=` than without it:
+    // it matches inside a word too. Inside a 50-mile box we can afford to be.
+    if (q) {
+      where.push('(name LIKE ? OR city LIKE ?)');
+      binds.push(`%${q}%`, `%${q}%`);
+    }
+
     // The distance is computed, filtered, ordered and cut down to `limit` in
     // SQL. It used to be done in JS: select every row in the bounding box, parse
     // every doc, then sort and throw almost all of it away. That is fine at 401
@@ -312,6 +374,26 @@ async function listRinks(url: URL, env: Env): Promise<Response> {
       ...(JSON.parse(r.doc) as Rink),
       distance_mi: Number(r.distance_mi.toFixed(2)),
     }));
+  } else if (match) {
+    // ORDER BY f.rowid, not r.name, and the two are the same thing: the seed
+    // builds rink_fts in name order and FTS5 hands out rowids in insert order,
+    // so walking the matches by rowid walks them by name and the query stops at
+    // LIMIT. Ordering by name instead is a correct query that sorts every match
+    // into a temp B-tree first -- 94.91 ms against 0.51 ms at 20,319 rinks for
+    // a term matching 13,806 of them, which is the same temp B-tree migration
+    // 0005 took out of the listings.
+    //
+    // `where` is left unqualified because only `rink` has those columns. It
+    // must stay that way: `name` and `city` exist in both tables, so a filter
+    // on either would have to say which one it means.
+    const sql =
+      'SELECT rink.doc FROM rink_fts f JOIN rink ON rink.id = f.rink_id' +
+      ` WHERE f.rink_fts MATCH ?${where.length ? ` AND ${where.join(' AND ')}` : ''}` +
+      ' ORDER BY f.rowid LIMIT ?';
+    const { results } = await env.DB.prepare(sql)
+      .bind(match, ...binds, limit)
+      .all<{ doc: string }>();
+    rinks = (results ?? []).map((r) => JSON.parse(r.doc) as Rink);
   } else {
     const sql =
       `SELECT doc FROM rink${where.length ? ` WHERE ${where.join(' AND ')}` : ''}` +

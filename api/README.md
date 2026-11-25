@@ -32,6 +32,17 @@ come from `scripts/seed-sql.mjs`, where nothing grows with the dataset — every
 upsert writes one run stamp into `updated_at` and the delete keeps only the rows
 carrying it — and that file checks the limit rather than trusting it.
 
+`/v1/rinks?q=` reads an FTS5 index, `rink_fts`, which the seed rebuilds in the
+same batch. It replaced `name LIKE '%q%' OR city LIKE '%q%'`, which no index can
+satisfy: production read all 521 rows to answer `q=memorial` with 3 of them, and
+all 521 to answer `q=zzzz` with none, so at 20,000 rinks every typo would have
+cost 20,000 of the 5M rows read a day the free tier allows — about 250 searches.
+The index is a standalone one rather than external-content, so it is rebuilt by
+`scripts/seed-sql.mjs` instead of kept in step by triggers, and it is built in
+name order because the endpoint pages by its rowid. `api/migrations/0006_rink_search.sql`
+has the measurements and the reasoning; the trade is that a term now matches the
+start of a word and no longer the middle of one.
+
 ## Day to day
 
 ```powershell
@@ -115,7 +126,7 @@ condition report, and a shared bucket would mean it deleted the dataset.
 npm test
 ```
 
-99 tests, run inside workerd with real D1 and R2 bindings rather than stubs
+121 tests, run inside workerd with real D1 and R2 bindings rather than stubs
 (`@cloudflare/vitest-plugin`). That is deliberate: the two things that have
 actually bitten this Worker were SQL that local SQLite accepts and remote D1
 rejects, and an R2 object that was not there. A mock has an opinion about
@@ -129,10 +140,10 @@ something in it broke or could break silently:
 | Group | The failure it is there to catch |
 |-------|----------------------------------|
 | `snapshot` | A deploy with no R2 object behind it (503), the 304 that must not need R2 at all, and both conditional forms. Cloudflare hands out a *weak* tag once it compresses the body, so comparing against our strong one meant only our own app ever got a 304; and `If-Modified-Since` has to answer 304 when the client is *ahead* of us, which is the case an etag cannot express |
-| `rinks` | The SQL distance: true distance, ordering, radius, and the bind order under every filter |
+| `rinks` | The SQL distance: true distance, ordering, radius, and the bind order under every filter. And search: that FTS5 syntax typed into a search box is text and not a 500, that the plan takes matches from the index without sorting them, and that the index is numbered in name order — which is what makes paging by rowid the same as paging by name, and the one thing a wrong answer would not show |
 | `moderation` | A flagged report that stays readable, or a hidden report whose photo still serves |
 | `writes` | A write with no device id, a rating outside 1–5, a submission under terms we never showed |
-| `seed` | `scripts/seed-sql.mjs` against real D1: a second run that drops a rink and cascades its reports, the refusal of an empty dataset, and the statement that must not grow with the rink count |
+| `seed` | `scripts/seed-sql.mjs` against real D1: a second run that drops a rink and cascades its reports, the refusal of an empty dataset, the statement that must not grow with the rink count, and the search-index rebuild that has to happen after the delete and in name order |
 | `sweep` | The nightly orphaned-photo sweep, driven with a page size of 2 so the pagination is real: it used to take one page of the bucket and stop, which from the 1001st photo on left the rest unsweepable |
 | `routing` | A wrong method answering 200, and the nightly sweep deleting the dataset |
 
@@ -150,7 +161,7 @@ fails if it has gone stale. Rerun it after changing a binding.
 |--------|----------------------------|-------|
 | GET    | `/v1/health`               | |
 | GET    | `/v1/snapshot`             | whole dataset + `ETag` and `Last-Modified`, streamed from R2. The app bundles its own copy and refreshes from here every few hours under `If-Modified-Since`, so the usual answer is a 304 — including when our copy is the older one |
-| GET    | `/v1/rinks`                | `?near=lat,lon&radius=&region=&kind=&cost=&q=&pickup=1&lights=1&limit=` |
+| GET    | `/v1/rinks`                | `?near=lat,lon&radius=&region=&kind=&cost=&q=&pickup=1&lights=1&limit=`. `q=` matches whole words by prefix in the name and city, all of them, in any order — except alongside `near=`, where a bounding box has already made a substring scan free |
 | GET    | `/v1/rinks/:id`            | rink + recent reports + rating summary |
 | GET    | `/v1/rinks/:id/conditions` | |
 | POST   | `/v1/rinks/:id/conditions` | file a report |

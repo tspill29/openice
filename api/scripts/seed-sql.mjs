@@ -28,6 +28,32 @@ const q = (v) => (v === null || v === undefined ? 'NULL' : `'${String(v).replace
 const b = (v) => (v === undefined || v === null ? 'NULL' : v ? 1 : 0);
 
 /**
+ * Rebuild the search index `/v1/rinks?q=` reads.
+ *
+ * `rink_fts` is a standalone FTS5 table rather than an external-content one, so
+ * it holds its own copy of name and city and something has to keep it in step.
+ * That something is here, and nothing else writes `rink`: a rebuild in the same
+ * atomic batch as the upserts cannot half-apply, and it cannot drift the way a
+ * set of triggers can. See api/migrations/0006_rink_search.sql.
+ *
+ * Two statements rather than a diff because the whole index is 2.5 MB at 20,000
+ * rinks and 206 ms to build, which is cheaper than working out what changed.
+ *
+ * ORDER BY name is load-bearing. FTS5 returns matches in rowid order and rowids
+ * are handed out in insert order, so this is what makes rowid order name order
+ * -- which is what lets the endpoint stop at LIMIT instead of sorting every
+ * match. Built in any other order the index returns the right rinks in the
+ * wrong order, which no error would ever mention.
+ *
+ * Exported so api/test/helpers.ts can seed the way a release does rather than
+ * keeping a second copy of these two statements that could disagree.
+ */
+export const SEARCH_REBUILD = [
+  'DELETE FROM rink_fts;',
+  'INSERT INTO rink_fts (rink_id, name, city) SELECT id, name, city FROM rink ORDER BY name;',
+];
+
+/**
  * One statement per rink, then one to remove whatever is no longer in the
  * dataset. Nothing here grows with the size of the dataset: the longest
  * statement is a single rink's upsert, whatever the rink count.
@@ -67,6 +93,10 @@ ON CONFLICT (id) DO UPDATE SET
   // Anything no longer in the dataset goes. ON DELETE CASCADE takes its reports
   // and ratings with it, which is what we want -- the rink isn't there any more.
   statements.push(`DELETE FROM rink WHERE updated_at <> ${q(stamp)};`);
+
+  // After the delete, so the index is built from what survived it rather than
+  // carrying rinks that are no longer in the table.
+  statements.push(...SEARCH_REBUILD);
   return statements;
 }
 
@@ -82,7 +112,10 @@ export function seedSql(rinks, stamp) {
   const statements = seedStatements(rinks, stamp);
   for (const [i, sql] of statements.entries()) {
     if (sql.length <= D1_MAX_STATEMENT_BYTES) continue;
-    const who = i < rinks.length ? `rink ${rinks[i].id}` : 'the delete';
+    const who =
+      i < rinks.length
+        ? `rink ${rinks[i].id}`
+        : `statement ${i - rinks.length + 1} of the ${statements.length - rinks.length} after the upserts`;
     throw new Error(
       `${who} makes a ${sql.length.toLocaleString()}-byte statement; ` +
         `D1 refuses anything over ${D1_MAX_STATEMENT_BYTES.toLocaleString()}`,

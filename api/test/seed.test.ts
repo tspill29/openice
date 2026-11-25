@@ -52,6 +52,29 @@ describe('seeding the rink table', () => {
     expect((JSON.parse(row!.doc) as Seeded).name).toBe('Renamed');
   });
 
+  // The search index is a second copy of name and city, rebuilt in the same
+  // batch. Nothing else writes it, so if the seed ever stopped rebuilding it,
+  // `/v1/rinks?q=` would keep answering from whatever the last release left --
+  // finding rinks that are gone and missing every rink added since.
+  it('rebuilds the search index, in name order, from what survived the delete', async () => {
+    await apply(
+      [rink('z', { name: 'Zamboni Pond' }), rink('a', { name: 'Aardvark Rink' })],
+      '2026-03-01T00:00:00.000Z',
+    );
+    const indexed = async () => {
+      const { results } = await env.DB.prepare(
+        'SELECT rink_id, name FROM rink_fts ORDER BY rowid',
+      ).all<{ rink_id: string; name: string }>();
+      return (results ?? []).map((r) => r.name);
+    };
+    // Name order, not the order they were handed in: the endpoint pages by
+    // rowid and would hand back the wrong page otherwise.
+    expect(await indexed()).toEqual(['Aardvark Rink', 'Zamboni Pond']);
+
+    await apply([rink('a', { name: 'Aardvark Oval' })], '2026-03-02T00:00:00.000Z');
+    expect(await indexed()).toEqual(['Aardvark Oval']);
+  });
+
   it('takes the reports of a removed rink with it, and leaves the others alone', async () => {
     await apply([rink('keep'), rink('drop')], '2026-02-01T00:00:00.000Z');
     for (const id of ['keep', 'drop']) {

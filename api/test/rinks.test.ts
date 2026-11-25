@@ -1,6 +1,7 @@
 import { env, SELF } from 'cloudflare:test';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { distanceMiles, seedRinks } from './helpers';
+import { matchQuery } from '../src/index';
 
 const DOWNTOWN = { lat: 44.9778, lon: -93.265 };
 
@@ -142,6 +143,147 @@ describe('GET /v1/rinks without near', () => {
   });
 });
 
+// Searching was `name LIKE '%q%' OR city LIKE '%q%'`, which no index can
+// satisfy: production read all 521 rows for `q=memorial` to return 3, and all
+// 521 for `q=zzzz` to return none. Migration 0006 put the words in an FTS5
+// index instead. See api/migrations/0006_rink_search.sql for the measurements.
+//
+// The one behaviour change is that a term now matches the START of a word
+// rather than anywhere inside one, so these tests say which is which.
+describe('GET /v1/rinks?q=', () => {
+  const SEARCH = [
+    { id: 'maple', name: 'Maple Grove Pond', city: 'Maple Grove', lat: 45.07, lon: -93.45 },
+    { id: 'memorial', name: 'Memorial Park Oval', city: 'Saint Paul', lat: 44.95, lon: -93.09 },
+    { id: 'obrien', name: "O'Brien's Pond", city: 'Duluth', lat: 46.78, lon: -92.1 },
+    { id: 'smith', name: 'Smith-Jones Arena', city: 'Bemidji', lat: 47.47, lon: -94.88 },
+    { id: 'montreal', name: 'Patinoire Montréal', city: 'Montréal', region: 'QC', country: 'CA', lat: 45.5, lon: -73.56 },
+  ];
+
+  beforeEach(() => seedRinks(SEARCH));
+
+  async function search(q: string): Promise<string[]> {
+    const res = await SELF.fetch(`https://t/v1/rinks?limit=50&q=${encodeURIComponent(q)}`);
+    expect(res.status, `q=${JSON.stringify(q)}`).toBe(200);
+    const body = (await res.json()) as { count: number; rinks: { id: string }[] };
+    expect(body.count).toBe(body.rinks.length);
+    return body.rinks.map((r) => r.id);
+  }
+
+  it('finds a rink by a word in its name', async () => {
+    expect(await search('maple')).toEqual(['maple']);
+  });
+
+  it('finds a word that is not the first one', async () => {
+    expect(await search('park')).toEqual(['memorial']);
+  });
+
+  it('searches the city as well as the name', async () => {
+    expect(await search('duluth')).toEqual(['obrien']);
+  });
+
+  it('matches a prefix, so half a word is enough', async () => {
+    expect(await search('mem')).toEqual(['memorial']);
+    expect(await search('bemi')).toEqual(['smith']);
+  });
+
+  // Several words are ANDed, which is what makes a second word narrow a search
+  // rather than widen it.
+  it('requires every word to match, in any order', async () => {
+    expect(await search('memorial park')).toEqual(['memorial']);
+    expect(await search('park memorial')).toEqual(['memorial']);
+    expect(await search('memorial maple')).toEqual([]);
+  });
+
+  // The index tokenises on punctuation, so the query has to as well, or
+  // "Smith-Jones" is findable by neither half.
+  it('splits on punctuation the way the index did', async () => {
+    expect(await search('jones')).toEqual(['smith']);
+    expect(await search('brien')).toEqual(['obrien']);
+  });
+
+  it('ignores diacritics in both directions', async () => {
+    expect(await search('montreal')).toEqual(['montreal']);
+    expect(await search('Montréal')).toEqual(['montreal']);
+  });
+
+  it('is case-insensitive', async () => {
+    expect(await search('MAPLE')).toEqual(['maple']);
+  });
+
+  // A word prefix, not a substring. This is the trade migration 0006 makes and
+  // the only thing a user could notice.
+  it('matches the start of a word, not the middle of one', async () => {
+    expect(await search('aple')).toEqual([]);
+  });
+
+  // Everything below is about not handing user input to a query language.
+  it('finds nothing for a query with no words in it, rather than everything', async () => {
+    for (const empty of ['???', '--', '*', '()']) {
+      expect(await search(empty), `q=${JSON.stringify(empty)}`).toEqual([]);
+    }
+  });
+
+  // Not the same case, and the difference is on purpose: a blank box is not a
+  // search. `near=` has had the same rule since it was written -- an absent
+  // value behaves like an absent parameter.
+  it('treats a blank q= as no search at all', async () => {
+    expect(await search('   ')).toHaveLength((await search('')).length);
+    expect(await search('')).toContain('memorial');
+  });
+
+  it('treats FTS5 syntax as text, not as syntax', async () => {
+    // Each of these is an operator or a syntax error in an FTS5 MATCH
+    // expression. Passed through, the first would be a 500 from a search box.
+    for (const nasty of ['"', 'maple"', 'maple OR memorial', 'maple NOT grove', 'a:b', '^maple', 'NEAR(a b)', 'maple*)']) {
+      expect(await search(nasty), `q=${JSON.stringify(nasty)}`).not.toContain('memorial');
+    }
+    // AND, OR and NOT are words, so a search for them finds rinks named after
+    // them -- here, nothing -- instead of combining the terms around them.
+    expect(await search('maple OR memorial')).toEqual([]);
+  });
+
+  it('combines with the other filters', async () => {
+    expect(await search('pond')).toEqual(['maple', 'obrien']);
+    const res = await SELF.fetch('https://t/v1/rinks?q=pond&region=MN&limit=50');
+    const { rinks } = (await res.json()) as { rinks: { id: string }[] };
+    expect(rinks.map((r) => r.id)).toEqual(['maple', 'obrien']);
+    const ca = await SELF.fetch('https://t/v1/rinks?q=patinoire&region=QC&limit=50');
+    expect(((await ca.json()) as { rinks: { id: string }[] }).rinks.map((r) => r.id)).toEqual(['montreal']);
+  });
+
+  it('returns results in name order, and honours limit', async () => {
+    const res = await SELF.fetch('https://t/v1/rinks?q=pond&limit=1');
+    const { count, rinks } = (await res.json()) as { count: number; rinks: { name: string }[] };
+    expect(count).toBe(1);
+    // 'Maple Grove Pond' sorts before "O'Brien's Pond".
+    expect(rinks[0].name).toBe('Maple Grove Pond');
+  });
+});
+
+// `matchQuery` is the only part of the search that is pure, and the part where
+// a mistake is a 500 rather than a wrong answer. Tested directly as well as
+// through the endpoint, because the endpoint cannot show what was sent.
+describe('matchQuery', () => {
+  it('quotes each word and makes it a prefix term', () => {
+    expect(matchQuery('memorial park')).toBe('"memorial"* "park"*');
+  });
+
+  it('drops punctuation rather than escaping it', () => {
+    expect(matchQuery("O'Brien's")).toBe('"o"* "brien"* "s"*');
+    expect(matchQuery('Smith-Jones')).toBe('"smith"* "jones"*');
+  });
+
+  it('answers null when there is nothing to search for', () => {
+    for (const empty of ['', '   ', '???', '***', '-']) expect(matchQuery(empty)).toBeNull();
+  });
+
+  // Bounded so a pasted paragraph cannot turn into a 400-term MATCH.
+  it('keeps at most eight words', () => {
+    const typed = Array.from({ length: 20 }, (_, i) => `w${i}`).join(' ');
+    expect(matchQuery(typed)?.split(' ')).toHaveLength(8);
+  });
+});
+
 // The listing is `ORDER BY name LIMIT ?`, and before migration 0005 nothing
 // could satisfy that order: SQLite scanned, then built a temp B-tree to sort
 // what it had read, so the work was proportional to the table rather than to
@@ -172,5 +314,35 @@ describe('the listing orders from an index, not a sort', () => {
     );
     expect(plan).toContain('rink_region_idx');
     expect(plan).not.toContain('TEMP B-TREE');
+  });
+
+  // The same argument for `q=`. Ordering the matches by name instead of by
+  // rowid is a correct query that sorts every match into a temp B-tree: 94.91 ms
+  // against 0.51 ms at 20,319 rinks for a term matching 13,806 of them.
+  it('takes search matches from the index without sorting them', async () => {
+    const plan = await planFor(
+      `SELECT rink.doc FROM rink_fts f JOIN rink ON rink.id = f.rink_id
+        WHERE f.rink_fts MATCH '"park"*' ORDER BY f.rowid LIMIT 50`,
+    );
+    expect(plan).toContain('VIRTUAL TABLE');
+    expect(plan).not.toContain('TEMP B-TREE');
+  });
+
+  // And the invariant that makes ORDER BY rowid legitimate. Built in any other
+  // order the index returns the right rinks on the wrong page, which no
+  // assertion about the results of a small test would catch. SEARCH_REBUILD is
+  // what the release runs, so this is a test of the release.
+  it('numbers the search index in name order', async () => {
+    await seedRinks([
+      { id: 'z', name: 'Zamboni Pond', lat: 45, lon: -93 },
+      { id: 'a', name: 'Aardvark Rink', lat: 45, lon: -93 },
+      { id: 'm', name: 'Middle Rink', lat: 45, lon: -93 },
+    ]);
+    const { results } = await env.DB.prepare(
+      'SELECT rowid, name FROM rink_fts ORDER BY rowid',
+    ).all<{ rowid: number; name: string }>();
+    const names = (results ?? []).map((row) => row.name);
+    expect(names.length).toBeGreaterThan(3);
+    expect(names).toEqual([...names].sort());
   });
 });

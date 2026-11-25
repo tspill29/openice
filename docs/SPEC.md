@@ -102,7 +102,7 @@ device and per IP, and every write lands as reviewable data, never straight live
 
 | Method | Path                        | Does |
 |--------|-----------------------------|------|
-| GET    | `/rinks`                    | list; `?near=lat,lon&radius=mi&region=&kind=&q=&limit=` |
+| GET    | `/rinks`                    | list; `?near=lat,lon&radius=mi&region=&kind=&q=&limit=`. `q=` is a whole-word prefix search over name and city, from an FTS5 index |
 | GET    | `/rinks/:id`               | one rink, with recent reports + rating summary |
 | GET    | `/rinks/:id/conditions`    | reports, newest first |
 | POST   | `/rinks/:id/conditions`    | file a report |

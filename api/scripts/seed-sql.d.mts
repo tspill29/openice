@@ -9,7 +9,13 @@
 /** Cloudflare's documented maximum SQL statement length, in bytes. */
 export const D1_MAX_STATEMENT_BYTES: number;
 
-/** One upsert per rink, then the delete that removes whatever this run did not stamp. */
+/** The two statements that rebuild the `rink_fts` search index from `rink`. */
+export const SEARCH_REBUILD: readonly string[];
+
+/**
+ * One upsert per rink, then the delete that removes whatever this run did not
+ * stamp, then the search-index rebuild.
+ */
 export function seedStatements(
   rinks: readonly Record<string, unknown>[],
   stamp: string,

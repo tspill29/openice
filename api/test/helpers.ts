@@ -1,4 +1,5 @@
 import { env } from 'cloudflare:test';
+import { SEARCH_REBUILD } from '../scripts/seed-sql.mjs';
 
 /** A device id the Worker will accept: it insists on a real UUID. */
 export function device(): string {
@@ -23,6 +24,12 @@ export type SeedRink = {
  * Put rinks in the D1 cache the way `scripts/seed.mjs` does, including the
  * `doc` column — the API returns `doc` verbatim, so a test that skipped it
  * would pass while the endpoint returned nothing useful.
+ *
+ * That includes rebuilding the `rink_fts` search index, using the release's own
+ * statements rather than a copy of them. `/v1/rinks?q=` reads the index and
+ * nothing else, so a helper that filled `rink` alone would make every search
+ * test pass against an empty index — which is to say, pass while finding
+ * nothing.
  */
 export async function seedRinks(rinks: SeedRink[]): Promise<void> {
   for (const r of rinks) {
@@ -59,6 +66,8 @@ export async function seedRinks(rinks: SeedRink[]): Promise<void> {
       )
       .run();
   }
+
+  await env.DB.batch(SEARCH_REBUILD.map((sql) => env.DB.prepare(sql)));
 }
 
 /** The haversine the app uses, kept here so tests assert against an independent copy. */

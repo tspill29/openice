@@ -1,8 +1,9 @@
 // Loads the built snapshot into the D1 `rink` table.
 //
-// The table is a cache: this upserts every rink in the dataset and deletes
-// whatever is left over, so running it twice is the same as running it once.
-// Condition reports, ratings and submissions are never touched.
+// The table is a cache: this upserts every rink in the dataset, deletes whatever
+// is left over and rebuilds the `rink_fts` search index from the result, so
+// running it twice is the same as running it once. Condition reports, ratings
+// and submissions are never touched.
 //
 //   node scripts/seed.mjs --local    # the wrangler dev database
 //   node scripts/seed.mjs --remote   # the real one
