@@ -1,10 +1,10 @@
 {
   "summary": {
-    "places": 392,
+    "places": 567,
     "done": 172,
     "partial": 111,
     "closed": 109,
-    "todo": 0,
+    "todo": 175,
     "rinks": 521
   },
   "targets": [
@@ -3143,6 +3143,1406 @@
       "rinks": 0,
       "status": "partial",
       "note": "Stratton Myers Park \"ice skating area\" (City of Green River amenity list, 1795 Bridger Dr.) is parked in _pending.json: rechecked 2026-11-22, Nominatim still has no Stratton Myers Park under any spelling and the address resolves only to the Bridger Drive midpoint. The city page gives no season, surface or price. Needs a geocodable venue or a city page that places the ice."
+    },
+    {
+      "key": "ON/Toronto",
+      "region": "ON",
+      "place": "Toronto",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Ottawa",
+      "region": "ON",
+      "place": "Ottawa",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Mississauga",
+      "region": "ON",
+      "place": "Mississauga",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Brampton",
+      "region": "ON",
+      "place": "Brampton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Hamilton",
+      "region": "ON",
+      "place": "Hamilton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/London",
+      "region": "ON",
+      "place": "London",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Markham",
+      "region": "ON",
+      "place": "Markham",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Vaughan",
+      "region": "ON",
+      "place": "Vaughan",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Kitchener",
+      "region": "ON",
+      "place": "Kitchener",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Waterloo",
+      "region": "ON",
+      "place": "Waterloo",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Cambridge",
+      "region": "ON",
+      "place": "Cambridge",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Guelph",
+      "region": "ON",
+      "place": "Guelph",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Windsor",
+      "region": "ON",
+      "place": "Windsor",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Oakville",
+      "region": "ON",
+      "place": "Oakville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Burlington",
+      "region": "ON",
+      "place": "Burlington",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Richmond Hill",
+      "region": "ON",
+      "place": "Richmond Hill",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Barrie",
+      "region": "ON",
+      "place": "Barrie",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Kingston",
+      "region": "ON",
+      "place": "Kingston",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Greater Sudbury",
+      "region": "ON",
+      "place": "Greater Sudbury",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Thunder Bay",
+      "region": "ON",
+      "place": "Thunder Bay",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Sault Ste. Marie",
+      "region": "ON",
+      "place": "Sault Ste. Marie",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/North Bay",
+      "region": "ON",
+      "place": "North Bay",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Timmins",
+      "region": "ON",
+      "place": "Timmins",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Peterborough",
+      "region": "ON",
+      "place": "Peterborough",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Oshawa",
+      "region": "ON",
+      "place": "Oshawa",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Whitby",
+      "region": "ON",
+      "place": "Whitby",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Ajax",
+      "region": "ON",
+      "place": "Ajax",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/St. Catharines",
+      "region": "ON",
+      "place": "St. Catharines",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Niagara Falls",
+      "region": "ON",
+      "place": "Niagara Falls",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Brantford",
+      "region": "ON",
+      "place": "Brantford",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Cornwall",
+      "region": "ON",
+      "place": "Cornwall",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Belleville",
+      "region": "ON",
+      "place": "Belleville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Huntsville",
+      "region": "ON",
+      "place": "Huntsville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Collingwood",
+      "region": "ON",
+      "place": "Collingwood",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Kenora",
+      "region": "ON",
+      "place": "Kenora",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "ON/Milton",
+      "region": "ON",
+      "place": "Milton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Montréal",
+      "region": "QC",
+      "place": "Montréal",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Québec",
+      "region": "QC",
+      "place": "Québec",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Laval",
+      "region": "QC",
+      "place": "Laval",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Gatineau",
+      "region": "QC",
+      "place": "Gatineau",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Longueuil",
+      "region": "QC",
+      "place": "Longueuil",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Sherbrooke",
+      "region": "QC",
+      "place": "Sherbrooke",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Saguenay",
+      "region": "QC",
+      "place": "Saguenay",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Lévis",
+      "region": "QC",
+      "place": "Lévis",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Trois-Rivières",
+      "region": "QC",
+      "place": "Trois-Rivières",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Terrebonne",
+      "region": "QC",
+      "place": "Terrebonne",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Brossard",
+      "region": "QC",
+      "place": "Brossard",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Repentigny",
+      "region": "QC",
+      "place": "Repentigny",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Drummondville",
+      "region": "QC",
+      "place": "Drummondville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Saint-Jérôme",
+      "region": "QC",
+      "place": "Saint-Jérôme",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Granby",
+      "region": "QC",
+      "place": "Granby",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Blainville",
+      "region": "QC",
+      "place": "Blainville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Saint-Hyacinthe",
+      "region": "QC",
+      "place": "Saint-Hyacinthe",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Rimouski",
+      "region": "QC",
+      "place": "Rimouski",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Victoriaville",
+      "region": "QC",
+      "place": "Victoriaville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Rouyn-Noranda",
+      "region": "QC",
+      "place": "Rouyn-Noranda",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Val-d’Or",
+      "region": "QC",
+      "place": "Val-d’Or",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Mont-Tremblant",
+      "region": "QC",
+      "place": "Mont-Tremblant",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Magog",
+      "region": "QC",
+      "place": "Magog",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Westmount",
+      "region": "QC",
+      "place": "Westmount",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Pointe-Claire",
+      "region": "QC",
+      "place": "Pointe-Claire",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "QC/Sept-Îles",
+      "region": "QC",
+      "place": "Sept-Îles",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Vancouver",
+      "region": "BC",
+      "place": "Vancouver",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Burnaby",
+      "region": "BC",
+      "place": "Burnaby",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Kelowna",
+      "region": "BC",
+      "place": "Kelowna",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Prince George",
+      "region": "BC",
+      "place": "Prince George",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Kamloops",
+      "region": "BC",
+      "place": "Kamloops",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Vernon",
+      "region": "BC",
+      "place": "Vernon",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Penticton",
+      "region": "BC",
+      "place": "Penticton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Cranbrook",
+      "region": "BC",
+      "place": "Cranbrook",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Nelson",
+      "region": "BC",
+      "place": "Nelson",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Whistler",
+      "region": "BC",
+      "place": "Whistler",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Revelstoke",
+      "region": "BC",
+      "place": "Revelstoke",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Fernie",
+      "region": "BC",
+      "place": "Fernie",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Invermere",
+      "region": "BC",
+      "place": "Invermere",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Golden",
+      "region": "BC",
+      "place": "Golden",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Fort St. John",
+      "region": "BC",
+      "place": "Fort St. John",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Dawson Creek",
+      "region": "BC",
+      "place": "Dawson Creek",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Smithers",
+      "region": "BC",
+      "place": "Smithers",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Quesnel",
+      "region": "BC",
+      "place": "Quesnel",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Williams Lake",
+      "region": "BC",
+      "place": "Williams Lake",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "BC/Rossland",
+      "region": "BC",
+      "place": "Rossland",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Calgary",
+      "region": "AB",
+      "place": "Calgary",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Edmonton",
+      "region": "AB",
+      "place": "Edmonton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Red Deer",
+      "region": "AB",
+      "place": "Red Deer",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Lethbridge",
+      "region": "AB",
+      "place": "Lethbridge",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/St. Albert",
+      "region": "AB",
+      "place": "St. Albert",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Medicine Hat",
+      "region": "AB",
+      "place": "Medicine Hat",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Grande Prairie",
+      "region": "AB",
+      "place": "Grande Prairie",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Airdrie",
+      "region": "AB",
+      "place": "Airdrie",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Sherwood Park",
+      "region": "AB",
+      "place": "Sherwood Park",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Spruce Grove",
+      "region": "AB",
+      "place": "Spruce Grove",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Fort McMurray",
+      "region": "AB",
+      "place": "Fort McMurray",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Leduc",
+      "region": "AB",
+      "place": "Leduc",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Okotoks",
+      "region": "AB",
+      "place": "Okotoks",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Cochrane",
+      "region": "AB",
+      "place": "Cochrane",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Canmore",
+      "region": "AB",
+      "place": "Canmore",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Banff",
+      "region": "AB",
+      "place": "Banff",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Lake Louise",
+      "region": "AB",
+      "place": "Lake Louise",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Jasper",
+      "region": "AB",
+      "place": "Jasper",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Camrose",
+      "region": "AB",
+      "place": "Camrose",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Chestermere",
+      "region": "AB",
+      "place": "Chestermere",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "AB/Fort Saskatchewan",
+      "region": "AB",
+      "place": "Fort Saskatchewan",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MB/Winnipeg",
+      "region": "MB",
+      "place": "Winnipeg",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MB/Brandon",
+      "region": "MB",
+      "place": "Brandon",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MB/Steinbach",
+      "region": "MB",
+      "place": "Steinbach",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MB/Portage la Prairie",
+      "region": "MB",
+      "place": "Portage la Prairie",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MB/Winkler",
+      "region": "MB",
+      "place": "Winkler",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MB/Selkirk",
+      "region": "MB",
+      "place": "Selkirk",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MB/Morden",
+      "region": "MB",
+      "place": "Morden",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MB/Thompson",
+      "region": "MB",
+      "place": "Thompson",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MB/Dauphin",
+      "region": "MB",
+      "place": "Dauphin",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MB/Flin Flon",
+      "region": "MB",
+      "place": "Flin Flon",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MB/The Pas",
+      "region": "MB",
+      "place": "The Pas",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "MB/Gimli",
+      "region": "MB",
+      "place": "Gimli",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SK/Saskatoon",
+      "region": "SK",
+      "place": "Saskatoon",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SK/Regina",
+      "region": "SK",
+      "place": "Regina",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SK/Prince Albert",
+      "region": "SK",
+      "place": "Prince Albert",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SK/Moose Jaw",
+      "region": "SK",
+      "place": "Moose Jaw",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SK/Swift Current",
+      "region": "SK",
+      "place": "Swift Current",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SK/Yorkton",
+      "region": "SK",
+      "place": "Yorkton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SK/North Battleford",
+      "region": "SK",
+      "place": "North Battleford",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SK/Warman",
+      "region": "SK",
+      "place": "Warman",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SK/Martensville",
+      "region": "SK",
+      "place": "Martensville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SK/Estevan",
+      "region": "SK",
+      "place": "Estevan",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SK/Weyburn",
+      "region": "SK",
+      "place": "Weyburn",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "SK/Humboldt",
+      "region": "SK",
+      "place": "Humboldt",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NS/Halifax",
+      "region": "NS",
+      "place": "Halifax",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NS/Sydney",
+      "region": "NS",
+      "place": "Sydney",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NS/Truro",
+      "region": "NS",
+      "place": "Truro",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NS/New Glasgow",
+      "region": "NS",
+      "place": "New Glasgow",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NS/Kentville",
+      "region": "NS",
+      "place": "Kentville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NS/Wolfville",
+      "region": "NS",
+      "place": "Wolfville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NS/Bridgewater",
+      "region": "NS",
+      "place": "Bridgewater",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NS/Amherst",
+      "region": "NS",
+      "place": "Amherst",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NS/Antigonish",
+      "region": "NS",
+      "place": "Antigonish",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NS/Yarmouth",
+      "region": "NS",
+      "place": "Yarmouth",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NB/Moncton",
+      "region": "NB",
+      "place": "Moncton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NB/Saint John",
+      "region": "NB",
+      "place": "Saint John",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NB/Fredericton",
+      "region": "NB",
+      "place": "Fredericton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NB/Dieppe",
+      "region": "NB",
+      "place": "Dieppe",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NB/Riverview",
+      "region": "NB",
+      "place": "Riverview",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NB/Miramichi",
+      "region": "NB",
+      "place": "Miramichi",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NB/Edmundston",
+      "region": "NB",
+      "place": "Edmundston",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NB/Bathurst",
+      "region": "NB",
+      "place": "Bathurst",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NB/Campbellton",
+      "region": "NB",
+      "place": "Campbellton",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NB/Quispamsis",
+      "region": "NB",
+      "place": "Quispamsis",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NB/Sackville",
+      "region": "NB",
+      "place": "Sackville",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NL/St. John’s",
+      "region": "NL",
+      "place": "St. John’s",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NL/Mount Pearl",
+      "region": "NL",
+      "place": "Mount Pearl",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NL/Conception Bay South",
+      "region": "NL",
+      "place": "Conception Bay South",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NL/Paradise",
+      "region": "NL",
+      "place": "Paradise",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NL/Corner Brook",
+      "region": "NL",
+      "place": "Corner Brook",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NL/Gander",
+      "region": "NL",
+      "place": "Gander",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NL/Grand Falls-Windsor",
+      "region": "NL",
+      "place": "Grand Falls-Windsor",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NL/Happy Valley-Goose Bay",
+      "region": "NL",
+      "place": "Happy Valley-Goose Bay",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NL/Labrador City",
+      "region": "NL",
+      "place": "Labrador City",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NL/Torbay",
+      "region": "NL",
+      "place": "Torbay",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PE/Charlottetown",
+      "region": "PE",
+      "place": "Charlottetown",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PE/Summerside",
+      "region": "PE",
+      "place": "Summerside",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PE/Stratford",
+      "region": "PE",
+      "place": "Stratford",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PE/Cornwall",
+      "region": "PE",
+      "place": "Cornwall",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PE/Montague",
+      "region": "PE",
+      "place": "Montague",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "PE/Kensington",
+      "region": "PE",
+      "place": "Kensington",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "YT/Whitehorse",
+      "region": "YT",
+      "place": "Whitehorse",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "YT/Dawson City",
+      "region": "YT",
+      "place": "Dawson City",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "YT/Watson Lake",
+      "region": "YT",
+      "place": "Watson Lake",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "YT/Haines Junction",
+      "region": "YT",
+      "place": "Haines Junction",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NT/Yellowknife",
+      "region": "NT",
+      "place": "Yellowknife",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NT/Hay River",
+      "region": "NT",
+      "place": "Hay River",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NT/Inuvik",
+      "region": "NT",
+      "place": "Inuvik",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NT/Fort Smith",
+      "region": "NT",
+      "place": "Fort Smith",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NU/Iqaluit",
+      "region": "NU",
+      "place": "Iqaluit",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NU/Rankin Inlet",
+      "region": "NU",
+      "place": "Rankin Inlet",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
+    },
+    {
+      "key": "NU/Cambridge Bay",
+      "region": "NU",
+      "place": "Cambridge Bay",
+      "rinks": 0,
+      "status": "todo",
+      "note": null
     }
   ]
 }

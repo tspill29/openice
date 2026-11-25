@@ -68,6 +68,15 @@ describe('search', () => {
     expect(search(prepared, '  DuLuTh ', 'all').map((r) => r.id)).toEqual(['far']);
   });
 
+  it('finds an accented name typed plainly, and the other way round', () => {
+    const set = prepare([rink({ id: 'mtl', name: 'Parc La Fontaine', city: 'Montréal', region: 'QC', country: 'CA' })], null);
+    for (const q of ['montreal', 'Montréal', 'MONTREAL', 'qc']) {
+      expect(search(set, q, 'all').map((r) => r.id)).toEqual(['mtl']);
+    }
+    const nl = prepare([rink({ id: 'stj', name: 'The Loop', city: 'St. John’s' })], null);
+    expect(search(nl, "st. john's", 'all')).toHaveLength(1);
+  });
+
   it('returns everything for an empty query', () => {
     expect(search(prepared, '', 'all')).toHaveLength(3);
     expect(search(prepared, '   ', 'all')).toHaveLength(3);

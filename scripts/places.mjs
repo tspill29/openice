@@ -1,4 +1,4 @@
-// The work queue: every place in the US worth checking for public outdoor ice.
+// The work queue: every place in the US and Canada worth checking for public outdoor ice.
 //
 // This is a LIST OF PLACES TO GO LOOK, not data about rinks. That distinction
 // matters. A rink only enters the dataset with a published source behind it
@@ -11,7 +11,23 @@
 // hand-maintained state is CLOSED below: places checked that turned out to have
 // no public outdoor ice, which otherwise would be revisited forever.
 
-/** Northern-tier states, plus the ones already underway. */
+/**
+ * Canadian province and territory codes. None collides with a US state code, so
+ * PLACES, CLOSED and PARTIAL keep bare two-letter keys and this set is what says
+ * which country a key belongs to.
+ */
+export const PROVINCES = new Set(['AB', 'BC', 'MB', 'NB', 'NL', 'NS', 'NT', 'NU', 'ON', 'PE', 'QC', 'SK', 'YT']);
+
+/** Country code for a PLACES key. */
+export const countryOf = (region) => (PROVINCES.has(region) ? 'CA' : 'US');
+
+/**
+ * Northern-tier states, plus the ones already underway, then Canada.
+ *
+ * A place is matched to the dataset on the rink's `city`, spelled exactly as it
+ * is here — so Québec municipalities keep their accents ('Montréal'), and every
+ * Toronto rink says 'Toronto' rather than a former borough.
+ */
 export const PLACES = {
   AK: ['Anchorage', 'Fairbanks', 'Juneau', 'Wasilla', 'Palmer', 'Soldotna', 'Kenai', 'Homer', 'Sitka', 'Eagle River'],
   CO: [
@@ -64,6 +80,41 @@ export const PLACES = {
     'Rhinelander', 'Hayward', 'Middleton', 'Sun Prairie',
   ],
   WY: ['Cheyenne', 'Casper', 'Laramie', 'Gillette', 'Rock Springs', 'Sheridan', 'Jackson', 'Cody', 'Riverton', 'Green River'],
+
+  // Canada, added 2026-11-24. Roughly most populous first, because untouched
+  // regions are taken in list order.
+  ON: [
+    'Toronto', 'Ottawa', 'Mississauga', 'Brampton', 'Hamilton', 'London', 'Markham', 'Vaughan', 'Kitchener',
+    'Waterloo', 'Cambridge', 'Guelph', 'Windsor', 'Oakville', 'Burlington', 'Richmond Hill', 'Barrie',
+    'Kingston', 'Greater Sudbury', 'Thunder Bay', 'Sault Ste. Marie', 'North Bay', 'Timmins', 'Peterborough',
+    'Oshawa', 'Whitby', 'Ajax', 'St. Catharines', 'Niagara Falls', 'Brantford', 'Cornwall', 'Belleville',
+    'Huntsville', 'Collingwood', 'Kenora', 'Milton',
+  ],
+  QC: [
+    'Montréal', 'Québec', 'Laval', 'Gatineau', 'Longueuil', 'Sherbrooke', 'Saguenay', 'Lévis',
+    'Trois-Rivières', 'Terrebonne', 'Brossard', 'Repentigny', 'Drummondville', 'Saint-Jérôme', 'Granby',
+    'Blainville', 'Saint-Hyacinthe', 'Rimouski', 'Victoriaville', 'Rouyn-Noranda', 'Val-d’Or',
+    'Mont-Tremblant', 'Magog', 'Westmount', 'Pointe-Claire', 'Sept-Îles',
+  ],
+  BC: [
+    'Vancouver', 'Burnaby', 'Kelowna', 'Prince George', 'Kamloops', 'Vernon', 'Penticton', 'Cranbrook',
+    'Nelson', 'Whistler', 'Revelstoke', 'Fernie', 'Invermere', 'Golden', 'Fort St. John', 'Dawson Creek',
+    'Smithers', 'Quesnel', 'Williams Lake', 'Rossland',
+  ],
+  AB: [
+    'Calgary', 'Edmonton', 'Red Deer', 'Lethbridge', 'St. Albert', 'Medicine Hat', 'Grande Prairie',
+    'Airdrie', 'Sherwood Park', 'Spruce Grove', 'Fort McMurray', 'Leduc', 'Okotoks', 'Cochrane', 'Canmore',
+    'Banff', 'Lake Louise', 'Jasper', 'Camrose', 'Chestermere', 'Fort Saskatchewan',
+  ],
+  MB: ['Winnipeg', 'Brandon', 'Steinbach', 'Portage la Prairie', 'Winkler', 'Selkirk', 'Morden', 'Thompson', 'Dauphin', 'Flin Flon', 'The Pas', 'Gimli'],
+  SK: ['Saskatoon', 'Regina', 'Prince Albert', 'Moose Jaw', 'Swift Current', 'Yorkton', 'North Battleford', 'Warman', 'Martensville', 'Estevan', 'Weyburn', 'Humboldt'],
+  NS: ['Halifax', 'Sydney', 'Truro', 'New Glasgow', 'Kentville', 'Wolfville', 'Bridgewater', 'Amherst', 'Antigonish', 'Yarmouth'],
+  NB: ['Moncton', 'Saint John', 'Fredericton', 'Dieppe', 'Riverview', 'Miramichi', 'Edmundston', 'Bathurst', 'Campbellton', 'Quispamsis', 'Sackville'],
+  NL: ['St. John’s', 'Mount Pearl', 'Conception Bay South', 'Paradise', 'Corner Brook', 'Gander', 'Grand Falls-Windsor', 'Happy Valley-Goose Bay', 'Labrador City', 'Torbay'],
+  PE: ['Charlottetown', 'Summerside', 'Stratford', 'Cornwall', 'Montague', 'Kensington'],
+  YT: ['Whitehorse', 'Dawson City', 'Watson Lake', 'Haines Junction'],
+  NT: ['Yellowknife', 'Hay River', 'Inuvik', 'Fort Smith'],
+  NU: ['Iqaluit', 'Rankin Inlet', 'Cambridge Bay'],
 };
 
 /**

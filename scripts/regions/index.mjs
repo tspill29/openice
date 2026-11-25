@@ -1,4 +1,4 @@
-// Every region the dataset covers. Adding a state means adding a module here
+// Every region the dataset covers. Adding a state or province means adding a module here
 // and nothing else: scripts/seed.mjs loops this list.
 import { region as ak } from './us-ak.mjs';
 import { region as co } from './us-co.mjs';

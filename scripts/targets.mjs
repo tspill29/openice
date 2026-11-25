@@ -2,7 +2,7 @@
 //
 //   npm run targets              # progress, and the next batch to work
 //   npm run targets -- --batch 8 # a different batch size
-//   npm run targets -- --state MN
+//   npm run targets -- --state MN   # a province works too: --state ON
 //   npm run targets -- --json    # machine-readable, for a scheduled run
 //
 // Status is COMPUTED from data/rinks/, never stored. A place is 'done' when the
@@ -12,7 +12,7 @@
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { CLOSED, PARTIAL, PLACES } from './places.mjs';
+import { CLOSED, PARTIAL, PLACES, countryOf } from './places.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -59,7 +59,7 @@ const summary = {
 };
 
 /**
- * The next batch is ONE STATE's worth, not one place from each.
+ * The next batch is ONE STATE's (or province's) worth, not one place from each.
  *
  * A run that touches six states has to find six sources, write six modules and
  * add six bounding boxes. A run that takes six places in one state writes one
@@ -94,7 +94,7 @@ if (asJson) {
   console.log(JSON.stringify({ summary, next }, null, 2));
 } else {
   const pct = ((summary.done / summary.places) * 100).toFixed(0);
-  console.log(`${summary.rinks} rinks across ${Object.keys(PLACES).length} states.`);
+  console.log(`${summary.rinks} rinks; the queue covers ${Object.keys(PLACES).length} states and provinces.`);
   console.log(`${summary.done} of ${summary.places} places done (${pct}%), ${summary.partial} partial, ${summary.closed} closed, ${summary.todo} to go.`);
   console.log('');
 
@@ -106,10 +106,10 @@ if (asJson) {
     if (t.status === 'done') perState[t.region].done += 1;
   }
   const empty = Object.entries(perState).filter(([, b]) => b.rinks === 0).map(([r]) => r);
-  if (empty.length) console.log(`states with nothing yet: ${empty.join(' ')}`);
+  if (empty.length) console.log(`states and provinces with nothing yet: ${empty.join(' ')}`);
   console.log('');
 
-  console.log(`next up — ${nextRegion}, ${next.length} place${next.length === 1 ? '' : 's'}:`);
+  console.log(`next up — ${countryOf(nextRegion)}-${nextRegion}, ${next.length} place${next.length === 1 ? '' : 's'}:`);
   for (const t of next) {
     const why = t.status === 'partial' ? ` — partial: ${t.note}` : '';
     console.log(`  ${t.region}  ${t.place}${why}`);

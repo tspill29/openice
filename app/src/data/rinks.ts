@@ -138,7 +138,7 @@ export function regionSummary(rinks: Rink[]): { code: string; label: string; cou
 }
 
 /**
- * Every US state, not only the ones covered.
+ * Every US state and Canadian province, not only the ones covered.
  *
  * This used to hold one row — Colorado — and was supposed to grow with the
  * dataset. It didn't, so for a while the More tab listed eight states as
@@ -197,4 +197,17 @@ const REGION_NAMES: Record<string, string> = {
   'US-WI': 'Wisconsin',
   'US-WV': 'West Virginia',
   'US-WY': 'Wyoming',
+  'CA-AB': 'Alberta',
+  'CA-BC': 'British Columbia',
+  'CA-MB': 'Manitoba',
+  'CA-NB': 'New Brunswick',
+  'CA-NL': 'Newfoundland and Labrador',
+  'CA-NS': 'Nova Scotia',
+  'CA-NT': 'Northwest Territories',
+  'CA-NU': 'Nunavut',
+  'CA-ON': 'Ontario',
+  'CA-PE': 'Prince Edward Island',
+  'CA-QC': 'Québec',
+  'CA-SK': 'Saskatchewan',
+  'CA-YT': 'Yukon',
 };

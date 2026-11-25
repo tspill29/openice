@@ -65,7 +65,7 @@ async function geocode(q, region) {
   url.searchParams.set('q', q);
   url.searchParams.set('format', 'jsonv2');
   url.searchParams.set('limit', '1');
-  url.searchParams.set('countrycodes', 'us');
+  url.searchParams.set('countrycodes', region.country.toLowerCase());
   url.searchParams.set('viewbox', box.join(','));
   url.searchParams.set('bounded', '1');
   const res = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'en' } });
@@ -91,7 +91,8 @@ async function geocode(q, region) {
  * failing the build over, so it prints and the record gets looked at by hand.
  */
 function vagueHit(q, hit) {
-  const number = /^(\d+)\s/.exec(q)?.[1];
+  // Québec puts a comma after the number: "4000, boulevard Rosemont".
+  const number = /^(\d+)[,\s]/.exec(q)?.[1];
   if (!number || !hit) return false;
   return !hit.display.split(',').some((part) => part.trim() === number);
 }

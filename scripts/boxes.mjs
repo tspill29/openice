@@ -43,6 +43,23 @@ export const BOXES = {
   'US-WA': [-124.9, 45.5, -116.9, 49.1],
   'US-WI': [-93.0, 42.4, -86.7, 47.2],
   'US-WY': [-111.2, 40.9, -103.9, 45.1],
+
+  // Canada. Several of these overlap the US side of the border (Ontario's box
+  // holds most of Michigan), so the box alone does not settle which country a
+  // hit is in: scripts/seed.mjs also sends the region's own country code.
+  'CA-AB': [-120.1, 48.9, -109.9, 60.1],
+  'CA-BC': [-139.1, 48.2, -114.0, 60.1],
+  'CA-MB': [-102.1, 48.9, -88.9, 60.1],
+  'CA-NB': [-69.1, 44.5, -63.7, 48.1],
+  'CA-NL': [-67.9, 46.5, -52.5, 60.5],
+  'CA-NS': [-66.5, 43.3, -59.6, 47.1],
+  'CA-NT': [-136.6, 59.9, -101.9, 78.9],
+  'CA-NU': [-121.0, 51.5, -60.9, 83.2],
+  'CA-ON': [-95.2, 41.6, -74.3, 56.9],
+  'CA-PE': [-64.5, 45.9, -61.9, 47.1],
+  'CA-QC': [-79.8, 44.9, -57.0, 62.7],
+  'CA-SK': [-110.1, 48.9, -101.3, 60.1],
+  'CA-YT': [-141.1, 59.9, -123.8, 69.7],
 };
 
 /** The box for a rink's country+region, or undefined if we have not described it. */

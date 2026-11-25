@@ -45,7 +45,7 @@ describe('the bundled dataset', () => {
     const summary = regionSummary(allRinks);
     expect(summary.length).toBe(bundledSnapshot.regions.length);
     for (const region of summary) {
-      expect(region.label).not.toMatch(/^US-/);
+      expect(region.label).not.toMatch(/^[A-Z]{2}-/);
       expect(region.count).toBeGreaterThan(0);
     }
   });

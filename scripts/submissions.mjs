@@ -111,6 +111,6 @@ for (const row of rows) {
 }
 
 console.log('Accepting one is three steps, in this order:');
-console.log('  1. write it into scripts/regions/us-xx.mjs with provenance: "contributed"');
-console.log('  2. npm run seed us-xx; npm run validate; npm run snapshot');
+console.log('  1. write it into scripts/regions/<country>-<region>.mjs with provenance: "contributed"');
+console.log('  2. npm run seed <country>-<region>; npm run validate; npm run snapshot');
 console.log('  3. npm run submissions -- --accept <id>');

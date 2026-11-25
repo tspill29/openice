@@ -28,7 +28,7 @@ npm run lock -- drop
 A lock older than 90 minutes is treated as abandoned and broken automatically,
 so a crashed run cannot block the queue forever.
 
-## One run = one state
+## One run = one state or province
 
 ```powershell
 npm run targets
@@ -50,7 +50,8 @@ one bounding box, one commit.
    summary is somebody else's reading; the rule is that the record cites what
    was actually read.
 
-3. **Write `scripts/regions/us-xx.mjs`.** Copy the shape of `us-nd.mjs`, which
+3. **Write `scripts/regions/us-xx.mjs`** (`ca-xx.mjs` for a province, with
+   `country: 'CA'`; read the Canada section below). Copy the shape of `us-nd.mjs`, which
    is the cleanest example. Things that go wrong:
    - `kind` — only say `refrigerated` or `flooded` if the page says so. Most
      pages do not. `unknown` is the honest answer and the app handles it.
@@ -61,7 +62,8 @@ one bounding box, one commit.
 4. **Add the bounding box** to `scripts/boxes.mjs`. The seed refuses to
    geocode a region without one, and the box is what stops a street name in
    one state resolving to the same street in another. This has already happened
-   once — see the comment at the top of that file.
+   once — see the comment at the top of that file. Every Canadian box is already
+   there.
 
 5. **Register the region** in `scripts/regions/index.mjs`.
 
@@ -85,7 +87,11 @@ npm run snapshot; npm run status-channels
    status count **and `data/targets.json`** together. That last one is easy to
    miss: `npm run targets` rewrites it at the start of every run, so leaving it
    out means every run ends on a dirty tree and the next one starts on somebody
-   else's uncommitted change. `git add -A` from the repository root covers it.
+   else's uncommitted change. From the repository root,
+   `git add scripts data app/assets/data api/src/snapshot-meta.json` covers
+   everything a build run writes. **Not `git add -A`:** the lock only keeps
+   builders apart, and a person or another session may have half-finished app or
+   API work in this tree. Check `git status` first and stage only what is yours.
 
    Committing is where a build run stops. Do not deploy: a run that pushed the
    API every hour would re-seed D1 under live traffic for the sake of one state.
@@ -93,6 +99,62 @@ npm run snapshot; npm run status-channels
    `npm run release`, which is also what keeps D1 and the R2 object in step —
    see `api/README.md`. So a long gap between build runs and a release is normal
    and expected; it is only a problem if nobody ever releases.
+
+## Canada
+
+The same rules, plus what is different. Add a province as `ca-xx`; rink ids
+start `ca-xx-`, and `region` is the two-letter province code.
+
+- **Cities are matched exactly** to `scripts/places.mjs`, accents and curly
+  apostrophes included: `Montréal`, `Trois-Rivières`, `St. John’s`. A rink in
+  Scarborough or North York has `city: 'Toronto'`. Anything else leaves the place
+  on the queue for ever.
+- **Ids are plain ASCII.** `ca-qc-montreal-parc-la-fontaine`.
+- **Québec operators publish in French.** Read the French page and cite it; it is
+  usually fuller than the English one. Keep the rink's official French name and
+  write `notes` in English. Useful words: *patinoire réfrigérée* (refrigerated),
+  *patinoire à bandes* (a boarded rink), *patinoire de hockey*, *patinoire paysagée*
+  (a pleasure rink, no boards), *sentier* or *anneau de glace* (a skating trail or
+  loop, not a hockey rink), *arrosage* (flooding), *gratuit* (free), *éclairage*
+  (lights), *chalet* (a warming house only if the page says it is open to skaters).
+- **`kind`.** Toronto and others call a chilled sheet "artificial ice" (AIR):
+  that is `refrigerated`. It is not synthetic ice, which does not belong here at
+  all. "Natural ice" on a city rink is `flooded` where the page says somebody
+  floods or makes it, and `natural` where it only says natural or
+  weather-dependent.
+- **`boards`.** "Boarded rink" and "hockey rink" are `full`. "Snowbank rink",
+  "pleasure rink" and "leisure rink" are not. A page listing both kinds is two
+  sheets.
+- **`pickup`** is "shinny" in Canada. Set it only where the page names shinny,
+  hockey, or stick and puck.
+- **Money** in `cost_note` is Canadian: write `CA$5`. **Lengths** are converted to
+  feet for `size_ft` and `elevation_ft`, and the metric figure goes in `notes`.
+- **`timezone`** is the region's main one, overridden per record where it differs:
+
+  | Region | Main | Exceptions |
+  |--------|------|------------|
+  | ON | America/Toronto | Kenora and west: America/Winnipeg |
+  | QC | America/Toronto | Îles-de-la-Madeleine: America/Halifax |
+  | BC | America/Vancouver | Cranbrook, Fernie, Golden, Invermere: America/Edmonton. Dawson Creek: America/Dawson_Creek. Fort St. John: America/Dawson_Creek |
+  | AB | America/Edmonton | |
+  | SK | America/Regina | Lloydminster: America/Edmonton |
+  | MB | America/Winnipeg | |
+  | NB | America/Moncton | |
+  | NS | America/Halifax | |
+  | PE | America/Halifax | |
+  | NL | America/St_Johns | Labrador: America/Goose_Bay |
+  | YT | America/Whitehorse | |
+  | NT | America/Edmonton | Inuvik: America/Inuvik |
+  | NU | America/Iqaluit | Rankin Inlet: America/Rankin_Inlet. Cambridge Bay: America/Cambridge_Bay |
+
+- **Open data portals** (Toronto, Montréal, Ottawa, Edmonton) list rinks as
+  downloads. Use them to find candidates, then cite the operator's page. Do not
+  import one in bulk: each carries its own licence and attribution terms, and
+  that is a decision for a person, like the one below.
+- **Big cities have more rinks than one run can hold.** Toronto, Montréal,
+  Ottawa, Winnipeg, Edmonton and Calgary each have dozens. Take what one good
+  operator page lists, and if it is more than you can source properly, put the
+  city in `PARTIAL` with what is missing.
 
 ## When a place has nothing
 
@@ -105,7 +167,7 @@ A place with rinks you could not finish goes in `PARTIAL` with what is missing.
 ## What finishing looks like
 
 `npm run targets` reports zero to go. That is not the same as covering every
-rink in America — it means every place on the list has been looked at. When
+rink in the US and Canada — it means every place on the list has been looked at. When
 the list itself is exhausted, widen `PLACES`.
 
 ## The one thing not to do

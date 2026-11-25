@@ -17,7 +17,7 @@ type Field = { key: string; label: string; hint?: string; required?: boolean; li
 const FIELDS: Field[] = [
   { key: 'name', label: 'Rink name', hint: 'As it is signed at the rink.', required: true },
   { key: 'city', label: 'Town', required: true },
-  { key: 'region', label: 'State or province', hint: 'Two letters, like CO.', required: true },
+  { key: 'region', label: 'State or province', hint: 'Two letters, like CO or ON.', required: true },
   { key: 'address', label: 'Address', hint: 'Street address if it has one — this is what lets us place it.' },
   { key: 'kind', label: 'Kind of ice', hint: 'Refrigerated, flooded, natural, pond or lake.' },
   { key: 'hockey', label: 'Can you bring a stick?', hint: 'Pickup, stick and puck, or public skating only.' },

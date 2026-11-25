@@ -205,6 +205,10 @@ const CROWD = ['empty', 'light', 'busy', 'packed'] as const;
 
 // ---------------------------------------------------------------- routes
 
+// No province shares a code with a US state, so a bare code names one region.
+const PROVINCES = new Set(['AB', 'BC', 'MB', 'NB', 'NL', 'NS', 'NT', 'NU', 'ON', 'PE', 'QC', 'SK', 'YT']);
+const countryOf = (code: string): string => (PROVINCES.has(code.toUpperCase()) ? 'CA' : 'US');
+
 async function listRinks(url: URL, env: Env): Promise<Response> {
   const params = url.searchParams;
   const limit = Math.min(Number(params.get('limit') ?? DEFAULT_LIMIT) || DEFAULT_LIMIT, MAX_LIMIT);
@@ -214,7 +218,7 @@ async function listRinks(url: URL, env: Env): Promise<Response> {
 
   const region = params.get('region');
   if (region) {
-    const [country, code] = region.includes('-') ? region.split('-') : ['US', region];
+    const [country, code] = region.includes('-') ? region.split('-') : [countryOf(region), region];
     where.push('country = ? AND region = ?');
     binds.push(country.toUpperCase(), code.toUpperCase());
   }
