@@ -1,0 +1,112 @@
+{
+  "rinks": [
+    {
+      "id": "ca-nu-iqaluit-apex-playground",
+      "name": "Apex Playground Rink",
+      "kind": "unknown",
+      "lat": 63.72996,
+      "lon": -68.44676,
+      "address": "Apex Playground, Apex",
+      "city": "Iqaluit",
+      "region": "NU",
+      "country": "CA",
+      "timezone": "America/Iqaluit",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://iqaluit.ca/news/outdoor-ice-rinks-open-public-use",
+      "notes": "One of three outdoor rinks the city announced open on February 28, 2025; no newer notice was found by 2026-11-25. Not supervised; the city recommends helmets for all and parental supervision for children under 12. The pin is the playground.",
+      "sources": [
+        {
+          "name": "City of Iqaluit — Outdoor Ice Rinks Open for Public Use (February 28, 2025)",
+          "url": "https://iqaluit.ca/news/outdoor-ice-rinks-open-public-use",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Nunatsiaq News — Photo: Hockeyville in Iqaluit (February 2014)",
+          "url": "https://nunatsiaq.com/stories/article/65674photo_hockeyville_in_iqaluit/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "ca-nu-iqaluit-ball-diamond",
+      "name": "Iqaluit Ball Diamond Rink",
+      "kind": "unknown",
+      "lat": 63.7572,
+      "lon": -68.53752,
+      "address": "Iqaluit Ball Diamond",
+      "city": "Iqaluit",
+      "region": "NU",
+      "country": "CA",
+      "timezone": "America/Iqaluit",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://iqaluit.ca/news/outdoor-ice-rinks-open-public-use",
+      "notes": "One of three outdoor rinks the city announced open on February 28, 2025; no newer notice was found by 2026-11-25. Not supervised; the city recommends helmets for all and parental supervision for children under 12. The pin is the mapped softball field, the only ball field in OpenStreetMap there.",
+      "sources": [
+        {
+          "name": "City of Iqaluit — Outdoor Ice Rinks Open for Public Use (February 28, 2025)",
+          "url": "https://iqaluit.ca/news/outdoor-ice-rinks-open-public-use",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Iqaluit — Road Closure, Ungalliqpaat Cres (September 8, 2026)",
+          "url": "https://iqaluit.ca/news/road-closure-%E2%80%93-ungalliqpaat-cres",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "ca-nu-iqaluit-northmart",
+      "name": "NorthMart Outdoor Rink",
+      "kind": "unknown",
+      "lat": 63.74576,
+      "lon": -68.51823,
+      "address": "Adjacent to NorthMart",
+      "city": "Iqaluit",
+      "region": "NU",
+      "country": "CA",
+      "timezone": "America/Iqaluit",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://iqaluit.ca/news/outdoor-ice-rinks-open-public-use",
+      "notes": "One of three outdoor rinks the city announced open on February 28, 2025; no newer notice was found by 2026-11-25. Not supervised; the city recommends helmets for all and parental supervision for children under 12. The pin is the store.",
+      "sources": [
+        {
+          "name": "City of Iqaluit — Outdoor Ice Rinks Open for Public Use (February 28, 2025)",
+          "url": "https://iqaluit.ca/news/outdoor-ice-rinks-open-public-use",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Nunatsiaq News — Iqaluit youth take advantage of outdoor ice rink (March 1, 2024)",
+          "url": "https://nunatsiaq.com/stories/article/under-a-beautiful-sunset-iqaluit-youth-take-advantage-of-outdoor-ice-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    }
+  ]
+}

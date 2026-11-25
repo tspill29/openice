@@ -2437,6 +2437,42 @@
       "source": "https://www.yellowknife.ca/trails-parks-and-playgrounds/outdoor-ice-rinks"
     },
     {
+      "id": "ca-nu-iqaluit-apex-playground",
+      "name": "Apex Playground Rink",
+      "region": "NU",
+      "city": "Iqaluit",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://iqaluit.ca/news/outdoor-ice-rinks-open-public-use"
+    },
+    {
+      "id": "ca-nu-iqaluit-ball-diamond",
+      "name": "Iqaluit Ball Diamond Rink",
+      "region": "NU",
+      "city": "Iqaluit",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://iqaluit.ca/news/outdoor-ice-rinks-open-public-use"
+    },
+    {
+      "id": "ca-nu-iqaluit-northmart",
+      "name": "NorthMart Outdoor Rink",
+      "region": "NU",
+      "city": "Iqaluit",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://iqaluit.ca/news/outdoor-ice-rinks-open-public-use"
+    },
+    {
       "id": "ca-on-brampton-boreham-park",
       "name": "Boreham Park Rink",
       "region": "ON",
