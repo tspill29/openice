@@ -92,7 +92,47 @@ process.stdout.write('\n== verify\n');
 const meta = JSON.parse(readFileSync(resolve(api, 'src/snapshot-meta.json'), 'utf8'));
 const expected = { count: meta.count, etag: meta.etag, generated: meta.generated };
 
-const health = await (await fetch(`${BASE}/v1/health`)).json();
+/**
+ * /v1/health, once the version we just deployed is the one answering.
+ *
+ * `wrangler deploy` returns when Cloudflare accepts the upload, not when every
+ * edge is serving it, and /v1/health answers from the snapshot meta COMPILED
+ * INTO the Worker. So for a few seconds after a deploy it can still be the old
+ * build's answer -- and this script called that a failed release. It happened:
+ * the release of migration 0008 reported three BAD checks and matched a few
+ * seconds later, which is the worst kind of wrong, because a check that cries
+ * wolf is a check you stop reading.
+ *
+ * Only the Worker's own copy can lag like this. `publish:snapshot` finishes
+ * before the deploy starts, so /v1/snapshot is already streaming the new R2
+ * object, and D1 was seeded before that.
+ *
+ * Bounded, and it reports the wait rather than hiding it: after this it fails
+ * exactly as it did before, because a deploy that has not landed in half a
+ * minute has not landed.
+ */
+async function healthOnceDeployed() {
+  const deadline = Date.now() + 30_000;
+  let waited = 0;
+
+  for (;;) {
+    const health = await (await fetch(`${BASE}/v1/health`)).json();
+    const agrees =
+      health.rinks === expected.count &&
+      health.etag === expected.etag &&
+      health.generated === expected.generated;
+
+    if (agrees || Date.now() >= deadline) {
+      if (waited) process.stdout.write(`  ..   ${waited}s for the new version to serve\n`);
+      return health;
+    }
+
+    await new Promise((resolve) => setTimeout(resolve, 2000));
+    waited += 2;
+  }
+}
+
+const health = await healthOnceDeployed();
 const snapshot = await (await fetch(`${BASE}/v1/snapshot`)).json();
 const near = await (await fetch(`${BASE}/v1/rinks?limit=1`)).json();
 
