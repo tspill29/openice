@@ -1831,6 +1831,30 @@
       "blocked_on": "Not in OpenStreetMap under the name, and the address or intersection the city gives does not geocode."
     },
     {
+      "id": "ca-bc-bouchie-lake-community-hall-rink",
+      "name": "Bouchie Lake Community Hall Rink",
+      "city": "Bouchie Lake",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.tourismquesnel.com/skating",
+      "sources": [
+        {
+          "name": "Tourism Quesnel — Skating",
+          "url": "https://www.tourismquesnel.com/skating",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open 24/7 while there is ice, per Tourism Quesnel. No 2026-27 dates found.",
+      "notes": "At the community hall just west of Quesnel. Tourism Quesnel says it is maintained and open for public use; it does not say by whom.",
+      "region": "BC",
+      "country": "CA",
+      "blocked_on": "The Bouchie Lake Community Hall is not in OpenStreetMap, and Tourism Quesnel gives no address."
+    },
+    {
       "id": "ca-bc-cranbrook-pop-price-park",
       "name": "Pop Price Park",
       "address": "Briar Avenue NW",
@@ -1875,6 +1899,113 @@
       "blocked_on": "The park is not in OpenStreetMap, and Briar Avenue NW comes back as the whole street."
     },
     {
+      "id": "ca-bc-dawson-creek-the-ark-rink",
+      "name": "The Ark Outdoor Ice Rink",
+      "address": "8265 219 Rd",
+      "city": "Dawson Creek",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://thearkcyc.com/activities/ball-court-ice-rink/",
+      "sources": [
+        {
+          "name": "The Ark Christian Youth Centre — Ball Court & Ice Rink",
+          "url": "https://thearkcyc.com/activities/ball-court-ice-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Tourism Dawson Creek — Outdoor Recreation",
+          "url": "https://www.tourismdawsoncreek.com/explore-play/recreation/outdoor-recreation/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "timezone": "America/Dawson_Creek",
+      "season": {
+        "opens": "12-15",
+        "closes": "02-15"
+      },
+      "hours_note": "Usually mid-December to mid-February, weather permitting. No play after 10 pm.",
+      "phone": "250-782-4391",
+      "notes": "Run by The Ark Christian Youth Centre, a non-profit, and kept by its volunteers; free to the community, at your own risk. Users are asked to sign the centre’s liability release first. 2 km north of Alaska Ave on 17 St. Helmets recommended.",
+      "region": "BC",
+      "country": "CA",
+      "blocked_on": "Neither The Ark nor \"8265 219 Rd\" is in OpenStreetMap."
+    },
+    {
+      "id": "ca-bc-golden-canyon-ridge-park-outdoor-rink",
+      "name": "Canyon Ridge Park Outdoor Rink",
+      "city": "Golden",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.golden.ca/recreation-services/community-parks/outdoor-skating-rinks",
+      "sources": [
+        {
+          "name": "Town of Golden — Outdoor Skating Rinks",
+          "url": "https://www.golden.ca/recreation-services/community-parks/outdoor-skating-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Golden — Canyon Ridge Park",
+          "url": "https://www.golden.ca/recreation-services/community-parks/canyon-ridge-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Tourism Golden — Outdoor ice skating rinks",
+          "url": "https://www.tourismgolden.com/outdoor-ice-skating-rinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "timezone": "America/Edmonton",
+      "hours_note": "Seasonal, weather permitting. No 2026-27 dates found.",
+      "notes": "An outdoor skating area in the park in winter, weather permitting. No address given.",
+      "region": "BC",
+      "country": "CA",
+      "blocked_on": "Canyon Ridge Park is not in OpenStreetMap, and the town gives no address."
+    },
+    {
+      "id": "ca-bc-golden-dogwood-park-outdoor-rink",
+      "name": "Dogwood Park Outdoor Rink",
+      "address": "5th St South",
+      "city": "Golden",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.golden.ca/recreation-services/community-parks/outdoor-skating-rinks",
+      "sources": [
+        {
+          "name": "Town of Golden — Outdoor Skating Rinks",
+          "url": "https://www.golden.ca/recreation-services/community-parks/outdoor-skating-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Golden — Dogwood Park",
+          "url": "https://www.golden.ca/recreation-services/community-parks/dogwood-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Tourism Golden — Outdoor ice skating rinks",
+          "url": "https://www.tourismgolden.com/outdoor-ice-skating-rinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "timezone": "America/Edmonton",
+      "hours_note": "Seasonal, weather permitting. No 2026-27 dates found.",
+      "notes": "The \"Train Park\", on 5th St. South near the Kicking Horse River and Rotary Trails. An outdoor skating area in winter, weather permitting.",
+      "region": "BC",
+      "country": "CA",
+      "blocked_on": "Dogwood Park is not in OpenStreetMap under that name, and the town gives only \"5th St South\"."
+    },
+    {
       "id": "ca-bc-prince-george-blackburn-park",
       "name": "Blackburn Park Outdoor Rink",
       "address": "2451 Blackburn Rd",
@@ -1907,6 +2038,62 @@
       "region": "BC",
       "country": "CA",
       "blocked_on": "The park is not in OpenStreetMap, and \"2451 Blackburn Rd\" comes back as the whole road."
+    },
+    {
+      "id": "ca-bc-quesnel-lewis-drive-rink",
+      "name": "Lewis Drive Rink",
+      "address": "Lewis Dr",
+      "city": "Quesnel",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.tourismquesnel.com/skating",
+      "sources": [
+        {
+          "name": "Tourism Quesnel — Skating",
+          "url": "https://www.tourismquesnel.com/skating",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open 24/7 while there is ice, per Tourism Quesnel. No 2026-27 dates found.",
+      "notes": "In the West Village. Tourism Quesnel says it is maintained and open for public use; it does not say by whom, or how the ice is made.",
+      "region": "BC",
+      "country": "CA",
+      "blocked_on": "The rink is not in OpenStreetMap, and Lewis Drive comes back as the whole street. Tourism Quesnel gives no house number."
+    },
+    {
+      "id": "ca-bc-smithers-outdoor-rink",
+      "name": "Smithers Outdoor Rink",
+      "address": "1415 Court Street",
+      "city": "Smithers",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.smithers.ca/outdoorrink",
+      "sources": [
+        {
+          "name": "Town of Smithers — Outdoor Rink",
+          "url": "https://www.smithers.ca/outdoorrink",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "nets": true,
+      "lights": true,
+      "season": {
+        "opens": "12-01",
+        "closes": "03-31"
+      },
+      "hours_note": "December to March, weather dependent; the town’s page said it was open for the season on 2026-11-25. Lights go out at 10 pm.",
+      "notes": "Kept by the Smithers Volunteer Fire Fighter Association with the Town. Nets are supplied; bring skates, helmet and everything else. It cannot be booked, and nobody can ask for a flood at a set time. More: recreation@smithers.ca.",
+      "region": "BC",
+      "country": "CA",
+      "blocked_on": "\"1415 Court Street\" comes back as the whole street, and the rink is not in OpenStreetMap. The fire hall that keeps it is at 1445 Main Street, which is not the rink."
     },
     {
       "id": "ca-bc-wasa-pete-vereshagen-memorial-rink",

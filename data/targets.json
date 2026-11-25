@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 194,
-    "partial": 166,
+    "done": 196,
+    "partial": 170,
     "closed": 122,
-    "todo": 85,
-    "rinks": 1269
+    "todo": 79,
+    "rinks": 1278
   },
   "targets": [
     {
@@ -3740,24 +3740,24 @@
       "key": "BC/Invermere",
       "region": "BC",
       "place": "Invermere",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "BC/Golden",
       "region": "BC",
       "place": "Golden",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 3,
+      "status": "partial",
+      "note": "Three of the town’s five rinks are in (golden.ca outdoor skating rinks page, the park pages, Tourism Golden, read 2026-11-25): Mount 7 Rec Plex, Keith King Memorial Park and Alexander Park. Dogwood and Canyon Ridge parks are parked in data/rinks/_pending.json: neither is in OpenStreetMap and the town gives no usable address. The town does not say how the ice is made or what it costs."
     },
     {
       "key": "BC/Fort St. John",
       "region": "BC",
       "place": "Fort St. John",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 5,
+      "status": "done",
       "note": null
     },
     {
@@ -3765,24 +3765,24 @@
       "region": "BC",
       "place": "Dawson Creek",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "The city’s parks and arenas pages name no outdoor ice (checked 2026-11-25). Tourism Dawson Creek points to The Ark Christian Youth Centre’s free volunteer rink (8265 219 Rd), which is written up but parked in data/rinks/_pending.json: neither the centre nor the address is in OpenStreetMap."
     },
     {
       "key": "BC/Smithers",
       "region": "BC",
       "place": "Smithers",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "The town’s one outdoor rink (smithers.ca/outdoorrink, 1415 Court Street, read 2026-11-25) is parked in data/rinks/_pending.json: the address comes back as the whole street and the rink is not in OpenStreetMap. Needs a usable pin; nothing else is missing."
     },
     {
       "key": "BC/Quesnel",
       "region": "BC",
       "place": "Quesnel",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "Tourism Quesnel’s skating page names two rinks, Lewis Drive (West Village) and the Bouchie Lake Community Hall; both are parked in data/rinks/_pending.json, with no address that geocodes. No quesnel.ca rink page was found and the 2018 city release on the Lewis Drive rebuild answered 404 on 2026-11-25. Needs a city page and a pin."
     },
     {
       "key": "BC/Williams Lake",

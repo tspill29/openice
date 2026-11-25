@@ -621,6 +621,14 @@ export const PARTIAL = {
     'The city’s Riverside Park loop is in. Missing: the volunteer rinks. Tourism Kamloops names Westsyde Centennial, Juniper, Thompson, Valleyview Centennial, Len Haughton and Pineview Valley parks and says they are not always operational, with no other detail; no city page read lists them. Needs an operator page (City parks, or the neighbourhood associations). Checked 2026-11-25.',
   'BC/Cranbrook':
     'Baker Park and Idlewild Lake are in, from the city’s park pages, two 2025 city releases and Visit Cranbrook. Pop Price Park is parked in data/rinks/_pending.json (not in OpenStreetMap, Briar Avenue is a whole street), as is the Wasa Lions’ Pete Vereshagen rink (the same, and no operator page since 2014). Boards and price are not given for the city rinks. Left out: Elizabeth, Jim Smith, Wasa and Monroe lakes, which Visit Cranbrook says may or may not be cleared. Checked 2026-11-25.',
+  'BC/Golden':
+    'Three of the town’s five rinks are in (golden.ca outdoor skating rinks page, the park pages, Tourism Golden, read 2026-11-25): Mount 7 Rec Plex, Keith King Memorial Park and Alexander Park. Dogwood and Canyon Ridge parks are parked in data/rinks/_pending.json: neither is in OpenStreetMap and the town gives no usable address. The town does not say how the ice is made or what it costs.',
+  'BC/Smithers':
+    'The town’s one outdoor rink (smithers.ca/outdoorrink, 1415 Court Street, read 2026-11-25) is parked in data/rinks/_pending.json: the address comes back as the whole street and the rink is not in OpenStreetMap. Needs a usable pin; nothing else is missing.',
+  'BC/Quesnel':
+    'Tourism Quesnel’s skating page names two rinks, Lewis Drive (West Village) and the Bouchie Lake Community Hall; both are parked in data/rinks/_pending.json, with no address that geocodes. No quesnel.ca rink page was found and the 2018 city release on the Lewis Drive rebuild answered 404 on 2026-11-25. Needs a city page and a pin.',
+  'BC/Dawson Creek':
+    'The city’s parks and arenas pages name no outdoor ice (checked 2026-11-25). Tourism Dawson Creek points to The Ark Christian Youth Centre’s free volunteer rink (8265 219 Rd), which is written up but parked in data/rinks/_pending.json: neither the centre nor the address is in OpenStreetMap.',
   'BC/Fernie':
     'No rink added. The old outdoor rink by the Aquatic Centre last ran Jan. 25 to February 2026 and its site is being built on. On Aug. 25, 2026 council approved a lease for the Fernie Outdoor Rinks Society to build a new one at 250 Pine Avenue (city notice, Aug. 26); fernie.com says a temporary natural ice rink is planned for 2026-27, but nothing read says it has been built. The city’s Outdoor Community Rink page still shows the 2024-25 closure and discourages skating on Maiden Lake and Annex Pond. Recheck in January. Checked 2026-11-25.',
   'AB/Calgary':

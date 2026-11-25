@@ -8,6 +8,11 @@
 // Penticton, Cranbrook, Nelson, Whistler, Revelstoke and Fernie came next. Of
 // those only Penticton's rink has a stated refrigeration plant. Whistler's very
 // likely is chilled too, but no current page that could be read says so.
+//
+// Invermere, Golden, Fort St. John, Dawson Creek, Smithers and Quesnel last.
+// None of their pages says how the ice is made, except the Whiteway, which is
+// lake ice. Six rinks are written up but parked for want of a pin: two in
+// Golden, Smithers' only rink, both of Quesnel's and Dawson Creek's only one.
 const READ = '2026-11-25';
 
 const ROBSON = {
@@ -184,6 +189,67 @@ const MORNING_2022 = {
 const MORNING_2026 = {
   name: 'Castanet — Society seeks support for permanent covered ice rink for former ski hill site (July 23, 2026)',
   url: 'https://www.castanetkamloops.net/news/Nelson/625735/Society-seeks-support-for-permanent-covered-ice-rink-for-former-ski-hill-site',
+  retrieved: READ,
+};
+
+const GOLDEN = {
+  name: 'Town of Golden — Outdoor Skating Rinks',
+  url: 'https://www.golden.ca/recreation-services/community-parks/outdoor-skating-rinks',
+  retrieved: READ,
+};
+const golden = (park, slug) => ({
+  name: `Town of Golden — ${park}`,
+  url: `https://www.golden.ca/recreation-services/${slug}`,
+  retrieved: READ,
+});
+const GOLDEN_TOURISM = {
+  name: 'Tourism Golden — Outdoor ice skating rinks',
+  url: 'https://www.tourismgolden.com/outdoor-ice-skating-rinks',
+  retrieved: READ,
+};
+const FSJ = {
+  name: 'City of Fort St. John — Parks and Playgrounds (Outdoor Ice Rinks)',
+  url: 'https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds',
+  retrieved: READ,
+};
+const FSJ_P2 = {
+  name: 'City of Fort St. John — Parks and Playgrounds, page 2 (park amenities)',
+  url: 'https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds?page=1',
+  retrieved: READ,
+};
+const SMITHERS = {
+  name: 'Town of Smithers — Outdoor Rink',
+  url: 'https://www.smithers.ca/outdoorrink',
+  retrieved: READ,
+};
+const QUESNEL_TOURISM = {
+  name: 'Tourism Quesnel — Skating',
+  url: 'https://www.tourismquesnel.com/skating',
+  retrieved: READ,
+};
+const ARK = {
+  name: 'The Ark Christian Youth Centre — Ball Court & Ice Rink',
+  url: 'https://thearkcyc.com/activities/ball-court-ice-rink/',
+  retrieved: READ,
+};
+const ARK_TOURISM = {
+  name: 'Tourism Dawson Creek — Outdoor Recreation',
+  url: 'https://www.tourismdawsoncreek.com/explore-play/recreation/outdoor-recreation/',
+  retrieved: READ,
+};
+const WHITEWAY = {
+  name: 'Toby Creek Nordic Ski Club — Lake Windermere Whiteway and Lillian Lake Whiteway',
+  url: 'https://www.tobycreeknordic.ca/lake-windermere-whiteway-and-lillian-lake-whiteway',
+  retrieved: READ,
+};
+const WHITEWAY_PASS = {
+  name: 'Toby Creek Nordic Ski Club — Trail passes + ski club membership (2026/27)',
+  url: 'https://www.tobycreeknordic.ca/trail-passes-ski-club-membership',
+  retrieved: READ,
+};
+const INVERMERE_KINSMEN = {
+  name: 'District of Invermere — Kinsmen Beach & Park',
+  url: 'https://invermere.net/community/parks/kinsmen-beach/',
   retrieved: READ,
 };
 
@@ -487,7 +553,204 @@ const NELSON_RINKS = [
 ];
 
 // Known, sourced and not placed.
+// Golden. The town lists five rinks and says only that they are maintained
+// "based on weather conditions and operational capacity"; the Rec Plex one is
+// the only one it says has boards.
+const gd = ({ park, page, ...rest }) =>
+  rink({
+    city: 'Golden',
+    sources: [GOLDEN, ...(page ? [golden(park, page)] : []), GOLDEN_TOURISM],
+    url: GOLDEN.url,
+    timezone: 'America/Edmonton',
+    hours_note: 'Seasonal, weather permitting. No 2026-27 dates found.',
+    ...rest,
+  });
+const GOLDEN_RINKS = [
+  gd({
+    park: 'Mount 7 Rec Plex',
+    page: 'facilities/mount-7-rec-plex',
+    name: 'Mount 7 Rec Plex Outdoor Rink',
+    address: '1310 9th St South',
+    q: 'Mount 7 Rec Plex, Golden, British Columbia',
+    boards: 'full',
+    notes: 'The town lists it as the one outdoor rink with boards. The Rec Plex itself is a community gym. Tourism Golden says shinny games are common on the neighbourhood rinks.',
+  }),
+  gd({
+    park: 'Keith King Memorial Park',
+    page: 'community-parks/keith-king-memorial-park',
+    name: 'Keith King Memorial Park Outdoor Rink',
+    address: '1600 Maple Drive',
+    q: 'Keith King Memorial Park, Golden, British Columbia',
+    notes: 'An outdoor skating area in the park in winter, weather permitting. The park has two washroom buildings; whether they open in winter is not stated.',
+  }),
+  gd({
+    park: 'Alexander Park',
+    page: 'community-parks/alexander-park',
+    name: 'Alexander Park Outdoor Rink',
+    q: 'Alexander Park, Golden, British Columbia',
+    notes: 'An outdoor skating area in the park in winter, weather permitting. No address given.',
+  }),
+  gd({
+    park: 'Dogwood Park',
+    page: 'community-parks/dogwood-park',
+    name: 'Dogwood Park Outdoor Rink',
+    address: '5th St South',
+    q: 'Dogwood Park, Golden, British Columbia',
+    notes: 'The "Train Park", on 5th St. South near the Kicking Horse River and Rotary Trails. An outdoor skating area in winter, weather permitting.',
+  }),
+  gd({
+    park: 'Canyon Ridge Park',
+    page: 'community-parks/canyon-ridge-park',
+    name: 'Canyon Ridge Park Outdoor Rink',
+    q: 'Canyon Ridge Park, Golden, British Columbia',
+    notes: 'An outdoor skating area in the park in winter, weather permitting. No address given.',
+  }),
+];
+
+// Fort St. John. The parks page lists three rinks under "Outdoor Ice Rinks" and,
+// in the park amenities, an "outdoor ice rink & skating loop" at Kin and Mathews
+// parks. It says nothing about boards, lights or price. A Dec. 2025 Energeticcity
+// report on Kin Park's boarded rink answered 403 and was not read.
+const fsj = (rest) =>
+  rink({
+    city: 'Fort St. John',
+    sources: [FSJ, FSJ_P2],
+    timezone: 'America/Dawson_Creek',
+    hours_note: 'Weather and snow dependent. No 2026-27 dates found. Report a rink needing maintenance to 3-1-1.',
+    ...rest,
+  });
+const FORT_ST_JOHN = [
+  fsj({
+    slug: 'mathews-park-skating-ribbon',
+    name: 'Mathews Park Skating Ribbon',
+    address: '92A Street and 87 Avenue',
+    q: 'Mathews Park, Fort St. John, British Columbia',
+    boards: 'none',
+    pickup: false,
+    stick_and_puck: false,
+    notes: 'A skating loop through the trees; leisure skating only, no hockey.',
+  }),
+  fsj({
+    slug: 'mathews-park-rink',
+    name: 'Mathews Park Outdoor Rink',
+    address: '92A Street and 87 Avenue',
+    q: 'Mathews Park, Fort St. John, British Columbia',
+    notes: 'Listed in the park’s amenities beside the skating loop. Park washrooms are temporary, May to September.',
+  }),
+  fsj({
+    slug: 'kin-park-rink',
+    name: 'Kin Park Outdoor Rink',
+    address: '96 Street and Northern Lights Drive',
+    q: 'Kin Park, Fort St. John, British Columbia',
+    notes: 'Listed in the park’s amenities as an outdoor ice rink and skating loop; the city page describes neither further. Park washrooms are temporary, May to September.',
+  }),
+  fsj({
+    slug: 'surerus-rink',
+    name: 'Surerus Rink',
+    address: '86 Street and 101 Avenue',
+    q: 'Surerus Park, Fort St. John, British Columbia',
+    notes: 'At Surerus Park.',
+  }),
+  fsj({
+    slug: 'alliance-church-rink',
+    name: 'Alliance Church Outdoor Rink',
+    address: '100 Street & Northern Lights Drive',
+    q: 'Alliance Church, Fort St. John, British Columbia',
+    maintainer: 'private',
+    notes: 'On the Alliance Church lot, opened by the church and the city together; the city lists it with its own rinks. Who floods it is not stated.',
+  }),
+];
+
+const SMITHERS_RINK = rink({
+  city: 'Smithers',
+  slug: 'outdoor-rink',
+  name: 'Smithers Outdoor Rink',
+  address: '1415 Court Street',
+  sources: [SMITHERS],
+  cost: 'free',
+  nets: true,
+  lights: true,
+  maintainer: 'volunteer',
+  season: { opens: '12-01', closes: '03-31' },
+  hours_note: 'December to March, weather dependent; the town’s page said it was open for the season on 2026-11-25. Lights go out at 10 pm.',
+  notes: 'Kept by the Smithers Volunteer Fire Fighter Association with the Town. Nets are supplied; bring skates, helmet and everything else. It cannot be booked, and nobody can ask for a flood at a set time. More: recreation@smithers.ca.',
+});
+
+// Quesnel. Only Tourism Quesnel's skating page could be read; it does not say
+// who keeps either rink. `maintainer` is required: 'city' for the Lewis Drive
+// rink in a city neighbourhood, 'volunteer' for the community hall's, and both
+// notes say it is not stated. No quesnel.ca rink page was found (the 2018 city
+// release on the Lewis Drive rebuild answered 404).
+const QUESNEL_RINKS = [
+  rink({
+    city: 'Quesnel',
+    slug: 'lewis-drive-rink',
+    name: 'Lewis Drive Rink',
+    address: 'Lewis Dr',
+    q: 'Lewis Drive Rink, Quesnel, British Columbia',
+    sources: [QUESNEL_TOURISM],
+    hours_note: 'Open 24/7 while there is ice, per Tourism Quesnel. No 2026-27 dates found.',
+    notes: 'In the West Village. Tourism Quesnel says it is maintained and open for public use; it does not say by whom, or how the ice is made.',
+  }),
+  rink({
+    city: 'Bouchie Lake',
+    slug: 'community-hall-rink',
+    name: 'Bouchie Lake Community Hall Rink',
+    q: 'Bouchie Lake Community Hall, British Columbia',
+    sources: [QUESNEL_TOURISM],
+    maintainer: 'volunteer',
+    hours_note: 'Open 24/7 while there is ice, per Tourism Quesnel. No 2026-27 dates found.',
+    notes: 'At the community hall just west of Quesnel. Tourism Quesnel says it is maintained and open for public use; it does not say by whom.',
+  }),
+];
+
+// Dawson Creek. The city's parks and arenas pages name no outdoor ice; Tourism
+// Dawson Creek points to The Ark's rink, which is not a city rink.
+const DAWSON_CREEK_ARK = rink({
+  city: 'Dawson Creek',
+  slug: 'the-ark-rink',
+  name: 'The Ark Outdoor Ice Rink',
+  address: '8265 219 Rd',
+  q: 'The Ark Christian Youth Centre, Dawson Creek, British Columbia',
+  sources: [ARK, ARK_TOURISM],
+  cost: 'free',
+  maintainer: 'volunteer',
+  timezone: 'America/Dawson_Creek',
+  season: { opens: '12-15', closes: '02-15' },
+  hours_note: 'Usually mid-December to mid-February, weather permitting. No play after 10 pm.',
+  phone: '250-782-4391',
+  notes: 'Run by The Ark Christian Youth Centre, a non-profit, and kept by its volunteers; free to the community, at your own risk. Users are asked to sign the centre’s liability release first. 2 km north of Alaska Ave on 17 St. Helmets recommended.',
+});
+
+const WHITEWAY_RINK = rink({
+  city: 'Invermere',
+  slug: 'lake-windermere-whiteway',
+  name: 'Lake Windermere Whiteway',
+  q: 'Kinsmen Beach, Invermere, British Columbia',
+  sources: [WHITEWAY, WHITEWAY_PASS, INVERMERE_KINSMEN],
+  kind: 'lake',
+  boards: 'none',
+  cost: 'fee',
+  cost_note: 'Day pass CA$5; 6-day punch pass CA$20; season pass CA$55, or CA$75 with club membership (2026/27).',
+  maintainer: 'volunteer',
+  timezone: 'America/Edmonton',
+  hours_note: 'Ice dependent; the club posts conditions on Facebook and Instagram. No 2026-27 opening date found.',
+  notes: 'Over 30 km (about 19 mi) of looping trails cleared on the frozen lake, groomed for skating, skate and classic skiing, fatbiking and walking; the world’s longest skating track since 2014, per Guinness. Toby Creek Nordic Ski Club keeps it and has an ice thickness policy. Access at Kinsmen Beach in Invermere and at Windermere Beach; the pin is Kinsmen Beach.',
+});
+
 const BLOCKED = {
+  'ca-bc-golden-dogwood-park-outdoor-rink':
+    'Dogwood Park is not in OpenStreetMap under that name, and the town gives only "5th St South".',
+  'ca-bc-golden-canyon-ridge-park-outdoor-rink':
+    'Canyon Ridge Park is not in OpenStreetMap, and the town gives no address.',
+  'ca-bc-smithers-outdoor-rink':
+    '"1415 Court Street" comes back as the whole street, and the rink is not in OpenStreetMap. The fire hall that keeps it is at 1445 Main Street, which is not the rink.',
+  'ca-bc-quesnel-lewis-drive-rink':
+    'The rink is not in OpenStreetMap, and Lewis Drive comes back as the whole street. Tourism Quesnel gives no house number.',
+  'ca-bc-bouchie-lake-community-hall-rink':
+    'The Bouchie Lake Community Hall is not in OpenStreetMap, and Tourism Quesnel gives no address.',
+  'ca-bc-dawson-creek-the-ark-rink':
+    'Neither The Ark nor "8265 219 Rd" is in OpenStreetMap.',
   'ca-bc-prince-george-blackburn-park':
     'The park is not in OpenStreetMap, and "2451 Blackburn Rd" comes back as the whole road.',
   'ca-bc-cranbrook-pop-price-park':
@@ -496,7 +759,7 @@ const BLOCKED = {
     'The rink is not in OpenStreetMap, and Wasa School Road comes back as the whole road. No operator page since 2014 was found either; ask the Wasa and District Lions.',
 };
 
-const ALL = [VANCOUVER, ...PRINCE_GEORGE, KAMLOOPS_LOOP, VERNON_RINK, PENTICTON_RINK, WHISTLER_RINK, ...CRANBROOK, ...NELSON_RINKS];
+const ALL = [VANCOUVER, ...PRINCE_GEORGE, KAMLOOPS_LOOP, VERNON_RINK, PENTICTON_RINK, WHISTLER_RINK, ...CRANBROOK, ...NELSON_RINKS, ...GOLDEN_RINKS, ...FORT_ST_JOHN, SMITHERS_RINK, ...QUESNEL_RINKS, DAWSON_CREEK_ARK, WHITEWAY_RINK];
 const PARKED = ALL.filter((r) => BLOCKED[r.id]).map(({ q, ...r }) => ({ ...r, region: 'BC', country: 'CA', blocked_on: BLOCKED[r.id] }));
 
 export const region = {

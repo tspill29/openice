@@ -152,6 +152,360 @@
       "status": "seasonal"
     },
     {
+      "id": "ca-bc-fort-st-john-alliance-church-rink",
+      "name": "Alliance Church Outdoor Rink",
+      "kind": "unknown",
+      "lat": 56.24568,
+      "lon": -120.84484,
+      "address": "100 Street & Northern Lights Drive",
+      "city": "Fort St. John",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Dawson_Creek",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Weather and snow dependent. No 2026-27 dates found. Report a rink needing maintenance to 3-1-1.",
+      "maintainer": "private",
+      "url": "https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds",
+      "notes": "On the Alliance Church lot, opened by the church and the city together; the city lists it with its own rinks. Who floods it is not stated.",
+      "sources": [
+        {
+          "name": "City of Fort St. John — Parks and Playgrounds (Outdoor Ice Rinks)",
+          "url": "https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort St. John — Parks and Playgrounds, page 2 (park amenities)",
+          "url": "https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds?page=1",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-fort-st-john-kin-park-rink",
+      "name": "Kin Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 56.26355,
+      "lon": -120.83741,
+      "address": "96 Street and Northern Lights Drive",
+      "city": "Fort St. John",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Dawson_Creek",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Weather and snow dependent. No 2026-27 dates found. Report a rink needing maintenance to 3-1-1.",
+      "maintainer": "city",
+      "url": "https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds",
+      "notes": "Listed in the park’s amenities as an outdoor ice rink and skating loop; the city page describes neither further. Park washrooms are temporary, May to September.",
+      "sources": [
+        {
+          "name": "City of Fort St. John — Parks and Playgrounds (Outdoor Ice Rinks)",
+          "url": "https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort St. John — Parks and Playgrounds, page 2 (park amenities)",
+          "url": "https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds?page=1",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-fort-st-john-mathews-park-rink",
+      "name": "Mathews Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 56.23443,
+      "lon": -120.83149,
+      "address": "92A Street and 87 Avenue",
+      "city": "Fort St. John",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Dawson_Creek",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Weather and snow dependent. No 2026-27 dates found. Report a rink needing maintenance to 3-1-1.",
+      "maintainer": "city",
+      "url": "https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds",
+      "notes": "Listed in the park’s amenities beside the skating loop. Park washrooms are temporary, May to September.",
+      "sources": [
+        {
+          "name": "City of Fort St. John — Parks and Playgrounds (Outdoor Ice Rinks)",
+          "url": "https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort St. John — Parks and Playgrounds, page 2 (park amenities)",
+          "url": "https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds?page=1",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-fort-st-john-mathews-park-skating-ribbon",
+      "name": "Mathews Park Skating Ribbon",
+      "kind": "unknown",
+      "lat": 56.23443,
+      "lon": -120.83149,
+      "address": "92A Street and 87 Avenue",
+      "city": "Fort St. John",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Dawson_Creek",
+      "sheets": 1,
+      "boards": "none",
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Weather and snow dependent. No 2026-27 dates found. Report a rink needing maintenance to 3-1-1.",
+      "maintainer": "city",
+      "url": "https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds",
+      "notes": "A skating loop through the trees; leisure skating only, no hockey.",
+      "sources": [
+        {
+          "name": "City of Fort St. John — Parks and Playgrounds (Outdoor Ice Rinks)",
+          "url": "https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort St. John — Parks and Playgrounds, page 2 (park amenities)",
+          "url": "https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds?page=1",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-fort-st-john-surerus-rink",
+      "name": "Surerus Rink",
+      "kind": "unknown",
+      "lat": 56.25152,
+      "lon": -120.8235,
+      "address": "86 Street and 101 Avenue",
+      "city": "Fort St. John",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Dawson_Creek",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Weather and snow dependent. No 2026-27 dates found. Report a rink needing maintenance to 3-1-1.",
+      "maintainer": "city",
+      "url": "https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds",
+      "notes": "At Surerus Park.",
+      "sources": [
+        {
+          "name": "City of Fort St. John — Parks and Playgrounds (Outdoor Ice Rinks)",
+          "url": "https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort St. John — Parks and Playgrounds, page 2 (park amenities)",
+          "url": "https://www.fortstjohn.ca/parks-and-recreation/parks-and-trails/parks-and-playgrounds?page=1",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-golden-alexander-park-outdoor-rink",
+      "name": "Alexander Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 51.28986,
+      "lon": -116.95885,
+      "city": "Golden",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Seasonal, weather permitting. No 2026-27 dates found.",
+      "maintainer": "city",
+      "url": "https://www.golden.ca/recreation-services/community-parks/outdoor-skating-rinks",
+      "notes": "An outdoor skating area in the park in winter, weather permitting. No address given.",
+      "sources": [
+        {
+          "name": "Town of Golden — Outdoor Skating Rinks",
+          "url": "https://www.golden.ca/recreation-services/community-parks/outdoor-skating-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Golden — Alexander Park",
+          "url": "https://www.golden.ca/recreation-services/community-parks/alexander-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Tourism Golden — Outdoor ice skating rinks",
+          "url": "https://www.tourismgolden.com/outdoor-ice-skating-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-golden-keith-king-memorial-park-outdoor-rink",
+      "name": "Keith King Memorial Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 51.29415,
+      "lon": -116.9491,
+      "address": "1600 Maple Drive",
+      "city": "Golden",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Seasonal, weather permitting. No 2026-27 dates found.",
+      "maintainer": "city",
+      "url": "https://www.golden.ca/recreation-services/community-parks/outdoor-skating-rinks",
+      "notes": "An outdoor skating area in the park in winter, weather permitting. The park has two washroom buildings; whether they open in winter is not stated.",
+      "sources": [
+        {
+          "name": "Town of Golden — Outdoor Skating Rinks",
+          "url": "https://www.golden.ca/recreation-services/community-parks/outdoor-skating-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Golden — Keith King Memorial Park",
+          "url": "https://www.golden.ca/recreation-services/community-parks/keith-king-memorial-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Tourism Golden — Outdoor ice skating rinks",
+          "url": "https://www.tourismgolden.com/outdoor-ice-skating-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-golden-mount-7-rec-plex-outdoor-rink",
+      "name": "Mount 7 Rec Plex Outdoor Rink",
+      "kind": "unknown",
+      "lat": 51.2958,
+      "lon": -116.95482,
+      "address": "1310 9th St South",
+      "city": "Golden",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Seasonal, weather permitting. No 2026-27 dates found.",
+      "maintainer": "city",
+      "url": "https://www.golden.ca/recreation-services/community-parks/outdoor-skating-rinks",
+      "notes": "The town lists it as the one outdoor rink with boards. The Rec Plex itself is a community gym. Tourism Golden says shinny games are common on the neighbourhood rinks.",
+      "sources": [
+        {
+          "name": "Town of Golden — Outdoor Skating Rinks",
+          "url": "https://www.golden.ca/recreation-services/community-parks/outdoor-skating-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Golden — Mount 7 Rec Plex",
+          "url": "https://www.golden.ca/recreation-services/facilities/mount-7-rec-plex",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Tourism Golden — Outdoor ice skating rinks",
+          "url": "https://www.tourismgolden.com/outdoor-ice-skating-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-invermere-lake-windermere-whiteway",
+      "name": "Lake Windermere Whiteway",
+      "kind": "lake",
+      "lat": 50.49732,
+      "lon": -116.02621,
+      "city": "Invermere",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "fee",
+      "cost_note": "Day pass CA$5; 6-day punch pass CA$20; season pass CA$55, or CA$75 with club membership (2026/27).",
+      "hours_note": "Ice dependent; the club posts conditions on Facebook and Instagram. No 2026-27 opening date found.",
+      "maintainer": "volunteer",
+      "url": "https://www.tobycreeknordic.ca/lake-windermere-whiteway-and-lillian-lake-whiteway",
+      "notes": "Over 30 km (about 19 mi) of looping trails cleared on the frozen lake, groomed for skating, skate and classic skiing, fatbiking and walking; the world’s longest skating track since 2014, per Guinness. Toby Creek Nordic Ski Club keeps it and has an ice thickness policy. Access at Kinsmen Beach in Invermere and at Windermere Beach; the pin is Kinsmen Beach.",
+      "sources": [
+        {
+          "name": "Toby Creek Nordic Ski Club — Lake Windermere Whiteway and Lillian Lake Whiteway",
+          "url": "https://www.tobycreeknordic.ca/lake-windermere-whiteway-and-lillian-lake-whiteway",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Toby Creek Nordic Ski Club — Trail passes + ski club membership (2026/27)",
+          "url": "https://www.tobycreeknordic.ca/trail-passes-ski-club-membership",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "District of Invermere — Kinsmen Beach & Park",
+          "url": "https://invermere.net/community/parks/kinsmen-beach/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-bc-kamloops-riverside-park-loop",
       "name": "Riverside Park Skating Loop",
       "kind": "refrigerated",
