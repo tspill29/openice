@@ -1,0 +1,3444 @@
+{
+  "rinks": [
+    {
+      "id": "ca-on-brampton-boreham-park",
+      "name": "Boreham Park Rink",
+      "kind": "unknown",
+      "lat": 43.73416,
+      "lon": -79.80696,
+      "address": "350 Conservation Dr.",
+      "city": "Brampton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm in season, weather permitting.",
+      "maintainer": "city",
+      "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+      "sources": [
+        {
+          "name": "City of Brampton — Outdoor Skating",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brampton-bovaird-house",
+      "name": "Bovaird House Rink",
+      "kind": "unknown",
+      "lat": 43.71664,
+      "lon": -79.77507,
+      "address": "563 Bovaird Dr E",
+      "city": "Brampton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+      "notes": "The city lists the rink with hours and schedule still to be announced.",
+      "sources": [
+        {
+          "name": "City of Brampton — Outdoor Skating",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brampton-carabram-park",
+      "name": "Carabram Park Rink",
+      "kind": "unknown",
+      "lat": 43.76257,
+      "lon": -79.73794,
+      "address": "79 Eagleridge Dr",
+      "city": "Brampton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Shinny 9 am–12 pm and 3–7 pm; public skating 12–3 pm and 7–10 pm, weather permitting.",
+      "maintainer": "city",
+      "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+      "sources": [
+        {
+          "name": "City of Brampton — Outdoor Skating",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brampton-chinguacousy-park",
+      "name": "Chinguacousy Park Skating Trail",
+      "kind": "unknown",
+      "lat": 43.72587,
+      "lon": -79.72213,
+      "address": "9050 Bramalea Rd.",
+      "city": "Brampton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "unknown",
+      "hours_note": "10 am–10 pm in season, weather permitting. Skate and helmet rental Thu–Fri 5–9:45 pm, Sat–Sun 10 am–9:45 pm.",
+      "maintainer": "city",
+      "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+      "notes": "A recreational skating trail rather than a rink. Skate aids are free.",
+      "sources": [
+        {
+          "name": "City of Brampton — Outdoor Skating",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brampton-duggan-park",
+      "name": "Duggan Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 43.69383,
+      "lon": -79.76257,
+      "address": "75 Vodden St E.",
+      "city": "Brampton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Shinny 9 am–12 pm and 3–7 pm; public skating 12–3 pm and 7–10 pm, weather permitting.",
+      "maintainer": "city",
+      "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+      "sources": [
+        {
+          "name": "City of Brampton — Outdoor Skating",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brampton-flower-city-community-campus",
+      "name": "Flower City Community Campus Rink",
+      "kind": "unknown",
+      "lat": 43.67273,
+      "lon": -79.77031,
+      "address": "8850 McLaughlin Rd",
+      "city": "Brampton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Shinny 10 am–2 pm and 6–10 pm; public skating 2–6 pm, weather permitting.",
+      "maintainer": "city",
+      "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+      "sources": [
+        {
+          "name": "City of Brampton — Outdoor Skating",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brampton-gage-park",
+      "name": "Gage Park Skating Trail",
+      "kind": "unknown",
+      "lat": 43.6837,
+      "lon": -79.75814,
+      "address": "Main St. South and Wellington St. West",
+      "city": "Brampton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "unknown",
+      "hours_note": "10 am–10 pm in season, weather permitting. Rentals and sharpening Thu–Fri 5–9:45 pm, Sat–Sun 10 am–9:45 pm.",
+      "maintainer": "city",
+      "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+      "notes": "A recreational skating trail rather than a rink. Skate aids are free.",
+      "sources": [
+        {
+          "name": "City of Brampton — Outdoor Skating",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brampton-gore-meadows",
+      "name": "Gore Meadows Covered Outdoor Rink",
+      "kind": "unknown",
+      "lat": 43.79377,
+      "lon": -79.69403,
+      "address": "10150 The Gore Road",
+      "city": "Brampton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "free",
+      "cost_note": "Drop-in public skate, shinny and shoot-around are free, with no registration.",
+      "hours_note": "Within 8 am–10 pm, on a weekly schedule of public skate, shinny by age group and weekend parent-and-child shoot-around (Nov 16–Dec 20, 2026).",
+      "maintainer": "city",
+      "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/outdoor-skating-Gore-Meadows-Covered-Outdoor-Skating-Rink.aspx",
+      "notes": "A covered outdoor rink. The city’s page of Nov 18, 2026 already had it open for the season.",
+      "sources": [
+        {
+          "name": "City of Brampton — Outdoor Skating",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Brampton — Gore Meadows Covered Outdoor Skating Rink Schedule",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/outdoor-skating-Gore-Meadows-Covered-Outdoor-Skating-Rink.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brampton-major-william-sharpe-park",
+      "name": "Major William Sharpe Park Rink",
+      "kind": "unknown",
+      "lat": 43.67331,
+      "lon": -79.78368,
+      "address": "0 Phelps Dr",
+      "city": "Brampton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Shinny 9 am–12 pm and 3–7 pm; public skating 12–3 pm and 7–10 pm, weather permitting.",
+      "maintainer": "city",
+      "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+      "sources": [
+        {
+          "name": "City of Brampton — Outdoor Skating",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brampton-monkton-circle-park",
+      "name": "Monkton Circle Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 43.65944,
+      "lon": -79.78411,
+      "address": "16 Beechmont Dr",
+      "city": "Brampton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Shinny 9 am–12 pm and 3–7 pm; public skating 12–3 pm and 7–10 pm, weather permitting.",
+      "maintainer": "city",
+      "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+      "sources": [
+        {
+          "name": "City of Brampton — Outdoor Skating",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brampton-mount-pleasant",
+      "name": "Mount Pleasant Outdoor Rink",
+      "kind": "unknown",
+      "lat": 43.67723,
+      "lon": -79.82344,
+      "address": "100 Commuter Dr.",
+      "city": "Brampton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "10 am–10 pm in season, weather permitting.",
+      "maintainer": "city",
+      "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+      "sources": [
+        {
+          "name": "City of Brampton — Outdoor Skating",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brampton-peel-village-park",
+      "name": "Peel Village Park Rink",
+      "kind": "unknown",
+      "lat": 43.67646,
+      "lon": -79.73504,
+      "address": "47 Watson Cres.",
+      "city": "Brampton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Shinny 9 am–12 pm and 3–7 pm; public skating 12–3 pm and 7–9 pm, weather permitting.",
+      "maintainer": "city",
+      "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+      "sources": [
+        {
+          "name": "City of Brampton — Outdoor Skating",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brampton-sandalwood-park",
+      "name": "Sandalwood Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 43.72433,
+      "lon": -79.79589,
+      "address": "130 Conestoga Dr.",
+      "city": "Brampton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "full",
+      "nets": true,
+      "lights": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "10 am–10 pm in season, weather permitting.",
+      "maintainer": "city",
+      "phone": "905-846-2370",
+      "url": "https://www.brampton.ca/EN/residents/Recreation/Community-Centres/Pages/Sandalwood-Park-Outdoor-Ice-Rinks.aspx",
+      "notes": "Two full-size NHL rinks with boards and acrylic glass, NHL-standard goals, LED floodlights, player benches and a scoreboard.",
+      "sources": [
+        {
+          "name": "City of Brampton — Outdoor Skating",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Brampton — Sandalwood Park Outdoor Ice Rinks and Courts",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Community-Centres/Pages/Sandalwood-Park-Outdoor-Ice-Rinks.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brampton-sesquicentennial-park",
+      "name": "Sesquicentennial Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 43.7674,
+      "lon": -79.77509,
+      "address": "11475 Bramalea Rd.",
+      "city": "Brampton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Shinny 9 am–12 pm and 3–7 pm; public skating 12–3 pm and 7–10 pm, weather permitting.",
+      "maintainer": "city",
+      "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+      "sources": [
+        {
+          "name": "City of Brampton — Outdoor Skating",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brampton-treleaven-park",
+      "name": "Treleaven Park Rink",
+      "kind": "unknown",
+      "lat": 43.67615,
+      "lon": -79.75613,
+      "address": "58 Harold St",
+      "city": "Brampton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Shinny 9 am–12 pm and 3–7 pm; public skating 12–3 pm and 7–10 pm, weather permitting.",
+      "maintainer": "city",
+      "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+      "sources": [
+        {
+          "name": "City of Brampton — Outdoor Skating",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-hamilton-bernie-morelli",
+      "name": "Serafini Family Outdoor Ice Pad (Bernie Morelli)",
+      "kind": "unknown",
+      "lat": 43.24999,
+      "lon": -79.83007,
+      "city": "Hamilton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "free",
+      "hours_note": "Daily, weather permitting. Staff maintain the ice until 10 pm and the lights go off at 11 pm. In 2025-26: scheduled to open Dec 15, closed Mar 6.",
+      "maintainer": "city",
+      "url": "https://www.hamilton.ca/things-do/recreation/programs/outdoor-programs/outdoor-ice",
+      "notes": "One of four outdoor rinks run by city staff. Free drop-in skating.",
+      "sources": [
+        {
+          "name": "City of Hamilton — Outdoor Ice",
+          "url": "https://www.hamilton.ca/things-do/recreation/programs/outdoor-programs/outdoor-ice",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Hamilton — Hamilton kicks off winter with outdoor rinks (Nov. 19, 2025)",
+          "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/hamilton-kicks-winter-outdoor-rinks-and-recreation",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-hamilton-dundas-driving-park",
+      "name": "Dundas Driving Park Rink",
+      "kind": "unknown",
+      "lat": 43.27198,
+      "lon": -79.95099,
+      "address": "71 Cross Street, Dundas",
+      "city": "Hamilton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "Daily, weather permitting. Staff maintain the ice until 10 pm and the lights go off at 11 pm. In 2025-26: scheduled to open Dec 15, closed Mar 6.",
+      "maintainer": "city",
+      "url": "https://www.hamilton.ca/things-do/recreation/programs/outdoor-programs/outdoor-ice",
+      "notes": "One of four outdoor rinks run by city staff. Free drop-in skating. Public washrooms are in the building beside the rink, 7 am–10 pm.",
+      "sources": [
+        {
+          "name": "City of Hamilton — Outdoor Ice",
+          "url": "https://www.hamilton.ca/things-do/recreation/programs/outdoor-programs/outdoor-ice",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Hamilton — Hamilton kicks off winter with outdoor rinks (Nov. 19, 2025)",
+          "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/hamilton-kicks-winter-outdoor-rinks-and-recreation",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Hamilton — Event locations: Dundas Driving Park",
+          "url": "https://www.hamilton.ca/things-do/venues-facilities-bookings/event-planning-information/event-locations",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-hamilton-waterdown-memorial-park",
+      "name": "Waterdown Memorial Park Rink",
+      "kind": "unknown",
+      "lat": 43.33655,
+      "lon": -79.90156,
+      "city": "Hamilton",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "free",
+      "hours_note": "Daily, weather permitting. Staff maintain the ice until 10 pm and the lights go off at 11 pm. In 2025-26: scheduled to open Dec 15, closed Mar 6.",
+      "maintainer": "city",
+      "url": "https://www.hamilton.ca/things-do/recreation/programs/outdoor-programs/outdoor-ice",
+      "notes": "One of four outdoor rinks run by city staff. Free drop-in skating.",
+      "sources": [
+        {
+          "name": "City of Hamilton — Outdoor Ice",
+          "url": "https://www.hamilton.ca/things-do/recreation/programs/outdoor-programs/outdoor-ice",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Hamilton — Hamilton kicks off winter with outdoor rinks (Nov. 19, 2025)",
+          "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/hamilton-kicks-winter-outdoor-rinks-and-recreation",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-london-al-furanna-park",
+      "name": "A.L. Furanna Park Neighbourhood Rink",
+      "kind": "flooded",
+      "lat": 43.00358,
+      "lon": -81.29241,
+      "address": "100 Wychwood Pk",
+      "city": "London",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Generally January to March, as weather permits.",
+      "maintainer": "volunteer",
+      "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+      "notes": "On the city’s 2026/27 list. Natural ice, built, flooded and looked after by neighbourhood volunteers.",
+      "sources": [
+        {
+          "name": "City of London — Neighbourhood-Managed Ice Rinks, 2026/2027",
+          "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-london-belvedere-park",
+      "name": "Belvedere Park Neighbourhood Rink",
+      "kind": "flooded",
+      "lat": 42.97595,
+      "lon": -81.25798,
+      "address": "65 Victor St",
+      "city": "London",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Generally January to March, as weather permits.",
+      "maintainer": "volunteer",
+      "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+      "notes": "On the city’s 2026/27 list. Natural ice, built, flooded and looked after by neighbourhood volunteers.",
+      "sources": [
+        {
+          "name": "City of London — Neighbourhood-Managed Ice Rinks, 2026/2027",
+          "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-london-boyle-park",
+      "name": "Boyle Park Neighbourhood Rink",
+      "kind": "flooded",
+      "lat": 42.99668,
+      "lon": -81.21868,
+      "address": "530 Charlotte St",
+      "city": "London",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Generally January to March, as weather permits.",
+      "maintainer": "volunteer",
+      "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+      "notes": "On the city’s 2026/27 list. Natural ice, built, flooded and looked after by neighbourhood volunteers.",
+      "sources": [
+        {
+          "name": "City of London — Neighbourhood-Managed Ice Rinks, 2026/2027",
+          "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-london-carroll-park",
+      "name": "Carroll Park Neighbourhood Rink",
+      "kind": "flooded",
+      "lat": 42.95935,
+      "lon": -81.17766,
+      "address": "270 Ellerslie Rd",
+      "city": "London",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Generally January to March, as weather permits.",
+      "maintainer": "volunteer",
+      "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+      "notes": "On the city’s 2026/27 list. Natural ice, built, flooded and looked after by neighbourhood volunteers.",
+      "sources": [
+        {
+          "name": "City of London — Neighbourhood-Managed Ice Rinks, 2026/2027",
+          "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-london-covent-garden-market",
+      "name": "Rotary Rink at Covent Garden Market",
+      "kind": "unknown",
+      "lat": 42.98253,
+      "lon": -81.25043,
+      "city": "London",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "In 2025-26: Tue–Sat 11 am–7 pm, Sun 10 am–5 pm, closing Mar 4.",
+      "maintainer": "city",
+      "url": "https://london.ca/living-london/recreation/skating/outdoor-skating-rinks",
+      "notes": "In 2025-26 the city expected it in January rather than December.",
+      "sources": [
+        {
+          "name": "City of London — Outdoor skating rinks",
+          "url": "https://london.ca/living-london/recreation/skating/outdoor-skating-rinks",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of London — Lace up! Outdoor skating season is here! (Dec. 11, 2025)",
+          "url": "https://london.ca/newsroom/lace-outdoor-skating-season-here",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-london-east-lions-park",
+      "name": "East Lions Park Neighbourhood Rink",
+      "kind": "flooded",
+      "lat": 42.99676,
+      "lon": -81.1824,
+      "address": "1731 Churchill Ave",
+      "city": "London",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Generally January to March, as weather permits.",
+      "maintainer": "volunteer",
+      "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+      "notes": "On the city’s 2026/27 list. Natural ice, built, flooded and looked after by neighbourhood volunteers.",
+      "sources": [
+        {
+          "name": "City of London — Neighbourhood-Managed Ice Rinks, 2026/2027",
+          "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-london-ebury-park",
+      "name": "Ebury Park Neighbourhood Rink",
+      "kind": "flooded",
+      "lat": 42.94847,
+      "lon": -81.21318,
+      "address": "112 Ebury Cres",
+      "city": "London",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Generally January to March, as weather permits.",
+      "maintainer": "volunteer",
+      "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+      "notes": "On the city’s 2026/27 list. Natural ice, built, flooded and looked after by neighbourhood volunteers.",
+      "sources": [
+        {
+          "name": "City of London — Neighbourhood-Managed Ice Rinks, 2026/2027",
+          "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-london-meredith-park",
+      "name": "Meredith Park Neighbourhood Rink",
+      "kind": "flooded",
+      "lat": 42.97676,
+      "lon": -81.23239,
+      "address": "450 Nelson St",
+      "city": "London",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Generally January to March, as weather permits.",
+      "maintainer": "volunteer",
+      "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+      "notes": "On the city’s 2026/27 list. Natural ice, built, flooded and looked after by neighbourhood volunteers.",
+      "sources": [
+        {
+          "name": "City of London — Neighbourhood-Managed Ice Rinks, 2026/2027",
+          "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-london-odessa-park",
+      "name": "Odessa Park Neighbourhood Rink",
+      "kind": "flooded",
+      "lat": 42.95514,
+      "lon": -81.27142,
+      "address": "149 Odessa Ave",
+      "city": "London",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Generally January to March, as weather permits.",
+      "maintainer": "volunteer",
+      "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+      "notes": "On the city’s 2026/27 list. Natural ice, built, flooded and looked after by neighbourhood volunteers.",
+      "sources": [
+        {
+          "name": "City of London — Neighbourhood-Managed Ice Rinks, 2026/2027",
+          "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-london-storybook-gardens",
+      "name": "Storybook Gardens Skate Trail",
+      "kind": "unknown",
+      "lat": 42.95725,
+      "lon": -81.31484,
+      "city": "London",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "skate_rental": true,
+      "cost": "fee",
+      "cost_note": "CA$5 adults, CA$4 for 17 and under, free under 24 months. Skate rental CA$7. The city’s December 2025 notice put it at CA$5.25 and CA$4.25 from January 2026.",
+      "hours_note": "Daily, weather permitting; sessions can be booked ahead, with drop-in as space allows. Closed for 2025-26 on Mar 4.",
+      "maintainer": "city",
+      "url": "https://london.ca/living-london/recreation/skating/outdoor-skating-rinks",
+      "notes": "A 250-metre (about 820 ft) skating trail round the gardens rather than a rink. Helmets required for 5 and under.",
+      "sources": [
+        {
+          "name": "City of London — Outdoor skating rinks",
+          "url": "https://london.ca/living-london/recreation/skating/outdoor-skating-rinks",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of London — Lace up! Outdoor skating season is here! (Dec. 11, 2025)",
+          "url": "https://london.ca/newsroom/lace-outdoor-skating-season-here",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-london-victoria-park",
+      "name": "Victoria Park Rink",
+      "kind": "unknown",
+      "lat": 42.98878,
+      "lon": -81.24851,
+      "city": "London",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "Skating is free. Skate rental CA$8 at the Kiwanis Memorial Bandshell concession.",
+      "hours_note": "Daily 10 am–10 pm, weather permitting. In 2025-26 it opened Dec 12 and ran into March. The phone line gives rink status.",
+      "maintainer": "city",
+      "phone": "519-661-5768",
+      "url": "https://london.ca/living-london/recreation/skating/outdoor-skating-rinks",
+      "sources": [
+        {
+          "name": "City of London — Outdoor skating rinks",
+          "url": "https://london.ca/living-london/recreation/skating/outdoor-skating-rinks",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of London — Lace up! Outdoor skating season is here! (Dec. 11, 2025)",
+          "url": "https://london.ca/newsroom/lace-outdoor-skating-season-here",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-london-westmount-lions-park",
+      "name": "Westmount Lions Park Neighbourhood Rink",
+      "kind": "flooded",
+      "lat": 42.95054,
+      "lon": -81.28144,
+      "address": "784 Viscount Rd",
+      "city": "London",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Generally January to March, as weather permits.",
+      "maintainer": "volunteer",
+      "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+      "notes": "On the city’s 2026/27 list. Natural ice, built, flooded and looked after by neighbourhood volunteers.",
+      "sources": [
+        {
+          "name": "City of London — Neighbourhood-Managed Ice Rinks, 2026/2027",
+          "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-mississauga-celebration-square",
+      "name": "Celebration Square Ice Rink",
+      "kind": "refrigerated",
+      "lat": 43.58789,
+      "lon": -79.64259,
+      "address": "300 City Centre Drive",
+      "city": "Mississauga",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "Skating is free. Two-hour skate rental CA$15, CA$10 for 12 and under; helmet CA$5; sharpening CA$10.",
+      "maintainer": "city",
+      "phone": "905-615-3200 ext. 7465",
+      "url": "https://www.mississauga.ca/arts-and-culture/locations/celebration-square/venue-info/",
+      "notes": "The city’s largest outdoor rink. Skate rentals weekdays 4–10 pm, weekends 10 am–10 pm. The city posts a live webcam.",
+      "sources": [
+        {
+          "name": "City of Mississauga — Outdoor ice rinks",
+          "url": "https://www.mississauga.ca/events-and-attractions/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Mississauga — Celebration Square venue info",
+          "url": "https://www.mississauga.ca/arts-and-culture/locations/celebration-square/venue-info/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-mississauga-port-credit-memorial-park",
+      "name": "Port Credit Memorial Park Skating Trail",
+      "kind": "refrigerated",
+      "lat": 43.55178,
+      "lon": -79.58905,
+      "address": "40 Stavebank Road",
+      "city": "Mississauga",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://www.mississauga.ca/events-and-attractions/parks/outdoor-ice-rinks/",
+      "notes": "A 200-metre (about 656 ft) skating loop rather than a rink.",
+      "sources": [
+        {
+          "name": "City of Mississauga — Outdoor ice rinks",
+          "url": "https://www.mississauga.ca/events-and-attractions/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-mississauga-ternopil-park",
+      "name": "Ternopil Park Outdoor Rink",
+      "kind": "refrigerated",
+      "lat": 43.62278,
+      "lon": -79.59851,
+      "address": "1500 Gulleden Drive",
+      "city": "Mississauga",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://www.mississauga.ca/events-and-attractions/parks/outdoor-ice-rinks/",
+      "notes": "An oval rink near Burnhamthorpe Community Centre. The city’s park page gives 1450 Gulleden Dr; its rinks page gives 1500.",
+      "sources": [
+        {
+          "name": "City of Mississauga — Outdoor ice rinks",
+          "url": "https://www.mississauga.ca/events-and-attractions/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Mississauga — Ternopil Park",
+          "url": "https://www.mississauga.ca/events-and-attractions/parks/ternopil-park/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-mississauga-woodhurst-heights",
+      "name": "Woodhurst Heights Outdoor Rink",
+      "kind": "refrigerated",
+      "lat": 43.53796,
+      "lon": -79.69069,
+      "address": "3475 Ash Row Crescent",
+      "city": "Mississauga",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://www.mississauga.ca/events-and-attractions/parks/outdoor-ice-rinks/",
+      "notes": "Drop-in skating and hockey programs run through the day.",
+      "sources": [
+        {
+          "name": "City of Mississauga — Outdoor ice rinks",
+          "url": "https://www.mississauga.ca/events-and-attractions/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-ottawa-ben-franklin-place",
+      "name": "Ben Franklin Place Rink",
+      "kind": "refrigerated",
+      "lat": 45.34459,
+      "lon": -75.76237,
+      "address": "101 Centrepointe Drive",
+      "city": "Ottawa",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": false,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/ben-franklin-place-rink",
+      "notes": "Skating only: no hockey sticks, pucks or balls. Skate-changing huts on site; washrooms in Ben Franklin Place 8 am–8 pm daily.",
+      "sources": [
+        {
+          "name": "City of Ottawa — Ben Franklin Place rink",
+          "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/ben-franklin-place-rink",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Ottawa — Refrigerated ice surfaces",
+          "url": "https://ottawa.ca/en/recreation-and-parks/register-courses-and-camps/skating/outdoor-rinks/refrigerated-ice-surfaces",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Ottawa — Outdoor skating rink rules",
+          "url": "https://ottawa.ca/en/recreation-and-parks/register-courses-and-camps/skating/outdoor-rinks/outdoor-skating-rink-rules",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-ottawa-jim-tubman",
+      "name": "Jim Tubman Chevrolet Rink",
+      "kind": "refrigerated",
+      "lat": 45.39032,
+      "lon": -75.62883,
+      "address": "2185 Arch Street",
+      "city": "Ottawa",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Daily 8 am–10 pm, weather permitting. Scheduled Dec 1, 2026–Mar 31, 2027: public skating, hockey by age group and ringette in separate sessions; reserve a spot on ottawa.ca.",
+      "maintainer": "city",
+      "phone": "613-580-3600",
+      "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-tubman-chevrolet-rink",
+      "notes": "A covered outdoor rink at Canterbury Recreation Complex. The only Ottawa refrigerated rink where hockey sticks and pucks are allowed. CSA helmet required at 10 and under.",
+      "sources": [
+        {
+          "name": "City of Ottawa — Jim Tubman Chevrolet Rink",
+          "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-tubman-chevrolet-rink",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Ottawa — Refrigerated ice surfaces",
+          "url": "https://ottawa.ca/en/recreation-and-parks/register-courses-and-camps/skating/outdoor-rinks/refrigerated-ice-surfaces",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Ottawa — Outdoor skating rink rules",
+          "url": "https://ottawa.ca/en/recreation-and-parks/register-courses-and-camps/skating/outdoor-rinks/outdoor-skating-rink-rules",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-ottawa-lansdowne-park",
+      "name": "Lansdowne Park Skating Court",
+      "kind": "refrigerated",
+      "lat": 45.40071,
+      "lon": -75.68123,
+      "address": "1525 Princess Patricia",
+      "city": "Ottawa",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "skate_rental": true,
+      "pickup": false,
+      "cost": "unknown",
+      "hours_note": "Daily 7 am–11 pm, weather permitting. Skate shop (rentals and sharpening) Fri 4–9 pm, Sat 10 am–9 pm, Sun 10 am–8 pm.",
+      "maintainer": "city",
+      "phone": "613-580-2429",
+      "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/lansdowne-park",
+      "notes": "Skating only: no hockey sticks, pucks or balls. Washrooms are in the Horticulture Building, 8:30 am–8 pm, when there is no event.",
+      "sources": [
+        {
+          "name": "City of Ottawa — Lansdowne Park",
+          "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/lansdowne-park",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Ottawa — Refrigerated ice surfaces",
+          "url": "https://ottawa.ca/en/recreation-and-parks/register-courses-and-camps/skating/outdoor-rinks/refrigerated-ice-surfaces",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Ottawa — Outdoor skating rink rules",
+          "url": "https://ottawa.ca/en/recreation-and-parks/register-courses-and-camps/skating/outdoor-rinks/outdoor-skating-rink-rules",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-ottawa-rink-of-dreams",
+      "name": "Rink of Dreams (City Hall)",
+      "kind": "refrigerated",
+      "lat": 45.42147,
+      "lon": -75.69023,
+      "city": "Ottawa",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": false,
+      "cost": "unknown",
+      "season": {
+        "opens": "12-01",
+        "closes": "03-31"
+      },
+      "maintainer": "city",
+      "url": "https://ottawa.ca/en/city-hall/programs-and-public-spaces-ottawa-city-hall/rink-dreams",
+      "notes": "A 12,500 sq ft rink at Ottawa City Hall, run from December to the end of March. Skating only: no hockey sticks, pucks or balls.",
+      "sources": [
+        {
+          "name": "City of Ottawa — Rink of Dreams",
+          "url": "https://ottawa.ca/en/city-hall/programs-and-public-spaces-ottawa-city-hall/rink-dreams",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Ottawa — Refrigerated ice surfaces",
+          "url": "https://ottawa.ca/en/recreation-and-parks/register-courses-and-camps/skating/outdoor-rinks/refrigerated-ice-surfaces",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Ottawa — Outdoor skating rink rules",
+          "url": "https://ottawa.ca/en/recreation-and-parks/register-courses-and-camps/skating/outdoor-rinks/outdoor-skating-rink-rules",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-albert-campbell-square-rink",
+      "name": "Albert Campbell Square Rink",
+      "kind": "refrigerated",
+      "lat": 43.77295,
+      "lon": -79.25759,
+      "address": "150 Borough Dr",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2155",
+      "notes": "The city lists leisure skating here and no shinny.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Albert Campbell Square Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2155",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-broadlands-community-centre-rink",
+      "name": "Broadlands Community Centre Rink",
+      "kind": "refrigerated",
+      "lat": 43.74592,
+      "lon": -79.32277,
+      "address": "19 Castlegrove Blvd",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=7",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Broadlands Community Centre Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=7",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-buttonwood-park-rink",
+      "name": "Buttonwood Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.68224,
+      "lon": -79.51894,
+      "address": "30 Mulham Pl",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=813",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Buttonwood Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=813",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-campbell-avenue-park-rink",
+      "name": "Campbell Avenue Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.66376,
+      "lon": -79.44841,
+      "address": "225 Campbell Ave",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1053",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Campbell Avenue Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1053",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-cedarvale-park-rink",
+      "name": "Cedarvale Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.69128,
+      "lon": -79.43144,
+      "address": "443 Arlington Ave",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=629",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Cedarvale Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=629",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-christie-pits-rink",
+      "name": "Christie Pits Rink",
+      "kind": "refrigerated",
+      "lat": 43.66346,
+      "lon": -79.41997,
+      "address": "750 Bloor St W",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=196",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Christie Pits Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=196",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-college-park-skating-trail",
+      "name": "College Park Skating Trail",
+      "kind": "refrigerated",
+      "lat": 43.65972,
+      "lon": -79.38364,
+      "address": "420 Yonge St",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=223",
+      "notes": "A skating trail rather than a rink. Leisure skating only; no shinny listed.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — College Park Skating Trail (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=223",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-colonel-samuel-smith-park-skating-trail",
+      "name": "Colonel Samuel Smith Park Skating Trail",
+      "kind": "refrigerated",
+      "lat": 43.5981,
+      "lon": -79.51528,
+      "address": "3145 Lake Shore Blvd W",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=466",
+      "notes": "A skating trail rather than a rink. Leisure skating only; no shinny listed.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Colonel Samuel Smith Park Skating Trail (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=466",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-dieppe-park-rink",
+      "name": "Dieppe Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.69238,
+      "lon": -79.33558,
+      "address": "455 Cosburn Ave",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=327",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. There is also a skating trail.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Dieppe Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=327",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-dufferin-grove-rink",
+      "name": "Dufferin Grove Rink",
+      "kind": "refrigerated",
+      "lat": 43.65621,
+      "lon": -79.43245,
+      "address": "875 Dufferin St",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=87",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Dufferin Grove Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=87",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-eglinton-park",
+      "name": "North Toronto Memorial / Eglinton Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.70591,
+      "lon": -79.40512,
+      "address": "200 Eglinton Ave W",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — North Toronto Memorial / Eglinton Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=189",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-ethennonnhawahstihnen-park-skate-trail",
+      "name": "Ethennonnhawahstihnen Park Skate Trail",
+      "kind": "refrigerated",
+      "lat": 43.76765,
+      "lon": -79.37419,
+      "address": "80 McMahon Dr E",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2597",
+      "notes": "A skating trail rather than a rink. Leisure skating only; no shinny listed.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Ethennonnhawahstihnen Park Skate Trail (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2597",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-giovanni-caboto-rink",
+      "name": "Giovanni Caboto Rink",
+      "kind": "refrigerated",
+      "lat": 43.67534,
+      "lon": -79.45143,
+      "address": "1367 St Clair Ave W",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=514",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. In Earlscourt Park.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Giovanni Caboto Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=514",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-glen-long-community-centre-rink",
+      "name": "Glen Long Community Centre Rink",
+      "kind": "refrigerated",
+      "lat": 43.70881,
+      "lon": -79.45597,
+      "address": "35 Glen Long Ave",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=638",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Glen Long Community Centre Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=638",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-greenwood-park-rink",
+      "name": "Greenwood Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.6684,
+      "lon": -79.32844,
+      "address": "150 Greenwood Ave",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=70",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. There is also a skating trail.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Greenwood Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=70",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-harry-gairey-rink-alexandra-park",
+      "name": "Harry Gairey Rink (Alexandra Park)",
+      "kind": "refrigerated",
+      "lat": 43.65126,
+      "lon": -79.40546,
+      "address": "275 Bathurst St",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=31",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. The city’s location page lists the rink twice; recorded as one sheet.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Harry Gairey Rink (Alexandra Park) (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=31",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-high-park-rink",
+      "name": "High Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.64628,
+      "lon": -79.46379,
+      "address": "1873 Bloor St W",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=77",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — High Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=77",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-hodgson-rink",
+      "name": "Hodgson Rink",
+      "kind": "refrigerated",
+      "lat": 43.70099,
+      "lon": -79.38404,
+      "address": "276 Davisville Ave",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1220",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. Listed as Hodgson Leisure School Grounds.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Hodgson Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1220",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-humber-valley-rink",
+      "name": "Humber Valley Rink",
+      "kind": "refrigerated",
+      "lat": 43.66419,
+      "lon": -79.52492,
+      "address": "50 Anglesey Blvd",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1012",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. The city’s location page does not count sheets, so one is assumed.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Humber Valley Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1012",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-irving-w-chapley-community-centre-rink",
+      "name": "Irving W. Chapley Community Centre Rink",
+      "kind": "refrigerated",
+      "lat": 43.76154,
+      "lon": -79.45587,
+      "address": "205 Wilmington Ave",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=664",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Irving W. Chapley Community Centre Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=664",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-jimmie-simpson-park-rink",
+      "name": "Jimmie Simpson Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.66041,
+      "lon": -79.34531,
+      "address": "870 Queen St E",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=155",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Jimmie Simpson Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=155",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-joseph-bannon-park-rink",
+      "name": "Joseph Bannon Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.73175,
+      "lon": -79.53609,
+      "address": "65 Mary Chapman Blvd",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2715",
+      "notes": "The city lists leisure skating here and no shinny. Closed early in 2025-26 for mechanical problems.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Joseph Bannon Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2715",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-kew-gardens-rink",
+      "name": "Kew Gardens Rink",
+      "kind": "refrigerated",
+      "lat": 43.66999,
+      "lon": -79.29929,
+      "address": "2075 Queen St E",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=107",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Kew Gardens Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=107",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-lambton-kingsway-rink",
+      "name": "Lambton-Kingsway Rink",
+      "kind": "refrigerated",
+      "lat": 43.65835,
+      "lon": -79.50788,
+      "address": "37 Marquis Ave",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=847",
+      "notes": "The city lists leisure skating here and no shinny. The city’s location page does not count sheets, so one is assumed.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Lambton-Kingsway Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=847",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-ledbury-park-rink",
+      "name": "Ledbury Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.72743,
+      "lon": -79.42479,
+      "address": "160 Ledbury St",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=678",
+      "notes": "The city lists leisure skating here and no shinny. The city says the bridge over the rink is being improved.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Ledbury Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=678",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-mccowan-district-park-rink",
+      "name": "McCowan District Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.73452,
+      "lon": -79.23747,
+      "address": "150 McCowan Rd",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1500",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. There is also a skating trail.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — McCowan District Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1500",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-mel-lastman-square-rink",
+      "name": "Mel Lastman Square Rink",
+      "kind": "refrigerated",
+      "lat": 43.76724,
+      "lon": -79.41467,
+      "address": "5100 Yonge St",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=956",
+      "notes": "The city lists leisure skating here and no shinny.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Mel Lastman Square Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=956",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-monarch-park-rink",
+      "name": "Monarch Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.67713,
+      "lon": -79.3255,
+      "address": "115 Felstead Ave",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=145",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Monarch Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=145",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-nathan-phillips-square-rink",
+      "name": "Nathan Phillips Square Rink",
+      "kind": "refrigerated",
+      "lat": 43.6536,
+      "lon": -79.38401,
+      "address": "100 Queen St W",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1089",
+      "notes": "The city lists leisure skating here and no shinny.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Nathan Phillips Square Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1089",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-otter-creek-centre-rink",
+      "name": "Otter Creek Centre Rink",
+      "kind": "refrigerated",
+      "lat": 43.72137,
+      "lon": -79.40935,
+      "address": "140 Cheritan Ave",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=251",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Otter Creek Centre Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=251",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-prince-of-wales-rink",
+      "name": "Prince of Wales Rink",
+      "kind": "refrigerated",
+      "lat": 43.59881,
+      "lon": -79.49901,
+      "address": "1 Third St",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=924",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. The city’s location page does not count sheets, so one is assumed.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Prince of Wales Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=924",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-queensway-rink",
+      "name": "Queensway Rink",
+      "kind": "refrigerated",
+      "lat": 43.6264,
+      "lon": -79.50629,
+      "address": "8 Avon Park Dr",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=861",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. There is also a skating trail.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Queensway Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=861",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-ramsden-park-rink",
+      "name": "Ramsden Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.6764,
+      "lon": -79.39302,
+      "address": "1020 Yonge St",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=167",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Ramsden Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=167",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-regent-park-athletic-grounds-rink",
+      "name": "Regent Park Athletic Grounds Rink",
+      "kind": "refrigerated",
+      "lat": 43.65838,
+      "lon": -79.35963,
+      "address": "480 Shuter St",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=419",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Regent Park Athletic Grounds Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=419",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-rennie-park-rink",
+      "name": "Rennie Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.64444,
+      "lon": -79.47333,
+      "address": "1 Rennie Ter",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=181",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. There is also a skating trail.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Rennie Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=181",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-rivercrest-rink",
+      "name": "Rivercrest Rink",
+      "kind": "refrigerated",
+      "lat": 43.72934,
+      "lon": -79.56986,
+      "address": "30 Harefield Dr",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=355",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Rivercrest Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=355",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-riverdale-park-east-rink",
+      "name": "Riverdale Park East Rink",
+      "kind": "refrigerated",
+      "lat": 43.66993,
+      "lon": -79.3553,
+      "address": "550 Broadview Ave",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=343",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. There is also a skating trail.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Riverdale Park East Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=343",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-rosedale-park-rink",
+      "name": "Rosedale Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.68305,
+      "lon": -79.37947,
+      "address": "20 Scholfield Ave",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=210",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Rosedale Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=210",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-royalcrest-rink",
+      "name": "Royalcrest Rink",
+      "kind": "refrigerated",
+      "lat": 43.7527,
+      "lon": -79.60475,
+      "address": "50 Cabernet Cir",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=878",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. The city’s location page does not count sheets, so one is assumed.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Royalcrest Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=878",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-sherbourne-common-rink",
+      "name": "Sherbourne Common Rink",
+      "kind": "refrigerated",
+      "lat": 43.64586,
+      "lon": -79.36553,
+      "address": "5 Lower Sherbourne St",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1860",
+      "notes": "The city lists leisure skating here and no shinny.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Sherbourne Common Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=1860",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-sir-adam-beck-rink",
+      "name": "Sir Adam Beck Rink",
+      "kind": "refrigerated",
+      "lat": 43.60225,
+      "lon": -79.54836,
+      "address": "55 Eltham Dr",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2065",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. The city’s location page does not count sheets, so one is assumed.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Sir Adam Beck Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2065",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-summerlea-rink",
+      "name": "Summerlea Rink",
+      "kind": "refrigerated",
+      "lat": 43.7269,
+      "lon": -79.55194,
+      "address": "2 Arcot Blvd",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=870",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. The city’s location page does not count sheets, so one is assumed.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Summerlea Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=870",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-sunnydale-acres-rink",
+      "name": "Sunnydale Acres Rink",
+      "kind": "refrigerated",
+      "lat": 43.72451,
+      "lon": -79.57833,
+      "address": "50 Amoro Dr",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=871",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. The city’s location page does not count sheets, so one is assumed.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Sunnydale Acres Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=871",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-tmu-square",
+      "name": "Toronto Metropolitan University Square Rink",
+      "kind": "refrigerated",
+      "lat": 43.6575,
+      "lon": -79.37972,
+      "address": "50 Gould St",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=240",
+      "notes": "The city lists leisure skating here and no shinny.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Toronto Metropolitan University Square Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=240",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-trinity-bellwoods-park-rink",
+      "name": "Trinity Bellwoods Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.64764,
+      "lon": -79.41391,
+      "address": "790 Queen St W",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=241",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Trinity Bellwoods Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=241",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-valleyfield-park-rink",
+      "name": "Valleyfield Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.6952,
+      "lon": -79.53428,
+      "address": "35 The Westway",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=812",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Valleyfield Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=812",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-van-horne-park",
+      "name": "Van Horne Park / Pleasantview Rink",
+      "kind": "refrigerated",
+      "lat": 43.78727,
+      "lon": -79.33754,
+      "address": "561 Van Horne Ave",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=770",
+      "notes": "The city lists leisure skating here and no shinny.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Van Horne Park / Pleasantview Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=770",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-wallace-emerson-park-rink",
+      "name": "Wallace Emerson Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.66747,
+      "lon": -79.43913,
+      "address": "1260 Dufferin St",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=260",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. There is also a skating trail. The city’s location page lists the rink twice; recorded as one sheet.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Wallace Emerson Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=260",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-wedgewood-park-rink",
+      "name": "Wedgewood Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.6445,
+      "lon": -79.54752,
+      "address": "15 Swan Ave",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=773",
+      "notes": "The city lists leisure skating here and no shinny.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Wedgewood Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=773",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-west-deane-park-rink",
+      "name": "West Deane Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.66329,
+      "lon": -79.55911,
+      "address": "400 Martin Grove Road",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=873",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — West Deane Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=873",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-west-mall-rink-dennis-flynn-park",
+      "name": "West Mall Rink (Dennis Flynn Park)",
+      "kind": "refrigerated",
+      "lat": 43.64214,
+      "lon": -79.56613,
+      "address": "370 The West Mall",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2642",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — West Mall Rink (Dennis Flynn Park) (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=2642",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-westgrove-rink",
+      "name": "Westgrove Rink",
+      "kind": "refrigerated",
+      "lat": 43.68315,
+      "lon": -79.56733,
+      "address": "15 Redgrave Dr",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=876",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Westgrove Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=876",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-westway-outdoor-rink",
+      "name": "Westway Outdoor Rink",
+      "kind": "refrigerated",
+      "lat": 43.68866,
+      "lon": -79.54172,
+      "address": "175 The Westway",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=874",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required. The city’s location page does not count sheets, so one is assumed.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Westway Outdoor Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=874",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-toronto-withrow-park-rink",
+      "name": "Withrow Park Rink",
+      "kind": "refrigerated",
+      "lat": 43.67584,
+      "lon": -79.34801,
+      "address": "725 Logan Ave",
+      "city": "Toronto",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Outdoor artificial ice rinks typically open in late November and close in March. Hours and programs vary by rink; the city posts schedules and closures on its drop-in skating map.",
+      "maintainer": "city",
+      "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=306",
+      "notes": "Leisure skating and shinny at separate times. Shinny rules: no goalies, no slap shots, helmet required.",
+      "sources": [
+        {
+          "name": "City of Toronto — Drop-in Skating (rink list)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/program-activities/ice-snow-activities/public-leisure-skating/",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Toronto — Withrow Park Rink (location page)",
+          "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=306",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

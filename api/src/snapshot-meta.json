@@ -1,9 +1,10 @@
 {
   "version": 1,
-  "etag": "92497aa9ba517ea7",
-  "generated": "2026-11-25T05:36:56.406Z",
-  "count": 521,
+  "etag": "2f76893fab16eb7e",
+  "generated": "2026-11-25T06:33:22.184Z",
+  "count": 613,
   "regions": [
+    "CA-ON",
     "US-AK",
     "US-CO",
     "US-CT",

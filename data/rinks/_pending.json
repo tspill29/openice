@@ -1,6 +1,46 @@
 {
   "pending": [
     {
+      "id": "ca-on-brampton-amore-italian-park",
+      "name": "Amore Italian Park Rink",
+      "address": "70 Halliford Pl.",
+      "city": "Brampton",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "The park is not in OpenStreetMap, and \"70 Halliford Pl.\" comes back as the whole street.",
+      "notes": "Shinny 9 am–12 pm and 3–7 pm; public skating 12–3 pm and 7–10 pm, weather permitting. Washrooms.",
+      "sources": [
+        {
+          "name": "City of Brampton — Outdoor Skating",
+          "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-hamilton-freelton",
+      "name": "Freelton Community Park Rink",
+      "city": "Hamilton",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Not in OpenStreetMap under \"Freelton Community Park\", \"Freelton Park\", \"Freelton Community Centre\" or \"Freelton Lions Park\". The city’s outdoor ice page gives no address.",
+      "notes": "One of four outdoor rinks run by city staff. Free drop-in skating; lights off at 11 pm.",
+      "sources": [
+        {
+          "name": "City of Hamilton — Outdoor Ice",
+          "url": "https://www.hamilton.ca/things-do/recreation/programs/outdoor-programs/outdoor-ice",
+          "retrieved": "2026-11-24"
+        },
+        {
+          "name": "City of Hamilton — Hamilton kicks off winter with outdoor rinks (Nov. 19, 2025)",
+          "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/hamilton-kicks-winter-outdoor-rinks-and-recreation",
+          "retrieved": "2026-11-24"
+        }
+      ]
+    },
+    {
       "id": "us-ak-anchorage-bonnie-cusack",
       "name": "Bonnie Cusack Memorial Rinks",
       "city": "Anchorage",

@@ -567,4 +567,14 @@ export const PARTIAL = {
     'No rink added. The city’s outdoor rinks page (ci.bemidji.mn.us/?sec=3bfd1972-47c4-4dec-bf2e-0ae290902392) returns 404, and the Parks & Trails page (ci.bemidji.mn.us/parksandtrails) has nothing on rinks. Nymore Park (Wilson Ave SE) and City Park (23rd St NW), each with a hockey rink, a pleasure rink and a warming house, appear only on Visit Bemidji and in old Lakeland PBS stories. Find a current city page or call Parks & Trails (218-333-1861). Checked 2026-11-23.',
   'MN/Grand Rapids':
     'No rink added. The city’s Yanmar Arena & Parks page (cityofgrandrapidsmn.com/center) says only that parks include "outdoor hockey and skating facilities"; its City Parks link is an ArcGIS StoryMap with no rink list. Forest Lake/YMCA and the IRA Civic Center covered rink appear only in a 2021 capital plan and tourism copy (Visit Grand Rapids, Explore Minnesota). Needs a city rink list; Parks & Recreation 218-326-7604. Checked 2026-11-23.',
+  'ON/Toronto':
+    'All 54 outdoor artificial rinks and trails on the city’s Drop-in Skating list are in. Missing: the volunteer natural ice rinks. toronto.ca natural-ice-rinks still showed the 48 approved for 2025/26 on 2026-11-24 and said the 2026/27 list is due late November or early December; add them from that list. Boards are unknown everywhere (no city page read says), and eight location pages gave no sheet count. The Harbourfront Centre rink is not a city rink and was not checked.',
+  'ON/Ottawa':
+    'The four refrigerated rinks are in (ottawa.ca, Refrigerated ice surfaces, 2026-11-24). Missing: every neighbourhood rink. The Outdoor rink locations page is an interactive map and table that did not render on 2026-11-24, and the other copy is the open data download, which is not to be bulk imported. The Rideau Canal Skateway (NCC) was not checked.',
+  'ON/Mississauga':
+    'The four city-run refrigerated rinks are in. Missing: the volunteer natural rinks. The city’s outdoor ice rinks page (2026-11-24) names none of them and sends people to its Find a Park tool; applications for 2026/27 were still open.',
+  'ON/Brampton':
+    'Fifteen of the sixteen rinks on the city’s Outdoor Skating page are in. Amore Italian Park (70 Halliford Pl.) is parked in data/rinks/_pending.json: not in OpenStreetMap. The page also mentions volunteer community rinks in neighbourhood parks but lists none.',
+  'ON/Hamilton':
+    'Three of the four city-staffed rinks are in; Freelton Community Park is parked in data/rinks/_pending.json (not in OpenStreetMap, no address given). Missing: the volunteer community rinks. hamilton.ca/outdoorice (2026-11-24) still listed 41 parks from 2025-26, when volunteers had until Jan 5, 2026 to sign up; add them once the 2026-27 list is posted. Kind is unknown: the page never says how the ice is made.',
 };
