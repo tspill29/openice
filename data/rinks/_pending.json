@@ -2359,6 +2359,64 @@
       "blocked_on": "Not in OpenStreetMap by name. The city says only \"Howard Street\", which comes back as two pieces of street about 500 m apart."
     },
     {
+      "city": "Hay River",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "status": "unverified",
+      "url": "https://hayriver.com/wp-content/uploads/2026/11/FINAL-Summer-2026-Recreation-Highlights.pdf",
+      "sources": [
+        {
+          "name": "Town of Hay River — Summer 2026 Recreation Project Highlights (November 2026)",
+          "url": "https://hayriver.com/wp-content/uploads/2026/11/FINAL-Summer-2026-Recreation-Highlights.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Hay River — Standing Committee of Council package, November 9, 2026",
+          "url": "https://hayriver.com/wp-content/uploads/2026/11/1109-Standing-Committee-of-Council-package.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "id": "ca-nt-hay-river-ray-benoit",
+      "name": "Ray Benoit Rink",
+      "address": "Inukshuk Park",
+      "notes": "Rebuilt in 2026 on a new concrete slab. The town expected the aluminum boards at the end of November 2026, to be installed on arrival; on November 9 it reported the rink systems still in production.",
+      "blocked_on": "Neither the rink nor Inukshuk Park is in OpenStreetMap, the town publishes no street address, and a permit in its September 2026 council package says the rink was being relocated.",
+      "region": "NT",
+      "country": "CA"
+    },
+    {
+      "city": "Hay River",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "status": "unverified",
+      "url": "https://hayriver.com/wp-content/uploads/2026/11/FINAL-Summer-2026-Recreation-Highlights.pdf",
+      "sources": [
+        {
+          "name": "Town of Hay River — Summer 2026 Recreation Project Highlights (November 2026)",
+          "url": "https://hayriver.com/wp-content/uploads/2026/11/FINAL-Summer-2026-Recreation-Highlights.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Hay River — Standing Committee of Council package, November 9, 2026",
+          "url": "https://hayriver.com/wp-content/uploads/2026/11/1109-Standing-Committee-of-Council-package.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "id": "ca-nt-hay-river-vale-island",
+      "name": "Vale Island Multi-Use Recreation Area Rink",
+      "address": "Vale Island (Old Town)",
+      "notes": "New in 2026, with a concrete multi-sport surface. On November 9, 2026 the town reported site work complete and the rink system still in production.",
+      "blocked_on": "The recreation area is not in OpenStreetMap and the town publishes no address. Two unnamed playgrounds are mapped in Old Town (103rd Avenue and Lakeshore Drive); nothing read ties the rink to either.",
+      "region": "NT",
+      "country": "CA"
+    },
+    {
       "id": "ca-on-brampton-amore-italian-park",
       "name": "Amore Italian Park Rink",
       "address": "70 Halliford Pl.",

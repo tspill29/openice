@@ -2377,6 +2377,66 @@
       "source": "https://truro.ca/civic-square.html"
     },
     {
+      "id": "ca-nt-yellowknife-forrest-drive-park",
+      "name": "Forrest Drive Park Rink",
+      "region": "NT",
+      "city": "Yellowknife",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"open for the season\".",
+      "source": "https://www.yellowknife.ca/trails-parks-and-playgrounds/outdoor-ice-rinks"
+    },
+    {
+      "id": "ca-nt-yellowknife-hall-crescent",
+      "name": "Hall Crescent Rink",
+      "region": "NT",
+      "city": "Yellowknife",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"open for the season\".",
+      "source": "https://www.yellowknife.ca/trails-parks-and-playgrounds/outdoor-ice-rinks"
+    },
+    {
+      "id": "ca-nt-yellowknife-jeske-crescent-park",
+      "name": "Jeske Crescent Park Rink",
+      "region": "NT",
+      "city": "Yellowknife",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"open for the season\".",
+      "source": "https://www.yellowknife.ca/trails-parks-and-playgrounds/outdoor-ice-rinks"
+    },
+    {
+      "id": "ca-nt-yellowknife-somba-ke-civic-plaza",
+      "name": "Somba K’e Civic Plaza Rinks (Frame Lake)",
+      "region": "NT",
+      "city": "Yellowknife",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"open for the season\".",
+      "source": "https://www.yellowknife.ca/trails-parks-and-playgrounds/outdoor-ice-rinks"
+    },
+    {
+      "id": "ca-nt-yellowknife-tommy-forrest-ball-park",
+      "name": "Tommy Forrest Ball Field Rink",
+      "region": "NT",
+      "city": "Yellowknife",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"open for the season\".",
+      "source": "https://www.yellowknife.ca/trails-parks-and-playgrounds/outdoor-ice-rinks"
+    },
+    {
       "id": "ca-on-brampton-boreham-park",
       "name": "Boreham Park Rink",
       "region": "ON",

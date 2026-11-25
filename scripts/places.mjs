@@ -355,6 +355,8 @@ export const CLOSED = {
     'Checked 2026-11-25. The town’s Parks & Trails and Parks and Recreation Department pages (watsonlake.ca/parks-trails, /recreation) name no outdoor ice rink; skating is in the Recreation Centre arena. Wye Lake Park’s winter uses are sledding, cross-country skiing and a February outdoor bonspiel. A visitor guide found in a search lists skating on Hour Lake, with nothing from an operator. The Yukon sport and recreation infrastructure report (yukon.ca, 2025) answered 403 and was not read. Town recreation 867-536-8020.',
   'YT/Haines Junction':
     'Checked 2026-11-25. The village’s parks and playgrounds, facilities, recreating, attractions and recreation planning pages (hainesjunction.ca) name no outdoor ice; skating is in the Bill Brewster Arena, and the winter play area named is the Tomlin Hill sliding hill. Web searches found no outdoor rink either. The Yukon sport and recreation infrastructure report (yukon.ca, 2025) answered 403 and was not read. Village office 867-634-7100.',
+  'NT/Fort Smith':
+    'Checked 2026-11-25. The town’s winter activities, recreation, recreation facilities, Community and Recreation Centre and Centennial Arena pages and its visitor guide (fortsmith.ca) name no outdoor ice; skating is in the Centennial Arena. In the 2020 engagement for its Community Services Master Plan, an outdoor rink with lights was something residents asked for, and the plan’s facility table has none. Web searches found no outdoor rink either. Town recreation 867-872-8228.',
 };
 
 /** Places whose rinks are in the dataset but which are not finished. */
@@ -667,4 +669,8 @@ export const PARTIAL = {
     'Twenty of the 32 rinks in the city’s 2026/27 table (whitehorse.ca parks page) are in. Gadzoosdaa, Stewart, Winze, Kwanlin Dün, Aksala, Wolf Creek, Pine Ridge, Salmon Trail, Canyon Crescent, Whitehorse Copper, Hidden Valley and Raven’s Ridge are parked in data/rinks/_pending.json (only a street, or nothing, in OpenStreetMap). No rink was marked ready for 2026/27 yet, and rinks run only where volunteers apply, so recheck the table in December. The page does not say which rinks have boards or lights, or give a price. Checked 2026-11-25.',
   'YT/Dawson City':
     'The Minto Park rink is in as unverified, from two city event pages (December 2025, March 2026). The city’s Minto Park, facilities and recreation pages do not mention outdoor ice, so kind, boards, price, hours and whether it runs in 2026-27 are unknown. Ask recreation@cityofdawson.ca. Checked 2026-11-25.',
+  'NT/Hay River':
+    'No rink in the dataset. The Ray Benoit Rink (Inukshuk Park) and the Vale Island rink, both worked on in 2026, are parked in data/rinks/_pending.json: neither is in OpenStreetMap and the town publishes no address. Boards were due at the end of November 2026, so kind, boards, price, hours and whether either runs in 2026-27 are not established. A 2022 NNSL report names a rink at the West Point First Nation playground; no operator page was found. Recheck the council packages (hayriver.com/council-agendas) in January. Checked 2026-11-25.',
+  'NT/Inuvik':
+    'No rink added. The town’s Free Things To Do page (inuvik.ca) says to skate “either outdoors or inside” but names only the Midnight Sun Complex. Its arena, parks and facilities, parks and trails, explore our outdoors and recreation programs pages, 2015 recreation map and January–February 2026 newsletter name no outdoor rink, and searches found none. Ask recreation@inuvik.ca, 867-777-8609. Checked 2026-11-25.',
 };

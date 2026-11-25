@@ -1,0 +1,182 @@
+{
+  "rinks": [
+    {
+      "id": "ca-nt-yellowknife-forrest-drive-park",
+      "name": "Forrest Drive Park Rink",
+      "kind": "flooded",
+      "lat": 62.44484,
+      "lon": -114.37418,
+      "address": "Forrest Drive Park",
+      "city": "Yellowknife",
+      "region": "NT",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.yellowknife.ca/trails-parks-and-playgrounds/outdoor-ice-rinks",
+      "notes": "The city floods it and asks people to stay off until it opens. No boards; lit at night. The page read on 2026-11-25 was last updated in July 2026, so it does not settle what is open now. The pin is the park.",
+      "sources": [
+        {
+          "name": "City of Yellowknife — Outdoor Ice Rinks",
+          "url": "https://www.yellowknife.ca/trails-parks-and-playgrounds/outdoor-ice-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nt-yellowknife-hall-crescent",
+      "name": "Hall Crescent Rink",
+      "kind": "flooded",
+      "lat": 62.43239,
+      "lon": -114.40422,
+      "address": "Hall Crescent Park",
+      "city": "Yellowknife",
+      "region": "NT",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.yellowknife.ca/trails-parks-and-playgrounds/outdoor-ice-rinks",
+      "notes": "The city floods it and asks people to stay off until it opens. No boards; lit at night. The page read on 2026-11-25 was last updated in July 2026, so it does not settle what is open now. The pin is the park on Hall Crescent.",
+      "sources": [
+        {
+          "name": "City of Yellowknife — Outdoor Ice Rinks",
+          "url": "https://www.yellowknife.ca/trails-parks-and-playgrounds/outdoor-ice-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yellowknife — Parks and Playgrounds",
+          "url": "https://www.yellowknife.ca/trails-parks-and-playgrounds/parks-and-playgrounds",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nt-yellowknife-jeske-crescent-park",
+      "name": "Jeske Crescent Park Rink",
+      "kind": "flooded",
+      "lat": 62.45404,
+      "lon": -114.41338,
+      "address": "Jeske Crescent Park",
+      "city": "Yellowknife",
+      "region": "NT",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.yellowknife.ca/trails-parks-and-playgrounds/outdoor-ice-rinks",
+      "notes": "The city floods it and asks people to stay off until it opens. No boards; lit at night. The page read on 2026-11-25 was last updated in July 2026, so it does not settle what is open now. The pin is the park.",
+      "sources": [
+        {
+          "name": "City of Yellowknife — Outdoor Ice Rinks",
+          "url": "https://www.yellowknife.ca/trails-parks-and-playgrounds/outdoor-ice-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nt-yellowknife-somba-ke-civic-plaza",
+      "name": "Somba K’e Civic Plaza Rinks (Frame Lake)",
+      "kind": "flooded",
+      "lat": 62.45436,
+      "lon": -114.37793,
+      "address": "Somba K’e Civic Plaza, by City Hall",
+      "city": "Yellowknife",
+      "region": "NT",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "none",
+      "lights": true,
+      "warming_house": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Plaza washrooms: Mon–Fri 11:30 am–1:30 pm and 4–8 pm, Sat–Sun noon–8 pm; closed below -25°C with wind chill.",
+      "maintainer": "city",
+      "url": "https://www.yellowknife.ca/trails-parks-and-playgrounds/outdoor-ice-rinks",
+      "notes": "The city floods it and asks people to stay off until it opens. No boards; lit at night. The page read on 2026-11-25 was last updated in July 2026, so it does not settle what is open now. Benches and a warm-up area. The city says “rinks” with no count; two is the least that means. The pin is the plaza.",
+      "sources": [
+        {
+          "name": "City of Yellowknife — Outdoor Ice Rinks",
+          "url": "https://www.yellowknife.ca/trails-parks-and-playgrounds/outdoor-ice-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yellowknife — Parks and Playgrounds",
+          "url": "https://www.yellowknife.ca/trails-parks-and-playgrounds/parks-and-playgrounds",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yellowknife — Somba K’e Civic Plaza",
+          "url": "https://www.yellowknife.ca/trails-parks-and-playgrounds/parks-and-playgrounds/somba-ke-civic-plaza",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nt-yellowknife-tommy-forrest-ball-park",
+      "name": "Tommy Forrest Ball Field Rink",
+      "kind": "flooded",
+      "lat": 62.44725,
+      "lon": -114.38214,
+      "address": "Tommy Forrest Ball Park",
+      "city": "Yellowknife",
+      "region": "NT",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.yellowknife.ca/trails-parks-and-playgrounds/outdoor-ice-rinks",
+      "notes": "The city floods it and asks people to stay off until it opens. No boards; lit at night. The page read on 2026-11-25 was last updated in July 2026, so it does not settle what is open now. The pin is the ball park.",
+      "sources": [
+        {
+          "name": "City of Yellowknife — Outdoor Ice Rinks",
+          "url": "https://www.yellowknife.ca/trails-parks-and-playgrounds/outdoor-ice-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 186,
-    "partial": 155,
-    "closed": 115,
-    "todo": 111,
-    "rinks": 1244
+    "done": 187,
+    "partial": 157,
+    "closed": 116,
+    "todo": 107,
+    "rinks": 1249
   },
   "targets": [
     {
@@ -4492,8 +4492,8 @@
       "key": "NT/Yellowknife",
       "region": "NT",
       "place": "Yellowknife",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 5,
+      "status": "done",
       "note": null
     },
     {
@@ -4501,24 +4501,24 @@
       "region": "NT",
       "place": "Hay River",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink in the dataset. The Ray Benoit Rink (Inukshuk Park) and the Vale Island rink, both worked on in 2026, are parked in data/rinks/_pending.json: neither is in OpenStreetMap and the town publishes no address. Boards were due at the end of November 2026, so kind, boards, price, hours and whether either runs in 2026-27 are not established. A 2022 NNSL report names a rink at the West Point First Nation playground; no operator page was found. Recheck the council packages (hayriver.com/council-agendas) in January. Checked 2026-11-25."
     },
     {
       "key": "NT/Inuvik",
       "region": "NT",
       "place": "Inuvik",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The town’s Free Things To Do page (inuvik.ca) says to skate “either outdoors or inside” but names only the Midnight Sun Complex. Its arena, parks and facilities, parks and trails, explore our outdoors and recreation programs pages, 2015 recreation map and January–February 2026 newsletter name no outdoor rink, and searches found none. Ask recreation@inuvik.ca, 867-777-8609. Checked 2026-11-25."
     },
     {
       "key": "NT/Fort Smith",
       "region": "NT",
       "place": "Fort Smith",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-25. The town’s winter activities, recreation, recreation facilities, Community and Recreation Centre and Centennial Arena pages and its visitor guide (fortsmith.ca) name no outdoor ice; skating is in the Centennial Arena. In the 2020 engagement for its Community Services Master Plan, an outdoor rink with lights was something residents asked for, and the plan’s facility table has none. Web searches found no outdoor rink either. Town recreation 867-872-8228."
     },
     {
       "key": "NU/Iqaluit",
