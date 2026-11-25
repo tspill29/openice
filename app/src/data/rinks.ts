@@ -89,12 +89,20 @@ export const bundledSnapshot = snapshot as unknown as Snapshot;
  *    per rink. Real, and 23% of that step at 20,000 rinks — but 0.1 ms at 521,
  *    and it couples `geo` to `browse` to get it.
  *
- * The thing that will actually matter is the size of this bundle: 310 KB today,
- * but 13.6 MB raw (2.9 MB gzipped) at the 20,000 rinks the builder is aimed at,
- * all of it shipped in the binary. Packing does not fix that; not bundling all
- * of it does. Refreshing at runtime, which `./dataset.ts` now does, fixes the
- * staleness but not the size — the build still carries a whole national
- * directory so that the app works with no signal on the day it is installed.
+ * The thing that will actually matter is the size of this bundle. Metro inlines
+ * this JSON as an object literal and Hermes compiles it ahead of time, so what
+ * ships is 621 KB of bytecode against 593 KB of JSON -- a 3% overhead, which is
+ * as good as it gets. At the 20,000 rinks the builder is aimed at the packed
+ * JSON projects to 8.6 MB, so roughly 9 MB of a skater's storage for a national
+ * directory of which they will look at one county. Packing does not fix that;
+ * not bundling all of it does. Refreshing at runtime, which `./dataset.ts` now
+ * does, fixes the staleness but not the size -- the build still carries the
+ * whole directory so that the app works with no signal on the day it is
+ * installed.
+ *
+ * Three quarters of that weight is prose only the detail screen shows. The
+ * options, the four fixes that measured out as dead ends, and what would
+ * trigger taking one, are in ../../../docs/BUNDLE.md.
  */
 export function rehydrate(raw: Snapshot): Rink[] {
   const pool = (raw.pool ?? {}) as Record<string, unknown[]>;

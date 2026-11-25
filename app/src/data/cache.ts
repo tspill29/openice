@@ -2,7 +2,8 @@
 //
 // The cache directory, not documents. This copy is re-downloadable in a single
 // request, the bundle is still there if iOS reclaims the space, and at the size
-// the dataset is heading for — 13 MB raw at 20,000 rinks — it has no business
+// the dataset is heading for — 22 MB at 20,000 rinks, since this file holds the
+// plain form the API serves and not the packed bundle — it has no business
 // sitting in somebody's iCloud backup forever. An eviction costs a skater the
 // rinks added since their app shipped, until the next refresh, and nothing else.
 //
