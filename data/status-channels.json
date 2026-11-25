@@ -2101,6 +2101,30 @@
       "source": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm"
     },
     {
+      "id": "ca-nb-bathurst-centennial-park",
+      "name": "Centennial Park Outdoor Rink",
+      "region": "NB",
+      "city": "Bathurst",
+      "kind": "unknown",
+      "maintainer": "volunteer",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.bathurst.ca/en/city-news/617/skating-rink-at-centennial-park"
+    },
+    {
+      "id": "ca-nb-campbellton-tide-head",
+      "name": "Tide Head Outdoor Rink",
+      "region": "NB",
+      "city": "Campbellton",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://nbcampbellton.ca/wp-content/uploads/2026/11/Aventures-hivernales-Campbellton-Winter-Adventures.pdf"
+    },
+    {
       "id": "ca-nb-dieppe-place-1604-oval",
       "name": "Anneau de glace réfrigérée de la Place 1604",
       "region": "NB",
@@ -2123,6 +2147,54 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://www.dieppe.ca/fr/explorer-et-s-amuser/parcs-sentiers-et-terrains-sportifs/parc-rotary-st-anselme/"
+    },
+    {
+      "id": "ca-nb-dorchester-outdoor-rink",
+      "name": "Dorchester Outdoor Rink",
+      "region": "NB",
+      "city": "Dorchester",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://tantramarnb.com/active-living-culture/ice-hockey-and-skating"
+    },
+    {
+      "id": "ca-nb-edmundston-bill-turgeon-oval",
+      "name": "Anneau de glace du Stade Bill-Turgeon",
+      "region": "NB",
+      "city": "Edmundston",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures"
+    },
+    {
+      "id": "ca-nb-edmundston-bill-turgeon-rink",
+      "name": "Patinoire du Stade Bill-Turgeon",
+      "region": "NB",
+      "city": "Edmundston",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures"
+    },
+    {
+      "id": "ca-nb-edmundston-parc-mgr-eymard-desjardins",
+      "name": "Patinoire du parc Mgr-Eymard-Desjardins",
+      "region": "NB",
+      "city": "Edmundston",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures"
     },
     {
       "id": "ca-nb-fredericton-carleton-park",
@@ -2243,6 +2315,18 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://experience.arcgis.com/experience/2228a888d9aa4a8387fc023e4dd71725/page/winter"
+    },
+    {
+      "id": "ca-nb-quispamsis-arts-culture-park",
+      "name": "Arts & Culture Park Outdoor Skating Rink",
+      "region": "NB",
+      "city": "Quispamsis",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.quispamsis.ca/recreation/parks/arts-culture-park/"
     },
     {
       "id": "ca-nb-saint-john-gathering-space",

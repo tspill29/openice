@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 190,
-    "partial": 161,
-    "closed": 120,
-    "todo": 96,
-    "rinks": 1256
+    "done": 191,
+    "partial": 164,
+    "closed": 121,
+    "todo": 91,
+    "rinks": 1263
   },
   "targets": [
     {
@@ -4292,32 +4292,32 @@
       "key": "NB/Edmundston",
       "region": "NB",
       "place": "Edmundston",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 3,
+      "status": "partial",
+      "note": "The Bill-Turgeon Stadium oval and rink and Mgr-Eymard-Desjardins Park (Verret) are in, from the city’s French notices of Jan. and Dec. 2025. Boucher-Office (Edmundston-Nord), de la Raquoise (Iroquois) and Lévio-Clavette (Rivière-Verte) are parked in data/rinks/_pending.json (not in OpenStreetMap by name, no address). Archibald-Fraser and Saint-Jacques parks list a patinoire extérieure on the parks page but neither season notice runs one, so they were left out. The city’s ArcGIS map of outdoor facilities refused access. Not given: kind, boards, price, whether hockey is allowed. Recheck in mid-December for the 2026-27 notice. Checked 2026-11-25."
     },
     {
       "key": "NB/Bathurst",
       "region": "NB",
       "place": "Bathurst",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "Centennial Park is in, from the city’s Jan. 14, 2026 notice. La Promenade Waterfront is sourced (Jan. 2025 notice) and parked in data/rinks/_pending.json as unverified: nothing to geocode, and none of the city notices numbered 500 to 760 mentions it for 2025-26. Kind, boards, hours and price not given for either, and nothing is posted for 2026-27. Recheck in January; city recreation 506-548-0410. Checked 2026-11-25."
     },
     {
       "key": "NB/Campbellton",
       "region": "NB",
       "place": "Campbellton",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "Tide Head is in, from the Campbellton Regional Community’s Nov. 2026 winter brochure and 2025 hours sheet. The Campbellton (39 George St) and Atholville (104 Mair St) rinks are parked in data/rinks/_pending.json (only a street to geocode). The 2026 brochure puts the Campbellton rink on Arran St; confirm which. No 2026-27 hours were posted, and whether the Tide Head board and asphalt work announced Aug. 31, 2026 is done is not stated. Kind, lights and price not given. Community office 506-789-2700. Checked 2026-11-25."
     },
     {
       "key": "NB/Quispamsis",
       "region": "NB",
       "place": "Quispamsis",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -4325,8 +4325,8 @@
       "region": "NB",
       "place": "Sackville",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-25. Sackville is part of Tantramar, whose Ice Hockey and Skating page names two places to skate: the indoor Civic Centre in Sackville and the outdoor rink in Dorchester, which is in the dataset under its own town. The Lillas Fawcett Park and Silver Lake, Bill Johnstone Memorial Park and playgrounds pages mention no skating, and every Sackville skate in the Winterfest 2026 brochure is in the Civic Centre. sackville.com did not answer."
     },
     {
       "key": "NL/St. John’s",

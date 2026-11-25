@@ -2252,6 +2252,200 @@
       "blocked_on": "Not in OpenStreetMap as CN Stage, and The Forks gives no address for it."
     },
     {
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "status": "unverified",
+      "url": "https://www.bathurst.ca/en/city-news/519/skating-rink-at-la-promenade-waterfront",
+      "sources": [
+        {
+          "name": "City of Bathurst — Skating rink at La Promenade Waterfront (Jan. 23, 2025)",
+          "url": "https://www.bathurst.ca/en/city-news/519/skating-rink-at-la-promenade-waterfront",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "id": "ca-nb-bathurst-promenade-waterfront",
+      "name": "La Promenade Waterfront Skating Rink",
+      "address": "La Promenade Waterfront",
+      "city": "Bathurst",
+      "notes": "The waterfront gazebo, turned into a skating rink in winter 2024-25. No city notice about it was found for 2025-26.",
+      "region": "NB",
+      "country": "CA",
+      "blocked_on": "Neither La Promenade Waterfront nor its gazebo is in OpenStreetMap by name, and the city gives no address. Also confirm it still runs."
+    },
+    {
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "status": "seasonal",
+      "url": "https://nbcampbellton.ca/wp-content/uploads/2026/11/Aventures-hivernales-Campbellton-Winter-Adventures.pdf",
+      "sources": [
+        {
+          "name": "Campbellton Regional Community — Aventures hivernales / Winter Adventures (PDF, posted Nov. 16, 2026)",
+          "url": "https://nbcampbellton.ca/wp-content/uploads/2026/11/Aventures-hivernales-Campbellton-Winter-Adventures.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Campbellton Regional Community — Rink opening hours, Atholville area (PDF, 2025)",
+          "url": "https://nbcampbellton.ca/wp-content/uploads/2025/01/Heures-de-la-patinoire-Rink-hours-Atholville-2025.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "city": "Campbellton",
+      "pickup": true,
+      "phone": "506-789-2700",
+      "id": "ca-nb-campbellton-atholville",
+      "name": "Atholville Outdoor Rink",
+      "address": "104 Mair St, Atholville",
+      "hours_note": "2025 hours: skating 1–3 and 5:30–6:30 p.m., hockey 3–4:30 and 6:30–9 p.m. Building closed Wed–Thu, and 4:30–5:30 p.m. Fri–Tue.",
+      "notes": "Skating and hockey have separate hours; sticks are allowed in skating hours only when nobody is skating. Use at your own risk.",
+      "region": "NB",
+      "country": "CA",
+      "blocked_on": "104 Mair Street comes back as the whole street. No rink is mapped on it."
+    },
+    {
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "status": "seasonal",
+      "url": "https://nbcampbellton.ca/wp-content/uploads/2026/11/Aventures-hivernales-Campbellton-Winter-Adventures.pdf",
+      "sources": [
+        {
+          "name": "Campbellton Regional Community — Aventures hivernales / Winter Adventures (PDF, posted Nov. 16, 2026)",
+          "url": "https://nbcampbellton.ca/wp-content/uploads/2026/11/Aventures-hivernales-Campbellton-Winter-Adventures.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Campbellton Regional Community — Rink opening hours, Campbellton area (PDF, 2025)",
+          "url": "https://nbcampbellton.ca/wp-content/uploads/2025/01/Heures-de-la-patinoire-Rink-hours-Campbellton-2025.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "city": "Campbellton",
+      "pickup": true,
+      "phone": "506-789-2700",
+      "id": "ca-nb-campbellton-george-street",
+      "name": "Campbellton Outdoor Rink",
+      "address": "39 George St",
+      "hours_note": "2025 hours: skating Mon–Tue 1:15–3 p.m., Wed–Sun 1–3 and 5:30–6:30 p.m.; hockey Mon–Tue 3–4:30 p.m., Wed–Sun 3–4:30 and 6:30–9 p.m. Building closed Mon–Tue, and 4:30–5:30 p.m. Wed–Sun.",
+      "notes": "Skating and hockey have separate hours; sticks are allowed in skating hours only when nobody is skating. Use at your own risk. The 2025 hours sheet gives 39 George Street; the 2026 winter brochure says Arran Street.",
+      "region": "NB",
+      "country": "CA",
+      "blocked_on": "39 George Street comes back as the whole street, and Arran Street as three pieces. No rink is mapped at either."
+    },
+    {
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "status": "seasonal",
+      "url": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures",
+      "sources": [
+        {
+          "name": "Ville d’Edmundston — Ouverture des patinoires extérieures (15 déc. 2025)",
+          "url": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville d’Edmundston — Ouverture de l’anneau de glace et de la patinoire de Rivière-Verte (14 janv. 2025)",
+          "url": "https://edmundston.ca/news/ouverture-de-lanneau-de-glace-et-de-la-patinoire-de-riviere-verte",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "city": "Edmundston",
+      "warming_house": true,
+      "phone": "506-739-2104",
+      "id": "ca-nb-edmundston-levio-clavette",
+      "name": "Patinoire Lévio-Clavette",
+      "address": "Rivière-Verte",
+      "hours_note": "2025-26 hours: Wed–Fri 6–9 p.m., Sat 1–5 and 6–9 p.m., Sun 1–5 p.m., weather and ice permitting. Closed Dec. 24–26, Dec. 31 and Jan. 1.",
+      "notes": "The neighbourhood rink in Rivière-Verte. A hut for putting skates on is open during the posted hours. Updates are on the recreation department’s Facebook page.",
+      "region": "NB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap by name. The city gives no address, only Rivière-Verte."
+    },
+    {
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "status": "seasonal",
+      "url": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures",
+      "sources": [
+        {
+          "name": "Ville d’Edmundston — Ouverture des patinoires extérieures (15 déc. 2025)",
+          "url": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville d’Edmundston — Ouverture de l’anneau de glace et de la patinoire de Rivière-Verte (14 janv. 2025)",
+          "url": "https://edmundston.ca/news/ouverture-de-lanneau-de-glace-et-de-la-patinoire-de-riviere-verte",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville d’Edmundston — Parcs et plein air",
+          "url": "https://edmundston.ca/fr/notre-ville/installations-municipales/parcs-plein-air",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "city": "Edmundston",
+      "warming_house": true,
+      "phone": "506-737-6769",
+      "id": "ca-nb-edmundston-parc-boucher-office",
+      "name": "Patinoire du parc Boucher-Office",
+      "address": "Edmundston-Nord",
+      "hours_note": "2025-26 hours: Wed–Fri 6–9 p.m., Sat 1–5 and 6–9 p.m., Sun 1–5 p.m., weather and ice permitting. Closed Dec. 24–26, Dec. 31 and Jan. 1.",
+      "notes": "The neighbourhood rink in Edmundston-Nord. A hut for putting skates on is open during the posted hours. Updates are on the recreation department’s Facebook page.",
+      "region": "NB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap by name. A \"parc Edmundston-nord\" is, but nothing says it is the same park. The city gives no address."
+    },
+    {
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "status": "seasonal",
+      "url": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures",
+      "sources": [
+        {
+          "name": "Ville d’Edmundston — Ouverture des patinoires extérieures (15 déc. 2025)",
+          "url": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville d’Edmundston — Ouverture de l’anneau de glace et de la patinoire de Rivière-Verte (14 janv. 2025)",
+          "url": "https://edmundston.ca/news/ouverture-de-lanneau-de-glace-et-de-la-patinoire-de-riviere-verte",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville d’Edmundston — Parcs et plein air",
+          "url": "https://edmundston.ca/fr/notre-ville/installations-municipales/parcs-plein-air",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "city": "Edmundston",
+      "warming_house": true,
+      "phone": "506-737-6765",
+      "id": "ca-nb-edmundston-parc-de-la-raquoise",
+      "name": "Patinoire du parc de la Raquoise",
+      "address": "Iroquois",
+      "hours_note": "2025-26 hours: Wed–Fri 6–9 p.m., Sat 1–5 and 6–9 p.m., Sun 1–5 p.m., weather and ice permitting. Closed Dec. 24–26, Dec. 31 and Jan. 1.",
+      "notes": "The neighbourhood rink in Iroquois, in the Saint-Basile sector. A hut for putting skates on is open during the posted hours. Updates are on the recreation department’s Facebook page.",
+      "region": "NB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap by name. The city gives no address."
+    },
+    {
       "kind": "natural",
       "sheets": 1,
       "boards": "unknown",

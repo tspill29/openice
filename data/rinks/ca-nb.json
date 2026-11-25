@@ -1,6 +1,81 @@
 {
   "rinks": [
     {
+      "id": "ca-nb-bathurst-centennial-park",
+      "name": "Centennial Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 47.63657,
+      "lon": -65.6931,
+      "address": "Centennial Park",
+      "city": "Bathurst",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.bathurst.ca/en/city-news/617/skating-rink-at-centennial-park",
+      "notes": "City parks staff set the ice up and volunteers look after it from there. Announced open Jan. 14 in 2026; nothing is posted yet for 2026-27. Helmets are encouraged. Use at your own risk. The map pin is the middle of the park.",
+      "sources": [
+        {
+          "name": "City of Bathurst — Skating rink at Centennial Park (Jan. 14, 2026)",
+          "url": "https://www.bathurst.ca/en/city-news/617/skating-rink-at-centennial-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-campbellton-tide-head",
+      "name": "Tide Head Outdoor Rink",
+      "kind": "unknown",
+      "lat": 47.98193,
+      "lon": -66.76047,
+      "address": "11 Mountain St, Tide Head",
+      "city": "Campbellton",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "2025 hours: skating 1–3 and 5:30–6:30 p.m., hockey 3–4:30 and 6:30–9 p.m. Building closed Mon–Tue, and 4:30–5:30 p.m. Wed–Sun.",
+      "maintainer": "city",
+      "phone": "506-789-2700",
+      "url": "https://nbcampbellton.ca/wp-content/uploads/2026/11/Aventures-hivernales-Campbellton-Winter-Adventures.pdf",
+      "notes": "Skating and hockey have separate hours; sticks are allowed in skating hours only when nobody is skating. Use at your own risk. An Aug. 2026 release announced new hockey boards and asphalt here; it does not say when.",
+      "sources": [
+        {
+          "name": "Campbellton Regional Community — Aventures hivernales / Winter Adventures (PDF, posted Nov. 16, 2026)",
+          "url": "https://nbcampbellton.ca/wp-content/uploads/2026/11/Aventures-hivernales-Campbellton-Winter-Adventures.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Campbellton Regional Community — Rink opening hours, Tide Head area (PDF, 2025)",
+          "url": "https://nbcampbellton.ca/wp-content/uploads/2025/01/Heures-de-la-patinoire-Rink-hours-Tide-Head-2025.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Campbellton Regional Community — Publications and News Releases (release of Aug. 31, 2026)",
+          "url": "https://nbcampbellton.ca/publications/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-nb-dieppe-place-1604-oval",
       "name": "Anneau de glace réfrigérée de la Place 1604",
       "kind": "refrigerated",
@@ -64,6 +139,175 @@
         {
           "name": "Ville de Dieppe — Parc Rotary St-Anselme",
           "url": "https://www.dieppe.ca/fr/explorer-et-s-amuser/parcs-sentiers-et-terrains-sportifs/parc-rotary-st-anselme/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-dorchester-outdoor-rink",
+      "name": "Dorchester Outdoor Rink",
+      "kind": "unknown",
+      "lat": 45.89536,
+      "lon": -64.51734,
+      "address": "11 School St",
+      "city": "Dorchester",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://tantramarnb.com/active-living-culture/ice-hockey-and-skating",
+      "notes": "Built each winter, weather permitting, and looked after by Tantramar staff; the municipality names shinny here. The map pin is the winter ice hockey pitch that OpenStreetMap shows on School Street.",
+      "sources": [
+        {
+          "name": "Municipality of Tantramar — Ice Hockey and Skating",
+          "url": "https://tantramarnb.com/active-living-culture/ice-hockey-and-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Municipality of Tantramar — Winterfest 2026 brochure (PDF)",
+          "url": "https://tantramarnb.com/sites/default/files/2026-02/Winterfest_2026_brochure.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-edmundston-bill-turgeon-oval",
+      "name": "Anneau de glace du Stade Bill-Turgeon",
+      "kind": "unknown",
+      "lat": 47.36601,
+      "lon": -68.3207,
+      "address": "Stade Bill-Turgeon, Parc du Petit-Sault",
+      "city": "Edmundston",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "2025-26 hours: daily 1–5 p.m. and 6–9 p.m., weather and ice permitting. Closed Dec. 24–26, Dec. 31 and Jan. 1.",
+      "maintainer": "city",
+      "phone": "506-737-6768",
+      "url": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures",
+      "notes": "An outdoor ice oval at the ball park, not a hockey rink. A hut for putting skates on is open during the posted hours. Updates are on the recreation department’s Facebook page. The map pin is the ball field.",
+      "sources": [
+        {
+          "name": "Ville d’Edmundston — Ouverture des patinoires extérieures (15 déc. 2025)",
+          "url": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville d’Edmundston — Ouverture de l’anneau de glace et de la patinoire de Rivière-Verte (14 janv. 2025)",
+          "url": "https://edmundston.ca/news/ouverture-de-lanneau-de-glace-et-de-la-patinoire-de-riviere-verte",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville d’Edmundston — Parcs et plein air",
+          "url": "https://edmundston.ca/fr/notre-ville/installations-municipales/parcs-plein-air",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-edmundston-bill-turgeon-rink",
+      "name": "Patinoire du Stade Bill-Turgeon",
+      "kind": "unknown",
+      "lat": 47.36601,
+      "lon": -68.3207,
+      "address": "Stade Bill-Turgeon, Parc du Petit-Sault",
+      "city": "Edmundston",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "2025-26 hours: daily 1–5 p.m. and 6–9 p.m., weather and ice permitting. Closed Dec. 24–26, Dec. 31 and Jan. 1.",
+      "maintainer": "city",
+      "phone": "506-737-6768",
+      "url": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures",
+      "notes": "A rink in the middle of the ice oval. The city does not say whether hockey is allowed on it. A hut for putting skates on is open during the posted hours. Updates are on the recreation department’s Facebook page. The map pin is the ball field.",
+      "sources": [
+        {
+          "name": "Ville d’Edmundston — Ouverture des patinoires extérieures (15 déc. 2025)",
+          "url": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville d’Edmundston — Ouverture de l’anneau de glace et de la patinoire de Rivière-Verte (14 janv. 2025)",
+          "url": "https://edmundston.ca/news/ouverture-de-lanneau-de-glace-et-de-la-patinoire-de-riviere-verte",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville d’Edmundston — Parcs et plein air",
+          "url": "https://edmundston.ca/fr/notre-ville/installations-municipales/parcs-plein-air",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-edmundston-parc-mgr-eymard-desjardins",
+      "name": "Patinoire du parc Mgr-Eymard-Desjardins",
+      "kind": "unknown",
+      "lat": 47.34819,
+      "lon": -68.37889,
+      "address": "Verret",
+      "city": "Edmundston",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "2025-26 hours: Wed–Fri 6–9 p.m., Sat 1–5 and 6–9 p.m., Sun 1–5 p.m., weather and ice permitting. Closed Dec. 24–26, Dec. 31 and Jan. 1.",
+      "maintainer": "city",
+      "phone": "506-737-6787",
+      "url": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures",
+      "notes": "The neighbourhood rink in Verret. A hut for putting skates on is open during the posted hours. Updates are on the recreation department’s Facebook page. The map pin is the middle of the park.",
+      "sources": [
+        {
+          "name": "Ville d’Edmundston — Ouverture des patinoires extérieures (15 déc. 2025)",
+          "url": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville d’Edmundston — Ouverture de l’anneau de glace et de la patinoire de Rivière-Verte (14 janv. 2025)",
+          "url": "https://edmundston.ca/news/ouverture-de-lanneau-de-glace-et-de-la-patinoire-de-riviere-verte",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville d’Edmundston — Parcs et plein air",
+          "url": "https://edmundston.ca/fr/notre-ville/installations-municipales/parcs-plein-air",
           "retrieved": "2026-11-25"
         },
         {
@@ -458,6 +702,53 @@
         {
           "name": "City of Moncton — Winter Park Conditions",
           "url": "https://www.moncton.ca/en/winter-conditions",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-quispamsis-arts-culture-park",
+      "name": "Arts & Culture Park Outdoor Skating Rink",
+      "kind": "unknown",
+      "lat": 45.40917,
+      "lon": -65.9665,
+      "address": "12 Landing Ct",
+      "city": "Quispamsis",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "nets": false,
+      "restrooms": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Daily 10 a.m. to 10 p.m., weather permitting. Opened Dec. 16 in 2025.",
+      "maintainer": "city",
+      "phone": "506-848-5900",
+      "url": "https://www.quispamsis.ca/recreation/parks/arts-culture-park/",
+      "notes": "The cement pad in front of the outdoor stage, iced over when the weather allows. Hockey sticks, pucks and nets are prohibited. Washrooms and changerooms on site, and a webcam. The map pin is the middle of the park.",
+      "sources": [
+        {
+          "name": "Town of Quispamsis — Arts & Culture Park",
+          "url": "https://www.quispamsis.ca/recreation/parks/arts-culture-park/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Quispamsis — Ice Rinks",
+          "url": "https://www.quispamsis.ca/recreation/ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Quispamsis — Arts and Culture Park Skating Rink to open TODAY at 5 p.m. (Dec. 16, 2025)",
+          "url": "https://www.quispamsis.ca/news-and-notices/posts/arts-and-culture-park-skating-rink-to-open-today-at-5-pm/",
           "retrieved": "2026-11-25"
         },
         {
