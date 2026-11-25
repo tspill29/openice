@@ -95,4 +95,6 @@ cd api; npm run typecheck; if ($?) { npm test }
 | `api/src/index.ts`          | the whole Worker |
 | `app/src/data/dataset.ts`   | which copy of the dataset is on screen, and when it changes |
 | `app/src/lib/outlook.ts`    | the ice model (pure, tested) |
+| `app/src/lib/geo.ts`        | distance, distance order, `anyWithin` and `nearest` — the map's two hot paths live here so they can be tested |
+| `app/src/lib/browse.ts`     | search and filter; the per-keystroke path is deliberately one pass |
 | `app/src/theme/index.ts`    | every colour and type style |

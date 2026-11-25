@@ -10,7 +10,7 @@ import { useRouter } from 'expo-router';
 import * as Haptics from 'expo-haptics';
 import { Small } from './ui';
 import { KIND_LABEL, miles, playable } from '@/lib/format';
-import { distanceMiles, type Coords } from '@/lib/geo';
+import { anyWithin, distanceMiles, nearest, type Coords } from '@/lib/geo';
 import { colors, radius, space, type } from '@/theme';
 import type { Rink } from '@/data/types';
 
@@ -43,9 +43,10 @@ export function RinkMap({ rinks, here }: { rinks: Rink[]; here: Coords | null })
     if (!here || rinks.length === 0) return;
 
     // Only move the camera if there is actually a rink within reach; otherwise
-    // centring on the skater shows an empty map.
-    const nearest = Math.min(...rinks.map((r) => distanceMiles(here, { lat: r.lat, lon: r.lon })));
-    if (nearest <= 150) {
+    // centring on the skater shows an empty map. It is a yes-or-no question, so
+    // `anyWithin` stops at the first rink close enough rather than measuring
+    // all of them to find the nearest and then comparing it once.
+    if (anyWithin(rinks, here, 150)) {
       mapRef.current?.animateToRegion(
         { latitude: here.lat, longitude: here.lon, latitudeDelta: 1.4, longitudeDelta: 1.4 },
         600,
@@ -73,14 +74,9 @@ export function RinkMap({ rinks, here }: { rinks: Rink[]; here: Coords | null })
     );
     if (inFrame.length <= MAX_PINS) return inFrame;
 
-    const middle = { lat: region.latitude, lon: region.longitude };
-    return [...inFrame]
-      .sort(
-        (a, b) =>
-          distanceMiles(middle, { lat: a.lat, lon: a.lon }) -
-          distanceMiles(middle, { lat: b.lat, lon: b.lon }),
-      )
-      .slice(0, MAX_PINS);
+    // This runs on every pan and zoom, so the distances are measured once and
+    // sorted on rather than recomputed inside a comparator. See `nearest`.
+    return nearest(inFrame, { lat: region.latitude, lon: region.longitude }, MAX_PINS);
   }, [rinks, region]);
 
   const capped = visible.length < rinks.length;
