@@ -345,6 +345,8 @@ export const CLOSED = {
     'Checked 2026-11-23. The city parks pages (fdl.wi.gov/parks, /parks/parks) list no ice rink, and the site search for rink, ice rink and skating turns up only the McDermott Park rink (Johnson St. at Coffman Ave.), which is synthetic ice: the city bid notice (fdl.wi.gov/administration/2024-029-mcdermott-park-synthetic-ice-rink, Jan. 2024) and the 2025-2029 outdoor recreation plan both call it a synthetic ice rink, so it does not belong in an ice dataset. The Lakeside Park master plan proposes another synthetic rink on Oven Island. Blue Line Family Ice Center is indoor.',
   'BC/Burnaby':
     'Checked 2026-11-25. The city’s recreation facilities page (burnaby.ca/recreation-and-arts/recreation-facilities) lists three rinks, all in arenas (Bill Copeland, Kensington, Rosemary Brown); its outdoor list is pools, courts, multi-use boxes and skateboard parks, with no ice. Web searches found no seasonal outdoor rink either. burnaby.ca’s own site search did not return results to a direct fetch. Recheck if one is announced.',
+  'NS/Sydney':
+    'Checked 2026-11-25. CBRM’s Facilities & Fields page lists arenas, fields and skateparks, its Parks, Trails & Green Spaces page lists no skating, and a cbrm.ns.ca search for "outdoor rink" finds no rink page. Open Hearth Park is Build Nova Scotia’s; its park and amenities pages (buildns.ca) mention no rink. A new rink opened in Sydney with the Taste of Winter festival in January 2018 (CTV); nothing current was found.',
 };
 
 /** Places whose rinks are in the dataset but which are not finished. */
@@ -627,4 +629,10 @@ export const PARTIAL = {
     'No rink added. The city’s Outdoor Rinks & Crokicurl page (swiftcurrent.ca/divisions/community-services/recreation/recreational-facilities/outdoor-rinks) and its /i-want-to/find/outdoor-rinks copy both answered 403 on 2026-11-25, so nothing was read. Search listings name Highland, Sheldon Kennedy, Westside, North Hill, Southside and John A. Dyer, with schedules as city PDFs; read those in a browser.',
   'SK/Yorkton':
     'Weinmaster Park and the Patrick Park pathway are in. Heritage Heights, Knights of Columbus, Silver Heights and Ukrainian Pioneer parks are sourced and parked in data/rinks/_pending.json (not in OpenStreetMap by name; the city gives only a street). Boards are unknown: the How page mentions rink boards in general. No price given. Checked 2026-11-25.',
+  'NS/Halifax':
+    'The Emera Oval is in. Missing: the volunteer rinks. The city’s Outdoor Community Rink Program page took 2026 applications until Oct. 11, 2026 and lists no rinks; add them if a list is posted. The city no longer tests lake ice and asks residents to stay off frozen lakes, so no lakes were added. Boards unknown. Checked 2026-11-25.',
+  'NS/New Glasgow':
+    'No rink added. Search listings (the cioc.ca community directory, 2024) give the West Side Community Centre, 181 Lavinia St, an outdoor ice rink for hockey, skating and broomball, but the directory’s certificate had expired on 2026-11-25 and it was not read. The centre’s home, rentals and events pages (westsidecommunitycentre.ca) and the town’s community centres and programs pages mention no outdoor ice. Ask the centre, 902-752-6554.',
+  'NS/Wolfville':
+    'No rink added. The town’s parks, Reservoir Park, sports fields and recreation pages mention no skating. The Reservoir Park ponds are skated on, but CBC (Feb. 2020) reports a town "no skating" sign there, so they were left out. Benjamin Bridge winery (1966 White Rock Rd) has run a paid outdoor rink, per undated third-party listings; benjaminbridge.com answered 403 on 2026-11-25 and was not read. Read it in a browser.',
 };

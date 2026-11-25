@@ -1,0 +1,236 @@
+{
+  "rinks": [
+    {
+      "id": "ca-ns-bible-hill-meadowland-park",
+      "name": "Meadowland Park Outdoor Rink",
+      "kind": "pond",
+      "lat": 45.38104,
+      "lon": -63.23033,
+      "address": "52 Meadowland Ave",
+      "city": "Bible Hill",
+      "region": "NS",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://biblehill.ca/parks-explore-bible-hill",
+      "notes": "Used for skating and hockey. \"Natural pond\" and the street number come from the Town of Truro’s undated winter guide; the village says the park is on the western corner of Meadowland Ave.",
+      "sources": [
+        {
+          "name": "Village of Bible Hill — Parks",
+          "url": "https://biblehill.ca/parks-explore-bible-hill",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Truro — winter guide to outdoor spaces in Colchester County (pdf, undated)",
+          "url": "https://truro.ca/documents/parks-rec-culture/1323-blazes-the-blazes-out-please-and-thank-you-winter-guide/file",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ns-halifax-emera-oval",
+      "name": "Emera Oval",
+      "kind": "refrigerated",
+      "lat": 44.64901,
+      "lon": -63.58872,
+      "address": "Halifax North Common",
+      "city": "Halifax",
+      "region": "NS",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "skate_rental": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "cost_note": "Public skates and equipment rentals are free. ID is needed to borrow equipment.",
+      "hours_note": "Session times are posted on the city’s Emera Oval page each winter.",
+      "maintainer": "city",
+      "url": "https://www.halifax.ca/parks-recreation/programs-activities/outdoor-recreation/emera-oval",
+      "notes": "A refrigerated oval the city puts at three NHL rinks. Hockey sticks and pucks are not allowed. Helmets are required; children 12 and under need a hockey helmet. On the Common, off Cogswell Street.",
+      "sources": [
+        {
+          "name": "Halifax Regional Municipality — Emera Oval",
+          "url": "https://www.halifax.ca/parks-recreation/programs-activities/outdoor-recreation/emera-oval",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Halifax Regional Municipality — Emera Oval opens for the 2025/26 winter season (Dec. 15, 2025)",
+          "url": "https://www.halifax.ca/home/news/emera-oval-opens-202526-winter-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ns-kentville-memorial-park-frog-pond",
+      "name": "Memorial Park Frog Pond",
+      "kind": "pond",
+      "lat": 45.0775,
+      "lon": -64.51476,
+      "address": "125 Park St",
+      "city": "Kentville",
+      "region": "NS",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Only when the ice is thick enough; the town says skaters go at their own risk and should check conditions first.",
+      "maintainer": "city",
+      "url": "https://kentville.ca/parks-and-recreation/ice-hockey-and-skating",
+      "notes": "A skating pond in the park. The map pin is the middle of the park; the town does not say where in it the pond is.",
+      "sources": [
+        {
+          "name": "Town of Kentville — Ice Hockey and Skating",
+          "url": "https://kentville.ca/parks-and-recreation/ice-hockey-and-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Kentville — Kentville Memorial Park",
+          "url": "https://kentville.ca/parks-and-recreation/parks/memorial-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ns-kentville-miners-marsh",
+      "name": "Miner’s Marsh",
+      "kind": "pond",
+      "lat": 45.07967,
+      "lon": -64.4897,
+      "address": "Barclay St",
+      "city": "Kentville",
+      "region": "NS",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Only when the ice is thick enough; the town says skaters go at their own risk and should check conditions first.",
+      "maintainer": "city",
+      "url": "https://kentville.ca/parks-and-recreation/ice-hockey-and-skating",
+      "notes": "A Ducks Unlimited marsh the town lists as one of its three outdoor skating ponds. Reach it from the Harvest Moon Trail at Leverett Avenue, or from the parking area behind the Law Courts on Bridge Street.",
+      "sources": [
+        {
+          "name": "Town of Kentville — Ice Hockey and Skating",
+          "url": "https://kentville.ca/parks-and-recreation/ice-hockey-and-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Kentville — Miner’s Marsh",
+          "url": "https://kentville.ca/parks-and-recreation/parks/miners-marsh",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ns-kentville-oakdene-park-duck-pond",
+      "name": "Oakdene Park Duck Pond",
+      "kind": "pond",
+      "lat": 45.08518,
+      "lon": -64.48932,
+      "address": "46 Campbell Rd",
+      "city": "Kentville",
+      "region": "NS",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Only when the ice is thick enough; the town says skaters go at their own risk and should check conditions first.",
+      "maintainer": "city",
+      "url": "https://kentville.ca/parks-and-recreation/ice-hockey-and-skating",
+      "notes": "A duck pond that becomes a skating rink in winter. Parking off Campbell Road and Oakdene Avenue. The map pin is the middle of the park.",
+      "sources": [
+        {
+          "name": "Town of Kentville — Ice Hockey and Skating",
+          "url": "https://kentville.ca/parks-and-recreation/ice-hockey-and-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Kentville — Oakdene Park",
+          "url": "https://kentville.ca/parks-and-recreation/parks/oakdene-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ns-truro-civic-square",
+      "name": "Civic Square Skating Oval",
+      "kind": "refrigerated",
+      "lat": 45.36479,
+      "lon": -63.27895,
+      "address": "740 Prince St",
+      "city": "Truro",
+      "region": "NS",
+      "country": "CA",
+      "timezone": "America/Halifax",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Dawn to dusk, closing for short periods for maintenance. No booking needed.",
+      "maintainer": "city",
+      "url": "https://truro.ca/civic-square.html",
+      "notes": "A skating oval on the town square in winter. \"Refrigerated\" comes from the town’s undated winter guide. Skates can be borrowed free from the public library with a library card.",
+      "sources": [
+        {
+          "name": "Town of Truro — Civic Square",
+          "url": "https://truro.ca/civic-square.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Truro — winter guide to outdoor spaces in Colchester County (pdf, undated)",
+          "url": "https://truro.ca/documents/parks-rec-culture/1323-blazes-the-blazes-out-please-and-thank-you-winter-guide/file",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Truro — Equipment Loan Program",
+          "url": "https://truro.ca/equipment-loan-program.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

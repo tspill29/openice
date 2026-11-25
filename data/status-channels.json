@@ -2101,6 +2101,78 @@
       "source": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm"
     },
     {
+      "id": "ca-ns-bible-hill-meadowland-park",
+      "name": "Meadowland Park Outdoor Rink",
+      "region": "NS",
+      "city": "Bible Hill",
+      "kind": "pond",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://biblehill.ca/parks-explore-bible-hill"
+    },
+    {
+      "id": "ca-ns-halifax-emera-oval",
+      "name": "Emera Oval",
+      "region": "NS",
+      "city": "Halifax",
+      "kind": "refrigerated",
+      "maintainer": "city",
+      "weather_dependent": false,
+      "verdict": "yes",
+      "why": "Operator page says \"Ice conditions\".",
+      "source": "https://www.halifax.ca/parks-recreation/programs-activities/outdoor-recreation/emera-oval"
+    },
+    {
+      "id": "ca-ns-kentville-memorial-park-frog-pond",
+      "name": "Memorial Park Frog Pond",
+      "region": "NS",
+      "city": "Kentville",
+      "kind": "pond",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://kentville.ca/parks-and-recreation/ice-hockey-and-skating"
+    },
+    {
+      "id": "ca-ns-kentville-miners-marsh",
+      "name": "Miner’s Marsh",
+      "region": "NS",
+      "city": "Kentville",
+      "kind": "pond",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://kentville.ca/parks-and-recreation/ice-hockey-and-skating"
+    },
+    {
+      "id": "ca-ns-kentville-oakdene-park-duck-pond",
+      "name": "Oakdene Park Duck Pond",
+      "region": "NS",
+      "city": "Kentville",
+      "kind": "pond",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://kentville.ca/parks-and-recreation/ice-hockey-and-skating"
+    },
+    {
+      "id": "ca-ns-truro-civic-square",
+      "name": "Civic Square Skating Oval",
+      "region": "NS",
+      "city": "Truro",
+      "kind": "refrigerated",
+      "maintainer": "city",
+      "weather_dependent": false,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://truro.ca/civic-square.html"
+    },
+    {
       "id": "ca-on-brampton-boreham-park",
       "name": "Boreham Park Rink",
       "region": "ON",
