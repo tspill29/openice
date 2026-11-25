@@ -28,7 +28,16 @@ const rinks = [];
 for (const file of readdirSync(dir).filter((f) => f.endsWith('.json') && !f.startsWith('_')).sort()) {
   rinks.push(...JSON.parse(readFileSync(resolve(dir, file), 'utf8')).rinks);
 }
-rinks.sort((a, b) => a.id.localeCompare(b.id));
+// Name order, with the id breaking ties, because that is the order the app
+// shows the directory in. It used to be id order, which says nothing about a
+// name -- `us-mt-helena-memorial-park` could sort anywhere -- so every phone
+// sorted the whole dataset on every launch, twice on a launch that adopts a
+// cached copy. Measured on desktop V8 at 20,000 rinks, that put the app's
+// unpack at 77.1 ms against 57.9 ms for a name-ordered snapshot. The app checks
+// rather than trusting it (see `byName` in app/src/data/dataset.ts), so
+// emitting any other order is slower, not wrong. The id tie-break is only there
+// to keep the file byte-identical between two runs over the same data.
+rinks.sort((a, b) => a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
 
 // Content-addressed: the same dataset always produces the same etag, so a build
 // that hasn't changed doesn't force every phone to re-download.

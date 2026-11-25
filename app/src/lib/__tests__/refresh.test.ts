@@ -318,3 +318,37 @@ describe('finding a rink in whatever copy is current', () => {
     expect(api.getRink(wasThere)).toBeUndefined();
   });
 });
+
+// The list is shown in name order, and the sort that guarantees it is skipped
+// when the snapshot already arrives in that order -- see `byName` in
+// ./dataset.ts. What must hold is that the answer does not depend on which of
+// those happened.
+describe('name order, however the snapshot arrives', () => {
+  const snapshot = (names: string[]) =>
+    ({
+      version: 3,
+      etag: 'x',
+      generated: '2026-11-24T00:00:00.000Z',
+      count: names.length,
+      regions: ['US-CO'],
+      columns: ['id', 'name', 'lat', 'lon'],
+      rinks: names.map((name, i) => [`r${i}`, name, 40 + i / 100, -105]),
+    }) as unknown;
+
+  it('sorts a snapshot that arrives in some other order', () => {
+    const dataset = load().datasetFrom(snapshot(['Zamboni Pond', 'Aardvark Rink', 'Middle Rink']), 'fetched');
+    expect(dataset?.rinks.map((rink) => rink.name)).toEqual([
+      'Aardvark Rink',
+      'Middle Rink',
+      'Zamboni Pond',
+    ]);
+  });
+
+  it('gives the same answer whether or not it had to sort', () => {
+    const { datasetFrom } = load();
+    const names = (value: unknown) => datasetFrom(value, 'fetched')?.rinks.map((rink) => rink.name);
+    expect(names(snapshot(['Aardvark Rink', 'Middle Rink', 'Zamboni Pond']))).toEqual(
+      names(snapshot(['Middle Rink', 'Zamboni Pond', 'Aardvark Rink'])),
+    );
+  });
+});

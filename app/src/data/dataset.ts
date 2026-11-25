@@ -52,8 +52,36 @@ export type Dataset = {
   regions: string[];
 };
 
+/**
+ * Name order, sorting only when it is not already name order.
+ *
+ * `scripts/snapshot.mjs` emits the rinks in this order, so the usual answer is
+ * that there is nothing to do. The saving is in the snapshot being ordered at
+ * all, not in this check: V8's sort is linear on input already in order, so at
+ * 20,000 rinks the whole unpack went from 77.1 ms on a snapshot ordered by
+ * something else to 57.9 ms on a name-ordered one, while the check in place of
+ * the sort is worth about another millisecond (2.2 ms to 1.2). It is here
+ * because a sort that cannot change anything is work either way, and because
+ * it is where the invariant is written down.
+ *
+ * It is a check rather than an assumption because the order cannot be
+ * guaranteed from here. A cached snapshot can have been written by an older
+ * build, GET /v1/snapshot serves whatever the Worker's R2 object holds, and
+ * `localeCompare` is the platform's collation, so the phone need not agree with
+ * the machine that built the file. Any of those just means a sort, which is
+ * what used to happen every time.
+ */
+function byName(rinks: Rink[]): Rink[] {
+  for (let i = 1; i < rinks.length; i += 1) {
+    if (rinks[i - 1].name.localeCompare(rinks[i].name) > 0) {
+      return rinks.sort((a, b) => a.name.localeCompare(b.name));
+    }
+  }
+  return rinks;
+}
+
 function toDataset(snapshot: Snapshot, source: DatasetSource): Dataset {
-  const rinks = rehydrate(snapshot).sort((a, b) => a.name.localeCompare(b.name));
+  const rinks = byName(rehydrate(snapshot));
   return {
     etag: snapshot.etag,
     generated: typeof snapshot.generated === 'string' ? snapshot.generated : '',
@@ -234,26 +262,32 @@ async function run(): Promise<RefreshOutcome> {
  *
  * What is left of the cost is the bundle's own unpack, which a launch that goes
  * on to adopt a cached snapshot did for nothing. Measured on desktop V8 against
- * the real dataset and a grown one, median of 7:
+ * the real dataset and a grown one, median of 21 (and noisy -- runs vary by a
+ * fifth at the top end, so read these as shapes rather than stopwatch times):
  *
  *                             521      20,000
- *   bundle + cached copy     5.4 ms    248.2 ms   what a launch costs now
- *   the cached copy alone    3.1 ms    146.6 ms   if the bundle were skipped
- *   the bundle's share       1.7 ms    114.1 ms   of which ~48 ms is the parse
+ *   bundle + cached copy     2.2 ms     136 ms    what a launch costs now
+ *   the cached copy alone    1.1 ms      67 ms    if the bundle were skipped
+ *   the bundle's share       1.1 ms      67 ms    of which ~43 ms is the parse
+ *
+ * It was 250 ms at 20,000 before the unpack was rewritten around one object
+ * shape and the snapshot started arriving in name order. See `rehydrate` in
+ * ./rinks.ts and `byName` below.
  *
  * Skipping it is not free, and the reason is the order things happen in: the
  * first render reads the dataset before `startDataset` has finished reading the
  * disk, so something has to be on screen by then. Doing it properly means
  * `File.textSync()` at module init, or holding the splash until the read
- * resolves -- either of which puts the cache's ~147 ms in FRONT of first paint
+ * resolves -- either of which puts the cache's ~67 ms in FRONT of first paint
  * instead of behind it. That is a trade between a slow launch and a freeze
  * mid-scroll, not a saving, so it is a decision for when the dataset is big
- * enough to make one of them hurt.
+ * enough to make one of them hurt. It is further off than it was: the unpack
+ * that trade was weighed against has since been cut by two thirds.
  *
  * Caching the packed form instead of the plain one, which an earlier note here
- * proposed, is a dead end: measured, it makes a launch WORSE (270 ms against
- * 248 at 20,000), because rehydrating the pooled form twice costs more than
- * parsing plain JSON once. The 21 MB cache file would become 9.8 MB, which is
+ * proposed, is a dead end: measured, it made a launch WORSE (270 ms against
+ * 248 at 20,000, both before the unpack was rewritten), because rehydrating
+ * the pooled form twice costs more than parsing plain JSON once. The 21 MB cache file would become 9.8 MB, which is
  * the only thing it buys.
  */
 export async function startDataset(): Promise<void> {

@@ -32,25 +32,48 @@ export const bundledSnapshot = snapshot as unknown as Snapshot;
  * is ordinary `Rink[]`.
  *
  * This runs on every cold start, before the first screen, so it is written for
- * speed rather than for elegance. The obvious version — `Object.fromEntries` of
- * a mapped, filtered row, then a pool pass keyed by field name — measured 71 ms
- * for 20,000 rinks; this one measures 11 ms for the same input and the same
- * output. Three things cost that 60 ms, all of them per-rink work that is
- * really per-dataset work:
+ * speed rather than for elegance. Three versions of it, measured on the same
+ * fixture — the real dataset copied up to 20,000 rinks with the string fields
+ * varied per copy, so the pools are as large as they would really be — on
+ * desktop V8, median of 21 runs:
  *
- *  - two throwaway arrays per rink, from the `.map().filter()` feeding
- *    `Object.fromEntries`;
- *  - `Object.keys(pool)` called inside the loop, so one more array per rink;
- *  - a pool lookup by field name, when the column index already says which
- *    pool a value came from.
+ *   the obvious version   123.1 ms
+ *   one property at a time 51.5 ms
+ *   one object literal     22.1 ms   what this does now
  *
- * So the column list is walked once up front to work out, per position,
- * which pool that position draws from. After that each rink is one pass over
- * its own row with no allocation but the object itself.
+ * The obvious version is `Object.fromEntries` of a mapped, filtered row and
+ * then a pool pass keyed by field name. What it spends is per-rink work that is
+ * really per-dataset work: two throwaway arrays per rink from the
+ * `.map().filter()`, another from `Object.keys(pool)` inside the loop, and a
+ * pool lookup by field name when the column index already says which pool a
+ * value came from. So the column list is walked once up front to work out, per
+ * position, which pool that position draws from.
  *
- * The column list travels with the data, so a field the builder starts using
- * needs no change here. Older formats (plain rows, version 1 and 2) still load
- * by the slower path, which is fine: they are small.
+ * The remaining 29 ms is the shape of the objects. The loop used to `continue`
+ * past an absent field, which means a rink with no phone number is a different
+ * shape from one with a phone number: by the end of 20,000 rinks the engine has
+ * seen dozens of shapes, every property write on the way in is polymorphic, and
+ * so is every `rink.name` read afterwards. Building one object literal with
+ * every field named, present or not, gives the whole dataset one shape. The
+ * values go in via `cell` first because a literal cannot be written around
+ * per-position pool lookups.
+ *
+ * It costs two things. An absent field is now a key holding `undefined` rather
+ * than no key at all — `'phone' in rink` is true where it used to be false,
+ * though `rink.phone` is `undefined` either way and `JSON.stringify` still
+ * leaves it out, which is what the API and the cache file see. And the field
+ * list is in source rather than read off the data, so a column the builder
+ * starts sending arrives through the slower `extras` path until somebody adds
+ * it to `FIELDS`. A test asserts the list covers the bundle, so that is a
+ * failure in CI rather than a quiet loss of speed.
+ *
+ * Older formats (plain rows, version 1 and 2) still load by the slower path,
+ * which is fine: they are small.
+ *
+ * `new Function` would be faster still — a constructor compiled per column
+ * list measured 7.9 ms — and it is not used, because Hermes's documentation
+ * neither promises it nor rules it out and the tests run on node. It would pass
+ * here and throw on a phone.
  *
  * Two further packings were prototyped against the real 521-rink dataset and
  * rejected on the numbers, so that nobody spends the afternoon again:
@@ -101,24 +124,139 @@ export function rehydrate(raw: Snapshot): Rink[] {
   const width = columns.length;
   const out: Rink[] = new Array(packed.length);
 
+  // Where each known field sits in this dataset's column list. A field the
+  // snapshot does not carry points one past the end, where `cell` is never
+  // written, so it reads as undefined without a branch per field per rink.
+  // (`columns.indexOf` would return -1, and reading a negative index is a miss
+  // on the elements store and a walk up the prototype chain.)
+  const where = (field: string): number => {
+    const i = columns.indexOf(field);
+    return i >= 0 ? i : width;
+  };
+  const at = {
+    id: where('id'),
+    name: where('name'),
+    kind: where('kind'),
+    lat: where('lat'),
+    lon: where('lon'),
+    address: where('address'),
+    city: where('city'),
+    region: where('region'),
+    country: where('country'),
+    timezone: where('timezone'),
+    elevation_ft: where('elevation_ft'),
+    sheets: where('sheets'),
+    size_ft: where('size_ft'),
+    boards: where('boards'),
+    nets: where('nets'),
+    lights: where('lights'),
+    warming_house: where('warming_house'),
+    restrooms: where('restrooms'),
+    skate_rental: where('skate_rental'),
+    pickup: where('pickup'),
+    stick_and_puck: where('stick_and_puck'),
+    cost: where('cost'),
+    cost_note: where('cost_note'),
+    season: where('season'),
+    hours_note: where('hours_note'),
+    maintainer: where('maintainer'),
+    phone: where('phone'),
+    url: where('url'),
+    notes: where('notes'),
+    photos: where('photos'),
+    provenance: where('provenance'),
+    contributed_at: where('contributed_at'),
+    sources: where('sources'),
+    status: where('status'),
+    verified_at: where('verified_at'),
+  };
+  // Anything the snapshot carries that this build has never heard of. See the
+  // note above: the fast path cannot name it, so it is assigned afterwards.
+  const extras: number[] = [];
+  for (let i = 0; i < width; i += 1) if (!FIELD_SET.has(columns[i])) extras.push(i);
+
+  const cell: unknown[] = new Array(width);
+
   for (let r = 0; r < packed.length; r += 1) {
     const row = packed[r] as unknown[];
-    const rink: Record<string, unknown> = {};
     for (let i = 0; i < width; i += 1) {
       const value = row[i];
       // A null is a field this rink does not have, not a null value.
-      if (value === null || value === undefined) continue;
-      const column = poolFor[i];
-      if (column) rink[columns[i]] = column[value as number];
-      else if (i === sourcesAt && sourcePool) {
-        rink[columns[i]] = (value as number[]).map((j) => sourcePool[j]);
-      } else rink[columns[i]] = value;
+      if (value === null || value === undefined) cell[i] = undefined;
+      else {
+        const column = poolFor[i];
+        if (column) cell[i] = column[value as number];
+        else if (i === sourcesAt && sourcePool) cell[i] = (value as number[]).map((j) => sourcePool[j]);
+        else cell[i] = value;
+      }
     }
+
+    const rink = {
+      id: cell[at.id],
+      name: cell[at.name],
+      kind: cell[at.kind],
+      lat: cell[at.lat],
+      lon: cell[at.lon],
+      address: cell[at.address],
+      city: cell[at.city],
+      region: cell[at.region],
+      country: cell[at.country],
+      timezone: cell[at.timezone],
+      elevation_ft: cell[at.elevation_ft],
+      sheets: cell[at.sheets],
+      size_ft: cell[at.size_ft],
+      boards: cell[at.boards],
+      nets: cell[at.nets],
+      lights: cell[at.lights],
+      warming_house: cell[at.warming_house],
+      restrooms: cell[at.restrooms],
+      skate_rental: cell[at.skate_rental],
+      pickup: cell[at.pickup],
+      stick_and_puck: cell[at.stick_and_puck],
+      cost: cell[at.cost],
+      cost_note: cell[at.cost_note],
+      season: cell[at.season],
+      hours_note: cell[at.hours_note],
+      maintainer: cell[at.maintainer],
+      phone: cell[at.phone],
+      url: cell[at.url],
+      notes: cell[at.notes],
+      photos: cell[at.photos],
+      provenance: cell[at.provenance],
+      contributed_at: cell[at.contributed_at],
+      sources: cell[at.sources],
+      status: cell[at.status],
+      verified_at: cell[at.verified_at],
+    } as Record<string, unknown>;
+
+    for (let e = 0; e < extras.length; e += 1) rink[columns[extras[e]]] = cell[extras[e]];
+
     out[r] = rink as unknown as Rink;
   }
 
   return out;
 }
+
+/**
+ * Every field a rink can have, in one fixed order, mirroring `Rink` in
+ * ./types.ts -- which mirrors data/rink.schema.json. Change one, change all
+ * three; `npm test` says so if you miss this one.
+ *
+ * It is a list in source rather than something read off the data because its
+ * whole purpose is to be known at compile time. See `rehydrate`.
+ */
+const FIELDS = [
+  'id', 'name', 'kind', 'lat', 'lon', 'address', 'city', 'region', 'country', 'timezone',
+  'elevation_ft', 'sheets', 'size_ft', 'boards', 'nets', 'lights', 'warming_house', 'restrooms',
+  'skate_rental', 'pickup', 'stick_and_puck', 'cost', 'cost_note', 'season', 'hours_note',
+  'maintainer', 'phone', 'url', 'notes', 'photos', 'provenance', 'contributed_at', 'sources',
+  'status', 'verified_at',
+] as const;
+
+const FIELD_SET: ReadonlySet<string> = new Set(FIELDS);
+
+/** The fields `rehydrate` builds directly, for the test that keeps the list honest. */
+export const REHYDRATED_FIELDS: readonly string[] = FIELDS;
 
 /**
  * Regions present in a dataset, as `{ code: 'US-CO', label: 'Colorado', count }`.

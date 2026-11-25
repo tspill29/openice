@@ -1,4 +1,4 @@
-import { bundledSnapshot, regionSummary, rehydrate } from '@/data/rinks';
+import { REHYDRATED_FIELDS, bundledSnapshot, regionSummary, rehydrate } from '@/data/rinks';
 import type { Snapshot } from '@/data/types';
 
 // The copy in the build, unpacked the same way the app unpacks it. Which copy a
@@ -79,9 +79,42 @@ describe('rehydrate, on each packed format', () => {
     expect(alpha.notes).toBe('Lit until 10pm');
     expect(alpha.sources).toEqual([source]);
     expect(alpha.lights).toBe(true);
-    expect('notes' in beta).toBe(false);
+    // An absent field reads as undefined. The KEY is now there holding
+    // undefined, rather than absent: `rehydrate` builds every rink as one
+    // object literal with every field named, because one shape for the whole
+    // dataset is most of what makes it fast. What leaves the app is unchanged
+    // -- JSON.stringify drops an undefined value -- so this asserts the
+    // substance rather than the shape.
+    expect(beta.notes).toBeUndefined();
+    expect(JSON.parse(JSON.stringify(beta))).not.toHaveProperty('notes');
     expect(beta.sources).toEqual([]);
     expect(beta.lights).toBe(false);
+  });
+
+  // The fast path names its fields in source, so a column the builder starts
+  // sending is not in that list. It still has to arrive -- through the `extras`
+  // pass -- or a new field would simply vanish from the app with nothing said.
+  it('passes through a column this build has never heard of', () => {
+    const snapshot = {
+      version: 3,
+      etag: 'x',
+      regions: ['US-CO'],
+      columns: ['id', 'name', 'zamboni_brand'],
+      rinks: [['a', 'Alpha', 'Olympia']],
+    } as unknown as Snapshot;
+
+    const [alpha] = rehydrate(snapshot) as unknown as Record<string, unknown>[];
+    expect(alpha.name).toBe('Alpha');
+    expect(alpha.zamboni_brand).toBe('Olympia');
+  });
+
+  // And the other half of that: the list has to cover what the bundle actually
+  // carries, or every rink goes through `extras` and the shape the fast path
+  // exists for is lost -- with every test still passing.
+  it('names every column the bundle carries', () => {
+    const columns = (bundledSnapshot as unknown as { columns: string[] }).columns;
+    expect(columns.length).toBeGreaterThan(0);
+    expect(columns.filter((column) => !REHYDRATED_FIELDS.includes(column))).toEqual([]);
   });
 
   it('reads a version 2 bundle: whole objects, pooled by field name', () => {
@@ -110,5 +143,17 @@ describe('rehydrate, on each packed format', () => {
     const [alpha] = rehydrate(snapshot);
     expect(alpha.notes).toBe('Lit until 10pm');
     expect(alpha.sources).toEqual([source]);
+  });
+});
+
+// The bundle is what makes the sort skippable. `scripts/snapshot.mjs` emits
+// name order; if it stops, nothing breaks -- `byName` in ./dataset.ts sorts
+// instead -- but the reason the sort can be skipped is gone, and no other test
+// would notice. The ordering of a FETCHED snapshot is in refresh.test.ts, which
+// has the mocks for the modules ./dataset.ts pulls in.
+describe('the order the bundle arrives in', () => {
+  it('is name order', () => {
+    const bundled = allRinks.map((rink) => rink.name);
+    expect(bundled).toEqual([...bundled].sort((a, b) => a.localeCompare(b)));
   });
 });
