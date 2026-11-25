@@ -1,0 +1,550 @@
+{
+  "rinks": [
+    {
+      "id": "ca-nb-dieppe-place-1604-oval",
+      "name": "Anneau de glace réfrigérée de la Place 1604",
+      "kind": "refrigerated",
+      "lat": 46.09494,
+      "lon": -64.74906,
+      "address": "333 avenue Acadie",
+      "city": "Dieppe",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "skate_rental": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "cost_note": "Skates and helmets are lent free.",
+      "season": {
+        "opens": "11-19"
+      },
+      "hours_note": "Daily 10 a.m. to 9 p.m., closed 1–1:30 and 5–5:30 p.m. for maintenance. Skate loans Fri 6–9 p.m., Sat–Sun 12:30–5 p.m., Nov. 20, 2026 to Mar. 7, 2027.",
+      "maintainer": "city",
+      "phone": "506-877-7900",
+      "url": "https://www.dieppe.ca/fr/explorer-et-s-amuser/arenas-et-patinage/anneau-de-glace-refrigeree/",
+      "notes": "A refrigerated loop over 140 m (459 ft) long and 5 m (16 ft) wide, 7 m at the ends, with music. Runs to March. No sticks or pucks. Children 12 and under need a certified helmet. Unsupervised. The oval is behind city hall, which is where the map pin is.",
+      "sources": [
+        {
+          "name": "Ville de Dieppe — Anneau de glace réfrigérée",
+          "url": "https://www.dieppe.ca/fr/explorer-et-s-amuser/arenas-et-patinage/anneau-de-glace-refrigeree/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-dieppe-rotary-st-anselme-park",
+      "name": "Parc Rotary St-Anselme",
+      "kind": "unknown",
+      "lat": 46.06802,
+      "lon": -64.7103,
+      "address": "505 chemin Melanson",
+      "city": "Dieppe",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The park is open daily 8 a.m. to 10 p.m.",
+      "maintainer": "city",
+      "phone": "506-877-7946",
+      "url": "https://www.dieppe.ca/fr/explorer-et-s-amuser/parcs-sentiers-et-terrains-sportifs/parc-rotary-st-anselme/",
+      "notes": "The city lists outdoor skating here in winter and says nothing else about the ice, including how many rinks there are. The map pin is the middle of the park.",
+      "sources": [
+        {
+          "name": "Ville de Dieppe — Parc Rotary St-Anselme",
+          "url": "https://www.dieppe.ca/fr/explorer-et-s-amuser/parcs-sentiers-et-terrains-sportifs/parc-rotary-st-anselme/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-fredericton-carleton-park",
+      "name": "Carleton Park Rink",
+      "kind": "natural",
+      "lat": 45.96054,
+      "lon": -66.62578,
+      "address": "Union St",
+      "city": "Fredericton",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "The city posts open or closed on its Arenas & Outdoor Rinks page.",
+      "maintainer": "city",
+      "phone": "506-460-2020",
+      "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+      "notes": "One of the city’s natural outdoor rinks. Hockey is allowed, but players must share the ice with skaters at all times. The map pin is the middle of the park.",
+      "sources": [
+        {
+          "name": "City of Fredericton — Arenas & Outdoor Rinks",
+          "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-fredericton-henry-park",
+      "name": "Henry Park Rink",
+      "kind": "natural",
+      "lat": 45.96428,
+      "lon": -66.62112,
+      "address": "Dobie St",
+      "city": "Fredericton",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "The city posts open or closed on its Arenas & Outdoor Rinks page.",
+      "maintainer": "city",
+      "phone": "506-460-2020",
+      "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+      "notes": "One of the city’s natural outdoor rinks. Hockey is allowed, but players must share the ice with skaters at all times.",
+      "sources": [
+        {
+          "name": "City of Fredericton — Arenas & Outdoor Rinks",
+          "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-fredericton-killarney-lake-park",
+      "name": "Killarney Lake Park Rink",
+      "kind": "natural",
+      "lat": 46.0141,
+      "lon": -66.62867,
+      "address": "St Marys St",
+      "city": "Fredericton",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "The city posts open or closed on its Arenas & Outdoor Rinks page.",
+      "maintainer": "city",
+      "phone": "506-460-2020",
+      "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+      "notes": "One of the city’s natural outdoor rinks. Hockey is allowed, but players must share the ice with skaters at all times. The map pin is the park lodge on St. Marys Street; the city does not say where in the park the rink is.",
+      "sources": [
+        {
+          "name": "City of Fredericton — Arenas & Outdoor Rinks",
+          "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-fredericton-odell-park",
+      "name": "Odell Park Rink",
+      "kind": "natural",
+      "lat": 45.95741,
+      "lon": -66.66494,
+      "address": "Rookwood Ave",
+      "city": "Fredericton",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "The city posts open or closed on its Arenas & Outdoor Rinks page.",
+      "maintainer": "city",
+      "phone": "506-460-2020",
+      "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+      "notes": "One of the city’s natural outdoor rinks. Hockey is allowed, but players must share the ice with skaters at all times. The map pin is the park lodge near Rookwood Avenue; the city does not say where in the park the rink is.",
+      "sources": [
+        {
+          "name": "City of Fredericton — Arenas & Outdoor Rinks",
+          "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-fredericton-officers-square",
+      "name": "Officers’ Square Outdoor Rink",
+      "kind": "refrigerated",
+      "lat": 45.96186,
+      "lon": -66.63895,
+      "address": "Queen St",
+      "city": "Fredericton",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "cost_note": "Skate rentals are free. No admission price is given.",
+      "hours_note": "Skate rentals Thu–Fri 4:30–9:30 p.m., Sat–Sun 9:30 a.m.–9:30 p.m. Shelter and washrooms open until 9 p.m. Listed as closed on 2026-11-25.",
+      "maintainer": "city",
+      "phone": "506-460-2020",
+      "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+      "notes": "An artificially chilled downtown rink with a heated shelter. No pucks or sticks; skate counterclockwise. Plastic skating aids and a few helmets to borrow.",
+      "sources": [
+        {
+          "name": "City of Fredericton — Arenas & Outdoor Rinks",
+          "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fredericton — Fredericton celebrates official winter opening at Officers’ Square Skating Rink (Jan. 17, 2024)",
+          "url": "https://www.fredericton.ca/city-government/news/fredericton-celebrates-official-winter-opening-officers-square-skating-rink",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-moncton-centennial-park-kaboom-rink",
+      "name": "Kaboom Rink",
+      "kind": "unknown",
+      "lat": 46.08872,
+      "lon": -64.81907,
+      "address": "Centennial Park",
+      "city": "Moncton",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "The city posts open or closed on its Winter Park Conditions page.",
+      "maintainer": "city",
+      "phone": "506-853-3333",
+      "url": "https://experience.arcgis.com/experience/2228a888d9aa4a8387fc023e4dd71725/page/winter",
+      "notes": "The outdoor hockey rink in Centennial Park. The map pin is the middle of the park; the city does not say where in it the rink is.",
+      "sources": [
+        {
+          "name": "City of Moncton — Winter Park Conditions (embedded map, entries of March 2026)",
+          "url": "https://experience.arcgis.com/experience/2228a888d9aa4a8387fc023e4dd71725/page/winter",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moncton — Winter Park Conditions",
+          "url": "https://www.moncton.ca/en/winter-conditions",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moncton — Centennial Park",
+          "url": "https://www.moncton.ca/en/things-do/parks/centennial-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-moncton-centennial-park-muskrat-trail",
+      "name": "Muskrat Skating Trail",
+      "kind": "unknown",
+      "lat": 46.08872,
+      "lon": -64.81907,
+      "address": "Centennial Park",
+      "city": "Moncton",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city posts open or closed on its Winter Park Conditions page.",
+      "maintainer": "city",
+      "phone": "506-853-3333",
+      "url": "https://experience.arcgis.com/experience/2228a888d9aa4a8387fc023e4dd71725/page/winter",
+      "notes": "An outdoor skating trail, not a hockey rink. The map pin is the middle of the park.",
+      "sources": [
+        {
+          "name": "City of Moncton — Winter Park Conditions (embedded map, entries of March 2026)",
+          "url": "https://experience.arcgis.com/experience/2228a888d9aa4a8387fc023e4dd71725/page/winter",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moncton — Winter Park Conditions",
+          "url": "https://www.moncton.ca/en/winter-conditions",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moncton — Centennial Park",
+          "url": "https://www.moncton.ca/en/things-do/parks/centennial-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-moncton-ian-fowler-oval",
+      "name": "Ian Fowler Oval",
+      "kind": "unknown",
+      "lat": 46.08559,
+      "lon": -64.78448,
+      "address": "150 Canada St",
+      "city": "Moncton",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": false,
+      "cost": "unknown",
+      "hours_note": "Daily 10 a.m. to 10 p.m., mid-November through March, weather permitting.",
+      "maintainer": "city",
+      "phone": "506-853-3333",
+      "url": "https://www.moncton.ca/en/publicskating",
+      "notes": "An outdoor skating oval at the Avenir Centre; no hockey. The map pin is the arena beside it.",
+      "sources": [
+        {
+          "name": "City of Moncton — Public Skating",
+          "url": "https://www.moncton.ca/en/publicskating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moncton — Winter Park Conditions (embedded map, entries of March 2026)",
+          "url": "https://experience.arcgis.com/experience/2228a888d9aa4a8387fc023e4dd71725/page/winter",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moncton — Winter Park Conditions",
+          "url": "https://www.moncton.ca/en/winter-conditions",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-moncton-mapleton-park",
+      "name": "Mapleton Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 46.12465,
+      "lon": -64.8375,
+      "address": "Mapleton Park, off Mapleton Rd",
+      "city": "Moncton",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city posts open or closed on its Winter Park Conditions page.",
+      "maintainer": "city",
+      "phone": "506-853-3333",
+      "url": "https://www.moncton.ca/en/things-do/parks/mapleton-park",
+      "notes": "Skating at the Rotary Pavilion, off Mapleton Road. The map pin is the middle of the park, not the pavilion.",
+      "sources": [
+        {
+          "name": "City of Moncton — Mapleton Park",
+          "url": "https://www.moncton.ca/en/things-do/parks/mapleton-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moncton — Winter Park Conditions (embedded map, entries of March 2026)",
+          "url": "https://experience.arcgis.com/experience/2228a888d9aa4a8387fc023e4dd71725/page/winter",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moncton — Winter Park Conditions",
+          "url": "https://www.moncton.ca/en/winter-conditions",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-moncton-victoria-park",
+      "name": "Victoria Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 46.09244,
+      "lon": -64.78973,
+      "address": "Victoria Park",
+      "city": "Moncton",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": false,
+      "cost": "unknown",
+      "hours_note": "The city posts open or closed on its Winter Park Conditions page.",
+      "maintainer": "city",
+      "phone": "506-853-3333",
+      "url": "https://experience.arcgis.com/experience/2228a888d9aa4a8387fc023e4dd71725/page/winter",
+      "notes": "A downtown skating rink; the city’s conditions map says no hockey.",
+      "sources": [
+        {
+          "name": "City of Moncton — Winter Park Conditions (embedded map, entries of March 2026)",
+          "url": "https://experience.arcgis.com/experience/2228a888d9aa4a8387fc023e4dd71725/page/winter",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moncton — Winter Park Conditions",
+          "url": "https://www.moncton.ca/en/winter-conditions",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-saint-john-gathering-space",
+      "name": "Ihtoli-maqahamok – The Gathering Space Rink",
+      "kind": "refrigerated",
+      "lat": 45.27258,
+      "lon": -66.06373,
+      "address": "1 Market Square",
+      "city": "Saint John",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "cost_note": "The city says all public skating in Saint John is free.",
+      "hours_note": "Daily 9 a.m. to 9 p.m., weather and conditions permitting.",
+      "maintainer": "city",
+      "phone": "506-658-4455",
+      "url": "https://saintjohn.ca/en/parks-and-recreation/arenas-and-skating",
+      "notes": "An oval rink on the uptown waterfront. \"Refrigerated\" comes from the city’s construction updates, which describe refrigerant tubing under the slab and an ice rink chiller. Call for ice conditions.",
+      "sources": [
+        {
+          "name": "City of Saint John — Arenas and Skating",
+          "url": "https://saintjohn.ca/en/parks-and-recreation/arenas-and-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Saint John — Fundy Quay Development and Redesign (construction updates, 2023-2024)",
+          "url": "https://shapeyourcitysaintjohn.ca/fundy-quay-development-project",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nb-saint-john-lily-lake",
+      "name": "Lily Lake",
+      "kind": "lake",
+      "lat": 45.29047,
+      "lon": -66.05713,
+      "address": "Rockwood Park",
+      "city": "Saint John",
+      "region": "NB",
+      "country": "CA",
+      "timezone": "America/Moncton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "cost_note": "The city says all public skating in Saint John is free.",
+      "hours_note": "Dawn until 10 p.m., weather and conditions permitting.",
+      "maintainer": "city",
+      "phone": "506-658-4455",
+      "url": "https://saintjohn.ca/en/parks-and-recreation/arenas-and-skating",
+      "notes": "City crews plow and flood the ice once it is thick enough. Springs in the lake make some areas unsafe: stay inside the designated area and heed the signs. The map pin is the lake, not the skating area.",
+      "sources": [
+        {
+          "name": "City of Saint John — Arenas and Skating",
+          "url": "https://saintjohn.ca/en/parks-and-recreation/arenas-and-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Saint John — Lily Lake in Rockwood Park is now open for public skating (Feb. 4, 2025)",
+          "url": "https://saintjohn.ca/en/news-and-notices/lily-lake-rockwood-park-now-open-public-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

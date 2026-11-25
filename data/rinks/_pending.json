@@ -2252,6 +2252,113 @@
       "blocked_on": "Not in OpenStreetMap as CN Stage, and The Forks gives no address for it."
     },
     {
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "status": "seasonal",
+      "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+      "sources": [
+        {
+          "name": "City of Fredericton — Arenas & Outdoor Rinks",
+          "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "city": "Fredericton",
+      "pickup": true,
+      "phone": "506-460-2020",
+      "hours_note": "The city posts open or closed on its Arenas & Outdoor Rinks page.",
+      "id": "ca-nb-fredericton-downing-street-park",
+      "name": "Downing Street Park Rink",
+      "address": "Downing St",
+      "lights": true,
+      "notes": "One of the city’s natural outdoor rinks. Hockey is allowed, but players must share the ice with skaters at all times.",
+      "region": "NB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap by name. The city gives only \"Downing ST\", which comes back as two separate pieces of street."
+    },
+    {
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "status": "seasonal",
+      "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+      "sources": [
+        {
+          "name": "City of Fredericton — Arenas & Outdoor Rinks",
+          "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "city": "Fredericton",
+      "pickup": true,
+      "phone": "506-460-2020",
+      "hours_note": "The city posts open or closed on its Arenas & Outdoor Rinks page.",
+      "id": "ca-nb-fredericton-islandview-park",
+      "name": "Islandview Park Rink",
+      "address": "Islandview Dr",
+      "lights": true,
+      "notes": "One of the city’s natural outdoor rinks. Hockey is allowed, but players must share the ice with skaters at all times.",
+      "region": "NB",
+      "country": "CA",
+      "blocked_on": "Neither the park nor Islandview Drive is in OpenStreetMap under that name. The city gives no house number."
+    },
+    {
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "status": "seasonal",
+      "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+      "sources": [
+        {
+          "name": "City of Fredericton — Arenas & Outdoor Rinks",
+          "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "city": "Fredericton",
+      "pickup": true,
+      "phone": "506-460-2020",
+      "hours_note": "The city posts open or closed on its Arenas & Outdoor Rinks page.",
+      "id": "ca-nb-fredericton-lincoln-heights-park",
+      "name": "Lincoln Heights Park Rink",
+      "address": "Rubin Crt",
+      "notes": "One of the city’s natural outdoor rinks. Hockey is allowed, but players must share the ice with skaters at all times.",
+      "region": "NB",
+      "country": "CA",
+      "blocked_on": "Neither the park nor Rubin Court is in OpenStreetMap under that name. The city gives no house number."
+    },
+    {
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "status": "seasonal",
+      "url": "https://www.miramichi.org/press-releases/wayne-macdonald-honoured-with-rink-renaming",
+      "sources": [
+        {
+          "name": "City of Miramichi — Wayne ‘Blackie’ MacDonald honoured with rink renaming (Apr. 23, 2026)",
+          "url": "https://www.miramichi.org/press-releases/wayne-macdonald-honoured-with-rink-renaming",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "id": "ca-nb-miramichi-wayne-macdonald-outdoor-rink",
+      "name": "Wayne MacDonald Outdoor Rink",
+      "address": "Howard St, Chatham",
+      "city": "Miramichi",
+      "notes": "The former Chatham outdoor rink, renamed in 2026 for the volunteer who flooded it, shovelled it and painted its boards for two decades. The city does not say who looks after it now.",
+      "region": "NB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap by name. The city says only \"Howard Street\", which comes back as two pieces of street about 500 m apart."
+    },
+    {
       "id": "ca-on-brampton-amore-italian-park",
       "name": "Amore Italian Park Rink",
       "address": "70 Halliford Pl.",

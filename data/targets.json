@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 180,
-    "partial": 143,
+    "done": 181,
+    "partial": 148,
     "closed": 111,
-    "todo": 133,
-    "rinks": 1194
+    "todo": 127,
+    "rinks": 1208
   },
   "targets": [
     {
@@ -4244,49 +4244,49 @@
       "key": "NB/Moncton",
       "region": "NB",
       "place": "Moncton",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 5,
+      "status": "partial",
+      "note": "The Ian Fowler Oval, Kaboom Rink, Muskrat Skating Trail, Victoria Park and Mapleton Park are in, from the city’s Public Skating page and the map on its Winter Park Conditions page. Missing: the volunteer rinks. The Community Outdoor Skating Rink Program page lists 17 parks where a group may apply to run one, not the ones that did; add them if a list is posted. Not given: how any of the ice is made, or a price. Checked 2026-11-25."
     },
     {
       "key": "NB/Saint John",
       "region": "NB",
       "place": "Saint John",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {
       "key": "NB/Fredericton",
       "region": "NB",
       "place": "Fredericton",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 5,
+      "status": "partial",
+      "note": "Officers’ Square and the Carleton, Henry, Killarney Lake and Odell park rinks are in, from the city’s Arenas & Outdoor Rinks page. Downing Street, Islandview and Lincoln Heights parks are parked in data/rinks/_pending.json (nothing to geocode). Mitch Clarke Park (Johnston Ave) was left out: the city calls it a synthetic ice surface. Boards and price not given. Checked 2026-11-25."
     },
     {
       "key": "NB/Dieppe",
       "region": "NB",
       "place": "Dieppe",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 2,
+      "status": "partial",
+      "note": "The Place 1604 oval and Parc Rotary St-Anselme are in, from the city’s French pages. Missing: how many rinks Rotary has. A search listing of an older city notice gives two there, one for hockey and ringette, but that page (dieppe.ca/fr/nouvelles/venez-profiter-de-nos-patinoires-extrieures.aspx) now answers 404 and the park page says only outdoor skating. Parc Dover lists no ice. Recheck in December for a new notice. Checked 2026-11-25."
     },
     {
       "key": "NB/Riverview",
       "region": "NB",
       "place": "Riverview",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. townofriverview.ca answered 403 with an anti-crawler page on 2026-11-25 (node/343, Hockey and Skating Rinks; news/skating-oval-closed-maintenance), so nothing was read. Search listings name a skating oval at Winter Wonderland Park, Quinn Court. Have a person read the town’s rinks page."
     },
     {
       "key": "NB/Miramichi",
       "region": "NB",
       "place": "Miramichi",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "The Wayne MacDonald Outdoor Rink (Howard St, Chatham) is sourced from a city release of Apr. 2026 and parked in data/rinks/_pending.json (only a street to geocode). The city’s arenas, outdoor fields and recreation pages list no other outdoor ice; the old Nordin outdoor rink is now pickleball courts. The recreation guides on issuu did not load as text, and search listings say they mention a planned winter skating trail. Checked 2026-11-25."
     },
     {
       "key": "NB/Edmundston",
