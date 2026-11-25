@@ -23,6 +23,35 @@ Read `docs/SPEC.md` first. It is short and it is the contract.
   seed refuses to geocode a region with no box.
 - `npm run validate` must pass. CI should run it on every pull request to `data/`.
 
+## The hourly builder, and the lock
+
+A builder run is working in this repository most of the time. It edits
+`scripts/regions/`, `scripts/regions/index.mjs`, `scripts/boxes.mjs`,
+`data/rinks/`, the snapshot outputs — and then commits. `scripts/lock.mjs`
+exists so two runs cannot do that at once:
+
+```
+npm run lock             # free, or who holds it and for how long
+npm run lock -- take     # exit 1 if somebody else has it
+npm run lock -- drop
+```
+
+**Take the lock before a snapshot build, a release, or a commit, and drop it
+after.** The commit is the part that is easy to forget. A run in progress leaves
+half-written files in the tree, and `git add -A` does not know they are not
+yours: on 2026-11-25 a documentation commit swept up a region module the builder
+was still writing — 198 lines of it, with the remaining 123 arriving in the
+builder's own commit a few minutes later. Nothing broke and the tip was correct,
+but one commit in the history contains an incomplete module under a message
+about something else.
+
+Rewriting that was not worth it, because the builder had already committed on
+top. Which is the real lesson: by the time you notice, the cheap fix is gone.
+Either hold the lock, or stage the paths you actually changed instead of `-A`.
+
+If a run is mid-flight and you need the tree, wait for it — a run is minutes,
+and the lock goes stale after 90 so a crashed one cannot block you forever.
+
 ## Rules that are not style preferences
 
 1. **Every rink cites a source — unless a skater sent it.** No rink enters the
