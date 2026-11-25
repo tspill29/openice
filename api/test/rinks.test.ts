@@ -5,6 +5,17 @@ import { matchQuery } from '../src/index';
 
 const DOWNTOWN = { lat: 44.9778, lon: -93.265 };
 
+// `seedRinks` adds; it does not replace, and workerd keeps one database for the
+// whole file. Most describes here live with that by giving their rinks
+// distinctive names, but a test that asserts a WHOLE page -- which is the only
+// way to check an order -- has to know what the page contains. So these clear
+// first. Deleting `rink` is enough: `seedRinks` rebuilds the search index and
+// the statistics from whatever is left.
+async function onlyRinks(rinks: Parameters<typeof seedRinks>[0]): Promise<void> {
+  await env.DB.prepare('DELETE FROM rink').run();
+  await seedRinks(rinks);
+}
+
 // Distances from DOWNTOWN, roughly: Near 0.7mi, Mid 7mi, Far 35mi, Away 400mi.
 const RINKS = [
   { id: 'far', name: 'Far Rink', lat: 45.4778, lon: -93.265, kind: 'pond', lights: true },
@@ -332,6 +343,51 @@ describe('the listing orders from an index, not a sort', () => {
   // order the index returns the right rinks on the wrong page, which no
   // assertion about the results of a small test would catch. SEARCH_REBUILD is
   // what the release runs, so this is a test of the release.
+  // 0005 covered the order and the region filter; 0007 covers the other four.
+  // A filter with no index of its own is checked row by row as SQLite walks
+  // rink_name_idx, so the rows read are 50 / (the fraction that match) and a
+  // selective filter reads the whole table: production answered `kind=pond`
+  // with 35 rinks after reading all 1,211.
+  it('gets each browse filter and the order from one index', async () => {
+    for (const [filter, index] of [
+      ["kind = 'pond'", 'rink_kind_name_idx'],
+      ["cost = 'free'", 'rink_cost_name_idx'],
+      ['lights = 1', 'rink_lights_name_idx'],
+      ['pickup = 1', 'rink_pickup_name_idx'],
+    ] as const) {
+      const plan = await planFor(`SELECT doc FROM rink WHERE ${filter} ORDER BY name LIMIT 50`);
+      expect(plan, filter).toContain(index);
+      expect(plan, filter).not.toContain('TEMP B-TREE');
+    }
+  });
+
+  // Four candidate indexes mean SQLite has to choose, and with no statistics it
+  // guesses: `kind` and `lights` together drove from lights, read every lit rink
+  // and returned none of them. The seed runs ANALYZE last for this, so the test
+  // seeds the way a release does -- without that, this assertion would name the
+  // wrong index and pass.
+  it('drives a two-filter page from the more selective index', async () => {
+    // Twelve lit rinks and one lit pond, so `kind` really is the selective side
+    // and the assertion is about the planner rather than about this file's
+    // accumulated fixtures.
+    await onlyRinks([
+      ...Array.from({ length: 12 }, (_, i) => ({
+        id: `lit-${i}`,
+        name: `Lit Rink ${i}`,
+        lat: 45,
+        lon: -93,
+        kind: 'rink',
+        lights: true,
+      })),
+      { id: 'pond-1', name: 'Only Pond', lat: 45, lon: -93, kind: 'pond', lights: true },
+    ]);
+
+    const plan = await planFor(
+      "SELECT doc FROM rink WHERE kind = 'pond' AND lights = 1 ORDER BY name LIMIT 50",
+    );
+    expect(plan).toContain('rink_kind_name_idx');
+  });
+
   it('numbers the search index in name order', async () => {
     await seedRinks([
       { id: 'z', name: 'Zamboni Pond', lat: 45, lon: -93 },
@@ -344,5 +400,70 @@ describe('the listing orders from an index, not a sort', () => {
     const names = (results ?? []).map((row) => row.name);
     expect(names.length).toBeGreaterThan(3);
     expect(names).toEqual([...names].sort());
+  });
+});
+
+// The indexes in 0007 are only correct if they return the same rinks in the
+// same order as the scan they replaced. A composite index whose second column
+// is not `name`, or a partial index whose WHERE clause does not match the
+// filter, returns the right rinks on the wrong page -- and with a handful of
+// test rinks a page is everything, so these pin the order explicitly rather
+// than trusting that any page is the whole set.
+describe('the browse filters', () => {
+  beforeEach(() =>
+    onlyRinks([
+      { id: 'c', name: 'Cedar Pond', lat: 45, lon: -93, kind: 'pond', cost: 'free', lights: true, pickup: true },
+      { id: 'a', name: 'Alder Pond', lat: 45, lon: -93, kind: 'pond', cost: 'paid', lights: false },
+      { id: 'b', name: 'Birch Rink', lat: 45, lon: -93, kind: 'rink', cost: 'free', lights: true },
+      { id: 'd', name: 'Dogwood Rink', lat: 45, lon: -93, kind: 'rink', cost: 'free', pickup: true },
+    ]),
+  );
+
+  const names = async (query: string): Promise<string[]> => {
+    const res = await SELF.fetch(`https://t/v1/rinks?${query}`);
+    expect(res.status, query).toBe(200);
+    const body = (await res.json()) as { rinks: { name: string }[] };
+    return body.rinks.map((r) => r.name);
+  };
+
+  it('filters by kind, in name order', async () => {
+    expect(await names('kind=pond')).toEqual(['Alder Pond', 'Cedar Pond']);
+    expect(await names('kind=rink')).toEqual(['Birch Rink', 'Dogwood Rink']);
+  });
+
+  it('filters by cost, in name order', async () => {
+    expect(await names('cost=free')).toEqual(['Birch Rink', 'Cedar Pond', 'Dogwood Rink']);
+    expect(await names('cost=paid')).toEqual(['Alder Pond']);
+  });
+
+  // `lights=1` and `pickup=1` are the only values the API sends to SQL: unknown
+  // is not a yes, so a NULL rink is excluded. Dogwood has no `lights` at all and
+  // Alder has it false, and neither should appear.
+  it('includes only confirmed lights and pickup', async () => {
+    expect(await names('lights=1')).toEqual(['Birch Rink', 'Cedar Pond']);
+    expect(await names('pickup=1')).toEqual(['Cedar Pond', 'Dogwood Rink']);
+  });
+
+  it('combines filters, in name order', async () => {
+    expect(await names('kind=pond&cost=free')).toEqual(['Cedar Pond']);
+    expect(await names('kind=rink&lights=1')).toEqual(['Birch Rink']);
+    expect(await names('kind=pond&lights=1&pickup=1')).toEqual(['Cedar Pond']);
+  });
+
+  it('answers nothing, rather than everything, for a filter nothing matches', async () => {
+    expect(await names('kind=arena')).toEqual([]);
+    expect(await names('kind=pond&cost=donation')).toEqual([]);
+  });
+
+  // The partial index covers `pickup = 1` only, so an unfiltered page has to
+  // come off rink_name_idx instead -- and must still carry the rinks the
+  // partial index would have hidden.
+  it('still lists the rinks the partial index does not cover', async () => {
+    expect(await names('limit=50')).toEqual([
+      'Alder Pond',
+      'Birch Rink',
+      'Cedar Pond',
+      'Dogwood Rink',
+    ]);
   });
 });

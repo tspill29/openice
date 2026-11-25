@@ -12,9 +12,12 @@ export const D1_MAX_STATEMENT_BYTES: number;
 /** The two statements that rebuild the `rink_fts` search index from `rink`. */
 export const SEARCH_REBUILD: readonly string[];
 
+/** Rebuilds the query planner's statistics over the table the seed just wrote. */
+export const SEED_ANALYZE: readonly string[];
+
 /**
  * One upsert per rink, then the delete that removes whatever this run did not
- * stamp, then the search-index rebuild.
+ * stamp, then the search-index rebuild, then ANALYZE.
  */
 export function seedStatements(
   rinks: readonly Record<string, unknown>[],

@@ -1,5 +1,5 @@
 import { env } from 'cloudflare:test';
-import { SEARCH_REBUILD } from '../scripts/seed-sql.mjs';
+import { SEARCH_REBUILD, SEED_ANALYZE } from '../scripts/seed-sql.mjs';
 
 /** A device id the Worker will accept: it insists on a real UUID. */
 export function device(): string {
@@ -67,7 +67,11 @@ export async function seedRinks(rinks: SeedRink[]): Promise<void> {
       .run();
   }
 
-  await env.DB.batch(SEARCH_REBUILD.map((sql) => env.DB.prepare(sql)));
+  // ANALYZE as well as the index rebuild, so a plan test here sees the plans
+  // production will use. Without statistics SQLite picks a different index for
+  // a two-filter query than it picks with them, and a test that seeded without
+  // this would assert the wrong one and pass.
+  await env.DB.batch([...SEARCH_REBUILD, ...SEED_ANALYZE].map((sql) => env.DB.prepare(sql)));
 }
 
 /** The haversine the app uses, kept here so tests assert against an independent copy. */

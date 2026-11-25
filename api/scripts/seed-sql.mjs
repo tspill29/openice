@@ -54,6 +54,24 @@ export const SEARCH_REBUILD = [
 ];
 
 /**
+ * Rebuild the query planner's statistics, last of all.
+ *
+ * `rink` has four candidate indexes for the browse filters (migration 0007) and
+ * SQLite picks between them by guessing unless sqlite_stat1 says otherwise. With
+ * no statistics it guessed wrong on every two-filter query measured: `kind=rink`
+ * with `lights=1` drove from lights, read every lit rink and returned none.
+ *
+ * It belongs in the seed rather than only in the migration because this script
+ * rewrites the whole table on every release, and statistics taken when the
+ * directory held 521 rinks describe a table that no longer exists. 11 ms at
+ * 20,000 rinks.
+ *
+ * Exported for the same reason as SEARCH_REBUILD: the tests seed the way a
+ * release does, so a plan test sees the plans production will use.
+ */
+export const SEED_ANALYZE = ['ANALYZE;'];
+
+/**
  * One statement per rink, then one to remove whatever is no longer in the
  * dataset. Nothing here grows with the size of the dataset: the longest
  * statement is a single rink's upsert, whatever the rink count.
@@ -97,6 +115,9 @@ ON CONFLICT (id) DO UPDATE SET
   // After the delete, so the index is built from what survived it rather than
   // carrying rinks that are no longer in the table.
   statements.push(...SEARCH_REBUILD);
+
+  // Last, so the statistics describe the table and the index as they now are.
+  statements.push(...SEED_ANALYZE);
   return statements;
 }
 

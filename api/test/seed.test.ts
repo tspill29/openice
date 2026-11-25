@@ -75,6 +75,44 @@ describe('seeding the rink table', () => {
     expect(await indexed()).toEqual(['Aardvark Oval']);
   });
 
+  // The seed rewrites the whole table, so statistics taken when the directory
+  // held 521 rinks describe a table that no longer exists. Without them SQLite
+  // guesses between the four filter indexes in migration 0007 and guessed wrong
+  // on every two-filter query measured -- a plan regression with no symptom
+  // except the bill, which is why it is asserted here rather than left to the
+  // release to get right.
+  it('leaves the planner statistics describing the table it just wrote', async () => {
+    await apply(
+      [rink('a'), rink('b'), rink('c', { pickup: true })],
+      '2026-04-01T00:00:00.000Z',
+    );
+
+    const stats = async () => {
+      const { results } = await env.DB.prepare(
+        "SELECT idx, stat FROM sqlite_stat1 WHERE tbl = 'rink' ORDER BY idx",
+      ).all<{ idx: string; stat: string }>();
+      return results ?? [];
+    };
+
+    // The first number in `stat` is the row count SQLite plans against.
+    const rows = async (idx: string) =>
+      Number((await stats()).find((r) => r.idx === idx)?.stat.split(' ')[0]);
+
+    for (const idx of ['rink_kind_name_idx', 'rink_cost_name_idx', 'rink_lights_name_idx']) {
+      expect(await rows(idx), idx).toBe(3);
+    }
+
+    // rink_pickup_name_idx is partial, and says so: one of the three rinks has
+    // pickup confirmed, and the index counts that one. An index that had lost
+    // its WHERE clause would say 3 here while still answering every query
+    // correctly, which is the whole reason to look at the number.
+    expect(await rows('rink_pickup_name_idx')).toBe(1);
+
+    // And they follow the table down, rather than describing the old size.
+    await apply([rink('a')], '2026-04-02T00:00:00.000Z');
+    expect(await rows('rink_kind_name_idx')).toBe(1);
+  });
+
   it('takes the reports of a removed rink with it, and leaves the others alone', async () => {
     await apply([rink('keep'), rink('drop')], '2026-02-01T00:00:00.000Z');
     for (const id of ['keep', 'drop']) {
