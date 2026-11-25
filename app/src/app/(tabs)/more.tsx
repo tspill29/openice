@@ -1,4 +1,4 @@
-import { useCallback, useState } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import { Linking, Pressable, StyleSheet, Text, View } from 'react-native';
 import { Link } from 'expo-router';
 import * as WebBrowser from 'expo-web-browser';
@@ -19,9 +19,16 @@ const CHECK_RESULT: Record<RefreshOutcome, string> = {
 
 export default function MoreScreen() {
   const { rinks, etag, generated, source } = useDataset();
-  const regions = regionSummary(rinks);
   const [checking, setChecking] = useState(false);
   const [result, setResult] = useState<RefreshOutcome | null>(null);
+
+  // Memoised because it walks the whole directory and this screen re-renders
+  // for reasons that have nothing to do with it: one tap on "check for
+  // updates" sets `checking` and `result` and costs two or three renders.
+  // 0.27 ms a render today and 2.27 ms at 20,000 rinks -- small, and the only
+  // screen left that recomputed over the dataset on every render while every
+  // other one memoised.
+  const regions = useMemo(() => regionSummary(rinks), [rinks]);
 
   // The app checks for itself every few hours. This is for the skater who knows
   // a rink went in last week and wants it now, and for us when a release needs
