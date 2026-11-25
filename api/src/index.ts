@@ -543,23 +543,58 @@ function etagMatches(header: string | null, tag: string): boolean {
 }
 
 /**
+ * Is the copy the client already has at least as new as ours?
+ *
+ * `If-Modified-Since` is the right question for this resource and the etag is
+ * not. An etag answers "is yours identical to mine"; a mismatch means download,
+ * whichever way round the two copies are. But production is seeded by
+ * `npm run release` while the hourly builder only commits, so our snapshot is
+ * routinely OLDER than the one in the app's build -- for days at a time -- and
+ * on an etag mismatch the app downloaded the whole thing, unpacked it,
+ * discovered it was stale by the `generated` stamp, and threw it away. Every
+ * six hours, per phone, for nothing.
+ *
+ * HTTP-date has one-second resolution, so our stamp is floored before the
+ * comparison. The cost of that is one missed update if two snapshots are ever
+ * built inside the same second, which takes a release in the same second as
+ * another release; the builder runs hourly and releases are a command somebody
+ * types.
+ */
+function notNewerThan(header: string | null): boolean {
+  if (!header) return false;
+  const theirs = Date.parse(header);
+  if (Number.isNaN(theirs)) return false;
+  const ours = Date.parse(snapshot.generated);
+  if (Number.isNaN(ours)) return false;
+  return Math.floor(ours / 1000) * 1000 <= theirs;
+}
+
+/**
  * The whole dataset, streamed from R2.
  *
- * The etag comes from the meta compiled into the Worker, so a conditional
- * request is answered without touching R2 at all — which is most requests,
- * since the dataset changes a few times a day at most. Over the wire the body
- * is about 80 KB gzipped against 552 KB plain, so the 304 saves a client its
- * data and saves us an R2 read.
+ * Both conditional forms are answered from the meta compiled into the Worker,
+ * without touching R2 at all -- which is most requests, since the dataset
+ * changes a few times a day at most. Over the wire the body is about 80 KB
+ * gzipped against 552 KB plain, so a 304 saves a client its data and saves us
+ * an R2 read.
+ *
+ * `If-None-Match` wins when both are sent, because RFC 9110 13.1.3 says a
+ * recipient must ignore `If-Modified-Since` in that case. Our own client
+ * therefore sends only `If-Modified-Since`: see app/src/lib/api.ts.
  */
 async function getSnapshot(request: Request, env: Env): Promise<Response> {
   const tag = `"${snapshot.etag}"`;
-  if (etagMatches(request.headers.get('If-None-Match'), tag)) {
-    // Repeat the caching headers a 200 would have carried, as a 304 should.
-    return new Response(null, {
-      status: 304,
-      headers: { etag: tag, 'cache-control': 'public, max-age=3600' },
-    });
-  }
+  // Repeat on the 304 the caching headers a 200 would have carried, as a 304
+  // should, so an intermediary's stored response stays usable.
+  const caching: Record<string, string> = {
+    etag: tag,
+    'last-modified': new Date(snapshot.generated).toUTCString(),
+    'cache-control': 'public, max-age=3600',
+  };
+
+  const inm = request.headers.get('If-None-Match');
+  const fresh = inm !== null ? etagMatches(inm, tag) : notNewerThan(request.headers.get('If-Modified-Since'));
+  if (fresh) return new Response(null, { status: 304, headers: caching });
 
   const object = await env.DATA.get(SNAPSHOT_KEY);
   if (!object) {
@@ -570,11 +605,7 @@ async function getSnapshot(request: Request, env: Env): Promise<Response> {
   }
 
   return new Response(object.body, {
-    headers: {
-      'content-type': 'application/json; charset=utf-8',
-      etag: tag,
-      'cache-control': 'public, max-age=3600',
-    },
+    headers: { 'content-type': 'application/json; charset=utf-8', ...caching },
   });
 }
 

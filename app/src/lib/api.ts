@@ -64,7 +64,7 @@ export type SnapshotResult =
   | { kind: 'error' };
 
 /**
- * The whole dataset, conditional on the copy the phone already holds.
+ * The whole dataset, but only if it is newer than the copy the phone holds.
  *
  * Deliberately not routed through `request` above. This body is half a megabyte
  * today and megabytes later, so it needs its own timeout; a 304 -- which is the
@@ -72,23 +72,39 @@ export type SnapshotResult =
  * body for that function to parse; and the text is kept as it arrived so
  * `data/cache.ts` can write the exact bytes to disk without re-serialising them.
  *
- * The quotes around the etag are not decoration. The Worker compares against a
- * quoted tag — strong or weak, both match since it does the comparison RFC 9110
- * specifies — and an unquoted one never matches, so every check would download
- * the lot. Verified against production, not only in a test.
+ * `If-Modified-Since` rather than `If-None-Match`, which is the unusual choice
+ * here and the deliberate one. An etag mismatch only says the two copies
+ * differ, and ours is often the newer: production is seeded by `npm run
+ * release` while the hourly builder only commits, so the Worker legitimately
+ * sits behind the app's bundle for days. On a mismatch we downloaded the lot,
+ * unpacked it, found it stale by the `generated` stamp and dropped it -- every
+ * six hours, for nothing. The stamp subsumes the etag anyway, because
+ * `scripts/snapshot.mjs` only moves `generated` when the content hash moves, so
+ * an equal stamp means equal content.
  *
- * The tag is rebuilt from the `etag` field inside the snapshot rather than kept
- * from the response header, because we need one before the first request has
- * ever happened: the bundled copy carries its own.
+ * Both are never sent together: RFC 9110 13.1.3 requires a server to ignore
+ * `If-Modified-Since` when `If-None-Match` is present, which would put us back
+ * on the etag.
+ *
+ * The date is formatted from the `generated` field inside the snapshot rather
+ * than kept from a response header, because we need one before the first
+ * request has ever happened: the bundled copy carries its own stamp.
  */
-export async function fetchSnapshot(etag: string): Promise<SnapshotResult> {
+export async function fetchSnapshot(generated: string): Promise<SnapshotResult> {
+  const since = new Date(generated);
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), config.snapshotTimeoutMs);
 
   try {
     const res = await fetch(`${config.apiBase}/v1/snapshot`, {
       signal: controller.signal,
-      headers: { accept: 'application/json', 'if-none-match': `"${etag}"` },
+      headers: {
+        accept: 'application/json',
+        // A stamp we cannot format is no condition at all: ask for the body and
+        // let the dataset's own check decide. `datasetFrom` refuses a snapshot
+        // whose stamp is not a date, so this is belt and braces.
+        ...(Number.isNaN(since.getTime()) ? {} : { 'if-modified-since': since.toUTCString() }),
+      },
     });
 
     if (res.status === 304) return { kind: 'unchanged' };

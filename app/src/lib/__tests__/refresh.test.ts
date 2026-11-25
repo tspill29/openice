@@ -190,19 +190,44 @@ describe('a snapshot off the network', () => {
     expect(api.getDataset().source).toBe('bundled');
   });
 
-  it('asks conditionally, with the etag quoted the way the Worker expects', async () => {
-    // An unquoted tag never matches, so every check would download the whole
-    // dataset and the 304 would be dead code.
+  it('asks for anything newer than the copy it holds, and asks that way only', async () => {
+    // An etag mismatch does not say which copy is newer, and ours is often the
+    // newer one -- so the condition is the build stamp. Sending If-None-Match
+    // as well would put us back on the etag, because RFC 9110 13.1.3 makes a
+    // server ignore If-Modified-Since when both arrive.
     const api = load();
     const fetchMock = serve(reply(304));
 
     await expect(api.refreshDataset()).resolves.toBe('unchanged');
 
     const [url, init] = fetchMock.mock.calls[0] as [string, RequestInit];
+    const headers = init.headers as Record<string, string>;
     expect(url).toMatch(/\/v1\/snapshot$/);
-    expect((init.headers as Record<string, string>)['if-none-match']).toBe(
-      `"${api.getDataset().etag}"`,
-    );
+    expect(headers['if-modified-since']).toBe(new Date(api.getDataset().generated).toUTCString());
+    expect(headers['if-none-match']).toBeUndefined();
+  });
+
+  it('does not unpack a body that is not newer, however it got here', async () => {
+    // The Worker answers 304 to anything not newer, so this is a cache in
+    // between or a Worker older than its own header. Unpacking a snapshot to
+    // find out it is stale costs the whole dataset.
+    const api = load();
+    const before = api.getDataset();
+    serve(reply(200, snapshot(EARLIER)));
+
+    await expect(api.refreshDataset()).resolves.toBe('unchanged');
+    expect(api.getDataset()).toBe(before);
+  });
+
+  it('refuses a stamp that is not a date, so the request header stays valid', async () => {
+    // Refused, not "nothing new": a stamp we cannot format is a broken answer,
+    // and the cheap stamp check deliberately leaves that judgement to
+    // `datasetFrom` rather than reporting it as no news.
+    const api = load();
+    serve(reply(200, { ...snapshot(LATER), generated: 'whenever' }));
+
+    await expect(api.refreshDataset()).resolves.toBe('rejected');
+    expect(api.getDataset().source).toBe('bundled');
   });
 
   it('leaves the dataset alone when there is no signal', async () => {

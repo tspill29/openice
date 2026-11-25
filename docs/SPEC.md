@@ -188,9 +188,9 @@ v1 ships outside the EU.
 2. **Offline works, and does not stand still.** The snapshot ships in the
    build, so a rink detail page renders with no network on the day the app is
    installed — that copy is the floor and is never discarded. It also refreshes:
-   the app asks `GET /v1/snapshot` every few hours, conditional on the etag it
-   holds, and adopts the answer only if the snapshot's `generated` stamp is
-   later than the copy on screen. Ordering by the stamp and not by "newest
+   the app asks `GET /v1/snapshot` every few hours under `If-Modified-Since`,
+   carrying the `generated` stamp of the copy on screen, and adopts an answer
+   only if its own stamp is later. Ordering by the stamp and not by "newest
    download" is the point: production is seeded by `npm run release` while the
    hourly builder only commits, so production has sat behind the bundle for
    days, and adopting it would have deleted rinks off a skater's map. A fetched

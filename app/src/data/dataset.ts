@@ -85,7 +85,10 @@ export function datasetFrom(value: unknown, source: DatasetSource): Dataset | nu
   if (raw.version !== 1 && raw.version !== 2 && raw.version !== 3) return null;
   if (typeof raw.etag !== 'string' || !raw.etag) return null;
   // No stamp, no order, no adoption. See the note at the top of this file.
-  if (typeof raw.generated !== 'string' || !raw.generated) return null;
+  // It must parse as a date, not merely be a non-empty string: the refresh
+  // request asks the Worker for anything newer than this value, and a stamp
+  // that is not a date cannot be asked about.
+  if (typeof raw.generated !== 'string' || Number.isNaN(Date.parse(raw.generated))) return null;
   if (typeof raw.count !== 'number' || raw.count < 1) return null;
   if (!Array.isArray(raw.regions) || raw.regions.some((r) => typeof r !== 'string')) return null;
   if (!Array.isArray(raw.rinks) || raw.rinks.length !== raw.count) return null;
@@ -151,7 +154,31 @@ function adopt(candidate: Dataset): boolean {
   return true;
 }
 
+/**
+ * Can we tell, from the stamp alone, that this candidate is not newer?
+ *
+ * `datasetFrom` unpacks, sorts, indexes and validates before `adopt` ever gets
+ * to compare stamps, so when the answer was going to be no we did all of that
+ * for nothing: 3 ms today, 147 ms at 20,000 rinks. And no is not the unusual
+ * case. A cached snapshot is older than the build after every App Store update,
+ * and the Worker is older than the build for days at a time, because production
+ * is seeded by `npm run release` while the hourly builder only commits. So the
+ * cheap half of the comparison goes first.
+ *
+ * It answers only for a candidate that carries a stamp. One that does not is
+ * not old, it is broken, and the caller should hear that from `datasetFrom`
+ * rather than be told there is nothing new -- the difference is what the More
+ * screen says to a skater when the Worker starts serving something wrong.
+ *
+ * Same string comparison as `adopt`, for the reason given there.
+ */
+function notNewer(value: unknown): boolean {
+  const stamp = (value as { generated?: unknown } | null | undefined)?.generated;
+  return typeof stamp === 'string' && stamp <= current.generated;
+}
+
 export type RefreshOutcome =
+
   /** 304, or an answer no newer than what we hold. */
   | 'unchanged'
   /** A newer dataset is now on screen. */
@@ -177,12 +204,17 @@ export function refreshDataset(): Promise<RefreshOutcome> {
 }
 
 async function run(): Promise<RefreshOutcome> {
-  const result = await fetchSnapshot(current.etag);
+  const result = await fetchSnapshot(current.generated);
   if (result.kind === 'error') return 'offline';
 
   // We did reach the Worker, so the clock starts again whatever it answered.
   await stampChecked();
   if (result.kind === 'unchanged') return 'unchanged';
+
+  // The Worker answers 304 to anything not newer, so a body here is normally
+  // newer and this costs a property read. It is here for the bodies that come
+  // from somewhere else: a cache in between, or a Worker older than the header.
+  if (notNewer(result.body)) return 'unchanged';
 
   const candidate = datasetFrom(result.body, 'fetched');
   if (!candidate) return 'rejected';
@@ -200,30 +232,34 @@ async function run(): Promise<RefreshOutcome> {
  * and a failure is silent by design -- a skater with no signal should see the
  * directory, not an error about our not having been able to improve it.
  *
- * It does cost something, and the cost scales badly. A cached snapshot means
- * the dataset is unpacked twice on a cold start: the bundle at import, and then
- * this copy, with the bundle's work thrown away. Measured on desktop V8 against
- * the real dataset and against a grown one:
+ * What is left of the cost is the bundle's own unpack, which a launch that goes
+ * on to adopt a cached snapshot did for nothing. Measured on desktop V8 against
+ * the real dataset and a grown one, median of 7:
  *
- *            bundle only   added here   of which JSON.parse
- *      521       2.9 ms       2.5 ms          2.4 ms
- *    5,000      27.3 ms      32.2 ms         20.4 ms
- *   20,000     126.3 ms     156.0 ms        107.0 ms
+ *                             521      20,000
+ *   bundle + cached copy     5.4 ms    248.2 ms   what a launch costs now
+ *   the cached copy alone    3.1 ms    146.6 ms   if the bundle were skipped
+ *   the bundle's share       1.7 ms    114.1 ms   of which ~48 ms is the parse
  *
- * So it is free today and roughly doubles cold start at the size the builder is
- * aimed at -- call it 600-800 ms of blocked JS thread on a phone, after the
- * first screen rather than before it, which means a freeze mid-scroll instead
- * of a slow launch. Deliberately not optimised now: the dominant term is
- * parsing a 21 MB plain file, so the fixes are to cache the packed form (which
- * means a second copy of the packer in the app) or to stop holding the whole
- * country at once. Both are the same answer `./rinks.ts` gives about the bundle
- * size, and neither is worth doing at 521 rinks. Revisit when the dataset
- * passes a few thousand.
+ * Skipping it is not free, and the reason is the order things happen in: the
+ * first render reads the dataset before `startDataset` has finished reading the
+ * disk, so something has to be on screen by then. Doing it properly means
+ * `File.textSync()` at module init, or holding the splash until the read
+ * resolves -- either of which puts the cache's ~147 ms in FRONT of first paint
+ * instead of behind it. That is a trade between a slow launch and a freeze
+ * mid-scroll, not a saving, so it is a decision for when the dataset is big
+ * enough to make one of them hurt.
+ *
+ * Caching the packed form instead of the plain one, which an earlier note here
+ * proposed, is a dead end: measured, it makes a launch WORSE (270 ms against
+ * 248 at 20,000), because rehydrating the pooled form twice costs more than
+ * parsing plain JSON once. The 21 MB cache file would become 9.8 MB, which is
+ * the only thing it buys.
  */
 export async function startDataset(): Promise<void> {
   const stored = await readCachedSnapshot();
   if (stored) {
-    const cached = datasetFrom(stored, 'cached');
+    const cached = notNewer(stored) ? null : datasetFrom(stored, 'cached');
     // Refused means older than the build, or damaged. Either way it is dead
     // weight -- megabytes of it, eventually -- so it goes.
     if (!cached || !adopt(cached)) await dropCachedSnapshot();

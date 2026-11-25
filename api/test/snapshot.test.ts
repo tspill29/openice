@@ -19,10 +19,15 @@ describe('GET /v1/snapshot', () => {
     // build time. It must not be invented per request, or a conditional request
     // could never match.
     let etag: string;
+    let generated: string;
 
     beforeEach(async () => {
-      const health = await (await SELF.fetch('https://t/v1/health')).json() as { etag: string };
+      const health = await (await SELF.fetch('https://t/v1/health')).json() as {
+        etag: string;
+        generated: string;
+      };
       etag = health.etag;
+      generated = health.generated;
       await env.DATA.put(KEY, JSON.stringify({ version: 3, etag, count: 2, regions: ['US-MN'], rinks: [] }));
     });
 
@@ -100,6 +105,72 @@ describe('GET /v1/snapshot', () => {
         headers: { 'If-None-Match': `"${etag}"` },
       });
       expect(res.status).toBe(304);
+    });
+
+    // The condition our own client sends. An etag only says the two copies
+    // differ; this says which is newer, and ours is routinely the older one --
+    // production is seeded by `npm run release` while the builder only commits.
+    describe('If-Modified-Since, which is how the app asks', () => {
+      const httpDate = (iso: string) => new Date(iso).toUTCString();
+
+      it('states when the dataset was built, as Last-Modified', async () => {
+        const res = await SELF.fetch('https://t/v1/snapshot');
+        expect(res.headers.get('last-modified')).toBe(httpDate(generated));
+      });
+
+      it('returns 304 when the client already has this build', async () => {
+        const res = await SELF.fetch('https://t/v1/snapshot', {
+          headers: { 'If-Modified-Since': httpDate(generated) },
+        });
+        expect(res.status).toBe(304);
+        expect(res.headers.get('last-modified')).toBe(httpDate(generated));
+        expect(res.headers.get('cache-control')).toBe('public, max-age=3600');
+      });
+
+      it('returns 304 when the client has a NEWER build than ours', async () => {
+        // This is the case the etag could not answer and the reason for all of
+        // it: the app's bundle gets ahead of production, and sending it 552 KB
+        // it is going to throw away is pure waste on both sides.
+        const ahead = httpDate(new Date(Date.parse(generated) + 86_400_000).toISOString());
+        const res = await SELF.fetch('https://t/v1/snapshot', {
+          headers: { 'If-Modified-Since': ahead },
+        });
+        expect(res.status).toBe(304);
+      });
+
+      it('returns the body when the client is behind', async () => {
+        const behind = httpDate(new Date(Date.parse(generated) - 86_400_000).toISOString());
+        const res = await SELF.fetch('https://t/v1/snapshot', {
+          headers: { 'If-Modified-Since': behind },
+        });
+        expect(res.status).toBe(200);
+        expect((await res.text()).length).toBeGreaterThan(0);
+      });
+
+      it('returns the body for a date it cannot parse', async () => {
+        const res = await SELF.fetch('https://t/v1/snapshot', {
+          headers: { 'If-Modified-Since': 'whenever' },
+        });
+        expect(res.status).toBe(200);
+      });
+
+      it('answers 304 without reading R2', async () => {
+        await env.DATA.delete(KEY);
+        const res = await SELF.fetch('https://t/v1/snapshot', {
+          headers: { 'If-Modified-Since': httpDate(generated) },
+        });
+        expect(res.status).toBe(304);
+      });
+
+      it('is ignored when If-None-Match is also sent, as RFC 9110 13.1.3 requires', async () => {
+        // Which is exactly why the app sends one and not both. A stale tag with
+        // a future date must serve the body, not 304 on the date.
+        const ahead = httpDate(new Date(Date.parse(generated) + 86_400_000).toISOString());
+        const res = await SELF.fetch('https://t/v1/snapshot', {
+          headers: { 'If-None-Match': '"something-else"', 'If-Modified-Since': ahead },
+        });
+        expect(res.status).toBe(200);
+      });
     });
   });
 });

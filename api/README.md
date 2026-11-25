@@ -94,8 +94,8 @@ was 94% of a 450 KB upload — on the way to a national dataset that would have
 passed Cloudflare's 3 MB gzipped limit and made every cold start parse the lot.
 The Worker now carries `src/snapshot-meta.json` instead: the count, the regions
 and the etag, about 400 bytes. So `/` and `/v1/health` still answer without a
-round trip, and a conditional request with a matching `If-None-Match` is
-answered 304 without touching R2.
+round trip, and a conditional request — `If-None-Match` from a general client,
+`If-Modified-Since` from our app — is answered 304 without touching R2.
 
 Two buckets, deliberately: `openice-photos` for user photos and `openice-data`
 for the dataset. The nightly cron deletes any photo it cannot tie to a visible
@@ -107,7 +107,7 @@ condition report, and a shared bucket would mean it deleted the dataset.
 npm test
 ```
 
-82 tests, run inside workerd with real D1 and R2 bindings rather than stubs
+89 tests, run inside workerd with real D1 and R2 bindings rather than stubs
 (`@cloudflare/vitest-plugin`). That is deliberate: the two things that have
 actually bitten this Worker were SQL that local SQLite accepts and remote D1
 rejects, and an R2 object that was not there. A mock has an opinion about
@@ -120,7 +120,7 @@ something in it broke or could break silently:
 
 | Group | The failure it is there to catch |
 |-------|----------------------------------|
-| `snapshot` | A deploy with no R2 object behind it (503), the 304 that must not need R2 at all, and the `If-None-Match` forms a real client sends — Cloudflare hands out a *weak* tag once it compresses the body, and comparing against our strong one meant only our own app ever got a 304 |
+| `snapshot` | A deploy with no R2 object behind it (503), the 304 that must not need R2 at all, and both conditional forms. Cloudflare hands out a *weak* tag once it compresses the body, so comparing against our strong one meant only our own app ever got a 304; and `If-Modified-Since` has to answer 304 when the client is *ahead* of us, which is the case an etag cannot express |
 | `rinks` | The SQL distance: true distance, ordering, radius, and the bind order under every filter |
 | `moderation` | A flagged report that stays readable, or a hidden report whose photo still serves |
 | `writes` | A write with no device id, a rating outside 1–5, a submission under terms we never showed |
@@ -139,7 +139,7 @@ fails if it has gone stale. Rerun it after changing a binding.
 | Method | Path                       | Notes |
 |--------|----------------------------|-------|
 | GET    | `/v1/health`               | |
-| GET    | `/v1/snapshot`             | whole dataset + `ETag`, streamed from R2. The app bundles its own copy and refreshes from here every few hours, conditional on the etag it holds, so the usual answer is a 304 |
+| GET    | `/v1/snapshot`             | whole dataset + `ETag` and `Last-Modified`, streamed from R2. The app bundles its own copy and refreshes from here every few hours under `If-Modified-Since`, so the usual answer is a 304 — including when our copy is the older one |
 | GET    | `/v1/rinks`                | `?near=lat,lon&radius=&region=&kind=&cost=&q=&pickup=1&lights=1&limit=` |
 | GET    | `/v1/rinks/:id`            | rink + recent reports + rating summary |
 | GET    | `/v1/rinks/:id/conditions` | |
