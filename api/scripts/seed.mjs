@@ -1,19 +1,22 @@
-// Loads api/src/snapshot.json into the D1 `rink` table.
+// Loads the built snapshot into the D1 `rink` table.
 //
-// The table is a cache: this deletes rinks that have left the dataset and
-// upserts the rest, so running it twice is the same as running it once.
+// The table is a cache: this upserts every rink in the dataset and deletes
+// whatever is left over, so running it twice is the same as running it once.
 // Condition reports, ratings and submissions are never touched.
 //
 //   node scripts/seed.mjs --local    # the wrangler dev database
 //   node scripts/seed.mjs --remote   # the real one
 //
 // Emits SQL and pipes it through `wrangler d1 execute`, which is the only way to
-// load a few hundred rows without a request per row.
+// load a few hundred rows without a request per row. The statements themselves
+// are built in scripts/seed-sql.mjs, which is where the reasoning about D1's
+// statement-length limit lives and what api/test/seed.test.ts exercises.
 import { existsSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { resolve, dirname, join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
+import { seedSql } from './seed-sql.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, '..');
@@ -38,34 +41,14 @@ Run \`npm run snapshot\` at the repo root first; it builds this file.`,
   process.exit(2);
 }
 const snapshot = JSON.parse(readFileSync(snapshotPath, 'utf8'));
-const q = (v) => (v === null || v === undefined ? 'NULL' : `'${String(v).replace(/'/g, "''")}'`);
-const b = (v) => (v === undefined || v === null ? 'NULL' : v ? 1 : 0);
 
-// No BEGIN/COMMIT: remote D1 rejects SQL transaction statements outright, and
-// it does not need them -- `d1 execute --file` sends the statements as one batch,
-// which D1 already applies atomically.
-const lines = [];
-
-// Anything no longer in the dataset goes. ON DELETE CASCADE takes its reports
-// and ratings with it, which is what we want — the rink isn't there any more.
-const ids = snapshot.rinks.map((r) => q(r.id)).join(', ');
-lines.push(`DELETE FROM rink WHERE id NOT IN (${ids || "''"});`);
-
-for (const r of snapshot.rinks) {
-  lines.push(
-    `INSERT INTO rink (id, name, kind, lat, lon, city, region, country, timezone, doc, status, pickup, stick_and_puck, lights, cost, updated_at)
-VALUES (${q(r.id)}, ${q(r.name)}, ${q(r.kind)}, ${r.lat}, ${r.lon}, ${q(r.city)}, ${q(r.region)}, ${q(r.country)}, ${q(r.timezone)}, ${q(JSON.stringify(r))}, ${q(r.status)}, ${b(r.pickup)}, ${b(r.stick_and_puck)}, ${b(r.lights)}, ${q(r.cost)}, datetime('now'))
-ON CONFLICT (id) DO UPDATE SET
-  name = excluded.name, kind = excluded.kind, lat = excluded.lat, lon = excluded.lon,
-  city = excluded.city, region = excluded.region, country = excluded.country,
-  timezone = excluded.timezone, doc = excluded.doc, status = excluded.status,
-  pickup = excluded.pickup, stick_and_puck = excluded.stick_and_puck,
-  lights = excluded.lights, cost = excluded.cost, updated_at = excluded.updated_at;`,
-  );
-}
+// One stamp for the whole run: every upsert writes it and the delete keeps only
+// what carries it. See scripts/seed-sql.mjs.
+const stamp = new Date().toISOString();
+const sql = seedSql(snapshot.rinks, stamp);
 
 const file = join(mkdtempSync(join(tmpdir(), 'openice-seed-')), 'seed.sql');
-writeFileSync(file, lines.join('\n') + '\n');
+writeFileSync(file, sql);
 
 console.log(`seeding ${snapshot.rinks.length} rinks (etag ${snapshot.etag}) into ${remote ? 'remote' : 'local'} D1…`);
 

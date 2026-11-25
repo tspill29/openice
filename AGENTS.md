@@ -88,6 +88,7 @@ cd api; npm run typecheck; if ($?) { npm test }
 | `scripts/records-co.mjs`    | Colorado's records (predates the per-region layout) |
 | `scripts/boxes.mjs`         | where each region is, for bounded geocoding |
 | `scripts/seed.mjs`          | geocode + emit every `data/rinks/*.json` |
+| `api/scripts/seed-sql.mjs`  | the SQL that loads the snapshot into D1, and D1's statement limit |
 | `scripts/validate.mjs`      | schema + the rules a schema can't say |
 | `scripts/snapshot.mjs`      | merge regions into the app bundle and the Worker |
 | `api/src/index.ts`          | the whole Worker |

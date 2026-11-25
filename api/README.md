@@ -25,6 +25,13 @@ Remote D1 refuses `BEGIN TRANSACTION` and `COMMIT`, which is why `scripts/seed.m
 emits neither — a file given to `d1 execute` is applied as one atomic batch anyway.
 Local SQLite accepts them, so this is a difference only the remote run shows.
 
+D1 also refuses any single statement over 100,000 bytes, which the seed used to
+walk into: its `DELETE` named every surviving id as a literal, 31 bytes a rink,
+so a release would have started failing at about 3,200 rinks. The statements now
+come from `scripts/seed-sql.mjs`, where nothing grows with the dataset — every
+upsert writes one run stamp into `updated_at` and the delete keeps only the rows
+carrying it — and that file checks the limit rather than trusting it.
+
 ## Day to day
 
 ```powershell
@@ -49,8 +56,9 @@ npm run migrate:remote
 `migrations/` is append-only and every statement is `IF NOT EXISTS` or
 `IF EXISTS`, so re-running is safe. `wrangler d1 migrations list openice --remote`
 says what production actually has. Seeding never drops the `rink` table — it is
-a `DELETE` of rinks no longer in the dataset plus an upsert of the rest — so
-indexes survive every release.
+an upsert of every rink in the dataset plus a `DELETE` of whatever this run did
+not stamp — so indexes survive every release. The delete runs last, and it is
+the reason an empty snapshot is refused outright rather than emptying the table.
 
 ## Releasing
 
@@ -107,7 +115,7 @@ condition report, and a shared bucket would mean it deleted the dataset.
 npm test
 ```
 
-89 tests, run inside workerd with real D1 and R2 bindings rather than stubs
+95 tests, run inside workerd with real D1 and R2 bindings rather than stubs
 (`@cloudflare/vitest-plugin`). That is deliberate: the two things that have
 actually bitten this Worker were SQL that local SQLite accepts and remote D1
 rejects, and an R2 object that was not there. A mock has an opinion about
@@ -124,6 +132,7 @@ something in it broke or could break silently:
 | `rinks` | The SQL distance: true distance, ordering, radius, and the bind order under every filter |
 | `moderation` | A flagged report that stays readable, or a hidden report whose photo still serves |
 | `writes` | A write with no device id, a rating outside 1–5, a submission under terms we never showed |
+| `seed` | `scripts/seed-sql.mjs` against real D1: a second run that drops a rink and cascades its reports, the refusal of an empty dataset, and the statement that must not grow with the rink count |
 | `routing` | A wrong method answering 200, and the nightly sweep deleting the dataset |
 
 Storage is shared within a test file — this plugin version has no per-test reset

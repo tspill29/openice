@@ -1,0 +1,19 @@
+// Types for seed-sql.mjs, which stays plain JavaScript because seed.mjs runs
+// under bare node with no build step. This exists so api/test/seed.test.ts --
+// which runs under TypeScript in workerd -- can import it and be checked.
+//
+// The snapshot's rinks are `unknown` on purpose: these functions stringify
+// whatever fields a rink has into `doc`, and narrowing them here would be a
+// second copy of the dataset's shape, which data/SCHEMA.md already owns.
+
+/** Cloudflare's documented maximum SQL statement length, in bytes. */
+export const D1_MAX_STATEMENT_BYTES: number;
+
+/** One upsert per rink, then the delete that removes whatever this run did not stamp. */
+export function seedStatements(
+  rinks: readonly Record<string, unknown>[],
+  stamp: string,
+): string[];
+
+/** The same statements as one file, with D1's statement limit enforced. */
+export function seedSql(rinks: readonly Record<string, unknown>[], stamp: string): string;
