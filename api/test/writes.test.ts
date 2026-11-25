@@ -1,4 +1,4 @@
-import { SELF } from 'cloudflare:test';
+import { SELF, env } from 'cloudflare:test';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { device, json, seedRinks } from './helpers';
 
@@ -232,6 +232,113 @@ describe('write budgets', () => {
       (await SELF.fetch(`https://t/v1/rinks/${RINK}/conditions`, json({ ice: 'good' }, dev)))
         .status,
     ).toBe(201);
+  });
+});
+
+// The check, the charge and the write are one batch now -- one round trip
+// instead of three -- so nothing can be decided between them: each statement
+// carries the condition that used to stop it. Which makes these the tests that
+// matter, because a gate that silently stopped working would leave every test
+// above still passing.
+//
+// Two rules, both observable: a 404 must not spend the device's budget, and a
+// 429 must not write.
+describe('a refusal leaves nothing behind', () => {
+  beforeEach(seed);
+
+  const spent = async (dev: string, action: string): Promise<number> => {
+    const row = await env.DB.prepare(
+      'SELECT COALESCE(SUM(n), 0) AS n FROM write_budget WHERE device_id = ? AND action = ?',
+    )
+      .bind(dev, action)
+      .first<{ n: number }>();
+    return row?.n ?? 0;
+  };
+
+  const reports = async (): Promise<number> => {
+    const row = await env.DB.prepare('SELECT COUNT(*) AS n FROM condition_report').first<{ n: number }>();
+    return row?.n ?? 0;
+  };
+
+  it('does not charge for a report against a rink that does not exist', async () => {
+    const dev = device();
+    for (let i = 0; i < 3; i += 1) {
+      const res = await SELF.fetch('https://t/v1/rinks/nope/conditions', json({ ice: 'good' }, dev));
+      expect(res.status).toBe(404);
+    }
+    expect(await spent(dev, 'condition')).toBe(0);
+
+    // And the hour is still whole: six real reports, none of them refused.
+    for (let i = 0; i < 6; i += 1) {
+      const res = await SELF.fetch(`https://t/v1/rinks/${RINK}/conditions`, json({ ice: 'good' }, dev));
+      expect(res.status, `report ${i + 1}`).toBe(201);
+    }
+  });
+
+  it('does not charge for a rating against a rink that does not exist', async () => {
+    const dev = device();
+    expect((await SELF.fetch('https://t/v1/rinks/nope/rating', json({ stars: 3 }, dev))).status).toBe(404);
+    expect(await spent(dev, 'rating')).toBe(0);
+  });
+
+  it('does not charge for a correction to a rink that does not exist', async () => {
+    const dev = device();
+    const res = await SELF.fetch(
+      'https://t/v1/submissions',
+      json({ kind: 'edit', rink_id: 'nope', payload: { name: 'x' }, terms_version: '1' }, dev),
+    );
+    expect(res.status).toBe(404);
+    expect(await spent(dev, 'submission')).toBe(0);
+  });
+
+  it('writes nothing once the budget is spent', async () => {
+    const dev = device();
+    for (let i = 0; i < 6; i += 1) {
+      await SELF.fetch(`https://t/v1/rinks/${RINK}/conditions`, json({ ice: 'good' }, dev));
+    }
+    expect(await reports()).toBe(6);
+
+    const over = await SELF.fetch(`https://t/v1/rinks/${RINK}/conditions`, json({ ice: 'rough' }, dev));
+    expect(over.status).toBe(429);
+    // The seventh is refused, so the sixth is still the newest thing there.
+    expect(await reports()).toBe(6);
+    const latest = await env.DB.prepare(
+      'SELECT ice FROM condition_report ORDER BY created_at DESC LIMIT 1',
+    ).first<{ ice: string }>();
+    expect(latest?.ice).toBe('good');
+  });
+
+  it('leaves the rating it already had when the budget is spent', async () => {
+    const dev = device();
+    for (let i = 0; i < 4; i += 1) {
+      await SELF.fetch(`https://t/v1/rinks/${RINK}/rating`, json({ stars: 3 }, dev));
+    }
+    // A rating is an upsert, so a refusal that wrote anyway would overwrite the
+    // one the device had -- the one case where losing the gate changes an
+    // existing row rather than adding one.
+    const over = await SELF.fetch(`https://t/v1/rinks/${RINK}/rating`, json({ stars: 5 }, dev));
+    expect(over.status).toBe(429);
+    const row = await env.DB.prepare('SELECT stars FROM rating WHERE device_id = ?')
+      .bind(dev)
+      .first<{ stars: number }>();
+    expect(row?.stars).toBe(3);
+  });
+
+  it('still charges for a new rink, which has nothing to check', async () => {
+    const dev = device();
+    for (let i = 0; i < 3; i += 1) {
+      const res = await SELF.fetch(
+        'https://t/v1/submissions',
+        json({ kind: 'new', payload: { name: 'Somewhere' }, terms_version: '1' }, dev),
+      );
+      expect(res.status, `submission ${i + 1}`).toBe(201);
+    }
+    expect(await spent(dev, 'submission')).toBe(3);
+    const over = await SELF.fetch(
+      'https://t/v1/submissions',
+      json({ kind: 'new', payload: { name: 'Somewhere' }, terms_version: '1' }, dev),
+    );
+    expect(over.status).toBe(429);
   });
 });
 

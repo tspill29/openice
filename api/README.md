@@ -43,6 +43,18 @@ name order because the endpoint pages by its rowid. `api/migrations/0006_rink_se
 has the measurements and the reasoning; the trade is that a term now matches the
 start of a word and no longer the middle of one.
 
+Every write — a condition report, a rating, a flag, a submission, a photo — used
+to be three round trips: does the thing exist, has this device spent its hourly
+budget, then the write. A D1 round trip from the Worker measures about 40 ms, so
+two thirds of each write was the asking. They are one batch now (two for a
+photo, because the upload has to happen in the middle of it), 15 round trips
+across the five handlers down to six. A batch cannot be abandoned half way, so
+instead of deciding between the statements, each one carries the condition that
+would have stopped it: the charge only applies where the thing exists, and the
+write only where the budget row above it is within the limit. The 404 and the
+429 are raised afterwards from what came back, with nothing left to undo. See
+`checkChargeWrite` in `src/index.ts`.
+
 ## Day to day
 
 ```powershell
@@ -126,7 +138,7 @@ condition report, and a shared bucket would mean it deleted the dataset.
 npm test
 ```
 
-121 tests, run inside workerd with real D1 and R2 bindings rather than stubs
+132 tests, run inside workerd with real D1 and R2 bindings rather than stubs
 (`@cloudflare/vitest-plugin`). That is deliberate: the two things that have
 actually bitten this Worker were SQL that local SQLite accepts and remote D1
 rejects, and an R2 object that was not there. A mock has an opinion about
@@ -141,8 +153,8 @@ something in it broke or could break silently:
 |-------|----------------------------------|
 | `snapshot` | A deploy with no R2 object behind it (503), the 304 that must not need R2 at all, and both conditional forms. Cloudflare hands out a *weak* tag once it compresses the body, so comparing against our strong one meant only our own app ever got a 304; and `If-Modified-Since` has to answer 304 when the client is *ahead* of us, which is the case an etag cannot express |
 | `rinks` | The SQL distance: true distance, ordering, radius, and the bind order under every filter. And search: that FTS5 syntax typed into a search box is text and not a 500, that the plan takes matches from the index without sorting them, and that the index is numbered in name order — which is what makes paging by rowid the same as paging by name, and the one thing a wrong answer would not show |
-| `moderation` | A flagged report that stays readable, or a hidden report whose photo still serves |
-| `writes` | A write with no device id, a rating outside 1–5, a submission under terms we never showed |
+| `moderation` | A flagged report that stays readable, or a hidden report whose photo still serves. A flag refused for budget that hides a report anyway — the worst way to lose that gate, since it hides other people's content on the strength of a request we said no to. And what a photo costs: nothing for bytes we will not take, nothing for somebody else's report, once for the one we stored |
+| `writes` | A write with no device id, a rating outside 1–5, a submission under terms we never showed. And what a refusal leaves behind: the check, the charge and the write are one batch, so each statement carries the condition that used to stop it, and a gate that quietly stopped working would leave every other test here passing. A 404 must cost no budget; a 429 must write nothing, including over a rating the device already had |
 | `seed` | `scripts/seed-sql.mjs` against real D1: a second run that drops a rink and cascades its reports, the refusal of an empty dataset, the statement that must not grow with the rink count, and the search-index rebuild that has to happen after the delete and in name order |
 | `sweep` | The nightly orphaned-photo sweep, driven with a page size of 2 so the pagination is real: it used to take one page of the bucket and stop, which from the 1001st photo on left the rest unsweepable |
 | `routing` | A wrong method answering 200, and the nightly sweep deleting the dataset |

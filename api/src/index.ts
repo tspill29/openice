@@ -151,22 +151,109 @@ function deviceId(request: Request): string {
 }
 
 /**
- * Bump this device's budget for `action` and refuse once it's spent. One row per
- * device per action per hour; old rows are harmless and get swept by the cron.
+ * A SQL predicate and its binds, passed around so the same condition can go on
+ * several statements in one batch without being written out twice.
  */
-async function spendWrite(env: Env, device: string, action: keyof typeof WRITE_LIMITS) {
-  const bucket = new Date().toISOString().slice(0, 13); // YYYY-MM-DDTHH
-  const row = await env.DB.prepare(
-    `INSERT INTO write_budget (device_id, action, bucket, n) VALUES (?, ?, ?, 1)
-     ON CONFLICT (device_id, action, bucket) DO UPDATE SET n = n + 1
-     RETURNING n`,
-  )
-    .bind(device, action, bucket)
-    .first<{ n: number }>();
+type Gate = { sql: string; binds: unknown[] };
 
-  if ((row?.n ?? 1) > WRITE_LIMITS[action]) {
-    throw new HttpError(429, `Too many ${action} writes this hour. Try again later.`);
-  }
+/** A gate for a write that needs nothing to exist first. */
+const ANYTHING: Gate = { sql: '1 = 1', binds: [] };
+
+/** `EXISTS (SELECT 1 FROM ...)`, which is what every one of these checks is. */
+function present(from: string, ...binds: unknown[]): Gate {
+  return { sql: `EXISTS (SELECT 1 FROM ${from})`, binds };
+}
+
+/**
+ * Check, charge and write -- in one round trip.
+ *
+ * Every write here had the same three steps and paid for each of them: does the
+ * thing exist (404), has this device spent its budget for the hour (429), then
+ * the write. A D1 round trip from the Worker measured about 40 ms, so two of
+ * the three were the request. Five handlers did it, 15 round trips between
+ * them; they now make six.
+ *
+ * The order is the part worth being careful about, because it is observable and
+ * it is a limit on abuse:
+ *
+ *   - A 404 must not charge the budget. Posting to a rink that does not exist
+ *     is a client bug or a probe, and either way the device still has its six
+ *     reports for the hour.
+ *   - A 429 must not write.
+ *   - Neither must half-happen.
+ *
+ * A batch cannot be abandoned half way, so instead of deciding between the
+ * statements, every statement carries the condition that would have stopped it.
+ * The charge only inserts `WHERE <required>`, and the writes only insert where
+ * `<required>` holds AND the budget row is within the limit -- and because a
+ * batch is one transaction applied in order, that last clause reads the row the
+ * statement above it just wrote. If the thing is missing, nothing happened at
+ * all; if the budget is spent, the counter moved and nothing else did, which is
+ * exactly what happened when the charge was its own round trip and threw.
+ *
+ * The 404 and 429 are then raised from what came back, after the fact. They
+ * have nothing to undo.
+ *
+ * `writes` is given the full gate so each handler can put it in its own
+ * statement, which is why they are all `INSERT ... SELECT ... WHERE` rather
+ * than `INSERT ... VALUES`: a VALUES insert has nowhere to hang a condition.
+ */
+async function checkChargeWrite(
+  env: Env,
+  device: string,
+  action: keyof typeof WRITE_LIMITS,
+  required: Gate,
+  missing: string,
+  writes: (gate: Gate) => D1PreparedStatement[],
+): Promise<void> {
+  const { charge, gate, refuseIfSpent } = budgetFor(env, device, action, required);
+
+  const [found, charged] = await env.DB.batch([
+    env.DB.prepare(`SELECT (${required.sql}) AS ok`).bind(...required.binds),
+    charge,
+    ...writes(gate),
+  ]);
+
+  if (!(found.results?.[0] as { ok: number } | undefined)?.ok) throw new HttpError(404, missing);
+  refuseIfSpent(charged);
+}
+
+/**
+ * One hour's budget for one device and one action: the statement that charges
+ * it, the gate a write must carry to be allowed, and the refusal.
+ *
+ * Separate from `checkChargeWrite` only because `postPhoto` cannot use that
+ * helper -- it has three ways to say no that a boolean gate cannot tell apart,
+ * so it reads the row itself and charges in the same batch. The rule about what
+ * a spent budget means lives here either way.
+ */
+function budgetFor(env: Env, device: string, action: keyof typeof WRITE_LIMITS, required: Gate) {
+  const bucket = new Date().toISOString().slice(0, 13); // YYYY-MM-DDTHH
+  const limit = WRITE_LIMITS[action];
+  const budget = 'device_id = ? AND action = ? AND bucket = ?';
+
+  return {
+    charge: env.DB
+      .prepare(
+        `INSERT INTO write_budget (device_id, action, bucket, n)
+         SELECT ?, ?, ?, 1 WHERE ${required.sql}
+         ON CONFLICT (device_id, action, bucket) DO UPDATE SET n = n + 1
+         RETURNING n`,
+      )
+      .bind(device, action, bucket, ...required.binds),
+
+    // COALESCE because the charge inserts nothing when `required` fails: no row
+    // means the write is gated out anyway, and 1 keeps this readable.
+    gate: {
+      sql: `${required.sql} AND COALESCE((SELECT n FROM write_budget WHERE ${budget}), 1) <= ?`,
+      binds: [...required.binds, device, action, bucket, limit],
+    } satisfies Gate,
+
+    refuseIfSpent(charged: D1Result): void {
+      const n = (charged.results?.[0] as { n: number } | undefined)?.n ?? 1;
+      if (n > limit) throw new HttpError(429, `Too many ${action} writes this hour. Try again later.`);
+    },
+  };
 }
 
 async function readJson<T>(request: Request): Promise<T> {
@@ -467,30 +554,34 @@ async function flagReport(reportId: string, request: Request, env: Env): Promise
     'reason',
   );
 
-  const exists = await env.DB.prepare('SELECT 1 FROM condition_report WHERE id = ?').bind(reportId).first();
-  if (!exists) throw new HttpError(404, 'No such report');
-
-  await spendWrite(env, device, 'flag');
-
-  // Record the flag and hide the report in one batch. This replaces an
-  // insert, then a count, then a conditional update -- three round trips, and a
-  // race: two flags arriving together could both read a tally of 1 and leave an
-  // offensive report visible at the threshold. A batch is one transaction, so
-  // the count below always includes the insert above it.
-  await env.DB.batch([
-    env.DB
-      .prepare(
-        `INSERT INTO flag (report_id, device_id, reason) VALUES (?, ?, ?)
-         ON CONFLICT (report_id, device_id) DO UPDATE SET reason = excluded.reason`,
-      )
-      .bind(reportId, device, reason),
-    env.DB
-      .prepare(
-        `UPDATE condition_report SET hidden = 1
-          WHERE id = ? AND (SELECT COUNT(*) FROM flag WHERE report_id = ?) >= ?`,
-      )
-      .bind(reportId, reportId, FLAG_THRESHOLD),
-  ]);
+  // Record the flag and hide the report in the same batch as the check and the
+  // charge. The two statements below were already one batch, for a reason that
+  // still holds: two flags arriving together could both read a tally of 1 and
+  // leave an offensive report visible at the threshold, and a batch is one
+  // transaction, so the count in the second always includes the first.
+  await checkChargeWrite(
+    env,
+    device,
+    'flag',
+    present('condition_report WHERE id = ?', reportId),
+    'No such report',
+    (gate) => [
+      env.DB
+        .prepare(
+          `INSERT INTO flag (report_id, device_id, reason)
+           SELECT ?, ?, ? WHERE ${gate.sql}
+           ON CONFLICT (report_id, device_id) DO UPDATE SET reason = excluded.reason`,
+        )
+        .bind(reportId, device, reason, ...gate.binds),
+      // Gated too: a flag we refused must not be the one that hides a report.
+      env.DB
+        .prepare(
+          `UPDATE condition_report SET hidden = 1
+            WHERE id = ? AND (SELECT COUNT(*) FROM flag WHERE report_id = ?) >= ? AND ${gate.sql}`,
+        )
+        .bind(reportId, reportId, FLAG_THRESHOLD, ...gate.binds),
+    ],
+  );
 
   return json({ ok: true, message: 'Thanks — we’ll look at it.' });
 }
@@ -508,18 +599,23 @@ async function postCondition(id: string, request: Request, env: Env): Promise<Re
   const note = str(body.note, 'note');
   const cleared = body.cleared === undefined || body.cleared === null ? null : body.cleared ? 1 : 0;
 
-  const exists = await env.DB.prepare('SELECT 1 FROM rink WHERE id = ?').bind(id).first();
-  if (!exists) throw new HttpError(404, 'No such rink');
-
-  await spendWrite(env, device, 'condition');
-
   const reportId = crypto.randomUUID();
-  await env.DB.prepare(
-    `INSERT INTO condition_report (id, rink_id, device_id, ice, crowd, cleared, note)
-     VALUES (?, ?, ?, ?, ?, ?, ?)`,
-  )
-    .bind(reportId, id, device, ice, crowd, cleared, note)
-    .run();
+
+  await checkChargeWrite(
+    env,
+    device,
+    'condition',
+    present('rink WHERE id = ?', id),
+    'No such rink',
+    (gate) => [
+      env.DB
+        .prepare(
+          `INSERT INTO condition_report (id, rink_id, device_id, ice, crowd, cleared, note)
+           SELECT ?, ?, ?, ?, ?, ?, ? WHERE ${gate.sql}`,
+        )
+        .bind(reportId, id, device, ice, crowd, cleared, note, ...gate.binds),
+    ],
+  );
 
   return json({ ok: true, id: reportId }, { status: 201 });
 }
@@ -535,17 +631,22 @@ async function putRating(id: string, request: Request, env: Env): Promise<Respon
   }
   const review = str(body.review, 'review');
 
-  const exists = await env.DB.prepare('SELECT 1 FROM rink WHERE id = ?').bind(id).first();
-  if (!exists) throw new HttpError(404, 'No such rink');
-
-  await spendWrite(env, device, 'rating');
-
-  await env.DB.prepare(
-    `INSERT INTO rating (rink_id, device_id, stars, review) VALUES (?, ?, ?, ?)
-     ON CONFLICT (rink_id, device_id) DO UPDATE SET stars = excluded.stars, review = excluded.review`,
-  )
-    .bind(id, device, stars, review)
-    .run();
+  await checkChargeWrite(
+    env,
+    device,
+    'rating',
+    present('rink WHERE id = ?', id),
+    'No such rink',
+    (gate) => [
+      env.DB
+        .prepare(
+          `INSERT INTO rating (rink_id, device_id, stars, review)
+           SELECT ?, ?, ?, ? WHERE ${gate.sql}
+           ON CONFLICT (rink_id, device_id) DO UPDATE SET stars = excluded.stars, review = excluded.review`,
+        )
+        .bind(id, device, stars, review, ...gate.binds),
+    ],
+  );
 
   return json({ ok: true });
 }
@@ -575,19 +676,25 @@ async function postSubmission(request: Request, env: Env): Promise<Response> {
     );
   }
 
-  if (kind === 'edit' && rinkId) {
-    const exists = await env.DB.prepare('SELECT 1 FROM rink WHERE id = ?').bind(rinkId).first();
-    if (!exists) throw new HttpError(404, 'No such rink to correct');
-  }
-
-  await spendWrite(env, device, 'submission');
-
   const id = crypto.randomUUID();
-  await env.DB.prepare(
-    'INSERT INTO submission (id, kind, rink_id, payload, device_id, note, terms_version) VALUES (?, ?, ?, ?, ?, ?, ?)',
-  )
-    .bind(id, kind, rinkId, payload, device, note, terms)
-    .run();
+
+  // A new rink names nothing that has to exist yet -- that is the point of it --
+  // so only a correction has something to check.
+  await checkChargeWrite(
+    env,
+    device,
+    'submission',
+    kind === 'edit' && rinkId ? present('rink WHERE id = ?', rinkId) : ANYTHING,
+    'No such rink to correct',
+    (gate) => [
+      env.DB
+        .prepare(
+          `INSERT INTO submission (id, kind, rink_id, payload, device_id, note, terms_version)
+           SELECT ?, ?, ?, ?, ?, ?, ? WHERE ${gate.sql}`,
+        )
+        .bind(id, kind, rinkId, payload, device, note, terms, ...gate.binds),
+    ],
+  );
 
   // Nothing goes live from here. Say so, so the app can say so too.
   // When it does go live it is marked as contributed, not passed off as a
@@ -710,16 +817,12 @@ async function getSnapshot(request: Request, env: Env): Promise<Response> {
 async function postPhoto(reportId: string, request: Request, env: Env): Promise<Response> {
   const device = deviceId(request);
 
-  const report = await env.DB.prepare(
-    'SELECT device_id, photo_url FROM condition_report WHERE id = ?',
-  )
-    .bind(reportId)
-    .first<{ device_id: string; photo_url: string | null }>();
-
-  if (!report) throw new HttpError(404, 'No such report');
-  if (report.device_id !== device) throw new HttpError(403, 'That is not your report');
-  if (report.photo_url) throw new HttpError(409, 'That report already has a photo');
-
+  // The bytes are checked before D1 is asked anything, which is the order the
+  // JSON handlers use: a body that could never be accepted is rejected without
+  // a round trip, and a bad body against a report that does not exist answers
+  // 415 rather than 404 -- the more useful of the two, since the photo is wrong
+  // whichever report it names. It also means the charge below cannot be spent
+  // on a request that was never going to be stored.
   const bytes = new Uint8Array(await request.arrayBuffer());
   if (bytes.byteLength === 0) throw new HttpError(400, 'Empty body');
   if (bytes.byteLength > PHOTO_MAX_BYTES) throw new HttpError(413, 'That photo is too big');
@@ -729,7 +832,33 @@ async function postPhoto(reportId: string, request: Request, env: Env): Promise<
   const isJpeg = bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff;
   if (!isJpeg) throw new HttpError(415, 'Photos must be JPEG');
 
-  await spendWrite(env, device, 'photo');
+  // Two round trips rather than one, because the upload has to happen between
+  // them: writing `photo_url` before the object is in the bucket would leave a
+  // report pointing at a photo that is not there if the upload failed, and
+  // nothing sweeps that up -- the nightly sweep deletes objects no report
+  // claims, not claims with no object.
+  //
+  // The row and the charge do share a batch. `checkChargeWrite` would not do
+  // here: this endpoint has three ways to say no -- no such report, not yours,
+  // already has one -- and a gate that is simply false cannot say which, so the
+  // row is read in the same breath and the gate repeats the eligibility.
+  const eligible = present(
+    'condition_report WHERE id = ? AND device_id = ? AND photo_url IS NULL',
+    reportId,
+    device,
+  );
+  const { charge, refuseIfSpent } = budgetFor(env, device, 'photo', eligible);
+
+  const [found, charged] = await env.DB.batch([
+    env.DB.prepare('SELECT device_id, photo_url FROM condition_report WHERE id = ?').bind(reportId),
+    charge,
+  ]);
+
+  const report = found.results?.[0] as { device_id: string; photo_url: string | null } | undefined;
+  if (!report) throw new HttpError(404, 'No such report');
+  if (report.device_id !== device) throw new HttpError(403, 'That is not your report');
+  if (report.photo_url) throw new HttpError(409, 'That report already has a photo');
+  refuseIfSpent(charged);
 
   const key = crypto.randomUUID().split('-').join('');
   await env.PHOTOS.put(key, bytes, {
@@ -738,7 +867,14 @@ async function postPhoto(reportId: string, request: Request, env: Env): Promise<
   });
 
   const path = `/v1/photos/${key}`;
-  await env.DB.prepare('UPDATE condition_report SET photo_url = ? WHERE id = ?').bind(path, reportId).run();
+  // `AND photo_url IS NULL` so two uploads racing cannot both win: the loser
+  // changes nothing and is told so, and the nightly sweep collects the object
+  // it had already put in the bucket.
+  const stored = await env.DB
+    .prepare('UPDATE condition_report SET photo_url = ? WHERE id = ? AND photo_url IS NULL')
+    .bind(path, reportId)
+    .run();
+  if (!stored.meta.changes) throw new HttpError(409, 'That report already has a photo');
 
   return json({ ok: true, photo_url: path }, { status: 201 });
 }
