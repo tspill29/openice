@@ -351,6 +351,10 @@ export const CLOSED = {
     'Checked 2026-11-25. The town’s skating, winter activities, things to do, facilities and Paradise Park pages (paradise.ca/parks-recreation-culture) list only the two indoor sheets at the Paradise Double Ice Complex; outdoors in winter the town offers a sliding hill, trails and ski and snowshoe rental. A search listing says the 2025 Paradise Park Master Plan mentions a possible outdoor skating surface; the plan’s PDF did not load and was not read.',
   'NL/Gander':
     'Checked 2026-11-25. The town’s parks and playgrounds, recreation programs, amenities, attractions and Steele Community Centre pages (gander.ca, formerly gandercanada.com) name no outdoor ice; skating is at the Steele Community Centre. The SnoBreak page answered 404. Web searches found no outdoor rink in the town; the outdoor rink CBC covered in 2022 is at Gander Bay, a different community.',
+  'YT/Watson Lake':
+    'Checked 2026-11-25. The town’s Parks & Trails and Parks and Recreation Department pages (watsonlake.ca/parks-trails, /recreation) name no outdoor ice rink; skating is in the Recreation Centre arena. Wye Lake Park’s winter uses are sledding, cross-country skiing and a February outdoor bonspiel. A visitor guide found in a search lists skating on Hour Lake, with nothing from an operator. The Yukon sport and recreation infrastructure report (yukon.ca, 2025) answered 403 and was not read. Town recreation 867-536-8020.',
+  'YT/Haines Junction':
+    'Checked 2026-11-25. The village’s parks and playgrounds, facilities, recreating, attractions and recreation planning pages (hainesjunction.ca) name no outdoor ice; skating is in the Bill Brewster Arena, and the winter play area named is the Tomlin Hill sliding hill. Web searches found no outdoor rink either. The Yukon sport and recreation infrastructure report (yukon.ca, 2025) answered 403 and was not read. Village office 867-634-7100.',
 };
 
 /** Places whose rinks are in the dataset but which are not finished. */
@@ -659,4 +663,8 @@ export const PARTIAL = {
     'No rink added. Montague is part of Three Rivers, whose recreation, programs, community services and parks, trails and facilities pages name only indoor rinks (Cavendish Farms Wellness Centre, Three Rivers Sportsplex, Montague Curling Rink). CBC (Dec. 22, 2021) says the town would have outdoor rinks in Montague and Cardigan that winter, with no address. Search listings show a Community Outdoor Rink application for 2024; the PDF answered 404. Ask the town. Checked 2026-11-25.',
   'PE/Kensington':
     'No rink added. kensington.ca answered 403 with a Cloudflare challenge on 2026-11-25 (home, news, parks-and-playgrounds), so nothing was read. Searches found only the indoor arena. Have a person read the town’s recreation pages.',
+  'YT/Whitehorse':
+    'Twenty of the 32 rinks in the city’s 2026/27 table (whitehorse.ca parks page) are in. Gadzoosdaa, Stewart, Winze, Kwanlin Dün, Aksala, Wolf Creek, Pine Ridge, Salmon Trail, Canyon Crescent, Whitehorse Copper, Hidden Valley and Raven’s Ridge are parked in data/rinks/_pending.json (only a street, or nothing, in OpenStreetMap). No rink was marked ready for 2026/27 yet, and rinks run only where volunteers apply, so recheck the table in December. The page does not say which rinks have boards or lights, or give a price. Checked 2026-11-25.',
+  'YT/Dawson City':
+    'The Minto Park rink is in as unverified, from two city event pages (December 2025, March 2026). The city’s Minto Park, facilities and recreation pages do not mention outdoor ice, so kind, boards, price, hours and whether it runs in 2026-27 are unknown. Ask recreation@cityofdawson.ca. Checked 2026-11-25.',
 };

@@ -1,0 +1,810 @@
+{
+  "rinks": [
+    {
+      "id": "ca-yt-dawson-city-minto-park",
+      "name": "Minto Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 64.0558,
+      "lon": -139.4357,
+      "address": "Minto Park",
+      "city": "Dawson City",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://cityofdawson.ca/p/thaw-di-gras-at-minto-park",
+      "notes": "Known only from two city event pages: skating on an outdoor rink at the December 2025 Celebration of Lights, and a puck-passing contest at Thaw di Gras in March 2026. The city’s Minto Park page does not mention ice, and nothing read gives hours or says whether it runs outside events or in 2026-27. The pin is the middle of the park.",
+      "sources": [
+        {
+          "name": "City of Dawson — Thaw di Gras at Minto Park (March 21, 2026)",
+          "url": "https://cityofdawson.ca/p/thaw-di-gras-at-minto-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Dawson — Celebration of Lights (December 3, 2025)",
+          "url": "https://cityofdawson.ca/p/celebration-of-lights",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Dawson — Minto Park",
+          "url": "https://cityofdawson.ca/p/minto-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "ca-yt-whitehorse-alsek-park",
+      "name": "Alsek Park Rink",
+      "kind": "flooded",
+      "lat": 60.70873,
+      "lon": -135.03161,
+      "address": "Alsek Rd between Tagish Rd and Tatchun Rd",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Wednesdays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-cook-street-park",
+      "name": "Cook Street Park Rink",
+      "kind": "flooded",
+      "lat": 60.72359,
+      "lon": -135.07023,
+      "address": "West end of Cook St, by the escarpment",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Mondays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-crestview-park",
+      "name": "Crestview Park Rink",
+      "kind": "flooded",
+      "lat": 60.78329,
+      "lon": -135.17088,
+      "address": "Rainbow Rd east of Klukshu Ave",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Mondays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-dolly-varden-park",
+      "name": "Dolly Varden Park Rink",
+      "kind": "flooded",
+      "lat": 60.58556,
+      "lon": -134.89879,
+      "address": "Dolly Varden Dr",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Thursdays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-gilles-lapres-memorial-park",
+      "name": "Gilles Lapres Memorial Park Rink",
+      "kind": "flooded",
+      "lat": 60.59293,
+      "lon": -134.91745,
+      "address": "Fireweed Dr, left past Aster Pl (Mary Lake)",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Thursdays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-granger-park",
+      "name": "Granger Park Rink",
+      "kind": "flooded",
+      "lat": 60.70392,
+      "lon": -135.09908,
+      "address": "Thompson Rd just past Wilson Dr",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Tuesdays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-hickory-wann-park",
+      "name": "Hickory / Wann Park Rink",
+      "kind": "flooded",
+      "lat": 60.77601,
+      "lon": -135.12471,
+      "address": "Hickory St at Wann Rd",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Mondays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which. The pin is the park.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-hillcrest-park",
+      "name": "Hillcrest Park Rink",
+      "kind": "flooded",
+      "lat": 60.71092,
+      "lon": -135.09497,
+      "address": "Park Ln off Hillcrest Dr",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Tuesdays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which. The pin is the Park Lane playground.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-lazulite-park",
+      "name": "Lazulite Park Rink",
+      "kind": "flooded",
+      "lat": 60.70021,
+      "lon": -135.11094,
+      "address": "Lazulite Dr",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Tuesdays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-liard-park",
+      "name": "Liard Park Rink",
+      "kind": "flooded",
+      "lat": 60.70711,
+      "lon": -135.01987,
+      "address": "Off Liard Rd",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Wednesdays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which. The pin is the mapped rink nearest Liard Road.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-morley-peel-park",
+      "name": "Morley / Peel Park Rink",
+      "kind": "flooded",
+      "lat": 60.70538,
+      "lon": -135.02235,
+      "address": "Morley Rd at Peel Rd",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Wednesdays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-nisutlin",
+      "name": "Nisutlin Rink",
+      "kind": "flooded",
+      "lat": 60.70038,
+      "lon": -135.04079,
+      "address": "Nisutlin Dr across from Alsek Rd",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Wednesdays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-normandy",
+      "name": "Normandy Rink",
+      "kind": "flooded",
+      "lat": 60.73583,
+      "lon": -135.09273,
+      "address": "Normandy Rd and Falaise Rd",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Tuesdays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which. New in 2025/26. The pin is the park.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Love to skate? Volunteer at your local rink (Oct. 17, 2025)",
+          "url": "https://www.whitehorse.ca/love-to-skate-volunteer-at-your-local-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-pine-street-park",
+      "name": "Pine Street Park Rink",
+      "kind": "flooded",
+      "lat": 60.76089,
+      "lon": -135.1232,
+      "address": "Pine St across from Walnut Cres",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Mondays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which. The pin is the playground.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-shipyards-park-loop",
+      "name": "Shipyards Park Skating Loop",
+      "kind": "flooded",
+      "lat": 60.72817,
+      "lon": -135.05656,
+      "address": "Second Ave and Ogilvie St",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Mondays and Thursdays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which. A skating loop. The pin is the middle of the park.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-spruce-hill",
+      "name": "Spruce Hill Rink",
+      "kind": "flooded",
+      "lat": 60.60663,
+      "lon": -134.92483,
+      "address": "Engelmann Dr and Sitka Cres",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Thursdays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-stan-mccowan",
+      "name": "Stan McCowan Rink",
+      "kind": "flooded",
+      "lat": 60.77704,
+      "lon": -135.14382,
+      "address": "Off Sycamore St across from Oak St",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Mondays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-takhini-north",
+      "name": "Takhini North Rink",
+      "kind": "flooded",
+      "lat": 60.74006,
+      "lon": -135.09807,
+      "address": "Antwerp St and Ortona Ave",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Tuesdays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-tamarack-street-park",
+      "name": "Tamarack Street Park Rink",
+      "kind": "flooded",
+      "lat": 60.76695,
+      "lon": -135.1117,
+      "address": "Tamarack Dr off Hickory St",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Mondays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which. The pin is the park.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-yt-whitehorse-valleyview-park",
+      "name": "Valleyview Park Rink",
+      "kind": "flooded",
+      "lat": 60.72966,
+      "lon": -135.09401,
+      "address": "Alleyway behind Valleyview Dr",
+      "city": "Whitehorse",
+      "region": "YT",
+      "country": "CA",
+      "timezone": "America/Whitehorse",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "The city floods it on Wednesdays, as weather permits. On 2026-11-25 the city’s table did not yet show it ready for 2026/27.",
+      "maintainer": "city",
+      "phone": "867-668-8325",
+      "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+      "notes": "The city floods it and neighbourhood volunteers clear the snow; a rink runs only if volunteers apply for that winter. Open to everyone, not for rent. The city says some of its rinks have snowbank sides and others full boards and night lights, but not which.",
+      "sources": [
+        {
+          "name": "City of Whitehorse — Parks, Outdoor Skating Rinks (2026/27 table)",
+          "url": "https://www.whitehorse.ca/living-in-whitehorse/parks-recreation/parks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Whitehorse — Outdoor Skating Rink Volunteer Application",
+          "url": "https://www.whitehorse.ca/outdoor-skating-rink-application/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

@@ -195,4 +195,126 @@ const ALL = [
   whitehorse({
     id: 'ca-yt-whitehorse-valleyview-park',
     name: 'Valleyview Park Rink',
-    address: 'Alleyway behind Valleyview Dr
+    address: 'Alleyway behind Valleyview Dr',
+    q: 'ice rink near Valleyview Drive, Whitehorse',
+    flood: 'Wednesdays',
+  }),
+  whitehorse({
+    id: 'ca-yt-whitehorse-hillcrest-park',
+    name: 'Hillcrest Park Rink',
+    address: 'Park Ln off Hillcrest Dr',
+    q: 'Hillcrest Playground, Whitehorse',
+    flood: 'Tuesdays',
+    notes: 'The pin is the Park Lane playground.',
+  }),
+  whitehorse({
+    id: 'ca-yt-whitehorse-aksala',
+    name: 'Aksala Rink',
+    address: 'Aksala Dr',
+    flood: 'Wednesdays',
+  }),
+  whitehorse({
+    id: 'ca-yt-whitehorse-gilles-lapres-memorial-park',
+    name: 'Gilles Lapres Memorial Park Rink',
+    address: 'Fireweed Dr, left past Aster Pl (Mary Lake)',
+    q: 'ice rink near Aster Place, Whitehorse',
+    flood: 'Thursdays',
+  }),
+  whitehorse({
+    id: 'ca-yt-whitehorse-wolf-creek-park',
+    name: 'Wolf Creek Park Rink',
+    address: 'Dawson Rd past Harbottle Rd',
+    flood: 'Thursdays',
+  }),
+  whitehorse({
+    id: 'ca-yt-whitehorse-pine-ridge-park',
+    name: 'Pine Ridge Park Rink',
+    address: 'Harvey Rd south of Nanson Dr',
+    flood: 'Thursdays',
+  }),
+  whitehorse({
+    id: 'ca-yt-whitehorse-spruce-hill',
+    name: 'Spruce Hill Rink',
+    address: 'Engelmann Dr and Sitka Cres',
+    q: 'ice rink near Sitka Crescent, Whitehorse',
+    flood: 'Thursdays',
+  }),
+  whitehorse({
+    id: 'ca-yt-whitehorse-salmon-trail-park',
+    name: 'Salmon Trail Park Rink',
+    address: 'Salmon Trail',
+    flood: 'Thursdays',
+  }),
+  whitehorse({
+    id: 'ca-yt-whitehorse-dolly-varden-park',
+    name: 'Dolly Varden Park Rink',
+    address: 'Dolly Varden Dr',
+    q: 'ice rink near Dolly Varden Drive, Whitehorse',
+    flood: 'Thursdays',
+  }),
+  whitehorse({
+    id: 'ca-yt-whitehorse-canyon-crescent-park',
+    name: 'Canyon Crescent Park Rink',
+    address: 'Canyon Cres',
+    flood: 'Wednesdays',
+  }),
+  whitehorse({
+    id: 'ca-yt-whitehorse-whitehorse-copper-park',
+    name: 'Whitehorse Copper Park Rink',
+    address: 'Esker Dr and Talus Dr',
+    flood: 'Thursdays',
+  }),
+  whitehorse({
+    id: 'ca-yt-whitehorse-hidden-valley-park',
+    name: 'Hidden Valley Park Rink',
+    address: 'Mossberry Ln off Couch Rd',
+    flood: 'Mondays',
+  }),
+  whitehorse({
+    id: 'ca-yt-whitehorse-ravens-ridge',
+    name: 'Raven’s Ridge Rink',
+    address: 'War Eagle Way',
+    flood: 'Thursdays',
+  }),
+
+  rink({
+    id: 'ca-yt-dawson-city-minto-park',
+    name: 'Minto Park Outdoor Rink',
+    address: 'Minto Park',
+    city: 'Dawson City',
+    q: 'Minto Park, Dawson City',
+    sources: [DC_THAW, DC_LIGHTS, DC_PARK],
+    status: 'unverified',
+    notes:
+      'Known only from two city event pages: skating on an outdoor rink at the December 2025 Celebration of Lights, and a puck-passing contest at Thaw di Gras in March 2026. The city’s Minto Park page does not mention ice, and nothing read gives hours or says whether it runs outside events or in 2026-27. The pin is the middle of the park.',
+  }),
+];
+
+const wholeStreet = (street) => `OpenStreetMap has no park or rink here by name, and "${street}" comes back only as the street.`;
+
+/** Sourced, but there is nothing to geocode that would land on the rink. */
+const BLOCKED = {
+  'ca-yt-whitehorse-gadzoosdaa':
+    'Neither the rink nor the student residence is in OpenStreetMap by name. An unnamed rink is mapped off Selkirk Street, but nothing read ties it to the residence.',
+  'ca-yt-whitehorse-stewart': wholeStreet('Stewart Road'),
+  'ca-yt-whitehorse-winze-park': wholeStreet('Winze Lane'),
+  'ca-yt-whitehorse-kwanlin-dun': wholeStreet('Murphy Road'),
+  'ca-yt-whitehorse-aksala':
+    'OpenStreetMap has no Aksala Drive or Aksala Park. Two unnamed rinks are mapped in Whistle Bend by Casca Boulevard, but nothing read ties either to Aksala.',
+  'ca-yt-whitehorse-wolf-creek-park': wholeStreet('Dawson Road'),
+  'ca-yt-whitehorse-pine-ridge-park': wholeStreet('Harvey Road'),
+  'ca-yt-whitehorse-salmon-trail-park': wholeStreet('Salmon Trail'),
+  'ca-yt-whitehorse-canyon-crescent-park': wholeStreet('Canyon Crescent'),
+  'ca-yt-whitehorse-whitehorse-copper-park': wholeStreet('Esker Drive'),
+  'ca-yt-whitehorse-hidden-valley-park': wholeStreet('Mossberry Lane'),
+  'ca-yt-whitehorse-ravens-ridge': wholeStreet('War Eagle Way'),
+};
+
+export const region = {
+  file: 'ca-yt',
+  region: 'YT',
+  country: 'CA',
+  timezone: 'America/Whitehorse',
+  records: ALL.filter((r) => !BLOCKED[r.id]),
+  pending: ALL.filter((r) => BLOCKED[r.id]).map((r) => ({ ...r, region: 'YT', country: 'CA', blocked_on: BLOCKED[r.id] })),
+};
