@@ -1,0 +1,132 @@
+{
+  "rinks": [
+    {
+      "id": "ca-nl-conception-bay-south-community-park",
+      "name": "Community Park Ice Rink",
+      "kind": "refrigerated",
+      "lat": 47.51794,
+      "lon": -52.96234,
+      "address": "20 Bishops Rd",
+      "city": "Conception Bay South",
+      "region": "NL",
+      "country": "CA",
+      "timezone": "America/St_Johns",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "cost_note": "The provincial tourism listing says the park is free. The town gives no price for the rink.",
+      "hours_note": "In the 2026 season: daily 10 a.m. to 10 p.m., closed 2–3 p.m. for maintenance.",
+      "maintainer": "city",
+      "phone": "709-834-6500",
+      "url": "https://www.conceptionbaysouth.ca/recreation/skating/",
+      "notes": "A refrigerated rink that is a splash pad in summer. In the 2026 season: no hockey or sticks, at most 50 skaters, skate forward and counterclockwise. Those rules and the hours are from an archived copy of the town’s park page, which was not up on 2026-11-25. The map pin is the middle of the park.",
+      "sources": [
+        {
+          "name": "Town of Conception Bay South — Skating",
+          "url": "https://www.conceptionbaysouth.ca/recreation/skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Conception Bay South — Community Park (archived copy, Apr. 15, 2026)",
+          "url": "https://web.archive.org/web/20260415022147/https://www.conceptionbaysouth.ca/community-park/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Conception Bay South — Grand Opening of Inclusive Community Park (July 7, 2023)",
+          "url": "https://www.conceptionbaysouth.ca/conception-bay-south-makes-a-splash-with-grand-opening-of-inclusive-community-park/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Newfoundland and Labrador Tourism — Conception Bay South Community Park",
+          "url": "https://www.newfoundlandlabrador.com/plan-and-book/attractions/36378405",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nl-corner-brook-wellington-street",
+      "name": "Wellington Street Outdoor Rink",
+      "kind": "unknown",
+      "lat": 48.94563,
+      "lon": -57.95284,
+      "address": "Wellington St",
+      "city": "Corner Brook",
+      "region": "NL",
+      "country": "CA",
+      "timezone": "America/St_Johns",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Daily 8 a.m. to 10 p.m. when weather and ice allow. The city posts opening on its Facebook and Instagram pages.",
+      "maintainer": "city",
+      "phone": "709-637-1666",
+      "url": "https://www.cornerbrook.com/outdoor-rink/",
+      "notes": "Beside the Basha softball pitch, for skating and shinny. Unsupervised. Children need a certified helmet, and under-12s should have an adult with them. The city takes reports about the boards and lighting at the phone number here, but does not say how high the boards are. The map pin is C.C. Loughlin Elementary School, across the street.",
+      "sources": [
+        {
+          "name": "City of Corner Brook — Wellington Street Outdoor Rink",
+          "url": "https://www.cornerbrook.com/outdoor-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-nl-st-johns-the-loop",
+      "name": "The Loop",
+      "kind": "refrigerated",
+      "lat": 47.57134,
+      "lon": -52.70834,
+      "address": "Bannerman Park, Bannerman Rd",
+      "city": "St. John’s",
+      "region": "NL",
+      "country": "CA",
+      "timezone": "America/St_Johns",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Daily 10 a.m. to 10 p.m. once open for the season. Closed for maintenance 1–2 p.m., and also 4–5 p.m. Friday to Monday. Call the Loop Line before going.",
+      "maintainer": "city",
+      "phone": "709-733-5667",
+      "url": "https://www.stjohns.ca/recreation-culture/outdoor-recreation-opportunities/the-loop/",
+      "notes": "A skating trail in Bannerman Park, not a hockey rink: no sticks or pucks, skates only, skate forward. Skate rental is run from the park canteen by the Ukrainian National Federation, Avalon Branch, during its own hours. \"Refrigerated\" comes from CBC in 2013, which describes 16 km (10 miles) of refrigerated pipe under the concrete. The map pin is the middle of the park.",
+      "sources": [
+        {
+          "name": "City of St. John’s — The Loop",
+          "url": "https://www.stjohns.ca/recreation-culture/outdoor-recreation-opportunities/the-loop/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "CBC News — Bannerman Loop: Name picked for new ice skating trail (Dec. 12, 2013)",
+          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/bannerman-loop-name-picked-for-new-ice-skating-trail-1.2462642",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

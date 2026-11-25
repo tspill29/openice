@@ -347,6 +347,10 @@ export const CLOSED = {
     'Checked 2026-11-25. The city’s recreation facilities page (burnaby.ca/recreation-and-arts/recreation-facilities) lists three rinks, all in arenas (Bill Copeland, Kensington, Rosemary Brown); its outdoor list is pools, courts, multi-use boxes and skateboard parks, with no ice. Web searches found no seasonal outdoor rink either. burnaby.ca’s own site search did not return results to a direct fetch. Recheck if one is announced.',
   'NS/Sydney':
     'Checked 2026-11-25. CBRM’s Facilities & Fields page lists arenas, fields and skateparks, its Parks, Trails & Green Spaces page lists no skating, and a cbrm.ns.ca search for "outdoor rink" finds no rink page. Open Hearth Park is Build Nova Scotia’s; its park and amenities pages (buildns.ca) mention no rink. A new rink opened in Sydney with the Taste of Winter festival in January 2018 (CTV); nothing current was found.',
+  'NL/Paradise':
+    'Checked 2026-11-25. The town’s skating, winter activities, things to do, facilities and Paradise Park pages (paradise.ca/parks-recreation-culture) list only the two indoor sheets at the Paradise Double Ice Complex; outdoors in winter the town offers a sliding hill, trails and ski and snowshoe rental. A search listing says the 2025 Paradise Park Master Plan mentions a possible outdoor skating surface; the plan’s PDF did not load and was not read.',
+  'NL/Gander':
+    'Checked 2026-11-25. The town’s parks and playgrounds, recreation programs, amenities, attractions and Steele Community Centre pages (gander.ca, formerly gandercanada.com) name no outdoor ice; skating is at the Steele Community Centre. The SnoBreak page answered 404. Web searches found no outdoor rink in the town; the outdoor rink CBC covered in 2022 is at Gander Bay, a different community.',
 };
 
 /** Places whose rinks are in the dataset but which are not finished. */
@@ -645,4 +649,6 @@ export const PARTIAL = {
     'No rink added. townofriverview.ca answered 403 with an anti-crawler page on 2026-11-25 (node/343, Hockey and Skating Rinks; news/skating-oval-closed-maintenance), so nothing was read. Search listings name a skating oval at Winter Wonderland Park, Quinn Court. Have a person read the town’s rinks page.',
   'NB/Miramichi':
     'The Wayne MacDonald Outdoor Rink (Howard St, Chatham) is sourced from a city release of Apr. 2026 and parked in data/rinks/_pending.json (only a street to geocode). The city’s arenas, outdoor fields and recreation pages list no other outdoor ice; the old Nordin outdoor rink is now pickleball courts. The recreation guides on issuu did not load as text, and search listings say they mention a planned winter skating trail. Checked 2026-11-25.',
+  'NL/Mount Pearl':
+    'No rink added. The city’s Community Skating Rinks page is gone: mountpearl.ca was rebuilt, and on 2026-11-25 the page’s address answered 404, its old ?p= links led to the home page, and the new parks, facilities, drop-in and sitemap pages name no outdoor rink. An archived copy (web.archive.org, Aug. 29, 2025; statuses of Feb. 28, 2025) lists three city rinks: Team Gushue Sports Complex (Ed Moyst Field), Murley Drive and Montclair Street, with hockey only 9–10 a.m., noon–1 p.m. and 3–4 p.m. They were not built from it because nothing current says the city still runs them. Recheck in January, or ask info@mountpearl.ca.',
 };

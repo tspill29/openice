@@ -2269,6 +2269,42 @@
       "source": "https://saintjohn.ca/en/parks-and-recreation/arenas-and-skating"
     },
     {
+      "id": "ca-nl-conception-bay-south-community-park",
+      "name": "Community Park Ice Rink",
+      "region": "NL",
+      "city": "Conception Bay South",
+      "kind": "refrigerated",
+      "maintainer": "city",
+      "weather_dependent": false,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.conceptionbaysouth.ca/recreation/skating/"
+    },
+    {
+      "id": "ca-nl-corner-brook-wellington-street",
+      "name": "Wellington Street Outdoor Rink",
+      "region": "NL",
+      "city": "Corner Brook",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"open for the season\".",
+      "source": "https://www.cornerbrook.com/outdoor-rink/"
+    },
+    {
+      "id": "ca-nl-st-johns-the-loop",
+      "name": "The Loop",
+      "region": "NL",
+      "city": "St. John’s",
+      "kind": "refrigerated",
+      "maintainer": "city",
+      "weather_dependent": false,
+      "verdict": "yes",
+      "why": "Operator page says \"ice conditions\".",
+      "source": "https://www.stjohns.ca/recreation-culture/outdoor-recreation-opportunities/the-loop/"
+    },
+    {
       "id": "ca-ns-bible-hill-meadowland-park",
       "name": "Meadowland Park Outdoor Rink",
       "region": "NS",

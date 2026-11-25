@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 181,
-    "partial": 148,
-    "closed": 111,
-    "todo": 127,
-    "rinks": 1208
+    "done": 184,
+    "partial": 149,
+    "closed": 113,
+    "todo": 121,
+    "rinks": 1211
   },
   "targets": [
     {
@@ -4332,8 +4332,8 @@
       "key": "NL/St. John’s",
       "region": "NL",
       "place": "St. John’s",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -4341,15 +4341,15 @@
       "region": "NL",
       "place": "Mount Pearl",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city’s Community Skating Rinks page is gone: mountpearl.ca was rebuilt, and on 2026-11-25 the page’s address answered 404, its old ?p= links led to the home page, and the new parks, facilities, drop-in and sitemap pages name no outdoor rink. An archived copy (web.archive.org, Aug. 29, 2025; statuses of Feb. 28, 2025) lists three city rinks: Team Gushue Sports Complex (Ed Moyst Field), Murley Drive and Montclair Street, with hockey only 9–10 a.m., noon–1 p.m. and 3–4 p.m. They were not built from it because nothing current says the city still runs them. Recheck in January, or ask info@mountpearl.ca."
     },
     {
       "key": "NL/Conception Bay South",
       "region": "NL",
       "place": "Conception Bay South",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -4357,15 +4357,15 @@
       "region": "NL",
       "place": "Paradise",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-25. The town’s skating, winter activities, things to do, facilities and Paradise Park pages (paradise.ca/parks-recreation-culture) list only the two indoor sheets at the Paradise Double Ice Complex; outdoors in winter the town offers a sliding hill, trails and ski and snowshoe rental. A search listing says the 2025 Paradise Park Master Plan mentions a possible outdoor skating surface; the plan’s PDF did not load and was not read."
     },
     {
       "key": "NL/Corner Brook",
       "region": "NL",
       "place": "Corner Brook",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -4373,8 +4373,8 @@
       "region": "NL",
       "place": "Gander",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-25. The town’s parks and playgrounds, recreation programs, amenities, attractions and Steele Community Centre pages (gander.ca, formerly gandercanada.com) name no outdoor ice; skating is at the Steele Community Centre. The SnoBreak page answered 404. Web searches found no outdoor rink in the town; the outdoor rink CBC covered in 2022 is at Gander Bay, a different community."
     },
     {
       "key": "NL/Grand Falls-Windsor",
