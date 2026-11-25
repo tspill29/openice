@@ -1,6 +1,40 @@
 {
   "pending": [
     {
+      "id": "ca-bc-prince-george-blackburn-park",
+      "name": "Blackburn Park Outdoor Rink",
+      "address": "2451 Blackburn Rd",
+      "city": "Prince George",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "Listed under the Blackburn Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "region": "BC",
+      "country": "CA",
+      "blocked_on": "The park is not in OpenStreetMap, and \"2451 Blackburn Rd\" comes back as the whole road."
+    },
+    {
       "id": "ca-on-brampton-amore-italian-park",
       "name": "Amore Italian Park Rink",
       "address": "70 Halliford Pl.",

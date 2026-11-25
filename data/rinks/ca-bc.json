@@ -1,0 +1,1229 @@
+{
+  "rinks": [
+    {
+      "id": "ca-bc-kamloops-riverside-park-loop",
+      "name": "Riverside Park Skating Loop",
+      "kind": "refrigerated",
+      "lat": 50.67886,
+      "lon": -120.33854,
+      "city": "Kamloops",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Opens Nov 27, 2026 at 10 am, weather permitting. Sun–Thu 10 am–9 pm, Fri–Sat 10 am–10 pm. Season is typically December through March.",
+      "maintainer": "city",
+      "url": "https://www.kamloops.ca/recreation-culture/parks-sports-fields/riverside-park-outdoor-skating-facility",
+      "notes": "A refrigerated skating loop with a curbless edge rather than a rink. Leisure skating only: no sticks, pucks or rings. Unsupervised. Holds ice below about 8°C (46°F). Year-round washroom and change room building in the park.",
+      "sources": [
+        {
+          "name": "City of Kamloops — Riverside Park Outdoor Skating and Multi-Use Loop",
+          "url": "https://www.kamloops.ca/recreation-culture/parks-sports-fields/riverside-park-outdoor-skating-facility",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Kamloops — City unveils opening date for Riverside Park outdoor skating facility",
+          "url": "https://www.kamloops.ca/our-community/news-events/news-releases/city-unveils-opening-date-riverside-park-outdoor-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Tourism Kamloops — Ice skating",
+          "url": "https://www.tourismkamloops.com/things-to-do/ice-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-charella-park",
+      "name": "Charella Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.88027,
+      "lon": -122.78996,
+      "address": "3034 Charella Dr",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the South Bowl Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-clearwood-park",
+      "name": "Clearwood Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.9561,
+      "lon": -122.75941,
+      "address": "3495 Bellamy Road",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the Hart Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-college-heights-secondary",
+      "name": "College Heights Secondary Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.86335,
+      "lon": -122.76431,
+      "address": "6180 Domano Blvd",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the College Heights Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-duchess-park",
+      "name": "Duchess Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.91639,
+      "lon": -122.76072,
+      "address": "2435 Ross Cres",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the Crescents Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-eaglesnest-park",
+      "name": "Eaglesnest Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.91488,
+      "lon": -122.81002,
+      "address": "4343 Eaglenest Cres",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the West Bowl Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-ecole-lac-de-bois",
+      "name": "École Lac de Bois Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.91609,
+      "lon": -122.79744,
+      "address": "4131 Rainbow Dr",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the West Bowl Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-edgewood-elementary",
+      "name": "Edgewood Elementary Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.94664,
+      "lon": -122.8022,
+      "address": "4440 Craig Dr",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the West Bowl Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-fairburn-park",
+      "name": "Fairburn Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.95878,
+      "lon": -122.81117,
+      "address": "4990 Meadowbrook Rd",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the West Bowl Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-harry-loder-park",
+      "name": "Harry Loder Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.9146,
+      "lon": -122.78886,
+      "address": "3655 Rainbow Dr",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the West Bowl Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice. On the city’s tentative list but not on its current-locations dashboard on 2026-11-25; check before going.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-malaspina-park",
+      "name": "Malaspina Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.85028,
+      "lon": -122.76528,
+      "address": "8008 Malaspina Ave",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the College Heights Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-north-college-park",
+      "name": "North College Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.87196,
+      "lon": -122.77202,
+      "address": "5355 Eton Ave",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the College Heights Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-nusdeh-yoh-elementary",
+      "name": "Nusdeh Yoh Elementary Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.89888,
+      "lon": -122.75693,
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+      "notes": "Volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice. On the city’s current-locations dashboard but not on its skating page list, and no address given.",
+      "sources": [
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-outdoor-ice-oval",
+      "name": "Prince George Outdoor Ice Oval",
+      "kind": "flooded",
+      "lat": 53.90445,
+      "lon": -122.80204,
+      "address": "4249 18th Avenue",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "fee",
+      "cost_note": "CA$2 per person or CA$5 per family a visit. Membership CA$25 per person, CA$60 per family. Skate rental CA$5 for two hours.",
+      "hours_note": "Open or closed for weather is posted on the oval’s home page. Rentals noon–4 pm weekends, volunteers permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.pgoval.ca/about.html",
+      "notes": "A 400-metre (about 1,310 ft) natural-ice oval behind the CN Centre, for recreational and long track speed skating. No hockey sticks, pucks or nets. Some hours are kept for long blades.",
+      "sources": [
+        {
+          "name": "Prince George Outdoor Ice Oval — About",
+          "url": "https://www.pgoval.ca/about.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Prince George Outdoor Ice Oval — Admission fees & membership",
+          "url": "https://www.pgoval.ca/admission-fees--membership.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Prince George Outdoor Ice Oval — Rules & regulations",
+          "url": "https://www.pgoval.ca/rules--regulations.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Prince George Outdoor Ice Oval — Skate rental",
+          "url": "https://www.pgoval.ca/skate-rental.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-peden-hill-elementary",
+      "name": "Peden Hill Elementary Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.88569,
+      "lon": -122.77888,
+      "address": "3500 Westwood Dr",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the South Bowl Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-pinecone-park",
+      "name": "Pinecone Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.89519,
+      "lon": -122.79232,
+      "address": "3640 Forest Ave",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the South Bowl Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice. On the city’s tentative list but not on its current-locations dashboard on 2026-11-25; check before going.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-pinewood-elementary",
+      "name": "Pinewood Elementary Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.89844,
+      "lon": -122.79971,
+      "address": "4140 Campbell Ave",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the South Bowl Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-quinson-elementary",
+      "name": "Quinson Elementary Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.92268,
+      "lon": -122.79029,
+      "address": "251 Ogilvie St",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the West Bowl Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-ridgeview-park",
+      "name": "Ridgeview Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.9765,
+      "lon": -122.79884,
+      "address": "2992 Ridgeview Dr",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the Hart Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-ron-brent-elementary",
+      "name": "Ron Brent Elementary Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.90831,
+      "lon": -122.75217,
+      "address": "1401 17th Ave",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the South Bowl Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-southridge-park",
+      "name": "Southridge Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.8588,
+      "lon": -122.78188,
+      "address": "7043 Southridge Ave",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the College Heights Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-st-mary-park",
+      "name": "St Mary Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.85518,
+      "lon": -122.77513,
+      "address": "7540 St Mary Cres",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the College Heights Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-starlane-park",
+      "name": "Starlane Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.87663,
+      "lon": -122.77707,
+      "address": "2748 Starlane Dr",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the South Bowl Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-van-bien-elementary",
+      "name": "Van Bien Elementary Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.89082,
+      "lon": -122.7622,
+      "address": "311 Wilson Cres",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the South Bowl Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-vanway-elementary",
+      "name": "Vanway Elementary Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.85105,
+      "lon": -122.82059,
+      "address": "4509 Hwy 16 W",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the College Heights Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-westwood-elementary",
+      "name": "Westwood Elementary Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.89521,
+      "lon": -122.78484,
+      "address": "2633 Vanier Dr",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the South Bowl Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-prince-george-zimmaro-park",
+      "name": "Zimmaro Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 53.93159,
+      "lon": -122.81394,
+      "address": "4750 1st Ave",
+      "city": "Prince George",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+      "notes": "Listed under the West Bowl Community Association; volunteers flood and clear it. Unsupervised; conditions depend on weather and volunteer time. Keep off freshly flooded or melting ice.",
+      "sources": [
+        {
+          "name": "City of Prince George — Arenas & Skating (outdoor public skating)",
+          "url": "https://www.princegeorge.ca/parks-recreation/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community Outdoor Ice Rinks (dashboard)",
+          "url": "https://gishub.princegeorge.ca/portal/apps/dashboards/7364be1f864b4d1899c8820a7ce0c39e",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince George — Community associations",
+          "url": "https://www.princegeorge.ca/community-culture/your-community/community-associations",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-vancouver-robson-square",
+      "name": "Robson Square Ice Rink",
+      "kind": "refrigerated",
+      "lat": 49.28221,
+      "lon": -123.12113,
+      "address": "800 Robson Street",
+      "city": "Vancouver",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "Free with your own skates; rentals CA$5 including helmet (2024-25 prices, the latest found).",
+      "hours_note": "Reopening planned for December 2026; dates not posted on 2026-11-25. In 2025-26 it ran daily 9 am–9 pm from Nov 28 to Feb 28, weather permitting.",
+      "maintainer": "district",
+      "phone": "604-646-3554",
+      "url": "https://www.robsonsquare.com/",
+      "notes": "A provincial rink, which the Province calls Vancouver’s only outdoor public skating rink. The pages read do not mention hockey either way.",
+      "sources": [
+        {
+          "name": "Robson Square — Ice rink",
+          "url": "https://www.robsonsquare.com/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Robson Square — About us",
+          "url": "https://www.robsonsquare.com/about-us/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Robson Square — Contact us",
+          "url": "https://www.robsonsquare.com/contact-us/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Government of B.C. — Robson Square ice rink opens for holiday season (Nov. 28, 2025)",
+          "url": "https://news.gov.bc.ca/releases/2025CITZ0014-001179",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Government of B.C. — Robson Square ice rink opens for the season (Nov. 29, 2024)",
+          "url": "https://news.gov.bc.ca/releases/2024CITZ0024-001606",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-vernon-centennial-outdoor-rink",
+      "name": "Centennial Outdoor Rink",
+      "kind": "refrigerated",
+      "lat": 50.26857,
+      "lon": -119.27695,
+      "address": "3409 35 Ave",
+      "city": "Vernon",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": false,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Closed for 2025-26; the city says it returns in December 2026. Scheduled sessions, weather permitting; a cancelled one is marked CANCELLED on the city’s schedule.",
+      "maintainer": "city",
+      "url": "https://www.vernon.ca/parks-recreation/recreation-facilities/centennial-outdoor-rink",
+      "notes": "Public skating, parent and tot, shinny and school use share the ice; no sticks in public skating. Shinny needs helmet, stick and gloves; under-18s need a waiver and tape from the Recreation Centre desk. Weather dependent even though refrigerated.",
+      "sources": [
+        {
+          "name": "City of Vernon — Centennial Outdoor Rink",
+          "url": "https://www.vernon.ca/parks-recreation/recreation-facilities/centennial-outdoor-rink",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Vernon — Drop-In Hockey & Skating Schedule",
+          "url": "https://www.vernon.ca/parks-recreation/programs-schedules/skating-schedule-rates",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Vernon — Centennial Outdoor Rink opens December 1 (Nov. 28, 2024)",
+          "url": "https://www.vernon.ca/activities-events/news-events/news-archive/centennial-outdoor-rink-opens-december-1",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

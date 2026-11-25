@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 174,
-    "partial": 121,
-    "closed": 109,
-    "todo": 163,
-    "rinks": 915
+    "done": 176,
+    "partial": 124,
+    "closed": 110,
+    "todo": 157,
+    "rinks": 944
   },
   "targets": [
     {
@@ -3644,8 +3644,8 @@
       "key": "BC/Vancouver",
       "region": "BC",
       "place": "Vancouver",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -3653,39 +3653,39 @@
       "region": "BC",
       "place": "Burnaby",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-25. The city’s recreation facilities page (burnaby.ca/recreation-and-arts/recreation-facilities) lists three rinks, all in arenas (Bill Copeland, Kensington, Rosemary Brown); its outdoor list is pools, courts, multi-use boxes and skateboard parks, with no ice. Web searches found no seasonal outdoor rink either. burnaby.ca’s own site search did not return results to a direct fetch. Recheck if one is announced."
     },
     {
       "key": "BC/Kelowna",
       "region": "BC",
       "place": "Kelowna",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. kelowna.ca served a bot-verification page (HTTP 403) to a direct fetch on 2026-11-25, so no operator page was read. Search listings describe a free city rink at Stuart Park (1430 Water St.), leisure skating only with no sticks; not confirmed for 2026-27. Read kelowna.ca/stuartpark by hand. Neighbourhood rinks were not checked."
     },
     {
       "key": "BC/Prince George",
       "region": "BC",
       "place": "Prince George",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 26,
+      "status": "partial",
+      "note": "Every rink on the city’s skating page and its rink dashboard is in except Blackburn Park, parked in data/rinks/_pending.json (not in OpenStreetMap, whole road for the address). The two lists disagree: Harry Loder and Pinecone are only on the page (headed tentative), Nusdeh Yoh only on the dashboard; the community associations page says 28 rinks, the two lists hold 26. No page says which rinks have boards or lights. The oval is placed at the CN Centre it sits behind. Checked 2026-11-25."
     },
     {
       "key": "BC/Kamloops",
       "region": "BC",
       "place": "Kamloops",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "The city’s Riverside Park loop is in. Missing: the volunteer rinks. Tourism Kamloops names Westsyde Centennial, Juniper, Thompson, Valleyview Centennial, Len Haughton and Pineview Valley parks and says they are not always operational, with no other detail; no city page read lists them. Needs an operator page (City parks, or the neighbourhood associations). Checked 2026-11-25."
     },
     {
       "key": "BC/Vernon",
       "region": "BC",
       "place": "Vernon",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {

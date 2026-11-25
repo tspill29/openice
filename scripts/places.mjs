@@ -343,6 +343,8 @@ export const CLOSED = {
     'Checked 2026-11-23. The city Parks General Information page (janesvillewi.gov/departments-services/public-works/parks-division/parks-general-information) says ice skating is available indoors at the Janesville Ice Arena (821 Beloit Ave.) during public skate hours and names no outdoor rink or pond. Search found no other city page with outdoor ice.',
   'WI/Fond du Lac':
     'Checked 2026-11-23. The city parks pages (fdl.wi.gov/parks, /parks/parks) list no ice rink, and the site search for rink, ice rink and skating turns up only the McDermott Park rink (Johnson St. at Coffman Ave.), which is synthetic ice: the city bid notice (fdl.wi.gov/administration/2024-029-mcdermott-park-synthetic-ice-rink, Jan. 2024) and the 2025-2029 outdoor recreation plan both call it a synthetic ice rink, so it does not belong in an ice dataset. The Lakeside Park master plan proposes another synthetic rink on Oven Island. Blue Line Family Ice Center is indoor.',
+  'BC/Burnaby':
+    'Checked 2026-11-25. The city’s recreation facilities page (burnaby.ca/recreation-and-arts/recreation-facilities) lists three rinks, all in arenas (Bill Copeland, Kensington, Rosemary Brown); its outdoor list is pools, courts, multi-use boxes and skateboard parks, with no ice. Web searches found no seasonal outdoor rink either. burnaby.ca’s own site search did not return results to a direct fetch. Recheck if one is announced.',
 };
 
 /** Places whose rinks are in the dataset but which are not finished. */
@@ -587,4 +589,10 @@ export const PARTIAL = {
     'Every rink on the city’s refrigerated, boarded/unboarded, public, ring, community and neighbourhood pages is in. Missing: the ruisseau de la Brasserie rink (its page said information was not available) and Lac-Beauchamp (named on the main page, on no list). The main page counts 83 rinks; the lists, still showing March 2026 status, hold fewer. Checked 2026-11-25.',
   'QC/Longueuil':
     'Twenty-one of the 24 sites on the winter page’s embedded list (2025-26) are in. Parc Catherine-Primot, Parc Laviolette and Parc de Normandie are parked: no addresses given and none in OpenStreetMap. The city does not say how the ice is made, nor which rinks have boards beyond its four-season list. Checked 2026-11-25.',
+  'BC/Kelowna':
+    'No rink added. kelowna.ca served a bot-verification page (HTTP 403) to a direct fetch on 2026-11-25, so no operator page was read. Search listings describe a free city rink at Stuart Park (1430 Water St.), leisure skating only with no sticks; not confirmed for 2026-27. Read kelowna.ca/stuartpark by hand. Neighbourhood rinks were not checked.',
+  'BC/Prince George':
+    'Every rink on the city’s skating page and its rink dashboard is in except Blackburn Park, parked in data/rinks/_pending.json (not in OpenStreetMap, whole road for the address). The two lists disagree: Harry Loder and Pinecone are only on the page (headed tentative), Nusdeh Yoh only on the dashboard; the community associations page says 28 rinks, the two lists hold 26. No page says which rinks have boards or lights. The oval is placed at the CN Centre it sits behind. Checked 2026-11-25.',
+  'BC/Kamloops':
+    'The city’s Riverside Park loop is in. Missing: the volunteer rinks. Tourism Kamloops names Westsyde Centennial, Juniper, Thompson, Valleyview Centennial, Len Haughton and Pineview Valley parks and says they are not always operational, with no other detail; no city page read lists them. Needs an operator page (City parks, or the neighbourhood associations). Checked 2026-11-25.',
 };
