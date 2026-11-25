@@ -577,4 +577,14 @@ export const PARTIAL = {
     'Fifteen of the sixteen rinks on the city’s Outdoor Skating page are in. Amore Italian Park (70 Halliford Pl.) is parked in data/rinks/_pending.json: not in OpenStreetMap. The page also mentions volunteer community rinks in neighbourhood parks but lists none.',
   'ON/Hamilton':
     'Three of the four city-staffed rinks are in; Freelton Community Park is parked in data/rinks/_pending.json (not in OpenStreetMap, no address given). Missing: the volunteer community rinks. hamilton.ca/outdoorice (2026-11-24) still listed 41 parks from 2025-26, when volunteers had until Jan 5, 2026 to sign up; add them once the 2026-27 list is posted. Kind is unknown: the page never says how the ice is made.',
+  'QC/Montréal':
+    'In: 37 places the city writes about on a page of its own (six Bleu Blanc Bouge rinks, the other refrigerated ice, the large parks, and the Anjou, Villeray–Saint-Michel–Parc-Extension, Montréal-Nord and Ville-Marie lists), with sheets from montreal.ca/conditions-des-patinoires-exterieures. Parc de Spalding is parked. Missing: the rest of that page’s 154 places (232 entries). It is the public face of the city’s open data feed, so taking it whole is the bulk-import decision docs/BUILDING.md leaves to a person; borough pages for Verdun, LaSalle, Lachine, Pierrefonds-Roxboro, RDP-PAT, Outremont and others would source more one at a time. TOHU’s own rink page did not load in full. Checked 2026-11-25.',
+  'QC/Québec':
+    'All six borough lists (updated October 2026) are in. The plains of Abraham refrigerated ring is parked: not in OpenStreetMap and no address given. The lists do not say which rinks have boards, and the per-rink pages (patinoires_exterieures_fiche.aspx) now return 404. It is not clear which sheet at Parc Bon-Pasteur is the covered refrigerated rink. Checked 2026-11-25.',
+  'QC/Laval':
+    'Fifty-three of the 54 places on laval.ca’s outdoor rinks page are in (still headed 2025-26; Centre de la Nature is two records). Left out: Berge des Baigneurs (13, rue Hotte), closed for works. The page gives no price except at Centre de la Nature. Recheck when the 2026-27 edition is posted. Checked 2026-11-25.',
+  'QC/Gatineau':
+    'Every rink on the city’s refrigerated, boarded/unboarded, public, ring, community and neighbourhood pages is in. Missing: the ruisseau de la Brasserie rink (its page said information was not available) and Lac-Beauchamp (named on the main page, on no list). The main page counts 83 rinks; the lists, still showing March 2026 status, hold fewer. Checked 2026-11-25.',
+  'QC/Longueuil':
+    'Twenty-one of the 24 sites on the winter page’s embedded list (2025-26) are in. Parc Catherine-Primot, Parc Laviolette and Parc de Normandie are parked: no addresses given and none in OpenStreetMap. The city does not say how the ice is made, nor which rinks have boards beyond its four-season list. Checked 2026-11-25.',
 };

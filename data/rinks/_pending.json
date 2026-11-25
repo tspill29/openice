@@ -41,6 +41,155 @@
       ]
     },
     {
+      "id": "ca-qc-longueuil-parc-catherine-primot",
+      "name": "Parc Catherine-Primot",
+      "city": "Longueuil",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://longueuil.quebec/fr/installations-sportives-exterieures-hiver",
+      "sources": [
+        {
+          "name": "Ville de Longueuil — Installations sportives extérieures hivernales",
+          "url": "https://longueuil.quebec/fr/installations-sportives-exterieures-hiver",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville de Longueuil — État des équipements hivernaux",
+          "url": "https://portailgeo.longueuil.quebec/portal/apps/dashboards/d0f8882d8fee4922bb129b3949014973",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "An ice pond (étang glacé) for skating, with no rink listed.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap; the city’s list gives no address."
+    },
+    {
+      "id": "ca-qc-longueuil-parc-de-normandie",
+      "name": "Parc de Normandie",
+      "city": "Longueuil",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://longueuil.quebec/fr/installations-sportives-exterieures-hiver",
+      "sources": [
+        {
+          "name": "Ville de Longueuil — Installations sportives extérieures hivernales",
+          "url": "https://longueuil.quebec/fr/installations-sportives-exterieures-hiver",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville de Longueuil — État des équipements hivernaux",
+          "url": "https://portailgeo.longueuil.quebec/portal/apps/dashboards/d0f8882d8fee4922bb129b3949014973",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The only Parc de Normandie in OpenStreetMap nearby is in Boucherville, another city; Longueuil’s list gives no address."
+    },
+    {
+      "id": "ca-qc-longueuil-parc-laviolette",
+      "name": "Parc Laviolette",
+      "city": "Longueuil",
+      "kind": "unknown",
+      "sheets": 2,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://longueuil.quebec/fr/installations-sportives-exterieures-hiver",
+      "sources": [
+        {
+          "name": "Ville de Longueuil — Installations sportives extérieures hivernales",
+          "url": "https://longueuil.quebec/fr/installations-sportives-exterieures-hiver",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville de Longueuil — État des équipements hivernaux",
+          "url": "https://portailgeo.longueuil.quebec/portal/apps/dashboards/d0f8882d8fee4922bb129b3949014973",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "The city also lists an ice pond (étang glacé).",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap; the city’s list gives no address."
+    },
+    {
+      "id": "ca-qc-montreal-parc-de-spalding",
+      "name": "Parc de Spalding",
+      "address": "7901, avenue Spalding",
+      "city": "Montréal",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://montreal.ca/articles/patiner-anjou-3937",
+      "sources": [
+        {
+          "name": "Ville de Montréal — Patiner à Anjou",
+          "url": "https://montreal.ca/articles/patiner-anjou-3937",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville de Montréal — Conditions des patinoires extérieures",
+          "url": "https://montreal.ca/conditions-des-patinoires-exterieures",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville de Montréal — Patinoires extérieures : la construction et l’entretien démystifiés",
+          "url": "https://montreal.ca/articles/patinoires-exterieures-la-construction-et-lentretien-demystifies-22384",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "Mon-Fri 4-10 pm, Sat-Sun 10 am-10 pm (2025-26).",
+      "notes": "Free skating and pickup hockey, supervised while the chalet is open.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The park is not in OpenStreetMap, and \"7901, avenue Spalding\" comes back as the whole street."
+    },
+    {
+      "id": "ca-qc-quebec-plaines-dabraham",
+      "name": "Anneau de glace des plaines d’Abraham",
+      "city": "Québec",
+      "kind": "refrigerated",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://www.ville.quebec.qc.ca/nous_joindre/311/banque-info/info.aspx?NoFiche=AC-000682",
+      "sources": [
+        {
+          "name": "Ville de Québec — Liste des patinoires extérieures, La Cité-Limoilou",
+          "url": "https://www.ville.quebec.qc.ca/nous_joindre/311/banque-info/info.aspx?NoFiche=AC-000682",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Ville de Québec — Patinoires",
+          "url": "https://www.ville.quebec.qc.ca/citoyens/loisirs_sports/installations_sportives/patinoires/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "phone": "581 777-0700",
+      "hours_note": "Opens in December, at a fixed date.",
+      "notes": "An ice ring rather than a hockey rink. The city lists it among its refrigerated rinks.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The ring is not in OpenStreetMap and the city gives no street address; \"Plaines d’Abraham\" is a point for the whole plateau."
+    },
+    {
       "id": "us-ak-anchorage-bonnie-cusack",
       "name": "Bonnie Cusack Memorial Rinks",
       "city": "Anchorage",

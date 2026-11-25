@@ -2,6 +2,7 @@
 // and nothing else: scripts/seed.mjs loops this list.
 import { region as ak } from './us-ak.mjs';
 import { region as caOn } from './ca-on.mjs';
+import { region as caQc } from './ca-qc.mjs';
 import { region as co } from './us-co.mjs';
 import { region as ct } from './us-ct.mjs';
 import { region as ia } from './us-ia.mjs';
@@ -29,4 +30,4 @@ import { region as wa } from './us-wa.mjs';
 import { region as wi } from './us-wi.mjs';
 import { region as wy } from './us-wy.mjs';
 
-export const regions = [ak, caOn, co, ct, ia, id, il, in_, ma, me, mi, mn, mt, nd, ne, nh, nj, ny, oh, or, pa, ri, sd, ut, vt, wa, wi, wy];
+export const regions = [ak, caOn, caQc, co, ct, ia, id, il, in_, ma, me, mi, mn, mt, nd, ne, nh, nj, ny, oh, or, pa, ri, sd, ut, vt, wa, wi, wy];
