@@ -1831,6 +1831,50 @@
       "blocked_on": "Not in OpenStreetMap under the name, and the address or intersection the city gives does not geocode."
     },
     {
+      "id": "ca-bc-cranbrook-pop-price-park",
+      "name": "Pop Price Park",
+      "address": "Briar Avenue NW",
+      "city": "Cranbrook",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://cranbrook.ca/our-city/city-departments/leisure-services/parks-trails/parks/popprice-park/",
+      "sources": [
+        {
+          "name": "City of Cranbrook — Pop Price Park",
+          "url": "https://cranbrook.ca/our-city/city-departments/leisure-services/parks-trails/parks/popprice-park/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Visit Cranbrook — Ice Skating",
+          "url": "https://www.cranbrookbc.com/things-to-do/winter-activities/ice-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Cranbrook release, in e-KNOW — Idlewild Lake now reopen for skating (Jan. 15, 2025)",
+          "url": "https://www.e-know.ca/?p=189281",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Cranbrook release, in e-KNOW — City keeping eye on condition of outdoor rinks (Feb. 22, 2025)",
+          "url": "https://www.e-know.ca/?p=190394",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "lights": true,
+      "pickup": true,
+      "timezone": "America/Edmonton",
+      "phone": "250-489-0220",
+      "hours_note": "Lit until 10 pm. No 2026-27 dates posted on 2026-11-25.",
+      "notes": "Flooded and looked after by the city, weather permitting.",
+      "region": "BC",
+      "country": "CA",
+      "blocked_on": "The park is not in OpenStreetMap, and Briar Avenue NW comes back as the whole street."
+    },
+    {
       "id": "ca-bc-prince-george-blackburn-park",
       "name": "Blackburn Park Outdoor Rink",
       "address": "2451 Blackburn Rd",
@@ -1863,6 +1907,48 @@
       "region": "BC",
       "country": "CA",
       "blocked_on": "The park is not in OpenStreetMap, and \"2451 Blackburn Rd\" comes back as the whole road."
+    },
+    {
+      "id": "ca-bc-wasa-pete-vereshagen-memorial-rink",
+      "name": "Pete Vereshagen Memorial Rink",
+      "address": "Wasa School Road",
+      "city": "Wasa",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.rdek.bc.ca/news/entry/rinkopening",
+      "sources": [
+        {
+          "name": "Regional District of East Kootenay — Wasa Outdoor Rink Official Opening (Dec. 16, 2014)",
+          "url": "https://www.rdek.bc.ca/news/entry/rinkopening",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Visit Cranbrook — Ice Skating",
+          "url": "https://www.cranbrookbc.com/things-to-do/winter-activities/ice-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Kimberley Bulletin — Wasa outdoor rink updated with assist from CBT (Mar. 15, 2022)",
+          "url": "https://kimberleybulletin.com/2022/03/15/wasa-outdoor-rink-updated-with-assist-from-cbt/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "lights": true,
+      "pickup": true,
+      "size_ft": {
+        "length": 168,
+        "width": 72
+      },
+      "timezone": "America/Edmonton",
+      "hours_note": "No 2026-27 dates found.",
+      "notes": "Kept by Wasa and District Lions volunteers on a concrete pad; the size is the pad’s. Boards replaced in 2022. A change area with a fire pit is nearby. Free and lit, per the regional district at its 2014 opening.",
+      "region": "BC",
+      "country": "CA",
+      "blocked_on": "The rink is not in OpenStreetMap, and Wasa School Road comes back as the whole road. No operator page since 2014 was found either; ask the Wasa and District Lions."
     },
     {
       "id": "ca-mb-brandon-central",

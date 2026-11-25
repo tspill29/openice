@@ -1,6 +1,157 @@
 {
   "rinks": [
     {
+      "id": "ca-bc-blewett-morning-mountain",
+      "name": "Morning Mountain Regional Park",
+      "kind": "flooded",
+      "lat": 49.48864,
+      "lon": -117.36134,
+      "address": "2548 Blewett Ski Hill Road",
+      "city": "Blewett",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "restrooms": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open at all hours while the ice lasts (2022 and 2025 reports). No 2026-27 dates found.",
+      "maintainer": "volunteer",
+      "url": "https://www.rdck.ca/parks-and-recreation/parks/morning-mountain-regional-park/",
+      "notes": "About 4 km (2.5 mi) west of Nelson, up 1 km of gravel switchbacks. The Blewett Community Society runs it; weather dependent, says the regional district. Floodlights and seasonal boards are from a 2022 report; in July 2026 the society proposed permanent boards and refrigeration. Pin is the picnic shelter beside the rink.",
+      "sources": [
+        {
+          "name": "Regional District of Central Kootenay — Morning Mountain Regional Park",
+          "url": "https://www.rdck.ca/parks-and-recreation/parks/morning-mountain-regional-park/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Castanet — Society seeks support for permanent covered ice rink for former ski hill site (July 23, 2026)",
+          "url": "https://www.castanetkamloops.net/news/Nelson/625735/Society-seeks-support-for-permanent-covered-ice-rink-for-former-ski-hill-site",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Castanet — Cold weather sends outdoor ice aficionados over the boards (Jan. 29, 2025)",
+          "url": "https://www.castanetkamloops.net/news/Nelson/530282/Cold-weather-sends-outdoor-ice-aficionados-over-the-boards-for-a-brisk-skate",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "The Nelson Daily — Ice Rink at Morning Mountain Regional Park is now Open (Dec. 13, 2022)",
+          "url": "https://thenelsondaily.com/2022/12/ice-rink-morning-mountain-regional-park-now-open",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-cranbrook-baker-park",
+      "name": "Baker Park",
+      "kind": "flooded",
+      "lat": 49.50977,
+      "lon": -115.76144,
+      "address": "1st Street S & 14th Avenue S",
+      "city": "Cranbrook",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "unknown",
+      "lights": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Lit until 10 pm. No 2026-27 dates posted on 2026-11-25.",
+      "maintainer": "city",
+      "phone": "250-489-0220",
+      "url": "https://cranbrook.ca/our-city/city-departments/leisure-services/parks-trails/parks/baker-park/",
+      "notes": "Two rinks, one for public skating and one for hockey, per Visit Cranbrook; the city’s page lists “outdoor skating rinks”. Flooded and looked after by the city, weather permitting. Pack out your garbage: crews have to clear it before they can flood.",
+      "sources": [
+        {
+          "name": "City of Cranbrook — Baker Park",
+          "url": "https://cranbrook.ca/our-city/city-departments/leisure-services/parks-trails/parks/baker-park/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Visit Cranbrook — Ice Skating",
+          "url": "https://www.cranbrookbc.com/things-to-do/winter-activities/ice-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Cranbrook release, in e-KNOW — Idlewild Lake now reopen for skating (Jan. 15, 2025)",
+          "url": "https://www.e-know.ca/?p=189281",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Cranbrook release, in e-KNOW — City keeping eye on condition of outdoor rinks (Feb. 22, 2025)",
+          "url": "https://www.e-know.ca/?p=190394",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-cranbrook-idlewild-lake",
+      "name": "Idlewild Lake",
+      "kind": "lake",
+      "lat": 49.4981,
+      "lon": -115.72734,
+      "address": "34th Avenue & 9th Street S",
+      "city": "Cranbrook",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "restrooms": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "No 2026-27 dates posted on 2026-11-25.",
+      "maintainer": "city",
+      "phone": "250-489-0220",
+      "url": "https://cranbrook.ca/our-city/city-departments/leisure-services/parks-trails/parks/idlewild-park/",
+      "notes": "Skating on the old city reservoir in Idlewild Park. The city closes it when the ice is not safe, as it did in January 2025; heed barricades and signs. Sledding hill and playground in the park. The lights and pick-up hockey are from a January 2025 city release.",
+      "sources": [
+        {
+          "name": "City of Cranbrook — Idlewild Park",
+          "url": "https://cranbrook.ca/our-city/city-departments/leisure-services/parks-trails/parks/idlewild-park/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Visit Cranbrook — Ice Skating",
+          "url": "https://www.cranbrookbc.com/things-to-do/winter-activities/ice-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Cranbrook release, in e-KNOW — Idlewild Lake now reopen for skating (Jan. 15, 2025)",
+          "url": "https://www.e-know.ca/?p=189281",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Cranbrook release, in e-KNOW — City keeping eye on condition of outdoor rinks (Feb. 22, 2025)",
+          "url": "https://www.e-know.ca/?p=190394",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-bc-kamloops-riverside-park-loop",
       "name": "Riverside Park Skating Loop",
       "kind": "refrigerated",
@@ -36,6 +187,121 @@
         {
           "name": "Tourism Kamloops — Ice skating",
           "url": "https://www.tourismkamloops.com/things-to-do/ice-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-nelson-lions-uphill-park",
+      "name": "Lions Uphill Park",
+      "kind": "flooded",
+      "lat": 49.48115,
+      "lon": -117.28891,
+      "address": "298 Richards Street",
+      "city": "Nelson",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Lit most nights until 10 pm (Castanet, Jan. 2025). No 2026-27 dates found.",
+      "maintainer": "volunteer",
+      "url": "https://www.nelson.ca/320/Parks",
+      "notes": "At Kootenay and Richards streets. The Nelson Lions Club and neighbours build and flood it each winter. A 2022 report has the club putting up boards, height not given. Freeze and thaw often break up the season. Park washrooms are seasonal; whether they open in winter is not stated.",
+      "sources": [
+        {
+          "name": "City of Nelson — Parks",
+          "url": "https://www.nelson.ca/320/Parks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Nelson Lions Club — Club projects",
+          "url": "https://e-clubhouse.org/sites/nelsonbc/projects.php",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Nelson Kootenay Lake Tourism — Skating, Hockey and Curling",
+          "url": "https://www.nelsonkootenaylake.com/skating-hockey-and-curling",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Nelson Kootenay Lake Tourism — Lions Uphill Park",
+          "url": "https://www.nelsonkootenaylake.com/listing/lions-uphill-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Nelson Star — Lions Park rink builds community spirit (Jan. 4, 2022)",
+          "url": "https://nelsonstar.com/2022/01/04/lions-park-rink-builds-community-spirit/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Castanet — Cold weather sends outdoor ice aficionados over the boards (Jan. 29, 2025)",
+          "url": "https://www.castanetkamloops.net/news/Nelson/530282/Cold-weather-sends-outdoor-ice-aficionados-over-the-boards-for-a-brisk-skate",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-penticton-outdoor-rink",
+      "name": "Penticton Outdoor Rink",
+      "kind": "refrigerated",
+      "lat": 49.50195,
+      "lon": -119.59474,
+      "address": "107 Martin Street",
+      "city": "Penticton",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": false,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Closed on 2026-11-25; no 2026-27 opening date posted. In 2025-26 it ran daily 9 am–9 pm, mid-December to the end of February, weather permitting.",
+      "maintainer": "city",
+      "phone": "250-490-2500",
+      "url": "https://www.penticton.ca/parks-recreation/facility-hours-rates-bookings/ice-skating",
+      "notes": "Unsupervised. Council voted in June 2026 to take the boards off before this winter and run it for public skating only; the city’s page says no hockey, sticks or pucks, with more on winter use to follow. Until then shinny had alternate days. Nothing read confirms the boards are gone. No shoes on the ice.",
+      "sources": [
+        {
+          "name": "City of Penticton — Ice Skating (Outdoor Rink)",
+          "url": "https://www.penticton.ca/parks-recreation/facility-hours-rates-bookings/ice-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Penticton — City taking over operations of outdoor rink (Sept. 16, 2025)",
+          "url": "https://www.penticton.ca/city-hall/news-alerts/city-taking-over-operations-outdoor-rink",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Penticton — Outdoor rink at Gyro Park now open for free public skating (Dec. 19, 2025)",
+          "url": "https://www.penticton.ca/city-hall/news-alerts/outdoor-rink-gyro-park-now-open-free-public-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Penticton — City to remove boards at outdoor rink (June 23, 2026)",
+          "url": "https://www.penticton.ca/city-hall/news-alerts/city-remove-boards-outdoor-rink-and-plan-future-community-use",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Penticton Herald — Outdoor rink no longer inclusive of hockey",
+          "url": "https://www.pentictonherald.ca/news/article_5f3956fd-1cda-459b-9cd3-dec6a9e52009.html",
           "retrieved": "2026-11-25"
         },
         {
@@ -1215,6 +1481,47 @@
         {
           "name": "City of Vernon — Centennial Outdoor Rink opens December 1 (Nov. 28, 2024)",
           "url": "https://www.vernon.ca/activities-events/news-events/news-archive/centennial-outdoor-rink-opens-december-1",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-whistler-olympic-plaza",
+      "name": "Whistler Olympic Plaza Ice Rink",
+      "kind": "unknown",
+      "lat": 50.11871,
+      "lon": -122.9545,
+      "city": "Whistler",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "pickup": false,
+      "stick_and_puck": true,
+      "cost": "fee",
+      "cost_note": "Ages 3 and under free, 4–12 CA$3.75, 13–18 CA$5.25, 19+ CA$6.25, family CA$13.75. Skate rental CA$7.25; helmets and skate aids free.",
+      "hours_note": "Opens Nov 26, 2026, typically to mid-March. 11 am–1:30 pm, 2:30–5 pm and 6–8:30 pm; holiday hours differ. Closed Dec 2 from 5:45 pm.",
+      "maintainer": "city",
+      "phone": "604-935-7529",
+      "url": "https://www.whistler.ca/parks-recreation-culture/activities-and-schedules/outdoor-skating/",
+      "notes": "Hockey is not permitted, but a game zone for stick and puck may open Mon–Fri 11 am–1:30 pm and 2:30–5 pm, weather permitting; call 604-935-8199. Limited capacity, first come. Closes for heavy snow, rain or warmth: 604-935-PLAY, press 3. Ramp onto the ice.",
+      "sources": [
+        {
+          "name": "Resort Municipality of Whistler — Outdoor Skating (updated Nov. 17, 2026)",
+          "url": "https://www.whistler.ca/parks-recreation-culture/activities-and-schedules/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Tourism Whistler — Ice Skating in Whistler",
+          "url": "https://www.whistler.com/activities/ice-skating/",
           "retrieved": "2026-11-25"
         },
         {

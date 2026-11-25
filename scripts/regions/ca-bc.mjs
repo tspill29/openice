@@ -4,6 +4,10 @@
 // association rinks with addresses and says volunteers flood them; its rink
 // dashboard says every one of them is free. Neither says which rinks have
 // boards ("at requested locations") or lights, so those stay unknown.
+//
+// Penticton, Cranbrook, Nelson, Whistler, Revelstoke and Fernie came next. Of
+// those only Penticton's rink has a stated refrigeration plant. Whistler's very
+// likely is chilled too, but no current page that could be read says so.
 const READ = '2026-11-25';
 
 const ROBSON = {
@@ -79,6 +83,107 @@ const VERNON_SCHEDULE = {
 const VERNON_NEWS = {
   name: 'City of Vernon — Centennial Outdoor Rink opens December 1 (Nov. 28, 2024)',
   url: 'https://www.vernon.ca/activities-events/news-events/news-archive/centennial-outdoor-rink-opens-december-1',
+  retrieved: READ,
+};
+
+const penticton = (name, slug) => ({
+  name: `City of Penticton — ${name}`,
+  url: `https://www.penticton.ca/city-hall/news-alerts/${slug}`,
+  retrieved: READ,
+});
+const PENTICTON = {
+  name: 'City of Penticton — Ice Skating (Outdoor Rink)',
+  url: 'https://www.penticton.ca/parks-recreation/facility-hours-rates-bookings/ice-skating',
+  retrieved: READ,
+};
+const PENTICTON_HERALD = {
+  name: 'Penticton Herald — Outdoor rink no longer inclusive of hockey',
+  url: 'https://www.pentictonherald.ca/news/article_5f3956fd-1cda-459b-9cd3-dec6a9e52009.html',
+  retrieved: READ,
+};
+const WHISTLER = {
+  name: 'Resort Municipality of Whistler — Outdoor Skating (updated Nov. 17, 2026)',
+  url: 'https://www.whistler.ca/parks-recreation-culture/activities-and-schedules/outdoor-skating/',
+  retrieved: READ,
+};
+const WHISTLER_TOURISM = {
+  name: 'Tourism Whistler — Ice Skating in Whistler',
+  url: 'https://www.whistler.com/activities/ice-skating/',
+  retrieved: READ,
+};
+const cranbrook = (park, slug) => ({
+  name: `City of Cranbrook — ${park}`,
+  url: `https://cranbrook.ca/our-city/city-departments/leisure-services/parks-trails/parks/${slug}/`,
+  retrieved: READ,
+});
+const CRANBROOK_TOURISM = {
+  name: 'Visit Cranbrook — Ice Skating',
+  url: 'https://www.cranbrookbc.com/things-to-do/winter-activities/ice-skating',
+  retrieved: READ,
+};
+const CRANBROOK_JAN = {
+  name: 'City of Cranbrook release, in e-KNOW — Idlewild Lake now reopen for skating (Jan. 15, 2025)',
+  url: 'https://www.e-know.ca/?p=189281',
+  retrieved: READ,
+};
+const CRANBROOK_FEB = {
+  name: 'City of Cranbrook release, in e-KNOW — City keeping eye on condition of outdoor rinks (Feb. 22, 2025)',
+  url: 'https://www.e-know.ca/?p=190394',
+  retrieved: READ,
+};
+const WASA_RDEK = {
+  name: 'Regional District of East Kootenay — Wasa Outdoor Rink Official Opening (Dec. 16, 2014)',
+  url: 'https://www.rdek.bc.ca/news/entry/rinkopening',
+  retrieved: READ,
+};
+const WASA_2022 = {
+  name: 'Kimberley Bulletin — Wasa outdoor rink updated with assist from CBT (Mar. 15, 2022)',
+  url: 'https://kimberleybulletin.com/2022/03/15/wasa-outdoor-rink-updated-with-assist-from-cbt/',
+  retrieved: READ,
+};
+const NELSON = {
+  name: 'City of Nelson — Parks',
+  url: 'https://www.nelson.ca/320/Parks',
+  retrieved: READ,
+};
+const NELSON_LIONS = {
+  name: 'Nelson Lions Club — Club projects',
+  url: 'https://e-clubhouse.org/sites/nelsonbc/projects.php',
+  retrieved: READ,
+};
+const NELSON_TOURISM = {
+  name: 'Nelson Kootenay Lake Tourism — Skating, Hockey and Curling',
+  url: 'https://www.nelsonkootenaylake.com/skating-hockey-and-curling',
+  retrieved: READ,
+};
+const NELSON_LISTING = {
+  name: 'Nelson Kootenay Lake Tourism — Lions Uphill Park',
+  url: 'https://www.nelsonkootenaylake.com/listing/lions-uphill-park',
+  retrieved: READ,
+};
+const NELSON_STAR = {
+  name: 'Nelson Star — Lions Park rink builds community spirit (Jan. 4, 2022)',
+  url: 'https://nelsonstar.com/2022/01/04/lions-park-rink-builds-community-spirit/',
+  retrieved: READ,
+};
+const CASTANET_2025 = {
+  name: 'Castanet — Cold weather sends outdoor ice aficionados over the boards (Jan. 29, 2025)',
+  url: 'https://www.castanetkamloops.net/news/Nelson/530282/Cold-weather-sends-outdoor-ice-aficionados-over-the-boards-for-a-brisk-skate',
+  retrieved: READ,
+};
+const MORNING_RDCK = {
+  name: 'Regional District of Central Kootenay — Morning Mountain Regional Park',
+  url: 'https://www.rdck.ca/parks-and-recreation/parks/morning-mountain-regional-park/',
+  retrieved: READ,
+};
+const MORNING_2022 = {
+  name: 'The Nelson Daily — Ice Rink at Morning Mountain Regional Park is now Open (Dec. 13, 2022)',
+  url: 'https://thenelsondaily.com/2022/12/ice-rink-morning-mountain-regional-park-now-open',
+  retrieved: READ,
+};
+const MORNING_2026 = {
+  name: 'Castanet — Society seeks support for permanent covered ice rink for former ski hill site (July 23, 2026)',
+  url: 'https://www.castanetkamloops.net/news/Nelson/625735/Society-seeks-support-for-permanent-covered-ice-rink-for-former-ski-hill-site',
   retrieved: READ,
 };
 
@@ -248,13 +353,150 @@ const VERNON_RINK = rink({
   notes: 'Public skating, parent and tot, shinny and school use share the ice; no sticks in public skating. Shinny needs helmet, stick and gloves; under-18s need a waiver and tape from the Recreation Centre desk. Weather dependent even though refrigerated.',
 });
 
+const PENTICTON_RINK = rink({
+  city: 'Penticton',
+  slug: 'outdoor-rink',
+  name: 'Penticton Outdoor Rink',
+  address: '107 Martin Street',
+  // The address geocodes to a whole street; the city puts the rink at Gyro Park.
+  q: 'Gyro Park, Penticton, British Columbia',
+  sources: [
+    PENTICTON,
+    penticton('City taking over operations of outdoor rink (Sept. 16, 2025)', 'city-taking-over-operations-outdoor-rink'),
+    penticton('Outdoor rink at Gyro Park now open for free public skating (Dec. 19, 2025)', 'outdoor-rink-gyro-park-now-open-free-public-skating'),
+    penticton('City to remove boards at outdoor rink (June 23, 2026)', 'city-remove-boards-outdoor-rink-and-plan-future-community-use'),
+    PENTICTON_HERALD,
+  ],
+  kind: 'refrigerated',
+  skate_rental: false,
+  // Last winter was shinny on even days and skating on odd ones. Council ended
+  // that in June 2026; nothing read says the boards are actually down.
+  pickup: false,
+  stick_and_puck: false,
+  cost: 'free',
+  phone: '250-490-2500',
+  hours_note: 'Closed on 2026-11-25; no 2026-27 opening date posted. In 2025-26 it ran daily 9 am–9 pm, mid-December to the end of February, weather permitting.',
+  notes: 'Unsupervised. Council voted in June 2026 to take the boards off before this winter and run it for public skating only; the city’s page says no hockey, sticks or pucks, with more on winter use to follow. Until then shinny had alternate days. Nothing read confirms the boards are gone. No shoes on the ice.',
+});
+
+const WHISTLER_RINK = rink({
+  city: 'Whistler',
+  slug: 'olympic-plaza',
+  name: 'Whistler Olympic Plaza Ice Rink',
+  q: 'Whistler Olympic Plaza, Whistler, British Columbia',
+  sources: [WHISTLER, WHISTLER_TOURISM],
+  skate_rental: true,
+  pickup: false,
+  stick_and_puck: true,
+  cost: 'fee',
+  cost_note: 'Ages 3 and under free, 4–12 CA$3.75, 13–18 CA$5.25, 19+ CA$6.25, family CA$13.75. Skate rental CA$7.25; helmets and skate aids free.',
+  phone: '604-935-7529',
+  hours_note: 'Opens Nov 26, 2026, typically to mid-March. 11 am–1:30 pm, 2:30–5 pm and 6–8:30 pm; holiday hours differ. Closed Dec 2 from 5:45 pm.',
+  notes: 'Hockey is not permitted, but a game zone for stick and puck may open Mon–Fri 11 am–1:30 pm and 2:30–5 pm, weather permitting; call 604-935-8199. Limited capacity, first come. Closes for heavy snow, rain or warmth: 604-935-PLAY, press 3. Ramp onto the ice.',
+});
+
+// Cranbrook. The Baker and Pop Price pages carry the same sentence about a lit
+// rink and "a lunchtime game of shinny"; the 2025 releases say the city floods.
+const cb = (rest) =>
+  rink({
+    city: 'Cranbrook',
+    lights: true,
+    pickup: true,
+    timezone: 'America/Edmonton',
+    phone: '250-489-0220',
+    ...rest,
+  });
+
+const CRANBROOK = [
+  cb({
+    name: 'Baker Park',
+    address: '1st Street S & 14th Avenue S',
+    q: 'Baker Park, Cranbrook, British Columbia',
+    sources: [cranbrook('Baker Park', 'baker-park'), CRANBROOK_TOURISM, CRANBROOK_JAN, CRANBROOK_FEB],
+    sheets: 2,
+    kind: 'flooded',
+    hours_note: 'Lit until 10 pm. No 2026-27 dates posted on 2026-11-25.',
+    notes: 'Two rinks, one for public skating and one for hockey, per Visit Cranbrook; the city’s page lists “outdoor skating rinks”. Flooded and looked after by the city, weather permitting. Pack out your garbage: crews have to clear it before they can flood.',
+  }),
+  cb({
+    name: 'Pop Price Park',
+    address: 'Briar Avenue NW',
+    sources: [cranbrook('Pop Price Park', 'popprice-park'), CRANBROOK_TOURISM, CRANBROOK_JAN, CRANBROOK_FEB],
+    kind: 'flooded',
+    hours_note: 'Lit until 10 pm. No 2026-27 dates posted on 2026-11-25.',
+    notes: 'Flooded and looked after by the city, weather permitting.',
+  }),
+  cb({
+    name: 'Idlewild Lake',
+    address: '34th Avenue & 9th Street S',
+    q: 'Idlewild Lake, British Columbia',
+    sources: [cranbrook('Idlewild Park', 'idlewild-park'), CRANBROOK_TOURISM, CRANBROOK_JAN, CRANBROOK_FEB],
+    kind: 'lake',
+    restrooms: true,
+    hours_note: 'No 2026-27 dates posted on 2026-11-25.',
+    notes: 'Skating on the old city reservoir in Idlewild Park. The city closes it when the ice is not safe, as it did in January 2025; heed barricades and signs. Sledding hill and playground in the park. The lights and pick-up hockey are from a January 2025 city release.',
+  }),
+  rink({
+    city: 'Wasa',
+    name: 'Pete Vereshagen Memorial Rink',
+    address: 'Wasa School Road',
+    sources: [WASA_RDEK, CRANBROOK_TOURISM, WASA_2022],
+    boards: 'full',
+    lights: true,
+    pickup: true,
+    cost: 'free',
+    size_ft: { length: 168, width: 72 },
+    maintainer: 'volunteer',
+    timezone: 'America/Edmonton',
+    hours_note: 'No 2026-27 dates found.',
+    notes: 'Kept by Wasa and District Lions volunteers on a concrete pad; the size is the pad’s. Boards replaced in 2022. A change area with a fire pit is nearby. Free and lit, per the regional district at its 2014 opening.',
+  }),
+];
+
+const NELSON_RINKS = [
+  rink({
+    city: 'Nelson',
+    name: 'Lions Uphill Park',
+    address: '298 Richards Street',
+    q: "Lion's Park, Nelson, British Columbia",
+    sources: [NELSON, NELSON_LIONS, NELSON_TOURISM, NELSON_LISTING, NELSON_STAR, CASTANET_2025],
+    kind: 'flooded',
+    lights: true,
+    pickup: true,
+    maintainer: 'volunteer',
+    hours_note: 'Lit most nights until 10 pm (Castanet, Jan. 2025). No 2026-27 dates found.',
+    notes: 'At Kootenay and Richards streets. The Nelson Lions Club and neighbours build and flood it each winter. A 2022 report has the club putting up boards, height not given. Freeze and thaw often break up the season. Park washrooms are seasonal; whether they open in winter is not stated.',
+  }),
+  rink({
+    city: 'Blewett',
+    slug: 'morning-mountain',
+    name: 'Morning Mountain Regional Park',
+    address: '2548 Blewett Ski Hill Road',
+    // The park is not in OpenStreetMap and the road comes back whole. The
+    // picnic shelter the rink is beside is there, under this name.
+    q: 'Morning Mountain Gazebo, British Columbia',
+    sources: [MORNING_RDCK, MORNING_2026, CASTANET_2025, MORNING_2022],
+    kind: 'flooded',
+    lights: true,
+    restrooms: true,
+    pickup: true,
+    maintainer: 'volunteer',
+    hours_note: 'Open at all hours while the ice lasts (2022 and 2025 reports). No 2026-27 dates found.',
+    notes: 'About 4 km (2.5 mi) west of Nelson, up 1 km of gravel switchbacks. The Blewett Community Society runs it; weather dependent, says the regional district. Floodlights and seasonal boards are from a 2022 report; in July 2026 the society proposed permanent boards and refrigeration. Pin is the picnic shelter beside the rink.',
+  }),
+];
+
 // Known, sourced and not placed.
 const BLOCKED = {
   'ca-bc-prince-george-blackburn-park':
     'The park is not in OpenStreetMap, and "2451 Blackburn Rd" comes back as the whole road.',
+  'ca-bc-cranbrook-pop-price-park':
+    'The park is not in OpenStreetMap, and Briar Avenue NW comes back as the whole street.',
+  'ca-bc-wasa-pete-vereshagen-memorial-rink':
+    'The rink is not in OpenStreetMap, and Wasa School Road comes back as the whole road. No operator page since 2014 was found either; ask the Wasa and District Lions.',
 };
 
-const ALL = [VANCOUVER, ...PRINCE_GEORGE, KAMLOOPS_LOOP, VERNON_RINK];
+const ALL = [VANCOUVER, ...PRINCE_GEORGE, KAMLOOPS_LOOP, VERNON_RINK, PENTICTON_RINK, WHISTLER_RINK, ...CRANBROOK, ...NELSON_RINKS];
 const PARKED = ALL.filter((r) => BLOCKED[r.id]).map(({ q, ...r }) => ({ ...r, region: 'BC', country: 'CA', blocked_on: BLOCKED[r.id] }));
 
 export const region = {

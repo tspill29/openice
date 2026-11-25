@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 191,
-    "partial": 164,
-    "closed": 121,
-    "todo": 91,
-    "rinks": 1263
+    "done": 194,
+    "partial": 166,
+    "closed": 122,
+    "todo": 85,
+    "rinks": 1269
   },
   "targets": [
     {
@@ -3692,32 +3692,32 @@
       "key": "BC/Penticton",
       "region": "BC",
       "place": "Penticton",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "BC/Cranbrook",
       "region": "BC",
       "place": "Cranbrook",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 2,
+      "status": "partial",
+      "note": "Baker Park and Idlewild Lake are in, from the city’s park pages, two 2025 city releases and Visit Cranbrook. Pop Price Park is parked in data/rinks/_pending.json (not in OpenStreetMap, Briar Avenue is a whole street), as is the Wasa Lions’ Pete Vereshagen rink (the same, and no operator page since 2014). Boards and price are not given for the city rinks. Left out: Elizabeth, Jim Smith, Wasa and Monroe lakes, which Visit Cranbrook says may or may not be cleared. Checked 2026-11-25."
     },
     {
       "key": "BC/Nelson",
       "region": "BC",
       "place": "Nelson",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "BC/Whistler",
       "region": "BC",
       "place": "Whistler",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -3725,16 +3725,16 @@
       "region": "BC",
       "place": "Revelstoke",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-25. Every entry in the city’s Parks & Recreational Facilities map (linked from revelstoke.ca/1759/Parks) was read: its only ice is the Revelstoke Forum, an indoor arena. The city’s parks, recreation and arena pages and Tourism Revelstoke’s winter, family activities and winter family itinerary pages name no outdoor rink, and searches found none. A travel blog mentions skating on Three Valley Lake, 20 minutes out, with no operator. Recheck if one is announced."
     },
     {
       "key": "BC/Fernie",
       "region": "BC",
       "place": "Fernie",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The old outdoor rink by the Aquatic Centre last ran Jan. 25 to February 2026 and its site is being built on. On Aug. 25, 2026 council approved a lease for the Fernie Outdoor Rinks Society to build a new one at 250 Pine Avenue (city notice, Aug. 26); fernie.com says a temporary natural ice rink is planned for 2026-27, but nothing read says it has been built. The city’s Outdoor Community Rink page still shows the 2024-25 closure and discourages skating on Maiden Lake and Annex Pond. Recheck in January. Checked 2026-11-25."
     },
     {
       "key": "BC/Invermere",
@@ -4302,7 +4302,7 @@
       "place": "Bathurst",
       "rinks": 1,
       "status": "partial",
-      "note": "Centennial Park is in, from the city’s Jan. 14, 2026 notice. La Promenade Waterfront is sourced (Jan. 2025 notice) and parked in data/rinks/_pending.json as unverified: nothing to geocode, and none of the city notices numbered 500 to 760 mentions it for 2025-26. Kind, boards, hours and price not given for either, and nothing is posted for 2026-27. Recheck in January; city recreation 506-548-0410. Checked 2026-11-25."
+      "note": "Centennial Park is in, from the city’s Jan. 14, 2026 notice. La Promenade Waterfront is sourced (Jan. 2025 notice) and parked in data/rinks/_pending.json as unverified: nothing to geocode, and a text search of city notices 500 to 760 found nothing on it for 2025-26. Kind, boards, hours and price not given for either, and nothing is posted for 2026-27. Recheck in January; city recreation 506-548-0410. Checked 2026-11-25."
     },
     {
       "key": "NB/Campbellton",

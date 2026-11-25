@@ -1081,6 +1081,42 @@
       "source": "https://stalbert.ca/rec/facilities/sports/rinks/"
     },
     {
+      "id": "ca-bc-blewett-morning-mountain",
+      "name": "Morning Mountain Regional Park",
+      "region": "BC",
+      "city": "Blewett",
+      "kind": "flooded",
+      "maintainer": "volunteer",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.rdck.ca/parks-and-recreation/parks/morning-mountain-regional-park/"
+    },
+    {
+      "id": "ca-bc-cranbrook-baker-park",
+      "name": "Baker Park",
+      "region": "BC",
+      "city": "Cranbrook",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://cranbrook.ca/our-city/city-departments/leisure-services/parks-trails/parks/baker-park/"
+    },
+    {
+      "id": "ca-bc-cranbrook-idlewild-lake",
+      "name": "Idlewild Lake",
+      "region": "BC",
+      "city": "Cranbrook",
+      "kind": "lake",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://cranbrook.ca/our-city/city-departments/leisure-services/parks-trails/parks/idlewild-park/"
+    },
+    {
       "id": "ca-bc-kamloops-riverside-park-loop",
       "name": "Riverside Park Skating Loop",
       "region": "BC",
@@ -1091,6 +1127,30 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://www.kamloops.ca/recreation-culture/parks-sports-fields/riverside-park-outdoor-skating-facility"
+    },
+    {
+      "id": "ca-bc-nelson-lions-uphill-park",
+      "name": "Lions Uphill Park",
+      "region": "BC",
+      "city": "Nelson",
+      "kind": "flooded",
+      "maintainer": "volunteer",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.nelson.ca/320/Parks"
+    },
+    {
+      "id": "ca-bc-penticton-outdoor-rink",
+      "name": "Penticton Outdoor Rink",
+      "region": "BC",
+      "city": "Penticton",
+      "kind": "refrigerated",
+      "maintainer": "city",
+      "weather_dependent": false,
+      "verdict": "yes",
+      "why": "Operator page says \"closed for the season\".",
+      "source": "https://www.penticton.ca/parks-recreation/facility-hours-rates-bookings/ice-skating"
     },
     {
       "id": "ca-bc-prince-george-charella-park",
@@ -1427,6 +1487,18 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://www.vernon.ca/parks-recreation/recreation-facilities/centennial-outdoor-rink"
+    },
+    {
+      "id": "ca-bc-whistler-olympic-plaza",
+      "name": "Whistler Olympic Plaza Ice Rink",
+      "region": "BC",
+      "city": "Whistler",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.whistler.ca/parks-recreation-culture/activities-and-schedules/outdoor-skating/"
     },
     {
       "id": "ca-mb-brandon-community-sportsplex",
