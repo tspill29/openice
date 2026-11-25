@@ -1,7 +1,8 @@
 // Newfoundland and Labrador. Started 2026-11-25 with the six largest places on the list.
 //
 // Mount Pearl's rinks page is gone from the city's new site, so nothing from it
-// is here; see PARTIAL in scripts/places.mjs. Paradise and Gander are in CLOSED.
+// is here; see PARTIAL in scripts/places.mjs. Paradise, Gander, Grand
+// Falls-Windsor and Torbay are in CLOSED. Both Labrador City rinks are parked.
 const READ = '2026-11-25';
 
 const src = (name, url) => ({ name, url, retrieved: READ });
@@ -32,6 +33,24 @@ const CBS_TOURISM = src(
 );
 
 const CB = src('City of Corner Brook — Wellington Street Outdoor Rink', 'https://www.cornerbrook.com/outdoor-rink/');
+
+const HVGB = src(
+  'Town of Happy Valley-Goose Bay — Husky Park Skating Loop is OPEN! (Jan. 28, 2025)',
+  'https://townhvgb.com/husky-park-skating-loop-is-open/',
+);
+
+const LC_HARRIE = src(
+  'Town of Labrador City — Harrie Lake Outdoor Rink',
+  'https://labradorwest.com/labrador-city/directories/harrie-lake-outdoor-rink/',
+);
+const LC_CHILL = src(
+  'Town of Labrador City — Chill’s Loop',
+  'https://labradorwest.com/labrador-city/directories/chills-loop/',
+);
+const LC_ARENA = src(
+  'Town of Labrador City — Labrador City Arena',
+  'https://labradorwest.com/labrador-city/directories/labrador-city-arena/',
+);
 
 /** Everything not passed is unknown or absent. */
 function rink({ sources, ...rest }) {
@@ -105,5 +124,58 @@ export const region = {
       notes:
         'Beside the Basha softball pitch, for skating and shinny. Unsupervised. Children need a certified helmet, and under-12s should have an adult with them. The city takes reports about the boards and lighting at the phone number here, but does not say how high the boards are. The map pin is C.C. Loughlin Elementary School, across the street.',
     }),
+    rink({
+      id: 'ca-nl-happy-valley-goose-bay-husky-park',
+      name: 'Husky Park Skating Loop',
+      address: 'Husky Park',
+      city: 'Happy Valley-Goose Bay',
+      timezone: 'America/Goose_Bay',
+      q: 'Husky Park, Happy Valley-Goose Bay',
+      sources: [HVGB],
+      pickup: false,
+      stick_and_puck: false,
+      phone: '709-899-3321',
+      notes:
+        'A skating loop run by the town: skating only, no hockey and no pucks. Helmets required, no pets, unsupervised. Skaters are asked to clear the ice with the shovel provided, before or after skating. The rules are from the town’s notice of January 2025; nothing newer about the loop was found. The map pin is the middle of the park.',
+    }),
+  ],
+  pending: [
+    {
+      ...rink({
+        id: 'ca-nl-labrador-city-harrie-lake',
+        name: 'Harrie Lake Outdoor Rink',
+        address: 'Top of Canning Ave',
+        city: 'Labrador City',
+        timezone: 'America/Goose_Bay',
+        q: 'Canning Avenue, Labrador City',
+        sources: [LC_HARRIE],
+        nets: true,
+        pickup: true,
+        phone: '709-944-3602',
+        notes:
+          'Built in March, in the Harrie Lake subdivision, with nets for outdoor hockey. No booking needed. The town maintains it as resources permit and suggests bringing something to clear the ice. The town’s page for this rink was last changed in September 2025; its list of rinks, changed the next day, leaves this one out.',
+      }),
+      region: 'NL',
+      country: 'CA',
+      blocked_on:
+        'Not in OpenStreetMap by name. The town says only "at the top of Canning Avenue", which comes back as five pieces of street about 1,200 feet (360 m) end to end, and nothing says which end is the top.',
+    },
+    {
+      ...rink({
+        id: 'ca-nl-labrador-city-chills-loop',
+        name: 'Chill’s Loop',
+        address: 'Beside Labrador City Arena, 411 Booth Ave',
+        city: 'Labrador City',
+        timezone: 'America/Goose_Bay',
+        q: '411 Booth Avenue, Labrador City',
+        sources: [LC_CHILL, LC_ARENA],
+        notes:
+          'An outdoor rink built each year beside the arena. The site, usually ready in March, is also used for sliding and bonfires during Winter Carnival. The town says it can be used day or night. The street address is the arena’s.',
+      }),
+      region: 'NL',
+      country: 'CA',
+      blocked_on:
+        'OpenStreetMap has no Labrador City Arena, curling club or house number 411; "411 Booth Avenue" returns the middle of a street about a third of a mile long.',
+    },
   ],
 };

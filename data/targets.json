@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 187,
-    "partial": 160,
-    "closed": 116,
-    "todo": 104,
-    "rinks": 1252
+    "done": 188,
+    "partial": 161,
+    "closed": 118,
+    "todo": 100,
+    "rinks": 1253
   },
   "targets": [
     {
@@ -4381,15 +4381,15 @@
       "region": "NL",
       "place": "Grand Falls-Windsor",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-25. The town’s recreation programs page and its Public Skating & Shinny Hockey page (grandfallswindsor.com) put all skating and shinny in its two stadiums, Windsor and Joe Byrne Memorial. Searches of the site for \"outdoor rink\" and \"outdoor skating\" turn up no rink, and web searches found none either. The Recreational Facilities page loads empty (\"Gallery not found\"), so there was no facility list to read."
     },
     {
       "key": "NL/Happy Valley-Goose Bay",
       "region": "NL",
       "place": "Happy Valley-Goose Bay",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -4397,16 +4397,16 @@
       "region": "NL",
       "place": "Labrador City",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The Harrie Lake rink (top of Canning Ave) and Chill’s Loop (built each year beside the arena, 411 Booth Ave) are sourced from the town’s pages (labradorwest.com/labrador-city) and parked in data/rinks/_pending.json (only a street to geocode for either). The town’s rinks list, changed Sept. 25, 2025, names Chill’s Loop but not Harrie Lake; check with town recreation, 709-944-3602, that Harrie Lake is still built."
     },
     {
       "key": "NL/Torbay",
       "region": "NL",
       "place": "Torbay",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-25. The town’s parks and trails, facility rentals, town events, town programs and newcomer pages and its Winter 2026, Spring 2026 and Fall 2026 community guides (torbay.ca) name no outdoor ice; community skates are at the Jack Byrne Regional Sport and Entertainment Centre. The skate park at Torbay Common is listed with the playgrounds, not as ice. Web searches found no outdoor rink either."
     },
     {
       "key": "PE/Charlottetown",

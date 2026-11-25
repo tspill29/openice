@@ -88,6 +88,40 @@
       "status": "seasonal"
     },
     {
+      "id": "ca-nl-happy-valley-goose-bay-husky-park",
+      "name": "Husky Park Skating Loop",
+      "kind": "unknown",
+      "lat": 53.2988,
+      "lon": -60.32759,
+      "address": "Husky Park",
+      "city": "Happy Valley-Goose Bay",
+      "region": "NL",
+      "country": "CA",
+      "timezone": "America/Goose_Bay",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "709-899-3321",
+      "url": "https://townhvgb.com/husky-park-skating-loop-is-open/",
+      "notes": "A skating loop run by the town: skating only, no hockey and no pucks. Helmets required, no pets, unsupervised. Skaters are asked to clear the ice with the shovel provided, before or after skating. The rules are from the town’s notice of January 2025; nothing newer about the loop was found. The map pin is the middle of the park.",
+      "sources": [
+        {
+          "name": "Town of Happy Valley-Goose Bay — Husky Park Skating Loop is OPEN! (Jan. 28, 2025)",
+          "url": "https://townhvgb.com/husky-park-skating-loop-is-open/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-nl-st-johns-the-loop",
       "name": "The Loop",
       "kind": "refrigerated",

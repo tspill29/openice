@@ -2293,6 +2293,18 @@
       "source": "https://www.cornerbrook.com/outdoor-rink/"
     },
     {
+      "id": "ca-nl-happy-valley-goose-bay-husky-park",
+      "name": "Husky Park Skating Loop",
+      "region": "NL",
+      "city": "Happy Valley-Goose Bay",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://townhvgb.com/husky-park-skating-loop-is-open/"
+    },
+    {
       "id": "ca-nl-st-johns-the-loop",
       "name": "The Loop",
       "region": "NL",
