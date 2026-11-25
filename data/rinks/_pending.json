@@ -1,6 +1,1836 @@
 {
   "pending": [
     {
+      "id": "ca-ab-calgary-adopt-altadore-16-st-sw",
+      "name": "Altadore Adopt-a-Rink (16 St SW)",
+      "address": "3815 16 St SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-altadore-47-ave-sw",
+      "name": "Altadore Adopt-a-Rink (47 Ave SW)",
+      "address": "1908 47 Ave SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-bowness-82-st-nw",
+      "name": "Bowness Adopt-a-Rink (82 St NW)",
+      "address": "4603 82 St NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-bowness-bowview-rd-nw",
+      "name": "Bowness Adopt-a-Rink (Bowview Rd NW)",
+      "address": "6307 Bowview Rd NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-britannia",
+      "name": "Britannia Adopt-a-Rink",
+      "address": "925 Crescent Blvd SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-cedarbrae",
+      "name": "Cedarbrae Adopt-a-Rink",
+      "address": "475 Cedarille Cr SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-chaparral",
+      "name": "Chaparral Adopt-a-Rink",
+      "address": "135 Chaparral Valley Square SE",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-chinook-park",
+      "name": "Chinook Park Adopt-a-Rink",
+      "address": "91 Colleen Cr SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-cougar-ridge",
+      "name": "Cougar Ridge Adopt-a-Rink",
+      "address": "625 Cougar Ridge Dr SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-country-hills",
+      "name": "Country Hills Adopt-a-Rink",
+      "address": "719 Country Hills Dr NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-discovery-ridge",
+      "name": "Discovery Ridge Adopt-a-Rink",
+      "address": "3 Discovery Ridge Gate SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-eagle-ridge",
+      "name": "Eagle Ridge Adopt-a-Rink",
+      "address": "39 Eagle Ridge Pl SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-elbow-park",
+      "name": "Elbow Park Adopt-a-Rink",
+      "address": "3820 13A St SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-evergreen",
+      "name": "Evergreen Adopt-a-Rink",
+      "address": "1150 Everidge Dr SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name, and the address or intersection the city gives does not geocode."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-fairview",
+      "name": "Fairview Adopt-a-Rink",
+      "address": "45 Flavelle Rd SE",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-garrison-green",
+      "name": "Garrison Green Adopt-a-Rink",
+      "address": "2640 Dallaire Ave SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-garrison-woods",
+      "name": "Garrison Woods Adopt-a-Rink",
+      "address": "34 Ypres Green SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-glenbrook",
+      "name": "Glenbrook Adopt-a-Rink",
+      "address": "4725 Graham Dr SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-greenview",
+      "name": "Greenview Adopt-a-Rink",
+      "address": "4428 Greenview Dr NE",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-hamptons",
+      "name": "Hamptons Adopt-a-Rink",
+      "address": "10370 Hamptons Blvd NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "A skate track beside the community rink. Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-hawkwood",
+      "name": "Hawkwood Adopt-a-Rink",
+      "address": "545 Hawkford Way NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-hillhurst",
+      "name": "Hillhurst Adopt-a-Rink",
+      "address": "1715 Broadview Rd NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-houndsfield-heights",
+      "name": "Houndsfield Heights Adopt-a-Rink",
+      "address": "1404 21 St NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-huntington-hills-hunterquay-way-nw",
+      "name": "Huntington Hills Adopt-a-Rink (Hunterquay Way NW)",
+      "address": "7831 Hunterquay Way NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-huntington-hills-huntington-gr-nw",
+      "name": "Huntington Hills Adopt-a-Rink (Huntington Gr NW)",
+      "address": "130 Huntington Gr NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "The address does not geocode; OpenStreetMap has Huntington Green only as NE, and the city says NW."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-kelvin-grove",
+      "name": "Kelvin Grove Adopt-a-Rink",
+      "address": "1315 Kelowna Cr SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-killarney",
+      "name": "Killarney Adopt-a-Rink",
+      "address": "3620 Kildare Cr SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-kincora",
+      "name": "Kincora Adopt-a-Rink",
+      "address": "1100 Kincora Dr NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-legacy",
+      "name": "Legacy Adopt-a-Rink",
+      "address": "346 Legacy Blvd SE",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-maple-ridge",
+      "name": "Maple Ridge Adopt-a-Rink",
+      "address": "10828 MapleCrest Rd SE",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-mayfair",
+      "name": "Mayfair Adopt-a-Rink",
+      "address": "160 Malibou Rd SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-mayland-heights",
+      "name": "Mayland Heights Adopt-a-Rink",
+      "address": "320 19 St NE",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-mckenzie-towne",
+      "name": "McKenzie Towne Adopt-a-Rink",
+      "address": "433 McKenzie Towne Dr SE",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-mount-pleasant",
+      "name": "Mount Pleasant Adopt-a-Rink",
+      "address": "607 30 Ave NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-oakridge",
+      "name": "Oakridge Adopt-a-Rink",
+      "address": "9605 Oakcliffe Dr SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-ogden",
+      "name": "Ogden Adopt-a-Rink",
+      "address": "2324 74 Ave SE",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-ramsay-10-st-se",
+      "name": "Ramsay Adopt-a-Rink (10 St SE)",
+      "address": "1120 10 St SE",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-ramsay-ramsay-st-se",
+      "name": "Ramsay Adopt-a-Rink (Ramsay St SE)",
+      "address": "2077 Ramsay St SE",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-renfrew",
+      "name": "Renfrew Adopt-a-Rink",
+      "address": "1116 Rupert Rd NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "The city gives Rupert Rd NW; OpenStreetMap has only Rupert Road NE, and no house numbers on it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-sage-hill",
+      "name": "Sage Hill Adopt-a-Rink",
+      "address": "235 Sage Valley Dr NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-sherwood",
+      "name": "Sherwood Adopt-a-Rink",
+      "address": "264-100 Sherwood Pl NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "The address (\"264-100 Sherwood Pl NW\") comes back as Sherwood Plaza, a different place."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-silver-springs-silver-springs-green-nw",
+      "name": "Silver Springs Adopt-a-Rink (Silver Springs Green NW)",
+      "address": "Beside 232 Silver Springs Green NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-silver-springs-silver-valley-rd-nw",
+      "name": "Silver Springs Adopt-a-Rink (Silver Valley Rd NW)",
+      "address": "204 Silver Valley Rd NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-silverado",
+      "name": "Silverado Adopt-a-Rink",
+      "address": "131 Silverado Blvd SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-springbank-hill",
+      "name": "Springbank Hill Adopt-a-Rink",
+      "address": "3804 Springbank Blvd SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-taradale",
+      "name": "Taradale Adopt-a-Rink",
+      "address": "Green space between Taralake Way NE and Taralake Manor NE",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "An unnamed green space between two streets; nothing to geocode."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-tuscany",
+      "name": "Tuscany Adopt-a-Rink",
+      "address": "62 Tuscany Reserve Gate NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-university-heights",
+      "name": "University Heights Adopt-a-Rink",
+      "address": "Green space between Utah Pl NW and Utah Crescent NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "An unnamed green space between two streets; nothing to geocode."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-varsity-varsville-place-nw",
+      "name": "Varsity Adopt-a-Rink (Varsville Place NW)",
+      "address": "25 Varsville Place NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-varsity-viceroy-dr-nw",
+      "name": "Varsity Adopt-a-Rink (Viceroy Dr NW)",
+      "address": "4931 Viceroy Dr NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-walden",
+      "name": "Walden Adopt-a-Rink",
+      "address": "34 Walden Heights SE",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-west-hillhurst-2-ave-nw",
+      "name": "West Hillhurst Adopt-a-Rink (2 Ave NW)",
+      "address": "2132 2 Ave NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-west-hillhurst-28-st-nw",
+      "name": "West Hillhurst Adopt-a-Rink (28 St NW)",
+      "address": "616 28 St NW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-west-springs",
+      "name": "West Springs Adopt-a-Rink",
+      "address": "148 West Grove Way SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-willow-park",
+      "name": "Willow Park Adopt-a-Rink",
+      "address": "555 Winterbourne Cres SE",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-winston-heights",
+      "name": "Winston Heights Adopt-a-Rink",
+      "address": "9 Marsden Rd NE",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-woodbine-woodbriar-cir-sw",
+      "name": "Woodbine Adopt-a-Rink (Woodbriar Cir SW)",
+      "address": "257 Woodbriar Cir SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-calgary-adopt-woodbine-woodmark-cr-sw",
+      "name": "Woodbine Adopt-a-Rink (Woodmark Cr SW)",
+      "address": "49 Woodmark Cr SW",
+      "city": "Calgary",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-medicine-hat-celebration-park",
+      "name": "Celebration Park Pond",
+      "city": "Medicine Hat",
+      "kind": "pond",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+      "sources": [
+        {
+          "name": "City of Medicine Hat — Skating & Shinny (outdoor rinks and ponds)",
+          "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Typically December to March, weather dependent. The city posts each surface’s condition on its page.",
+      "notes": "A pond; the city says to stay off until the ice is at least six inches thick. Check the sign at the ice before skating.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name, and the city gives no address."
+    },
+    {
+      "id": "ca-ab-medicine-hat-kiwanis-central-park",
+      "name": "Kiwanis Central Park Outdoor Rink",
+      "address": "900 3 Ave SE",
+      "city": "Medicine Hat",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+      "sources": [
+        {
+          "name": "City of Medicine Hat — Skating & Shinny (outdoor rinks and ponds)",
+          "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Typically December to March, weather dependent. The city posts each surface’s condition on its page.",
+      "notes": "Monitored by the city and flooded by Adopt-a-Rink volunteers. Check the sign at the ice before skating.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap as Kiwanis Central Park, and \"900 3 Ave SE\" comes back as the whole avenue. There is a Central Park, but nothing read says it is the same one."
+    },
+    {
+      "id": "ca-ab-medicine-hat-palliser-park",
+      "name": "Palliser Park Outdoor Rink",
+      "address": "47 Palliser Way NE",
+      "city": "Medicine Hat",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+      "sources": [
+        {
+          "name": "City of Medicine Hat — Skating & Shinny (outdoor rinks and ponds)",
+          "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Typically December to March, weather dependent. The city posts each surface’s condition on its page.",
+      "notes": "Monitored by the city and flooded by Adopt-a-Rink volunteers. Check the sign at the ice before skating. On 2026-11-25 the city was still looking for volunteers for it, so it may not open.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name, and \"47 Palliser Way NE\" comes back as the whole street."
+    },
+    {
+      "id": "ca-ab-medicine-hat-southridge-park",
+      "name": "Southridge Park Pond",
+      "city": "Medicine Hat",
+      "kind": "pond",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+      "sources": [
+        {
+          "name": "City of Medicine Hat — Skating & Shinny (outdoor rinks and ponds)",
+          "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Typically December to March, weather dependent. The city posts each surface’s condition on its page.",
+      "notes": "A pond; the city says to stay off until the ice is at least six inches thick. Check the sign at the ice before skating. On 2026-11-25 the city was still looking for volunteers for it, so it may not open.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name, and the city gives no address."
+    },
+    {
+      "id": "ca-ab-red-deer-ironstone",
+      "name": "Ironstone Outdoor Rinks",
+      "address": "12 Ibbotson Close",
+      "city": "Red Deer",
+      "kind": "flooded",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "warming_house": false,
+      "phone": "403-342-8238",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). No indoor skate shack. Flooded by the city.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-red-deer-johnstone-crossing",
+      "name": "Johnstone Crossing Outdoor Rinks",
+      "address": "69 Jordan Parkway",
+      "city": "Red Deer",
+      "kind": "flooded",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "warming_house": false,
+      "phone": "403-342-8238",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). No indoor skate shack. Flooded by the city.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
+    },
+    {
+      "id": "ca-ab-red-deer-johnstone-park",
+      "name": "Johnstone Park Outdoor Rinks",
+      "address": "Jewell Street & Jacobs Close",
+      "city": "Red Deer",
+      "kind": "flooded",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "warming_house": false,
+      "phone": "403-342-8238",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). No indoor skate shack. Flooded by the city.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name, and the address or intersection the city gives does not geocode."
+    },
+    {
+      "id": "ca-ab-red-deer-laredo",
+      "name": "Laredo Outdoor Rinks",
+      "address": "22 St & Lalor Drive",
+      "city": "Red Deer",
+      "kind": "flooded",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "warming_house": false,
+      "phone": "403-342-8238",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). No indoor skate shack. Flooded by the city.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name, and the address or intersection the city gives does not geocode."
+    },
+    {
+      "id": "ca-ab-red-deer-woodlea",
+      "name": "Woodlea Outdoor Rink",
+      "address": "55 Street & 42 Avenue",
+      "city": "Red Deer",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": false,
+      "stick_and_puck": false,
+      "warming_house": false,
+      "phone": "403-342-8238",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "notes": "A snowbank rink for leisure skating; no sticks or pucks. No indoor skate shack. Flooded by the city.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name, and the address or intersection the city gives does not geocode."
+    },
+    {
       "id": "ca-bc-prince-george-blackburn-park",
       "name": "Blackburn Park Outdoor Rink",
       "address": "2451 Blackburn Rd",

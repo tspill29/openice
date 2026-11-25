@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 176,
-    "partial": 124,
+    "done": 177,
+    "partial": 129,
     "closed": 110,
-    "todo": 157,
-    "rinks": 944
+    "todo": 151,
+    "rinks": 1034
   },
   "targets": [
     {
@@ -3182,7 +3182,7 @@
       "place": "Hamilton",
       "rinks": 3,
       "status": "partial",
-      "note": "Three of the four city-staffed rinks are in; Freelton Community Park is parked in data/rinks/_pending.json (not in OpenStreetMap, no address given). Missing: the volunteer community rinks. hamilton.ca/outdoorice (2026-11-24) still listed 41 parks from 2025-26, when volunteers had until Jan 5, 2026 to sign up; add them once the 2026-27 list is posted. Kind is unknown: the page never says how the ice is made."
+      "note": "Three of the four city-staffed rinks are in; Freelton Community Park is parked in data/rinks/_pending.json (not in OpenStreetMap, no address given). Missing: the volunteer community rinks. hamilton.ca/outdoorice (2026-11-24) still listed 41 parks from 2025-26, when volunteers had until Jan 5, 2026 to sign up; add them once the 2026-27 list is posted. Kind is unknown: the page never says how the ice is made. Checked 2026-11-25."
     },
     {
       "key": "ON/London",
@@ -3804,49 +3804,49 @@
       "key": "AB/Calgary",
       "region": "AB",
       "place": "Calgary",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 11,
+      "status": "partial",
+      "note": "The city’s own eight rinks are in (calgary.ca outdoor skating rinks), and three of the Adopt-a-Rink locations. The other 58 Adopt-a-Rink addresses are parked in data/rinks/_pending.json: OpenStreetMap has few Calgary house numbers. They are pleasure skating only, no hockey, and on 2026-11-25 the city said flooding outdoor rinks is not permitted under Stage 4 water restrictions. Missing: the community associations’ own rinks, which is where the hockey is; the city lists none and points to each association. Olympic Plaza and Barb Scott Park are not on the current list. Checked 2026-11-25."
     },
     {
       "key": "AB/Edmonton",
       "region": "AB",
       "place": "Edmonton",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 7,
+      "status": "partial",
+      "note": "The seven city-operated places on the city’s outdoor ice page are in. Missing: the community league rinks (the city sends people to the efcl.org league directory, an interactive search that gave no rink list on 2026-11-25; the open data rink file is not to be bulk imported). Hawrelak Park is in the city’s facility notifications list but not on the ice page, so it was not added. The Castle Downs and Jackie Parker park pages linked from it return 404. Kind is unknown: the page never says how the ice is made. Checked 2026-11-25."
     },
     {
       "key": "AB/Red Deer",
       "region": "AB",
       "place": "Red Deer",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 36,
+      "status": "partial",
+      "note": "Thirty-six of the 41 skateable places on the city’s Outdoor Skating page are in. Ironstone, Johnstone Crossing, Johnstone Park, Laredo and Woodlea are parked in data/rinks/_pending.json (address or intersection does not geocode). Anders on the Lake and West Lake are left out: the city closes both as storm ponds. No page says which rinks are lit or have nets, or gives a price. Checked 2026-11-25."
     },
     {
       "key": "AB/Lethbridge",
       "region": "AB",
       "place": "Lethbridge",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 3,
+      "status": "partial",
+      "note": "The four designated skating areas are in (the two Legacy Park ponds as one record). Missing: the Festival Square rink downtown. The city’s announcement now returns 404, downtownlethbridge.com served a 403, and the last dated report found is January 2024, so nothing says it runs in 2026-27. Checked 2026-11-25."
     },
     {
       "key": "AB/St. Albert",
       "region": "AB",
       "place": "St. Albert",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 23,
+      "status": "done",
       "note": null
     },
     {
       "key": "AB/Medicine Hat",
       "region": "AB",
       "place": "Medicine Hat",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 10,
+      "status": "partial",
+      "note": "Ten of the 14 skating surfaces on the city’s Skating & Shinny page are in. Kiwanis Central, Palliser, Celebration and Southridge parks are parked in data/rinks/_pending.json (not in OpenStreetMap by name, and no usable address). The city’s facility pages (facilities.medicinehat.ca), which a search listing says give sizes and lights, had an expired certificate on 2026-11-25 and were not read. Viterra Park is placed at the middle of a large park."
     },
     {
       "key": "AB/Grande Prairie",

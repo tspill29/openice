@@ -1,0 +1,3324 @@
+{
+  "rinks": [
+    {
+      "id": "ca-ab-calgary-adopt-meadowlark",
+      "name": "Meadowlark Adopt-a-Rink",
+      "kind": "flooded",
+      "lat": 51.00103,
+      "lon": -114.07784,
+      "address": "623 58 Ave SW",
+      "city": "Calgary",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-calgary-adopt-richmond-knob-hill",
+      "name": "Richmond-Knob Hill Adopt-a-Rink",
+      "kind": "flooded",
+      "lat": 51.02991,
+      "lon": -114.11695,
+      "address": "2433 26 Ave SW",
+      "city": "Calgary",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "notes": "A skate track beside the community rink. Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-calgary-adopt-sunnyside",
+      "name": "Sunnyside Adopt-a-Rink",
+      "kind": "flooded",
+      "lat": 51.06004,
+      "lon": -114.07645,
+      "address": "5A St and 3 Ave NW",
+      "city": "Calgary",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.",
+      "maintainer": "volunteer",
+      "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+      "notes": "Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.",
+      "sources": [
+        {
+          "name": "City of Calgary — Adopt-a-Rink volunteer program",
+          "url": "https://www.calgary.ca/volunteer/adopt-a-rink.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-calgary-big-marlborough-park",
+      "name": "Big Marlborough Park Rink",
+      "kind": "flooded",
+      "lat": 51.05999,
+      "lon": -113.94347,
+      "address": "6033 Madigan Dr NE",
+      "city": "Calgary",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Whether it is open is posted by park on the city’s rinks page.",
+      "maintainer": "city",
+      "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+      "notes": "Skating only: no hockey sticks or nets. The Adopt-a-Rink list gives the same address under Marlborough Park.",
+      "sources": [
+        {
+          "name": "City of Calgary — Outdoor skating rinks",
+          "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Calgary — Big Marlborough Park",
+          "url": "https://www.calgary.ca/parks/big-marlborough-park.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-calgary-bowness-park",
+      "name": "Bowness Park Rink",
+      "kind": "flooded",
+      "lat": 51.09711,
+      "lon": -114.21862,
+      "address": "8900 48 Ave NW",
+      "city": "Calgary",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Ice trail daily 10 am–11 pm, mid-November to mid-March, weather dependent. Whether it is open is posted by park on the city’s rinks page.",
+      "maintainer": "city",
+      "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+      "notes": "A rink and a 1.6 km (about 1 mile) ice trail beside the Bow River. Skating only: no hockey sticks or nets. Skate rentals by the University of Calgary Outdoor Centre.",
+      "sources": [
+        {
+          "name": "City of Calgary — Outdoor skating rinks",
+          "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Calgary — Ice trails",
+          "url": "https://www.calgary.ca/parks/activities/ice-trails.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Calgary — Bowness Park winter features",
+          "url": "https://www.calgary.ca/parks/bowness-park-winter-activities.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-calgary-carburn-park",
+      "name": "Carburn Park Rink",
+      "kind": "flooded",
+      "lat": 50.9758,
+      "lon": -114.0314,
+      "address": "67 Riverview Dr SE",
+      "city": "Calgary",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Whether it is open is posted by park on the city’s rinks page.",
+      "maintainer": "city",
+      "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+      "notes": "Skating only: no hockey sticks or nets.",
+      "sources": [
+        {
+          "name": "City of Calgary — Outdoor skating rinks",
+          "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Calgary — Carburn Park",
+          "url": "https://www.calgary.ca/parks/carburn-park.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-calgary-north-glenmore-park",
+      "name": "North Glenmore Park Rink",
+      "kind": "flooded",
+      "lat": 50.98902,
+      "lon": -114.12775,
+      "address": "7305 Crowchild Tr SW",
+      "city": "Calgary",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "full",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Ice trail daily 11 am–10 pm, mid-November to mid-March, weather dependent. Whether it is open is posted by park on the city’s rinks page.",
+      "maintainer": "city",
+      "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+      "notes": "The one city rink listed as a shinny hockey rink, though the same page’s general rule bans sticks and nets. Its 730-metre (about 2,395 ft) connected ice trail is skating only.",
+      "sources": [
+        {
+          "name": "City of Calgary — Outdoor skating rinks",
+          "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Calgary — Ice trails",
+          "url": "https://www.calgary.ca/parks/activities/ice-trails.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Calgary — North Glenmore Park",
+          "url": "https://www.calgary.ca/parks/north-glenmore-park.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-calgary-prairie-winds-park",
+      "name": "Prairie Winds Park Rink",
+      "kind": "flooded",
+      "lat": 51.10393,
+      "lon": -113.97285,
+      "address": "223 Castleridge Blvd NE",
+      "city": "Calgary",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Whether it is open is posted by park on the city’s rinks page.",
+      "maintainer": "city",
+      "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+      "notes": "North of the cricket pitch. Skating only: no hockey sticks or nets. Park hours 5 am–11 pm.",
+      "sources": [
+        {
+          "name": "City of Calgary — Outdoor skating rinks",
+          "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Calgary — Prairie Winds Park",
+          "url": "https://www.calgary.ca/parks/prairie-winds-park.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-calgary-princes-island-park",
+      "name": "Prince’s Island Park Rink",
+      "kind": "flooded",
+      "lat": 51.05518,
+      "lon": -114.07065,
+      "address": "4 St and 1 Ave SW",
+      "city": "Calgary",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "skate_rental": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "5 am–11 pm when open. Whether it is open is posted by park on the city’s rinks page.",
+      "maintainer": "city",
+      "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+      "notes": "Natural ice on the park lagoon, downtown. Skating only: no hockey sticks or nets. Year-round washroom under River Café.",
+      "sources": [
+        {
+          "name": "City of Calgary — Outdoor skating rinks",
+          "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Calgary — Prince’s Island Park",
+          "url": "https://www.calgary.ca/parks/princes-island-park.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-calgary-thomson-family-park",
+      "name": "Thomson Family Park Rink",
+      "kind": "flooded",
+      "lat": 51.03867,
+      "lon": -114.09042,
+      "address": "1236 16 Ave SW",
+      "city": "Calgary",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Whether it is open is posted by park on the city’s rinks page.",
+      "maintainer": "city",
+      "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+      "notes": "Skating only: no hockey sticks or nets.",
+      "sources": [
+        {
+          "name": "City of Calgary — Outdoor skating rinks",
+          "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Calgary — Thomson Family Park",
+          "url": "https://www.calgary.ca/parks/thomson-family-park.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-calgary-west-confederation-park",
+      "name": "West Confederation Park Rink",
+      "kind": "flooded",
+      "lat": 51.07982,
+      "lon": -114.1091,
+      "address": "2019 Chicoutimi Dr NW",
+      "city": "Calgary",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "9 am–10 pm daily in winter, weather dependent; the city says most years its rinks open near the last week of December. Whether it is open is posted by park on the city’s rinks page.",
+      "maintainer": "city",
+      "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+      "notes": "Northeast corner of the park, between the tennis courts and the baseball field. Seasonal lighting until 10 pm, fire pits and two geo-domes. Skating only: no hockey sticks or nets. Washrooms are seasonal.",
+      "sources": [
+        {
+          "name": "City of Calgary — Outdoor skating rinks",
+          "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Calgary — Park features, West Confederation Park",
+          "url": "https://www.calgary.ca/parks/west-confederation-park-features.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-edmonton-castle-downs-park",
+      "name": "Castle Downs Park Ice",
+      "kind": "unknown",
+      "lat": 53.61593,
+      "lon": -113.52069,
+      "address": "11510 153 Avenue",
+      "city": "Edmonton",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "Pavilion (washrooms only) 9 am–10 pm.",
+      "maintainer": "city",
+      "url": "https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks",
+      "notes": "Skate change areas are outside; the pavilion lounge is closed. The city allows sticks and pucks only in shinny and hockey areas.",
+      "sources": [
+        {
+          "name": "City of Edmonton — Outdoor Skating Rinks and Ice Surfaces",
+          "url": "https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-edmonton-city-hall",
+      "name": "City Hall Outdoor Ice",
+      "kind": "unknown",
+      "lat": 53.54547,
+      "lon": -113.49016,
+      "address": "1 Sir Winston Churchill Square",
+      "city": "Edmonton",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks",
+      "notes": "Downtown skating beside City Hall. The city allows sticks and pucks only in shinny and hockey areas. No hours or dates posted on 2026-11-25.",
+      "sources": [
+        {
+          "name": "City of Edmonton — Outdoor Skating Rinks and Ice Surfaces",
+          "url": "https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-edmonton-jackie-parker-park",
+      "name": "Jackie Parker Park Ice",
+      "kind": "unknown",
+      "lat": 53.48165,
+      "lon": -113.42198,
+      "address": "4540 50 Street",
+      "city": "Edmonton",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Pavilion 6 am–9 pm.",
+      "maintainer": "city",
+      "url": "https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks",
+      "notes": "No sticks or pucks on the ice. Skate change areas are outside; the pavilion lounge is closed.",
+      "sources": [
+        {
+          "name": "City of Edmonton — Outdoor Skating Rinks and Ice Surfaces",
+          "url": "https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-edmonton-rundle-park",
+      "name": "Rundle Park IceWay and Shinny Ice",
+      "kind": "unknown",
+      "lat": 53.56211,
+      "lon": -113.38343,
+      "address": "2909 113 Avenue",
+      "city": "Edmonton",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "IceWay and ice surface 10 am–10 pm; Rundle Family Centre 9 am–10 pm. Check the city’s ice status first.",
+      "maintainer": "city",
+      "url": "https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks",
+      "notes": "Shinny is allowed only on the ice surface at the end of the IceWay trail, reached by skating in; no sticks or pucks on the IceWay. Skate change, warming station and rentals on site.",
+      "sources": [
+        {
+          "name": "City of Edmonton — Outdoor Skating Rinks and Ice Surfaces",
+          "url": "https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Edmonton — Rundle Park",
+          "url": "https://www.edmonton.ca/activities_parks_recreation/parks_rivervalley/rundle-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-edmonton-sir-wilfrid-laurier-park",
+      "name": "Sir Wilfrid Laurier Park Ice",
+      "kind": "unknown",
+      "lat": 53.5097,
+      "lon": -113.55181,
+      "address": "13221 Buena Vista Road",
+      "city": "Edmonton",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Ice 10 am–9 pm; washrooms 9 am–9 pm.",
+      "maintainer": "city",
+      "url": "https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks",
+      "notes": "No sticks or pucks on the ice.",
+      "sources": [
+        {
+          "name": "City of Edmonton — Outdoor Skating Rinks and Ice Surfaces",
+          "url": "https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-edmonton-the-meadows",
+      "name": "The Meadows Outdoor Leisure Ice",
+      "kind": "unknown",
+      "lat": 53.45797,
+      "lon": -113.37121,
+      "address": "2704 17 Street",
+      "city": "Edmonton",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "Ice 8:30 am–10:30 pm.",
+      "maintainer": "city",
+      "url": "https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks",
+      "notes": "Leisure ice with skate change rooms next to it and indoor washrooms. The city allows sticks and pucks only in shinny and hockey areas.",
+      "sources": [
+        {
+          "name": "City of Edmonton — Outdoor Skating Rinks and Ice Surfaces",
+          "url": "https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-edmonton-victoria-park",
+      "name": "Victoria Park Oval and IceWay",
+      "kind": "unknown",
+      "lat": 53.53757,
+      "lon": -113.52092,
+      "address": "12030 River Valley Road",
+      "city": "Edmonton",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "IceWay 10 am–10 pm. Oval Mon/Wed 10 am–5 pm and 7–10 pm, Tue/Thu 10 am–5 pm and 9–10 pm, Fri–Sun 10 am–10 pm; speed skating only in the gaps, except Dec 25–Jan 1.",
+      "maintainer": "city",
+      "url": "https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks",
+      "notes": "A leisure skating oval and an ice trail; no sticks or pucks on either. Pavilion with skate change rooms.",
+      "sources": [
+        {
+          "name": "City of Edmonton — Outdoor Skating Rinks and Ice Surfaces",
+          "url": "https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Edmonton — Victoria Park",
+          "url": "https://www.edmonton.ca/activities_parks_recreation/parks_rivervalley/victoria-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-lethbridge-henderson-lake",
+      "name": "Henderson Lake",
+      "kind": "lake",
+      "lat": 49.68807,
+      "lon": -112.79487,
+      "address": "2710 Parkside Drive South",
+      "city": "Lethbridge",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Closed unless the ice meets city standards; the city checks at least weekly and posts the status. Chinook winds can weaken it quickly.",
+      "maintainer": "city",
+      "url": "https://www.lethbridge.ca/parks-leisure-recreation/arenas-and-skating",
+      "notes": "One of the city’s four designated skating areas, on a man-made lake. The pages read do not mention hockey either way.",
+      "sources": [
+        {
+          "name": "City of Lethbridge — Arenas and Skating (lake ice and outdoor skating)",
+          "url": "https://www.lethbridge.ca/parks-leisure-recreation/arenas-and-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Lethbridge — Henderson Lake Park",
+          "url": "https://www.lethbridge.ca/parks-leisure-recreation/parks-and-playgrounds/south-parks-and-playgrounds/henderson-lake-park/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-lethbridge-legacy-ponds",
+      "name": "Legacy Park Ponds",
+      "kind": "pond",
+      "lat": 49.73637,
+      "lon": -112.81798,
+      "address": "400 Blackwolf Blvd",
+      "city": "Lethbridge",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Closed unless the ice meets city standards; the city checks at least weekly and posts the status. Chinook winds can weaken it quickly.",
+      "maintainer": "city",
+      "url": "https://www.lethbridge.ca/parks-leisure-recreation/arenas-and-skating",
+      "notes": "Two of the city’s four designated skating areas: the Northwest Pond and the East Pond, opened and closed separately. Placed at the park. Stay off storm ponds. The pages read do not mention hockey either way.",
+      "sources": [
+        {
+          "name": "City of Lethbridge — Arenas and Skating (lake ice and outdoor skating)",
+          "url": "https://www.lethbridge.ca/parks-leisure-recreation/arenas-and-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Lethbridge — Legacy Park",
+          "url": "https://www.lethbridge.ca/parks-leisure-recreation/parks-and-playgrounds/north-parks-and-playgrounds/legacy-park/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-lethbridge-nicholas-sheran-lake",
+      "name": "Nicholas Sheran Lake",
+      "kind": "lake",
+      "lat": 49.67037,
+      "lon": -112.88067,
+      "address": "245 McMaster Blvd West",
+      "city": "Lethbridge",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Closed unless the ice meets city standards; the city checks at least weekly and posts the status. Chinook winds can weaken it quickly.",
+      "maintainer": "city",
+      "url": "https://www.lethbridge.ca/parks-leisure-recreation/arenas-and-skating",
+      "notes": "One of the city’s four designated skating areas, on a man-made lake. The pages read do not mention hockey either way.",
+      "sources": [
+        {
+          "name": "City of Lethbridge — Arenas and Skating (lake ice and outdoor skating)",
+          "url": "https://www.lethbridge.ca/parks-leisure-recreation/arenas-and-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Lethbridge — Nicholas Sheran Park",
+          "url": "https://www.lethbridge.ca/parks-leisure-recreation/parks-and-playgrounds/west-parks-and-playgrounds/nicholas-sheran-park/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-medicine-hat-east-glen-park",
+      "name": "East Glen Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 50.01276,
+      "lon": -110.63003,
+      "address": "65 East Glen Dr SE",
+      "city": "Medicine Hat",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Typically December to March, weather dependent. The city posts each surface’s condition on its page.",
+      "maintainer": "city",
+      "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+      "notes": "Monitored by the city and flooded by Adopt-a-Rink volunteers. Check the sign at the ice before skating.",
+      "sources": [
+        {
+          "name": "City of Medicine Hat — Skating & Shinny (outdoor rinks and ponds)",
+          "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-medicine-hat-heald-park",
+      "name": "Heald Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 50.04334,
+      "lon": -110.69058,
+      "address": "202 2 Ave NW",
+      "city": "Medicine Hat",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Typically December to March, weather dependent. The city posts each surface’s condition on its page.",
+      "maintainer": "city",
+      "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+      "notes": "Monitored by the city and flooded by Adopt-a-Rink volunteers. Check the sign at the ice before skating.",
+      "sources": [
+        {
+          "name": "City of Medicine Hat — Skating & Shinny (outdoor rinks and ponds)",
+          "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-medicine-hat-jeffries-park",
+      "name": "Jeffries Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 50.05133,
+      "lon": -110.6769,
+      "address": "372 8 St NE",
+      "city": "Medicine Hat",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Typically December to March, weather dependent. The city posts each surface’s condition on its page.",
+      "maintainer": "city",
+      "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+      "notes": "Monitored by the city and flooded by Adopt-a-Rink volunteers. Check the sign at the ice before skating.",
+      "sources": [
+        {
+          "name": "City of Medicine Hat — Skating & Shinny (outdoor rinks and ponds)",
+          "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-medicine-hat-kensington-park",
+      "name": "Kensington Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 50.02542,
+      "lon": -110.69675,
+      "address": "Connaught Drive SW",
+      "city": "Medicine Hat",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Typically December to March, weather dependent. The city posts each surface’s condition on its page.",
+      "maintainer": "city",
+      "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+      "notes": "Monitored by the city and flooded by Adopt-a-Rink volunteers. Check the sign at the ice before skating.",
+      "sources": [
+        {
+          "name": "City of Medicine Hat — Skating & Shinny (outdoor rinks and ponds)",
+          "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-medicine-hat-leinweber-park",
+      "name": "Leinweber Park Pond",
+      "kind": "pond",
+      "lat": 50.02352,
+      "lon": -110.6459,
+      "city": "Medicine Hat",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Typically December to March, weather dependent. The city posts each surface’s condition on its page.",
+      "maintainer": "city",
+      "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+      "notes": "A pond; the city says to stay off until the ice is at least six inches thick. Check the sign at the ice before skating. On 2026-11-25 the city was still looking for volunteers for it, so it may not open.",
+      "sources": [
+        {
+          "name": "City of Medicine Hat — Skating & Shinny (outdoor rinks and ponds)",
+          "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-medicine-hat-river-heights-park",
+      "name": "River Heights Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 50.03616,
+      "lon": -110.69802,
+      "address": "5 Ave SW",
+      "city": "Medicine Hat",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Typically December to March, weather dependent. The city posts each surface’s condition on its page.",
+      "maintainer": "city",
+      "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+      "notes": "Monitored by the city and flooded by Adopt-a-Rink volunteers. Check the sign at the ice before skating.",
+      "sources": [
+        {
+          "name": "City of Medicine Hat — Skating & Shinny (outdoor rinks and ponds)",
+          "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-medicine-hat-saamis-rotary-park",
+      "name": "Saamis Rotary Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 50.00072,
+      "lon": -110.69154,
+      "address": "Saamis Rotary Way SW",
+      "city": "Medicine Hat",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Typically December to March, weather dependent. The city posts each surface’s condition on its page.",
+      "maintainer": "city",
+      "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+      "notes": "Monitored by the city and flooded by Adopt-a-Rink volunteers. Check the sign at the ice before skating.",
+      "sources": [
+        {
+          "name": "City of Medicine Hat — Skating & Shinny (outdoor rinks and ponds)",
+          "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-medicine-hat-southlands-park",
+      "name": "Southlands Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 49.99598,
+      "lon": -110.66218,
+      "address": "4500 Southlands Drive SE",
+      "city": "Medicine Hat",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Typically December to March, weather dependent. The city posts each surface’s condition on its page.",
+      "maintainer": "city",
+      "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+      "notes": "Monitored by the city and flooded by Adopt-a-Rink volunteers. Check the sign at the ice before skating. On 2026-11-25 the city was still looking for volunteers for it, so it may not open.",
+      "sources": [
+        {
+          "name": "City of Medicine Hat — Skating & Shinny (outdoor rinks and ponds)",
+          "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-medicine-hat-upland-park",
+      "name": "Upland Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 50.02146,
+      "lon": -110.66774,
+      "address": "130 Upland Drive SE",
+      "city": "Medicine Hat",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Typically December to March, weather dependent. The city posts each surface’s condition on its page.",
+      "maintainer": "city",
+      "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+      "notes": "Monitored by the city and flooded by Adopt-a-Rink volunteers. Check the sign at the ice before skating.",
+      "sources": [
+        {
+          "name": "City of Medicine Hat — Skating & Shinny (outdoor rinks and ponds)",
+          "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-medicine-hat-viterra-park",
+      "name": "Viterra Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 50.06387,
+      "lon": -110.67924,
+      "address": "2163 Hull Way NE",
+      "city": "Medicine Hat",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Typically December to March, weather dependent. The city posts each surface’s condition on its page.",
+      "maintainer": "city",
+      "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+      "notes": "Monitored by the city and flooded by Adopt-a-Rink volunteers. Check the sign at the ice before skating. On 2026-11-25 the city was still looking for volunteers for it, so it may not open.",
+      "sources": [
+        {
+          "name": "City of Medicine Hat — Skating & Shinny (outdoor rinks and ponds)",
+          "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-anders-park",
+      "name": "Anders Park Outdoor Rinks (St. Elizabeth Seton School)",
+      "kind": "flooded",
+      "lat": 52.24705,
+      "lon": -113.78177,
+      "address": "20 Ayers Avenue",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": false,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-aspen-ridge",
+      "name": "Aspen Ridge Outdoor Rinks",
+      "kind": "flooded",
+      "lat": 52.24083,
+      "lon": -113.77353,
+      "address": "156 Addington Drive",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": false,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-bower",
+      "name": "Bower Outdoor Rinks",
+      "kind": "flooded",
+      "lat": 52.23883,
+      "lon": -113.80957,
+      "address": "85 Boyce Street",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "Two boarded rinks for hockey and ringette. An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-bower-ponds",
+      "name": "Bower Ponds",
+      "kind": "pond",
+      "lat": 52.26928,
+      "lon": -113.82861,
+      "address": "4707 Fountain Drive",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Maintained daily. Open or closed is posted on the city’s page. Lights shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-318-6298",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A natural skating area the city floods, with a shelter on site. No hockey sticks or pucks.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Bower Ponds",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/year-round-activities/multi-use-trails-and-parks/bower-ponds/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-clearview-meadows",
+      "name": "Clearview Meadows Outdoor Rinks",
+      "kind": "flooded",
+      "lat": 52.27014,
+      "lon": -113.77467,
+      "address": "93 Cornett Drive",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-clearview-ridge",
+      "name": "Clearview Ridge Outdoor Rinks (Father Henri Voisin School)",
+      "kind": "flooded",
+      "lat": 52.28406,
+      "lon": -113.77476,
+      "address": "186 Carrington Drive",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": false,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-davenport",
+      "name": "Davenport Outdoor Rink",
+      "kind": "flooded",
+      "lat": 52.2608,
+      "lon": -113.74689,
+      "address": "239 Dempsey Street",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "full",
+      "warming_house": false,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette. No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-dawson-park",
+      "name": "Dawson Park Outdoor Rinks",
+      "kind": "flooded",
+      "lat": 52.2608,
+      "lon": -113.7579,
+      "address": "140 Davison Drive",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": false,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-deer-park-estates",
+      "name": "Deer Park Estates Outdoor Rinks (Holy Family School)",
+      "kind": "flooded",
+      "lat": 52.25687,
+      "lon": -113.76022,
+      "address": "181 Dowler Street",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-devonshire",
+      "name": "Devonshire Outdoor Rinks",
+      "kind": "flooded",
+      "lat": 52.25486,
+      "lon": -113.7502,
+      "address": "196 Duston Street",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": false,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-eastview",
+      "name": "Eastview Outdoor Rinks (Joseph Welsh Elementary School)",
+      "kind": "flooded",
+      "lat": 52.26304,
+      "lon": -113.78076,
+      "address": "4030 Embury Crescent",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-eastview-estates",
+      "name": "Eastview Estates Outdoor Rinks",
+      "kind": "flooded",
+      "lat": 52.26087,
+      "lon": -113.77285,
+      "address": "120 Ellenwood Drive",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-grandview",
+      "name": "Grandview Outdoor Rinks (Escuela Vista Grande School)",
+      "kind": "flooded",
+      "lat": 52.26478,
+      "lon": -113.79278,
+      "address": "4510 41 Avenue",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-highland-green",
+      "name": "Highland Green Outdoor Rinks",
+      "kind": "flooded",
+      "lat": 52.2864,
+      "lon": -113.82148,
+      "address": "65 Halladay Avenue",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-inglewood",
+      "name": "Inglewood Outdoor Rinks (Don Campbell Elementary School)",
+      "kind": "flooded",
+      "lat": 52.23457,
+      "lon": -113.78489,
+      "address": "253 Inglewood Drive",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": false,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-kentwood-west",
+      "name": "Kentwood West Outdoor Rinks",
+      "kind": "flooded",
+      "lat": 52.30725,
+      "lon": -113.83122,
+      "address": "4 Krause Crescent",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": false,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-kingsgate",
+      "name": "Kingsgate Outdoor Rinks",
+      "kind": "flooded",
+      "lat": 52.31249,
+      "lon": -113.82471,
+      "address": "226 Kingston Drive",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": false,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-lancaster",
+      "name": "Lancaster Outdoor Rinks (St. Francis of Assisi School)",
+      "kind": "flooded",
+      "lat": 52.24192,
+      "lon": -113.75959,
+      "address": "275 Lindsay Avenue",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": false,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-lonsdale",
+      "name": "Lonsdale Outdoor Rinks (Mattie McCullough School)",
+      "kind": "flooded",
+      "lat": 52.24981,
+      "lon": -113.75135,
+      "address": "26 Lawford Avenue",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-mclean-park",
+      "name": "McLean Park Outdoor Rinks",
+      "kind": "flooded",
+      "lat": 52.25638,
+      "lon": -113.77241,
+      "address": "91 McLean Street",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-morrisroe-west",
+      "name": "Morrisroe West Outdoor Rinks (Annie L. Gaetz School)",
+      "kind": "flooded",
+      "lat": 52.256,
+      "lon": -113.78427,
+      "address": "5 McIntosh Avenue",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-mountview",
+      "name": "Mountview Outdoor Rinks (Mountview Elementary School)",
+      "kind": "flooded",
+      "lat": 52.2521,
+      "lon": -113.79603,
+      "address": "4316 32 Street",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-normandeau",
+      "name": "Normandeau Outdoor Rinks (Normandeau School)",
+      "kind": "flooded",
+      "lat": 52.29854,
+      "lon": -113.82232,
+      "address": "49 Noble Avenue",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-normandeau-aspen-heights",
+      "name": "Normandeau Outdoor Rinks (Aspen Heights School)",
+      "kind": "flooded",
+      "lat": 52.29584,
+      "lon": -113.82754,
+      "address": "5707 71 Street",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": false,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-oriole-park",
+      "name": "Oriole Park Outdoor Rinks (Oriole Park School)",
+      "kind": "flooded",
+      "lat": 52.27703,
+      "lon": -113.84059,
+      "address": "5 Ogden Avenue",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-pines",
+      "name": "Pines Outdoor Rinks",
+      "kind": "flooded",
+      "lat": 52.29325,
+      "lon": -113.80885,
+      "address": "141 Pamely Avenue",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-riverside-meadows",
+      "name": "Riverside Meadows Outdoor Rinks",
+      "kind": "flooded",
+      "lat": 52.28083,
+      "lon": -113.82417,
+      "address": "6021 57 Avenue",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-riverside-meadows-fairview-school",
+      "name": "Riverside Meadows Outdoor Rink (Fairview Elementary School)",
+      "kind": "flooded",
+      "lat": 52.27322,
+      "lon": -113.82773,
+      "address": "5901 55 Street",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "warming_house": false,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A snowbank rink for leisure skating; no sticks or pucks. No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-rosedale-estates",
+      "name": "Rosedale Estates Outdoor Rinks",
+      "kind": "flooded",
+      "lat": 52.26925,
+      "lon": -113.75533,
+      "address": "2 Roland Street",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-setters-place-oval",
+      "name": "Setters Place Outdoor Ice Oval",
+      "kind": "flooded",
+      "lat": 52.26854,
+      "lon": -113.83329,
+      "address": "4707 Fountain Drive",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "restrooms": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "fee",
+      "cost_note": "Daily admission (cash only) or a monthly recreation pass. Free public skating most Fridays.",
+      "hours_note": "Drop-in typically Mon–Thu and Sat–Sun 11 am–4 pm; check the city’s drop-in schedule, as bookings and weather change it.",
+      "maintainer": "city",
+      "phone": "403-309-8411",
+      "url": "https://www.reddeer.ca/recreation-and-culture/recreation/recreation-facilities/setters-place-at-great-chief-park/",
+      "notes": "A 400-metre (about 1,310 ft) natural-ice oval in Great Chief Park. No hockey sticks or pucks. Heated pavilion space to lace up, free to drop-in skaters.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Setters Place at Great Chief Park",
+          "url": "https://www.reddeer.ca/recreation-and-culture/recreation/recreation-facilities/setters-place-at-great-chief-park/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-south-hill",
+      "name": "South Hill Outdoor Rinks (École La Prairie)",
+      "kind": "flooded",
+      "lat": 52.25425,
+      "lon": -113.81068,
+      "address": "4726 34 Street",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": false,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-timberlands",
+      "name": "Timberlands Outdoor Rink (Barrie Wilson Elementary School)",
+      "kind": "flooded",
+      "lat": 52.28316,
+      "lon": -113.75538,
+      "address": "302 Timothy Drive",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "full",
+      "warming_house": false,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette. No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-victoria-park",
+      "name": "Victoria Park Outdoor Rinks",
+      "kind": "flooded",
+      "lat": 52.24851,
+      "lon": -113.77113,
+      "address": "324 Allan Street",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "warming_house": false,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-waskasoo",
+      "name": "Waskasoo Outdoor Rink (Camille J. Lerouge School)",
+      "kind": "flooded",
+      "lat": 52.27405,
+      "lon": -113.7994,
+      "address": "4402 55 Street",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "full",
+      "warming_house": false,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette. No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-west-park-elementary",
+      "name": "West Park Outdoor Rinks (West Park Elementary School)",
+      "kind": "flooded",
+      "lat": 52.25926,
+      "lon": -113.82946,
+      "address": "3811 57 Avenue",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks). An indoor skate shack run by the community association is on site; the city does not give its hours. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-red-deer-west-park-middle-school",
+      "name": "West Park Outdoor Rink (West Park Middle School)",
+      "kind": "flooded",
+      "lat": 52.25235,
+      "lon": -113.82721,
+      "address": "3310 55 Avenue",
+      "city": "Red Deer",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "warming_house": false,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).",
+      "maintainer": "city",
+      "phone": "403-342-8238",
+      "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+      "notes": "A snowbank rink for leisure skating; no sticks or pucks. No indoor skate shack. Flooded by the city.",
+      "sources": [
+        {
+          "name": "City of Red Deer — Outdoor Skating",
+          "url": "https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
+          "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-alpine-park",
+      "name": "Alpine Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.63374,
+      "lon": -113.5892,
+      "address": "36 Alpine Blvd",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily. Change building open Wed–Fri 2–10 pm and weekends 1–9 pm.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A boarded rink and a social ice surface. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-braeside-park",
+      "name": "Braeside Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.63576,
+      "lon": -113.61275,
+      "address": "59 Sir Winston Churchill Ave",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A boarded rink. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-deer-ridge-park",
+      "name": "Deer Ridge Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.65591,
+      "lon": -113.65415,
+      "address": "120 Deer Ridge Dr",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A boarded rink. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-deerbourne-park",
+      "name": "Deerbourne Park Social Ice",
+      "kind": "unknown",
+      "lat": 53.65511,
+      "lon": -113.63264,
+      "address": "5 Deerbourne Dr",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A social ice surface. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-element-park",
+      "name": "Element Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.67166,
+      "lon": -113.63083,
+      "address": "39 Evermore Cr",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A boarded rink and a social ice surface. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-erin-ridge-park",
+      "name": "Erin Ridge Park Social Ice",
+      "kind": "unknown",
+      "lat": 53.66292,
+      "lon": -113.62229,
+      "address": "40 Erin Ridge Dr",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A social ice surface. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-flagstone-park",
+      "name": "Flagstone Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.63712,
+      "lon": -113.59933,
+      "address": "51 Flagstone Cr",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily. Change building open Wed–Fri 2–10 pm and weekends 1–9 pm.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A boarded rink and a social ice surface. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-gatewood-park",
+      "name": "Gatewood Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.62015,
+      "lon": -113.63799,
+      "address": "17 Gatewood Ave",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily. Change building open Wed–Fri 2–10 pm and weekends 1–9 pm.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A boarded rink and a social ice surface. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-grosvenor-park",
+      "name": "Grosvenor Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.62218,
+      "lon": -113.6265,
+      "address": "44 Grosvenor Blvd",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A boarded rink and a social ice surface. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-hodgson-park",
+      "name": "Hodgson Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.60952,
+      "lon": -113.62122,
+      "address": "50 Heritage Dr",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A boarded rink. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-kingsmeade-park",
+      "name": "Kingsmeade Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.64789,
+      "lon": -113.58757,
+      "address": "255 Kingswood Blvd",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A boarded rink and a social ice surface. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-kingswood-park",
+      "name": "Kingswood Park Social Ice",
+      "kind": "unknown",
+      "lat": 53.65605,
+      "lon": -113.59686,
+      "address": "395 Sturgeon Rd",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A social ice surface. Unsupervised. Washroom and change building open 8 am–10 pm daily.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-lacombe-lake-park",
+      "name": "Lacombe Lake Park Social Ice",
+      "kind": "unknown",
+      "lat": 53.64181,
+      "lon": -113.65714,
+      "address": "151 McKenney Ave",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A social ice surface. Unsupervised. Washroom and change building open 8 am–10 pm daily.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-larose-park",
+      "name": "Larose Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.6478,
+      "lon": -113.64419,
+      "address": "149 Larose Dr",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily. Change building open Wed–Fri 2–10 pm and weekends 1–9 pm.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A boarded rink and a social ice surface. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-lions-park",
+      "name": "Lions Park Freezeway and Social Ice",
+      "kind": "flooded",
+      "lat": 53.6294,
+      "lon": -113.63183,
+      "address": "21 Sir Winston Churchill Ave",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "unknown",
+      "lights": true,
+      "restrooms": true,
+      "cost": "free",
+      "cost_note": "The city said in 2021 that the freezeway costs nothing to use.",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A freezeway (skating trail) and a social ice surface. Unsupervised. Washrooms open 8 am–9 pm daily.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of St. Albert — Freezeway Fun Facts (Feb. 23, 2021)",
+          "url": "https://stalbert.ca/rec/community/blog/freezeway-facts/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-napoleon-park",
+      "name": "Napoleon Park Social Ice",
+      "kind": "unknown",
+      "lat": 53.65086,
+      "lon": -113.67448,
+      "address": "Napoleon Cr",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A social ice surface. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-natalia-park",
+      "name": "Natalia Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.65473,
+      "lon": -113.67271,
+      "address": "North Ridge Dr & Natalia Way",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A boarded rink. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-oakmont-park",
+      "name": "Oakmont Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.66414,
+      "lon": -113.60756,
+      "address": "96 Oak Vista Dr",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A boarded rink and a social ice surface. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-princeton-park",
+      "name": "Princeton Park Social Ice",
+      "kind": "unknown",
+      "lat": 53.63819,
+      "lon": -113.58119,
+      "address": "28 Princeton Cr",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A social ice surface. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-rotary-park",
+      "name": "Rotary Park Freezeway",
+      "kind": "flooded",
+      "lat": 53.61945,
+      "lon": -113.65447,
+      "address": "2 Rodeo Dr",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "restrooms": true,
+      "cost": "free",
+      "cost_note": "The city said in 2021 that the freezeway costs nothing to use.",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A freezeway (skating trail). Unsupervised. Portable toilets.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of St. Albert — Freezeway Fun Facts (Feb. 23, 2021)",
+          "url": "https://stalbert.ca/rec/community/blog/freezeway-facts/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-salisbury-park",
+      "name": "Salisbury Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.62812,
+      "lon": -113.61142,
+      "address": "81 Salisbury Ave",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A boarded rink and a social ice surface. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-st-albert-catholic-high-school",
+      "name": "St. Albert Catholic High School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.63707,
+      "lon": -113.63746,
+      "address": "33 Malmo Ave",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A boarded rink. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-st-albert-willoughby-park",
+      "name": "Willoughby Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.64679,
+      "lon": -113.60061,
+      "address": "6 Willoughby Dr",
+      "city": "St. Albert",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily. Change building open Wed–Fri 2–10 pm and weekends 1–9 pm.",
+      "maintainer": "city",
+      "phone": "780-459-1568",
+      "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+      "notes": "A boarded rink and a social ice surface. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of St. Albert — Outdoor Skating & Ice Conditions",
+          "url": "https://stalbert.ca/rec/facilities/sports/rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

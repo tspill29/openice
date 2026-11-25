@@ -1,0 +1,548 @@
+// Alberta. Started 2026-11-25 with the six largest cities on the list.
+//
+// Every list here is the city's own. Calgary and Red Deer say they flood their
+// rinks, and Medicine Hat's volunteers do; Edmonton and St. Albert do not say how
+// the ice is made, so `kind` is 'unknown' there bar the freezeways. The status
+// columns on these pages still showed the end of last season, so nothing is taken
+// from them.
+const READ = '2026-11-25';
+
+const src = (name, url) => ({ name, url, retrieved: READ });
+
+const CALGARY = src('City of Calgary — Outdoor skating rinks', 'https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html');
+const CALGARY_TRAILS = src('City of Calgary — Ice trails', 'https://www.calgary.ca/parks/activities/ice-trails.html');
+const CALGARY_ADOPT = src('City of Calgary — Adopt-a-Rink volunteer program', 'https://www.calgary.ca/volunteer/adopt-a-rink.html');
+const calgaryPark = (name, page) => src(`City of Calgary — ${name}`, `https://www.calgary.ca/parks/${page}.html`);
+
+const EDMONTON = src('City of Edmonton — Outdoor Skating Rinks and Ice Surfaces', 'https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks');
+const edmontonPark = (name, page) => src(`City of Edmonton — ${name}`, `https://www.edmonton.ca/activities_parks_recreation/parks_rivervalley/${page}`);
+
+const RED_DEER = src('City of Red Deer — Outdoor Skating', 'https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/cold-weather-activities/outdoor-skating/');
+const RED_DEER_CLASS = src(
+  'City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)',
+  'https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf',
+);
+const BOWER_PONDS = src(
+  'City of Red Deer — Bower Ponds',
+  'https://www.reddeer.ca/recreation-and-culture/outdoor-recreation/year-round-activities/multi-use-trails-and-parks/bower-ponds/',
+);
+const SETTERS = src(
+  'City of Red Deer — Setters Place at Great Chief Park',
+  'https://www.reddeer.ca/recreation-and-culture/recreation/recreation-facilities/setters-place-at-great-chief-park/',
+);
+
+const LETHBRIDGE = src(
+  'City of Lethbridge — Arenas and Skating (lake ice and outdoor skating)',
+  'https://www.lethbridge.ca/parks-leisure-recreation/arenas-and-skating',
+);
+const lethbridgePark = (name, page) => src(`City of Lethbridge — ${name}`, `https://www.lethbridge.ca/parks-leisure-recreation/parks-and-playgrounds/${page}/`);
+
+const ST_ALBERT = src('City of St. Albert — Outdoor Skating & Ice Conditions', 'https://stalbert.ca/rec/facilities/sports/rinks/');
+const FREEZEWAY = src('City of St. Albert — Freezeway Fun Facts (Feb. 23, 2021)', 'https://stalbert.ca/rec/community/blog/freezeway-facts/');
+
+const MEDICINE_HAT = src(
+  'City of Medicine Hat — Skating & Shinny (outdoor rinks and ponds)',
+  'https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/',
+);
+
+const slugify = (s) =>
+  s
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/[’'.]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+
+/** Everything not passed is unknown or absent. */
+function rink({ city, slug, name, address, q, sources, url, sheets = 1, boards = 'unknown', kind = 'unknown', cost = 'unknown', maintainer = 'city', ...rest }) {
+  return {
+    id: `ca-ab-${slugify(city)}-${slug ?? slugify(name)}`,
+    name,
+    ...(address ? { address } : {}),
+    city,
+    q: q ?? `${address}, ${city}, Alberta`,
+    kind,
+    sheets,
+    boards,
+    cost,
+    maintainer,
+    url: url ?? sources[0].url,
+    sources,
+    status: 'seasonal',
+    ...rest,
+  };
+}
+
+// ---------------------------------------------------------------------------
+// Calgary, the city's own eight. "Flooded as needed", free, no sticks or nets.
+// North Glenmore is the exception: its status table names a Shinny Hockey Rink.
+const CAL_HOURS = 'Whether it is open is posted by park on the city’s rinks page.';
+
+function cal(name, address, page, { shinny, notes, ...rest } = {}) {
+  return rink({
+    city: 'Calgary',
+    slug: slugify(name),
+    name: `${name} Rink`,
+    address,
+    q: `${name}, Calgary, Alberta`,
+    sources: [CALGARY, ...(page ? [calgaryPark(name, page)] : [])],
+    kind: 'flooded',
+    cost: 'free',
+    ...(shinny ? { pickup: true } : { pickup: false, stick_and_puck: false }),
+    hours_note: CAL_HOURS,
+    notes: notes ?? 'Skating only: no hockey sticks or nets.',
+    ...rest,
+  });
+}
+
+const CALGARY_CITY = [
+  cal('Big Marlborough Park', '6033 Madigan Dr NE', 'big-marlborough-park', {
+    notes: 'Skating only: no hockey sticks or nets. The Adopt-a-Rink list gives the same address under Marlborough Park.',
+  }),
+  cal('Bowness Park', '8900 48 Ave NW', null, {
+    sources: [CALGARY, CALGARY_TRAILS, calgaryPark('Bowness Park winter features', 'bowness-park-winter-activities')],
+    skate_rental: true,
+    hours_note: `Ice trail daily 10 am–11 pm, mid-November to mid-March, weather dependent. ${CAL_HOURS}`,
+    notes: 'A rink and a 1.6 km (about 1 mile) ice trail beside the Bow River. Skating only: no hockey sticks or nets. Skate rentals by the University of Calgary Outdoor Centre.',
+  }),
+  cal('Carburn Park', '67 Riverview Dr SE', 'carburn-park', { restrooms: true }),
+  cal('North Glenmore Park', '7305 Crowchild Tr SW', null, {
+    sources: [CALGARY, CALGARY_TRAILS, calgaryPark('North Glenmore Park', 'north-glenmore-park')],
+    // Bare "North Glenmore Park" is the neighbourhood of that name, north of the park.
+    q: 'North Glenmore Park, Glenmore Park, Calgary, Alberta',
+    shinny: true,
+    boards: 'full',
+    hours_note: `Ice trail daily 11 am–10 pm, mid-November to mid-March, weather dependent. ${CAL_HOURS}`,
+    notes: 'The one city rink listed as a shinny hockey rink, though the same page’s general rule bans sticks and nets. Its 730-metre (about 2,395 ft) connected ice trail is skating only.',
+  }),
+  cal('Prairie Winds Park', '223 Castleridge Blvd NE', 'prairie-winds-park', {
+    notes: 'North of the cricket pitch. Skating only: no hockey sticks or nets. Park hours 5 am–11 pm.',
+  }),
+  cal('Prince’s Island Park', '4 St and 1 Ave SW', 'princes-island-park', {
+    skate_rental: true,
+    restrooms: true,
+    hours_note: `5 am–11 pm when open. ${CAL_HOURS}`,
+    notes: 'Natural ice on the park lagoon, downtown. Skating only: no hockey sticks or nets. Year-round washroom under River Café.',
+  }),
+  cal('Thomson Family Park', '1236 16 Ave SW', 'thomson-family-park'),
+  cal('West Confederation Park', '2019 Chicoutimi Dr NW', null, {
+    sources: [CALGARY, calgaryPark('Park features, West Confederation Park', 'west-confederation-park-features')],
+    lights: true,
+    hours_note: `9 am–10 pm daily in winter, weather dependent; the city says most years its rinks open near the last week of December. ${CAL_HOURS}`,
+    notes: 'Northeast corner of the park, between the tennis courts and the baseball field. Seasonal lighting until 10 pm, fire pits and two geo-domes. Skating only: no hockey sticks or nets. Washrooms are seasonal.',
+  }),
+];
+
+// Calgary, Adopt-a-Rink: the list on the program page. "Pleasure skating only.
+// Hockey equipment and games are not permitted." No price is given. `where` tells
+// two rinks in one community apart. 6033 Madigan Dr NE is left to the city record.
+const STAGE_4 = 'On 2026-11-25 the city said flooding of outdoor rinks is not permitted during its Stage 4 water restrictions.';
+
+function adopt(community, address, { where, track, ...rest } = {}) {
+  return rink({
+    city: 'Calgary',
+    slug: `adopt-${slugify(community)}${where ? `-${slugify(where)}` : ''}`,
+    name: `${community} Adopt-a-Rink${where ? ` (${where})` : ''}`,
+    address,
+    sources: [CALGARY_ADOPT],
+    kind: 'flooded',
+    boards: track ? 'none' : 'unknown',
+    pickup: false,
+    stick_and_puck: false,
+    maintainer: 'volunteer',
+    hours_note: STAGE_4,
+    notes: `${track ? 'A skate track beside the community rink. ' : ''}Flooded and kept by volunteers. Pleasure skating only: no hockey equipment or games. The city says locations change with volunteers.`,
+    ...rest,
+  });
+}
+
+const CALGARY_ADOPTED = [
+  adopt('Altadore', '1908 47 Ave SW', { where: '47 Ave SW' }),
+  adopt('Altadore', '3815 16 St SW', { where: '16 St SW' }),
+  adopt('Britannia', '925 Crescent Blvd SW'),
+  adopt('Cedarbrae', '475 Cedarille Cr SW'),
+  adopt('Chaparral', '135 Chaparral Valley Square SE'),
+  adopt('Chinook Park', '91 Colleen Cr SW'),
+  adopt('Cougar Ridge', '625 Cougar Ridge Dr SW'),
+  adopt('Discovery Ridge', '3 Discovery Ridge Gate SW'),
+  adopt('Eagle Ridge', '39 Eagle Ridge Pl SW'),
+  adopt('Elbow Park', '3820 13A St SW'),
+  adopt('Evergreen', '1150 Everidge Dr SW'),
+  adopt('Fairview', '45 Flavelle Rd SE'),
+  adopt('Garrison Green', '2640 Dallaire Ave SW'),
+  adopt('Garrison Woods', '34 Ypres Green SW'),
+  adopt('Glenbrook', '4725 Graham Dr SW'),
+  adopt('Killarney', '3620 Kildare Cr SW'),
+  adopt('Kelvin Grove', '1315 Kelowna Cr SW'),
+  adopt('Legacy', '346 Legacy Blvd SE'),
+  adopt('Maple Ridge', '10828 MapleCrest Rd SE'),
+  adopt('Mayfair', '160 Malibou Rd SW'),
+  adopt('McKenzie Towne', '433 McKenzie Towne Dr SE'),
+  adopt('Meadowlark', '623 58 Ave SW'),
+  adopt('Oakridge', '9605 Oakcliffe Dr SW'),
+  adopt('Ogden', '2324 74 Ave SE'),
+  adopt('Ramsay', '2077 Ramsay St SE', { where: 'Ramsay St SE' }),
+  adopt('Ramsay', '1120 10 St SE', { where: '10 St SE' }),
+  adopt('Richmond-Knob Hill', '2433 26 Ave SW', { track: true }),
+  adopt('Silverado', '131 Silverado Blvd SW'),
+  adopt('Springbank Hill', '3804 Springbank Blvd SW'),
+  adopt('Walden', '34 Walden Heights SE'),
+  adopt('West Springs', '148 West Grove Way SW'),
+  adopt('Willow Park', '555 Winterbourne Cres SE'),
+  adopt('Woodbine', '257 Woodbriar Cir SW', { where: 'Woodbriar Cir SW' }),
+  adopt('Woodbine', '49 Woodmark Cr SW', { where: 'Woodmark Cr SW' }),
+  adopt('Bowness', '4603 82 St NW', { where: '82 St NW' }),
+  adopt('Bowness', '6307 Bowview Rd NW', { where: 'Bowview Rd NW' }),
+  adopt('Country Hills', '719 Country Hills Dr NW'),
+  adopt('Greenview', '4428 Greenview Dr NE'),
+  adopt('Hamptons', '10370 Hamptons Blvd NW', { track: true }),
+  adopt('Hawkwood', '545 Hawkford Way NW'),
+  adopt('Hillhurst', '1715 Broadview Rd NW'),
+  adopt('Houndsfield Heights', '1404 21 St NW'),
+  adopt('Huntington Hills', '130 Huntington Gr NW', { where: 'Huntington Gr NW' }),
+  adopt('Huntington Hills', '7831 Hunterquay Way NW', { where: 'Hunterquay Way NW' }),
+  adopt('Kincora', '1100 Kincora Dr NW'),
+  adopt('Mayland Heights', '320 19 St NE'),
+  adopt('Mount Pleasant', '607 30 Ave NW'),
+  adopt('Renfrew', '1116 Rupert Rd NW'),
+  adopt('Sage Hill', '235 Sage Valley Dr NW'),
+  adopt('Sherwood', '264-100 Sherwood Pl NW'),
+  adopt('Silver Springs', 'Beside 232 Silver Springs Green NW', { where: 'Silver Springs Green NW', q: '232 Silver Springs Green NW, Calgary, Alberta' }),
+  adopt('Silver Springs', '204 Silver Valley Rd NW', { where: 'Silver Valley Rd NW' }),
+  adopt('Sunnyside', '5A St and 3 Ave NW', { q: 'Sunnyside Outdoor Skating Rink, Calgary' }),
+  adopt('Taradale', 'Green space between Taralake Way NE and Taralake Manor NE'),
+  adopt('Tuscany', '62 Tuscany Reserve Gate NW'),
+  adopt('University Heights', 'Green space between Utah Pl NW and Utah Crescent NW'),
+  adopt('Varsity', '25 Varsville Place NW', { where: 'Varsville Place NW' }),
+  adopt('Varsity', '4931 Viceroy Dr NW', { where: 'Viceroy Dr NW' }),
+  adopt('West Hillhurst', '616 28 St NW', { where: '28 St NW' }),
+  adopt('West Hillhurst', '2132 2 Ave NW', { where: '2 Ave NW' }),
+  adopt('Winston Heights', '9 Marsden Rd NE'),
+];
+
+// ---------------------------------------------------------------------------
+// Edmonton, the city-operated ice. "Admission is free for all City of Edmonton
+// operated outdoor skating facilities." Only Rundle has a shinny area.
+function edm(name, slug, address, { sources = [], ...rest }) {
+  return rink({ city: 'Edmonton', slug, name, address, sources: [EDMONTON, ...sources], cost: 'free', ...rest });
+}
+const EDM_STICKS = 'The city allows sticks and pucks only in shinny and hockey areas.';
+
+const EDMONTON_RINKS = [
+  edm('Rundle Park IceWay and Shinny Ice', 'rundle-park', '2909 113 Avenue', {
+    sources: [edmontonPark('Rundle Park', 'rundle-park')],
+    q: 'Rundle Park, Edmonton, Alberta',
+    pickup: true,
+    skate_rental: true,
+    restrooms: true,
+    warming_house: true,
+    hours_note: 'IceWay and ice surface 10 am–10 pm; Rundle Family Centre 9 am–10 pm. Check the city’s ice status first.',
+    notes: 'Shinny is allowed only on the ice surface at the end of the IceWay trail, reached by skating in; no sticks or pucks on the IceWay. Skate change, warming station and rentals on site.',
+  }),
+  edm('Victoria Park Oval and IceWay', 'victoria-park', '12030 River Valley Road', {
+    sources: [edmontonPark('Victoria Park', 'victoria-park')],
+    q: 'Victoria Park, Edmonton, Alberta',
+    restrooms: true,
+    pickup: false,
+    stick_and_puck: false,
+    hours_note:
+      'IceWay 10 am–10 pm. Oval Mon/Wed 10 am–5 pm and 7–10 pm, Tue/Thu 10 am–5 pm and 9–10 pm, Fri–Sun 10 am–10 pm; speed skating only in the gaps, except Dec 25–Jan 1.',
+    notes: 'A leisure skating oval and an ice trail; no sticks or pucks on either. Pavilion with skate change rooms.',
+  }),
+  edm('City Hall Outdoor Ice', 'city-hall', '1 Sir Winston Churchill Square', {
+    q: 'Edmonton City Hall, Edmonton, Alberta',
+    notes: `Downtown skating beside City Hall. ${EDM_STICKS} No hours or dates posted on 2026-11-25.`,
+  }),
+  edm('Sir Wilfrid Laurier Park Ice', 'sir-wilfrid-laurier-park', '13221 Buena Vista Road', {
+    q: 'Sir Wilfrid Laurier Park, Edmonton, Alberta',
+    restrooms: true,
+    pickup: false,
+    stick_and_puck: false,
+    hours_note: 'Ice 10 am–9 pm; washrooms 9 am–9 pm.',
+    notes: 'No sticks or pucks on the ice.',
+  }),
+  edm('Castle Downs Park Ice', 'castle-downs-park', '11510 153 Avenue', {
+    // The park is not in OpenStreetMap; the arena beside it at 11520 is.
+    q: 'Castle Downs Arena, Edmonton',
+    restrooms: true,
+    hours_note: 'Pavilion (washrooms only) 9 am–10 pm.',
+    notes: `Skate change areas are outside; the pavilion lounge is closed. ${EDM_STICKS}`,
+  }),
+  edm('Jackie Parker Park Ice', 'jackie-parker-park', '4540 50 Street', {
+    q: 'Jackie Parker Park, Edmonton, Alberta',
+    restrooms: true,
+    pickup: false,
+    stick_and_puck: false,
+    hours_note: 'Pavilion 6 am–9 pm.',
+    notes: 'No sticks or pucks on the ice. Skate change areas are outside; the pavilion lounge is closed.',
+  }),
+  edm('The Meadows Outdoor Leisure Ice', 'the-meadows', '2704 17 Street', {
+    q: 'Meadows Community Recreation Centre, Edmonton, Alberta',
+    restrooms: true,
+    hours_note: 'Ice 8:30 am–10:30 pm.',
+    notes: `Leisure ice with skate change rooms next to it and indoor washrooms. ${EDM_STICKS}`,
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Red Deer. `type` is the city's column: BS = Board & Snowbank, B = Board,
+// 2B = two boarded, S = Snowbank. `shack` is its "Neighbourhood Activity Centre
+// On Site (Indoor Skate Shack)" column. A Yes does not say it is open to skaters,
+// so it is a note; a No is a No. Anders on the Lake and West Lake are left out:
+// the city closes them as storm ponds.
+const RD_TYPES = {
+  BS: { sheets: 2, boards: 'full', pickup: true, say: 'A boarded rink for hockey and ringette and a snowbank rink for leisure skating (no sticks or pucks).' },
+  B: { sheets: 1, boards: 'full', pickup: true, say: 'A boarded rink for hockey and ringette.' },
+  '2B': { sheets: 2, boards: 'full', pickup: true, say: 'Two boarded rinks for hockey and ringette.' },
+  S: { sheets: 1, boards: 'none', pickup: false, stick_and_puck: false, say: 'A snowbank rink for leisure skating; no sticks or pucks.' },
+};
+function rd(place, address, type, shack, { school, slug, ...rest } = {}) {
+  const { say, ...t } = RD_TYPES[type];
+  return rink({
+    city: 'Red Deer',
+    slug: slug ?? slugify(place),
+    name: `${place} Outdoor Rink${t.sheets > 1 ? 's' : ''}${school ? ` (${school})` : ''}`,
+    address,
+    sources: [RED_DEER, RED_DEER_CLASS],
+    kind: 'flooded',
+    ...t,
+    ...(shack ? {} : { warming_house: false }),
+    phone: '403-342-8238',
+    hours_note: 'Open or closed is posted by rink on the city’s page. Where there are lights they shut off below -28°C (-18°F).',
+    notes: `${say} ${shack ? 'An indoor skate shack run by the community association is on site; the city does not give its hours.' : 'No indoor skate shack.'} Flooded by the city.`,
+    ...rest,
+  });
+}
+
+// `q` is the school the city names where the address geocodes to the whole street.
+const RED_DEER_RINKS = [
+  rd('Anders Park', '20 Ayers Avenue', 'BS', false, { school: 'St. Elizabeth Seton School' }),
+  rd('Aspen Ridge', '156 Addington Drive', 'BS', false),
+  rd('Bower', '85 Boyce Street', '2B', true),
+  rd('Clearview Meadows', '93 Cornett Drive', 'BS', true),
+  rd('Clearview Ridge', '186 Carrington Drive', 'BS', false, { school: 'Father Henri Voisin School', q: 'Father Henri Voisin School, Red Deer, Alberta' }),
+  rd('Davenport', '239 Dempsey Street', 'B', false),
+  rd('Dawson Park', '140 Davison Drive', 'BS', false),
+  rd('Devonshire', '196 Duston Street', 'BS', false),
+  rd('Deer Park Estates', '181 Dowler Street', 'BS', true, { school: 'Holy Family School' }),
+  rd('Eastview', '4030 Embury Crescent', 'BS', true, { school: 'Joseph Welsh Elementary School' }),
+  rd('Eastview Estates', '120 Ellenwood Drive', 'BS', true),
+  rd('Grandview', '4510 41 Avenue', 'BS', true, { school: 'Escuela Vista Grande School' }),
+  rd('Highland Green', '65 Halladay Avenue', 'BS', true),
+  rd('Inglewood', '253 Inglewood Drive', 'BS', false, { school: 'Don Campbell Elementary School' }),
+  rd('Ironstone', '12 Ibbotson Close', 'BS', false),
+  rd('Johnstone Crossing', '69 Jordan Parkway', 'BS', false),
+  rd('Johnstone Park', 'Jewell Street & Jacobs Close', 'BS', false),
+  rd('Kentwood West', '4 Krause Crescent', 'BS', false),
+  rd('Kingsgate', '226 Kingston Drive', 'BS', false),
+  rd('Lancaster', '275 Lindsay Avenue', 'BS', false, { school: 'St. Francis of Assisi School', q: 'St. Francis of Assisi School, Red Deer, Alberta' }),
+  rd('Laredo', '22 St & Lalor Drive', 'BS', false),
+  rd('Lonsdale', '26 Lawford Avenue', 'BS', true, { school: 'Mattie McCullough School', q: 'Mattie McCullough School, Red Deer, Alberta' }),
+  rd('McLean Park', '91 McLean Street', 'BS', true),
+  rd('Morrisroe West', '5 McIntosh Avenue', 'BS', true, { school: 'Annie L. Gaetz School', q: 'Annie L. Gaetz School, Red Deer, Alberta' }),
+  rd('Mountview', '4316 32 Street', 'BS', true, { school: 'Mountview Elementary School' }),
+  rd('Normandeau', '5707 71 Street', 'BS', false, { school: 'Aspen Heights School', slug: 'normandeau-aspen-heights' }),
+  rd('Normandeau', '49 Noble Avenue', 'BS', true, { school: 'Normandeau School' }),
+  // The city's page spells it "Odgen".
+  rd('Oriole Park', '5 Ogden Avenue', 'BS', true, { school: 'Oriole Park School' }),
+  rd('Pines', '141 Pamely Avenue', 'BS', true),
+  rd('Riverside Meadows', '6021 57 Avenue', 'BS', true),
+  rd('Riverside Meadows', '5901 55 Street', 'S', false, { school: 'Fairview Elementary School', slug: 'riverside-meadows-fairview-school', q: 'Fairview School, Red Deer' }),
+  rd('Rosedale Estates', '2 Roland Street', 'BS', true),
+  rd('South Hill', '4726 34 Street', 'BS', false, { school: 'École La Prairie' }),
+  rd('Timberlands', '302 Timothy Drive', 'B', false, { school: 'Barrie Wilson Elementary School', q: 'Barrie Wilson Elementary School, Red Deer, Alberta' }),
+  rd('Victoria Park', '324 Allan Street', 'BS', false),
+  rd('Waskasoo', '4402 55 Street', 'B', false, { school: 'Camille J. Lerouge School' }),
+  rd('West Park', '3811 57 Avenue', 'BS', true, { school: 'West Park Elementary School', slug: 'west-park-elementary' }),
+  rd('West Park', '3310 55 Avenue', 'S', false, { school: 'West Park Middle School', slug: 'west-park-middle-school' }),
+  rd('Woodlea', '55 Street & 42 Avenue', 'S', false),
+  rink({
+    city: 'Red Deer',
+    slug: 'bower-ponds',
+    name: 'Bower Ponds',
+    address: '4707 Fountain Drive',
+    q: 'Bower Ponds, Red Deer, Alberta',
+    sources: [RED_DEER, BOWER_PONDS, RED_DEER_CLASS],
+    kind: 'pond',
+    lights: true,
+    pickup: false,
+    stick_and_puck: false,
+    phone: '403-318-6298',
+    hours_note: 'Maintained daily. Open or closed is posted on the city’s page. Lights shut off below -28°C (-18°F).',
+    notes: 'A natural skating area the city floods, with a shelter on site. No hockey sticks or pucks.',
+  }),
+  rink({
+    city: 'Red Deer',
+    slug: 'setters-place-oval',
+    name: 'Setters Place Outdoor Ice Oval',
+    address: '4707 Fountain Drive',
+    q: 'Great Chief Park, Red Deer, Alberta',
+    sources: [SETTERS, RED_DEER],
+    kind: 'flooded',
+    cost: 'fee',
+    cost_note: 'Daily admission (cash only) or a monthly recreation pass. Free public skating most Fridays.',
+    restrooms: true,
+    warming_house: true,
+    pickup: false,
+    stick_and_puck: false,
+    phone: '403-309-8411',
+    hours_note: 'Drop-in typically Mon–Thu and Sat–Sun 11 am–4 pm; check the city’s drop-in schedule, as bookings and weather change it.',
+    notes: 'A 400-metre (about 1,310 ft) natural-ice oval in Great Chief Park. No hockey sticks or pucks. Heated pavilion space to lace up, free to drop-in skaters.',
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Lethbridge. Four designated skating areas, checked at least weekly; the two
+// Legacy Park ponds are one record because the city places them no more closely.
+const LB_HOURS = 'Closed unless the ice meets city standards; the city checks at least weekly and posts the status. Chinook winds can weaken it quickly.';
+const LB_HOCKEY = 'The pages read do not mention hockey either way.';
+function leth(slug, name, address, kind, park, rest) {
+  return rink({ city: 'Lethbridge', slug, name, address, sources: [LETHBRIDGE, park], kind, hours_note: LB_HOURS, restrooms: true, ...rest });
+}
+const LETHBRIDGE_ICE = [
+  leth('henderson-lake', 'Henderson Lake', '2710 Parkside Drive South', 'lake', lethbridgePark('Henderson Lake Park', 'south-parks-and-playgrounds/henderson-lake-park'), {
+    q: 'Henderson Lake, Lethbridge, Alberta',
+    notes: `One of the city’s four designated skating areas, on a man-made lake. ${LB_HOCKEY}`,
+  }),
+  leth('nicholas-sheran-lake', 'Nicholas Sheran Lake', '245 McMaster Blvd West', 'lake', lethbridgePark('Nicholas Sheran Park', 'west-parks-and-playgrounds/nicholas-sheran-park'), {
+    q: 'Nicholas Sheran Park, Lethbridge, Alberta',
+    notes: `One of the city’s four designated skating areas, on a man-made lake. ${LB_HOCKEY}`,
+  }),
+  leth('legacy-ponds', 'Legacy Park Ponds', '400 Blackwolf Blvd', 'pond', lethbridgePark('Legacy Park', 'north-parks-and-playgrounds/legacy-park'), {
+    q: 'Legacy Park, Lethbridge, Alberta',
+    sheets: 2,
+    notes: `Two of the city’s four designated skating areas: the Northwest Pond and the East Pond, opened and closed separately. Placed at the park. Stay off storm ponds. ${LB_HOCKEY}`,
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// St. Albert. B = boarded ice surface, S = social surface, F = freezeway.
+// `byName` asks for the park where the address geocodes to the whole street.
+// "Change building" is not called heated or a warming house, so it stays a note.
+const SA_HOURS = 'Spontaneous use 5 am–11 pm when not booked. Rink lights run 4–10 pm daily.';
+const SA_CHANGE = 'Change building open Wed–Fri 2–10 pm and weekends 1–9 pm.';
+const SA_PARTS = { B: 'a boarded rink', S: 'a social ice surface', F: 'a freezeway (skating trail)' };
+function sa(name, address, parts, { change, extra, byName, ...rest } = {}) {
+  const list = [...parts].map((p) => SA_PARTS[p]).join(' and ');
+  const freeze = parts.includes('F');
+  const label = { F: 'Freezeway', FS: 'Freezeway and Social Ice', S: 'Social Ice', B: 'Outdoor Rink', BS: 'Outdoor Rink' }[parts];
+  return rink({
+    city: 'St. Albert',
+    slug: slugify(name),
+    name: `${name} ${label}`,
+    address,
+    ...(byName ? { q: `${name}, St. Albert, Alberta` } : {}),
+    sources: [ST_ALBERT, ...(freeze ? [FREEZEWAY] : [])],
+    sheets: parts.length,
+    boards: parts.includes('B') ? 'full' : parts === 'F' ? 'none' : 'unknown',
+    ...(freeze ? { kind: 'flooded', lights: true, cost: 'free', cost_note: 'The city said in 2021 that the freezeway costs nothing to use.' } : {}),
+    phone: '780-459-1568',
+    hours_note: change ? `${SA_HOURS} ${SA_CHANGE}` : SA_HOURS,
+    notes: `${list[0].toUpperCase()}${list.slice(1)}. Unsupervised.${extra ? ` ${extra}` : ''}`,
+    ...rest,
+  });
+}
+const ST_ALBERT_RINKS = [
+  sa('Alpine Park', '36 Alpine Blvd', 'BS', { change: true }),
+  sa('Braeside Park', '59 Sir Winston Churchill Ave', 'B', { byName: true }),
+  sa('Deer Ridge Park', '120 Deer Ridge Dr', 'B'),
+  sa('Deerbourne Park', '5 Deerbourne Dr', 'S'),
+  sa('Lions Park', '21 Sir Winston Churchill Ave', 'FS', { byName: true, restrooms: true, extra: 'Washrooms open 8 am–9 pm daily.' }),
+  sa('Erin Ridge Park', '40 Erin Ridge Dr', 'S', { byName: true }),
+  sa('Element Park', '39 Evermore Cr', 'BS', { byName: true }),
+  sa('Flagstone Park', '51 Flagstone Cr', 'BS', { byName: true, change: true }),
+  sa('Gatewood Park', '17 Gatewood Ave', 'BS', { byName: true, change: true }),
+  sa('Grosvenor Park', '44 Grosvenor Blvd', 'BS', { byName: true }),
+  sa('Hodgson Park', '50 Heritage Dr', 'B'),
+  // The city's page spells it "Kingwood".
+  sa('Kingsmeade Park', '255 Kingswood Blvd', 'BS', { byName: true }),
+  sa('Kingswood Park', '395 Sturgeon Rd', 'S', { byName: true, restrooms: true, extra: 'Washroom and change building open 8 am–10 pm daily.' }),
+  sa('Larose Park', '149 Larose Dr', 'BS', { change: true }),
+  sa('Lacombe Lake Park', '151 McKenney Ave', 'S', { byName: true, restrooms: true, extra: 'Washroom and change building open 8 am–10 pm daily.' }),
+  sa('St. Albert Catholic High School', '33 Malmo Ave', 'B'),
+  sa('Natalia Park', 'North Ridge Dr & Natalia Way', 'B', { byName: true }),
+  sa('Napoleon Park', 'Napoleon Cr', 'S', { byName: true }),
+  sa('Oakmont Park', '96 Oak Vista Dr', 'BS'),
+  sa('Princeton Park', '28 Princeton Cr', 'S', { byName: true }),
+  sa('Rotary Park', '2 Rodeo Dr', 'F', { byName: true, restrooms: true, extra: 'Portable toilets.' }),
+  sa('Salisbury Park', '81 Salisbury Ave', 'BS', { byName: true }),
+  sa('Willoughby Park', '6 Willoughby Dr', 'BS', { change: true, q: 'Willoughby Rink, St. Albert, Alberta' }),
+];
+
+// ---------------------------------------------------------------------------
+// Medicine Hat. The Crokicurl rink on the same list is not a skating rink.
+function mh(name, address, { pond, seeking, ...rest } = {}) {
+  return rink({
+    city: 'Medicine Hat',
+    slug: slugify(name),
+    name: `${name} ${pond ? 'Pond' : 'Outdoor Rink'}`,
+    address,
+    // Every street address comes back as the whole street; the parks are there by name.
+    q: `${name}, Medicine Hat, Alberta`,
+    sources: [MEDICINE_HAT],
+    kind: pond ? 'pond' : 'flooded',
+    hours_note: 'Typically December to March, weather dependent. The city posts each surface’s condition on its page.',
+    notes: [
+      pond ? 'A pond; the city says to stay off until the ice is at least six inches thick.' : 'Monitored by the city and flooded by Adopt-a-Rink volunteers.',
+      'Check the sign at the ice before skating.',
+      seeking ? 'On 2026-11-25 the city was still looking for volunteers for it, so it may not open.' : '',
+    ]
+      .filter(Boolean)
+      .join(' '),
+    ...rest,
+  });
+}
+const MEDICINE_HAT_RINKS = [
+  mh('East Glen Park', '65 East Glen Dr SE'),
+  mh('Heald Park', '202 2 Ave NW'),
+  mh('Jeffries Park', '372 8 St NE'),
+  mh('Kensington Park', 'Connaught Drive SW'),
+  mh('Kiwanis Central Park', '900 3 Ave SE'),
+  mh('Palliser Park', '47 Palliser Way NE', { seeking: true }),
+  mh('River Heights Park', '5 Ave SW'),
+  mh('Saamis Rotary Park', 'Saamis Rotary Way SW'),
+  mh('Southlands Park', '4500 Southlands Drive SE', { seeking: true }),
+  mh('Upland Park', '130 Upland Drive SE'),
+  mh('Viterra Park', '2163 Hull Way NE', { seeking: true }),
+  mh('Celebration Park', undefined, { pond: true }),
+  mh('Leinweber Park', undefined, { pond: true, seeking: true }),
+  mh('Southridge Park', undefined, { pond: true, seeking: true }),
+];
+
+// Known, sourced and not placed.
+const WHOLE_STREET = 'OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it.';
+const NOT_FOUND = 'Not in OpenStreetMap under the name, and the address or intersection the city gives does not geocode.';
+const CALGARY_PLACED = new Set(['meadowlark', 'richmond-knob-hill', 'sunnyside'].map((s) => `ca-ab-calgary-adopt-${s}`));
+const CALGARY_NO_HIT = {
+  'ca-ab-calgary-adopt-renfrew': 'The city gives Rupert Rd NW; OpenStreetMap has only Rupert Road NE, and no house numbers on it.',
+  'ca-ab-calgary-adopt-sherwood': 'The address ("264-100 Sherwood Pl NW") comes back as Sherwood Plaza, a different place.',
+  'ca-ab-calgary-adopt-huntington-hills-huntington-gr-nw': 'The address does not geocode; OpenStreetMap has Huntington Green only as NE, and the city says NW.',
+  'ca-ab-calgary-adopt-evergreen': NOT_FOUND,
+  'ca-ab-calgary-adopt-taradale': 'An unnamed green space between two streets; nothing to geocode.',
+  'ca-ab-calgary-adopt-university-heights': 'An unnamed green space between two streets; nothing to geocode.',
+};
+const BLOCKED = {
+  ...Object.fromEntries(CALGARY_ADOPTED.filter((r) => !CALGARY_PLACED.has(r.id)).map((r) => [r.id, CALGARY_NO_HIT[r.id] ?? WHOLE_STREET])),
+  'ca-ab-red-deer-ironstone': WHOLE_STREET,
+  'ca-ab-red-deer-johnstone-crossing': WHOLE_STREET,
+  'ca-ab-red-deer-johnstone-park': NOT_FOUND,
+  'ca-ab-red-deer-laredo': NOT_FOUND,
+  'ca-ab-red-deer-woodlea': NOT_FOUND,
+  'ca-ab-medicine-hat-kiwanis-central-park': 'Not in OpenStreetMap as Kiwanis Central Park, and "900 3 Ave SE" comes back as the whole avenue. There is a Central Park, but nothing read says it is the same one.',
+  'ca-ab-medicine-hat-palliser-park': 'Not in OpenStreetMap under the name, and "47 Palliser Way NE" comes back as the whole street.',
+  'ca-ab-medicine-hat-celebration-park': 'Not in OpenStreetMap under the name, and the city gives no address.',
+  'ca-ab-medicine-hat-southridge-park': 'Not in OpenStreetMap under the name, and the city gives no address.',
+};
+
+const ALL = [...CALGARY_CITY, ...CALGARY_ADOPTED, ...EDMONTON_RINKS, ...RED_DEER_RINKS, ...LETHBRIDGE_ICE, ...ST_ALBERT_RINKS, ...MEDICINE_HAT_RINKS];
+const PARKED = ALL.filter((r) => BLOCKED[r.id]).map(({ q, ...r }) => ({ ...r, region: 'AB', country: 'CA', blocked_on: BLOCKED[r.id] }));
+
+export const region = {
+  file: 'ca-ab',
+  region: 'AB',
+  country: 'CA',
+  timezone: 'America/Edmonton',
+  records: ALL.filter((r) => !BLOCKED[r.id]),
+  pending: PARKED,
+};
