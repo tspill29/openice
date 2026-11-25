@@ -16,13 +16,22 @@ export const SEARCH_REBUILD: readonly string[];
 export const SEED_ANALYZE: readonly string[];
 
 /**
- * One upsert per rink, then the delete that removes whatever this run did not
- * stamp, then the search-index rebuild, then ANALYZE.
+ * One upsert per rink, each writing only if a column would change, then the
+ * deletes for ids the table holds and the dataset no longer does, then the
+ * search-index rebuild, then ANALYZE.
+ *
+ * `existingIds` is what `SELECT id FROM rink` returns now. It is required: the
+ * deletes are built by diffing it, so without it nothing is ever removed.
  */
 export function seedStatements(
   rinks: readonly Record<string, unknown>[],
   stamp: string,
+  existingIds: readonly string[],
 ): string[];
 
 /** The same statements as one file, with D1's statement limit enforced. */
-export function seedSql(rinks: readonly Record<string, unknown>[], stamp: string): string;
+export function seedSql(
+  rinks: readonly Record<string, unknown>[],
+  stamp: string,
+  existingIds: readonly string[],
+): string;

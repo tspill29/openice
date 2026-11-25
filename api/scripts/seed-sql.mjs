@@ -39,6 +39,20 @@ const b = (v) => (v === undefined || v === null ? 'NULL' : v ? 1 : 0);
  * Two statements rather than a diff because the whole index is 2.5 MB at 20,000
  * rinks and 206 ms to build, which is cheaper than working out what changed.
  *
+ * That was a judgment about time, and on time it is still right. On rows written
+ * it is now the only O(size of the dataset) cost in a release -- 20,000 rows
+ * written at 20,000 rinks, against roughly 180 for the rinks that changed -- so
+ * it is what decides how large the directory can get before a release runs into
+ * D1's free daily write limit. The arithmetic is in api/README.md.
+ *
+ * Making it incremental is not simply a matter of writing only the rinks that
+ * changed, which is why it has not been done: FTS5 hands out rowids in insert
+ * order, the ORDER BY below is what makes rowid order name order, and
+ * `/v1/rinks?q=` reads that invariant to stop at LIMIT instead of sorting every
+ * match. An insert appends, so a rink added in the middle of the alphabet would
+ * land at the end and quietly break the order the endpoint depends on. Doing it
+ * properly means rowids that come from the name rather than from insert order.
+ *
  * ORDER BY name is load-bearing. FTS5 returns matches in rowid order and rowids
  * are handed out in insert order, so this is what makes rowid order name order
  * -- which is what lets the endpoint stop at LIMIT instead of sorting every
@@ -72,48 +86,143 @@ export const SEARCH_REBUILD = [
 export const SEED_ANALYZE = ['ANALYZE;'];
 
 /**
- * One statement per rink, then one to remove whatever is no longer in the
- * dataset. Nothing here grows with the size of the dataset: the longest
- * statement is a single rink's upsert, whatever the rink count.
+ * The columns the seed writes, in the order the INSERT lists them, with how each
+ * value is rendered as a literal. `updated_at` is not here: it carries the run's
+ * stamp rather than anything from the rink.
  *
- * `stamp` is how the delete knows what to keep, and it replaces the id list.
- * Every upsert writes the same stamp into `updated_at`, so once they have all
- * run, a row that does not carry it was not in this snapshot. One constant from
- * the caller rather than `datetime('now')` per statement, because a batch that
- * straddles a second boundary would otherwise stamp its rows differently and
- * the delete would take live rinks with it.
- *
- * The delete must therefore come last. It did come first, when it carried the
- * ids and the order did not matter.
+ * One list, because three places need the same column names -- the INSERT, the
+ * SET clause and the change guard below -- and when they were written out by
+ * hand a column added to one and forgotten in another would have been a silent
+ * wrong answer rather than an error.
  */
-export function seedStatements(rinks, stamp) {
+const COLUMNS = [
+  ['id', (r) => q(r.id)],
+  ['name', (r) => q(r.name)],
+  ['kind', (r) => q(r.kind)],
+  ['lat', (r) => r.lat],
+  ['lon', (r) => r.lon],
+  ['city', (r) => q(r.city)],
+  ['region', (r) => q(r.region)],
+  ['country', (r) => q(r.country)],
+  ['timezone', (r) => q(r.timezone)],
+  ['doc', (r) => q(JSON.stringify(r))],
+  ['status', (r) => q(r.status)],
+  ['pickup', (r) => b(r.pickup)],
+  ['stick_and_puck', (r) => b(r.stick_and_puck)],
+  ['lights', (r) => b(r.lights)],
+  ['cost', (r) => q(r.cost)],
+];
+
+/** Everything an update rewrites: every column except the primary key. */
+const UPDATED = COLUMNS.map(([name]) => name).filter((name) => name !== 'id');
+
+/**
+ * Write the row only if writing it would change something.
+ *
+ * SQLite allows a WHERE on `DO UPDATE`, and a conflict whose WHERE is false is
+ * not an error and not a write: the row is left exactly as it was. That one
+ * clause is what stops a release paying for the whole directory.
+ *
+ * It compares every column the SET clause would assign, not just `doc`. `doc` is
+ * the whole record and would catch any change to the dataset -- but the other
+ * columns are DERIVED from it by this file, so a change to how `cost` or
+ * `pickup` is read out of a record would leave `doc` identical and the derived
+ * column stale, and no error would mention it. Comparing what we are about to
+ * write has no such blind spot.
+ *
+ * `IS NOT` rather than `<>` because pickup, stick_and_puck and lights are
+ * nullable and `NULL <> NULL` is NULL, which is not true, so a row going from
+ * unknown to unknown would compare as unchanged either way -- but a row going
+ * from NULL to 1 would compare as NULL with `<>` and never be written.
+ */
+const CHANGED = UPDATED.map((name) => `rink.${name} IS NOT excluded.${name}`).join('\n    OR ');
+
+/**
+ * Ids that are in the table and no longer in the dataset, as DELETE statements.
+ *
+ * This replaces `DELETE FROM rink WHERE updated_at <> stamp`, which is how the
+ * delete used to know what to keep: every upsert wrote the run's stamp, so a row
+ * without it had left the dataset. That worked, and it is the reason every
+ * release rewrote every rink -- a row cannot be stamped without being written.
+ *
+ * So the stamp stops being load-bearing and the caller says which ids the table
+ * holds instead. The statement names only the ids that left, which is normally
+ * none, and the old id-list form's problem does not come back: that one named
+ * every id the dataset KEPT and grew past D1's statement limit at about 3,200
+ * rinks. This one is bounded by what a release removes, and chunked anyway,
+ * because "we deleted a region" is a thing that can happen.
+ */
+function removals(goneIds) {
+  const statements = [];
+  // Room for `DELETE FROM rink WHERE id IN (` and `);` around the list.
+  const budget = D1_MAX_STATEMENT_BYTES - 64;
+  let chunk = [];
+  let bytes = 0;
+
+  const flush = () => {
+    if (chunk.length) statements.push(`DELETE FROM rink WHERE id IN (${chunk.join(', ')});`);
+    chunk = [];
+    bytes = 0;
+  };
+
+  for (const id of goneIds) {
+    const literal = q(id);
+    if (chunk.length && bytes + literal.length + 2 > budget) flush();
+    chunk.push(literal);
+    bytes += literal.length + 2;
+  }
+  flush();
+  return statements;
+}
+
+/**
+ * One statement per rink, then one per batch of departed ids, then the search
+ * index, then the statistics. Nothing here grows with the size of the dataset:
+ * the longest statement is a single rink's upsert, whatever the rink count.
+ *
+ * `existingIds` is what the table holds now, which the caller reads before
+ * building this. It is required rather than optional: a caller that forgot it
+ * would get a seed that adds and updates correctly and never removes anything,
+ * and a rink deleted from the dataset would stay in the API forever.
+ *
+ * `stamp` goes into `updated_at` on the rows that are actually written, so that
+ * column now means what it says -- when this rink last changed -- instead of
+ * "the last release", which is what it meant when every release wrote it.
+ */
+export function seedStatements(rinks, stamp, existingIds) {
   if (!Array.isArray(rinks) || rinks.length === 0) {
-    // The delete keeps only what this run stamped, so an empty snapshot would
+    // Every id in the table would be a departed id, so an empty snapshot would
     // empty the table -- every rink, and its reports and ratings with it by
-    // cascade. Nothing legitimate asks for that, and the old id-list form would
-    // have done it just as quietly.
+    // cascade. Nothing legitimate asks for that.
     throw new Error('refusing to seed an empty dataset: that would delete every rink');
   }
   if (typeof stamp !== 'string' || !stamp) throw new Error('seedStatements needs a stamp');
+  if (!Array.isArray(existingIds)) {
+    throw new Error('seedStatements needs the ids the table already holds, so it knows what to delete');
+  }
 
-  const statements = rinks.map(
-    (r) =>
-      `INSERT INTO rink (id, name, kind, lat, lon, city, region, country, timezone, doc, status, pickup, stick_and_puck, lights, cost, updated_at)
-VALUES (${q(r.id)}, ${q(r.name)}, ${q(r.kind)}, ${r.lat}, ${r.lon}, ${q(r.city)}, ${q(r.region)}, ${q(r.country)}, ${q(r.timezone)}, ${q(JSON.stringify(r))}, ${q(r.status)}, ${b(r.pickup)}, ${b(r.stick_and_puck)}, ${b(r.lights)}, ${q(r.cost)}, ${q(stamp)})
+  const names = COLUMNS.map(([name]) => name);
+  const statements = rinks.map((r) => {
+    const values = COLUMNS.map(([, render]) => render(r));
+    return `INSERT INTO rink (${names.join(', ')}, updated_at)
+VALUES (${values.join(', ')}, ${q(stamp)})
 ON CONFLICT (id) DO UPDATE SET
-  name = excluded.name, kind = excluded.kind, lat = excluded.lat, lon = excluded.lon,
-  city = excluded.city, region = excluded.region, country = excluded.country,
-  timezone = excluded.timezone, doc = excluded.doc, status = excluded.status,
-  pickup = excluded.pickup, stick_and_puck = excluded.stick_and_puck,
-  lights = excluded.lights, cost = excluded.cost, updated_at = excluded.updated_at;`,
-  );
+  ${UPDATED.map((name) => `${name} = excluded.${name}`).join(', ')}, updated_at = excluded.updated_at
+  WHERE ${CHANGED};`;
+  });
 
   // Anything no longer in the dataset goes. ON DELETE CASCADE takes its reports
   // and ratings with it, which is what we want -- the rink isn't there any more.
-  statements.push(`DELETE FROM rink WHERE updated_at <> ${q(stamp)};`);
+  const keep = new Set(rinks.map((r) => String(r.id)));
+  statements.push(...removals(existingIds.filter((id) => !keep.has(String(id)))));
 
-  // After the delete, so the index is built from what survived it rather than
+  // After the deletes, so the index is built from what survived them rather than
   // carrying rinks that are no longer in the table.
+  //
+  // Still a full rebuild, and now the whole cost of a release: the upserts above
+  // write only what changed, and this writes a row per rink every time. See the
+  // note on SEARCH_REBUILD for what it would take to make it incremental, and
+  // api/README.md for the arithmetic on when that starts to matter.
   statements.push(...SEARCH_REBUILD);
 
   // Last, so the statistics describe the table and the index as they now are.
@@ -129,8 +238,8 @@ ON CONFLICT (id) DO UPDATE SET
  * if it ever fires again it will be one enormous row rather than the whole
  * list, and the id is what somebody would need.
  */
-export function seedSql(rinks, stamp) {
-  const statements = seedStatements(rinks, stamp);
+export function seedSql(rinks, stamp, existingIds) {
+  const statements = seedStatements(rinks, stamp, existingIds);
   for (const [i, sql] of statements.entries()) {
     if (sql.length <= D1_MAX_STATEMENT_BYTES) continue;
     const who =

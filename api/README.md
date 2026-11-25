@@ -28,9 +28,51 @@ Local SQLite accepts them, so this is a difference only the remote run shows.
 D1 also refuses any single statement over 100,000 bytes, which the seed used to
 walk into: its `DELETE` named every surviving id as a literal, 31 bytes a rink,
 so a release would have started failing at about 3,200 rinks. The statements now
-come from `scripts/seed-sql.mjs`, where nothing grows with the dataset — every
-upsert writes one run stamp into `updated_at` and the delete keeps only the rows
-carrying it — and that file checks the limit rather than trusting it.
+come from `scripts/seed-sql.mjs`, where nothing grows with the dataset, and that
+file checks the limit rather than trusting it.
+
+### What a release costs in rows written
+
+The other free-tier limit is 100,000 **rows written** a day, and D1 has failed
+queries over it since September 2026 rather than billing for them. An index adds
+a written row of its own whenever a write touches a column it covers, and `rink`
+has six of those plus a partial one, so a rewritten rink costs about nine rows.
+
+The seed used to rewrite every rink on every release whether or not anything
+about it had changed, because the `DELETE` worked by stamp: each upsert wrote the
+run's stamp into `updated_at` and a row without it had left the dataset — and a
+row cannot be stamped without being written. Today's release reported 11,545
+rows written for 1,253 rinks — 9.2 a rink. That is 11% of a day's allowance in
+one release, and it put a hard ceiling at about 10,900 rinks, well short of the
+20,000 the builder is aimed at: the release would simply have started erroring
+part way through.
+
+So the upserts carry `WHERE` on their `DO UPDATE` — a conflict whose `WHERE` is
+false is neither an error nor a write — and the delete names the departed ids
+instead, which `scripts/seed.mjs` works out from one `SELECT id FROM rink` before
+it writes anything. The guard compares every column the update would assign, not
+just `doc`: the rest are derived from the record by that same file, so a change
+to how one is read would leave `doc` identical and the column stale.
+
+A release that adds one region, which is what the builder produces, on the real
+dataset grown to each size. The 11,545 is the figure production reported; the
+rest is the same arithmetic — table rows from a run against real SQLite, index
+entries from the schema — and it predicts that 11,545 to within 19 rows.
+
+| | rows written, as it was | now | of which the search index |
+|---|---|---|---|
+| 1,253 rinks | 11,545 | 2,700 | 2,506 |
+| 5,000 rinks | 46,000 | 10,200 | 10,000 |
+| 20,000 rinks | 204,000 | 40,200 | 40,000 |
+
+So what is left is almost entirely the `rink_fts` rebuild, which deletes and
+rewrites a row per rink however little changed. That moves the ceiling from about
+10,900 rinks to about 50,000, which is past where this is going. Making it
+incremental needs FTS5 rowids that come from the name rather than from insert
+order, and the note on `SEARCH_REBUILD` in `scripts/seed-sql.mjs` says why.
+
+`updated_at` now means what it says — when that rink last changed — rather than
+when the last release ran.
 
 `/v1/rinks?q=` reads an FTS5 index, `rink_fts`, which the seed rebuilds in the
 same batch. It replaced `name LIKE '%q%' OR city LIKE '%q%'`, which no index can
@@ -165,7 +207,7 @@ condition report, and a shared bucket would mean it deleted the dataset.
 npm test
 ```
 
-144 tests, run inside workerd with real D1 and R2 bindings rather than stubs
+150 tests, run inside workerd with real D1 and R2 bindings rather than stubs
 (`@cloudflare/vitest-plugin`). That is deliberate: the two things that have
 actually bitten this Worker were SQL that local SQLite accepts and remote D1
 rejects, and an R2 object that was not there. A mock has an opinion about
@@ -182,7 +224,7 @@ something in it broke or could break silently:
 | `rinks` | The SQL distance: true distance, ordering, radius, and the bind order under every filter. And search: that FTS5 syntax typed into a search box is text and not a 500, that the plan takes matches from the index without sorting them, and that the index is numbered in name order — which is what makes paging by rowid the same as paging by name, and the one thing a wrong answer would not show. And the browse filters: that each one comes off its own index rather than a walk of the whole name index, that a two-filter page drives from the more selective side, and that all of them still return the same rinks in the same order — the results are identical with the indexes and without them, so only a test about the plan can tell |
 | `moderation` | A flagged report that stays readable, or a hidden report whose photo still serves. A flag refused for budget that hides a report anyway — the worst way to lose that gate, since it hides other people's content on the strength of a request we said no to. And what a photo costs: nothing for bytes we will not take, nothing for somebody else's report, once for the one we stored |
 | `writes` | A write with no device id, a rating outside 1–5, a submission under terms we never showed. And what a refusal leaves behind: the check, the charge and the write are one batch, so each statement carries the condition that used to stop it, and a gate that quietly stopped working would leave every other test here passing. A 404 must cost no budget; a 429 must write nothing, including over a rating the device already had |
-| `seed` | `scripts/seed-sql.mjs` against real D1: a second run that drops a rink and cascades its reports, the refusal of an empty dataset, the statement that must not grow with the rink count, the search-index rebuild that has to happen after the delete and in name order, and the planner statistics, which have to describe the table the seed just wrote rather than the one before it |
+| `seed` | `scripts/seed-sql.mjs` against real D1: a second run that drops a rink and cascades its reports, the refusal of an empty dataset, the statement that must not grow with the rink count, the search-index rebuild that has to happen after the delete and in name order, the planner statistics, which have to describe the table the seed just wrote rather than the one before it, and the guard that keeps a release from rewriting rinks that have not changed — including the two cases where a careless guard would be wrong rather than merely wasteful, a derived column gone stale under an identical document and an amenity going from unknown to known |
 | `sweep` | The nightly orphaned-photo sweep, driven with a page size of 2 so the pagination is real: it used to take one page of the bucket and stop, which from the 1001st photo on left the rest unsweepable |
 | `routing` | A wrong method answering 200, and the nightly sweep deleting the dataset |
 
