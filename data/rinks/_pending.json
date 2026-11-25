@@ -2441,6 +2441,983 @@
       "blocked_on": "The ring is not in OpenStreetMap and the city gives no street address; \"Plaines d’Abraham\" is a point for the whole plateau."
     },
     {
+      "id": "ca-sk-moose-jaw-clark-gillies",
+      "name": "Clark Gillies Outdoor Rink",
+      "address": "Ross Cres and Oxford St E",
+      "city": "Moose Jaw",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+      "sources": [
+        {
+          "name": "City of Moose Jaw — Outdoor Rinks & Crokicurl",
+          "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moose Jaw — Outdoor Rink Renewal Plan 2026 (pdf)",
+          "url": "https://moosejaw.ca/wp-content/uploads/2026/01/2026-Outdoor-Rink-Renewal-Program.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "size_ft": {
+        "length": 178,
+        "width": 77
+      },
+      "nets": true,
+      "lights": true,
+      "hours_note": "Lights 5–10 pm daily once the ice is ready. The city aims to open for Christmas.",
+      "notes": "A boarded rink. A Priority 2 rink: flooded and scraped once a week. There is a shack; the city gives no hours for it.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name, and the block or intersection the city gives does not geocode."
+    },
+    {
+      "id": "ca-sk-moose-jaw-kinfield-park",
+      "name": "Kinfield Park Outdoor Rink",
+      "address": "120 Grandview St W",
+      "city": "Moose Jaw",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+      "sources": [
+        {
+          "name": "City of Moose Jaw — Outdoor Rinks & Crokicurl",
+          "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moose Jaw — Outdoor Rink Renewal Plan 2026 (pdf)",
+          "url": "https://moosejaw.ca/wp-content/uploads/2026/01/2026-Outdoor-Rink-Renewal-Program.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "size_ft": {
+        "length": 132,
+        "width": 60
+      },
+      "nets": true,
+      "lights": true,
+      "hours_note": "Lights 5–10 pm daily once the ice is ready. The city aims to open for Christmas.",
+      "notes": "A boarded rink. A Priority 2 rink: flooded and scraped once a week. There is a shack; the city gives no hours for it.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "The address comes back from OpenStreetMap as the whole street, and the venue is not there by name."
+    },
+    {
+      "id": "ca-sk-moose-jaw-kinsmen-west-park",
+      "name": "Kinsmen West Park Outdoor Rink",
+      "address": "1100 block Westpark Dr and 11th Ave NW",
+      "city": "Moose Jaw",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+      "sources": [
+        {
+          "name": "City of Moose Jaw — Outdoor Rinks & Crokicurl",
+          "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moose Jaw — Outdoor Rink Renewal Plan 2026 (pdf)",
+          "url": "https://moosejaw.ca/wp-content/uploads/2026/01/2026-Outdoor-Rink-Renewal-Program.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "size_ft": {
+        "length": 120,
+        "width": 60
+      },
+      "nets": true,
+      "lights": true,
+      "hours_note": "Posted as open or closed on the city’s outdoor rinks page.",
+      "notes": "A boarded rink. Flooded by the Sunningdale/VLA/West Park Community Association. On a concrete pad.",
+      "warming_house": false,
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name, and the block or intersection the city gives does not geocode."
+    },
+    {
+      "id": "ca-sk-moose-jaw-moose-square",
+      "name": "Moose Square Outdoor Rink",
+      "address": "600 block Stadacona St W",
+      "city": "Moose Jaw",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+      "sources": [
+        {
+          "name": "City of Moose Jaw — Outdoor Rinks & Crokicurl",
+          "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moose Jaw — Outdoor Rink Renewal Plan 2026 (pdf)",
+          "url": "https://moosejaw.ca/wp-content/uploads/2026/01/2026-Outdoor-Rink-Renewal-Program.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "size_ft": {
+        "length": 185,
+        "width": 85
+      },
+      "nets": true,
+      "lights": true,
+      "warming_house": true,
+      "hours_note": "Lights 5–10 pm daily once the ice is ready. The city aims to open for Christmas. Heated shack hours are weather permitting.",
+      "notes": "A boarded rink. A Priority 1 rink: the city floods and scrapes it twice a week.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name, and the block or intersection the city gives does not geocode."
+    },
+    {
+      "id": "ca-sk-moose-jaw-sunningdale-park",
+      "name": "Sunningdale Park Outdoor Rink",
+      "address": "10 Daffodil Dr",
+      "city": "Moose Jaw",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+      "sources": [
+        {
+          "name": "City of Moose Jaw — Outdoor Rinks & Crokicurl",
+          "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moose Jaw — Outdoor Rink Renewal Plan 2026 (pdf)",
+          "url": "https://moosejaw.ca/wp-content/uploads/2026/01/2026-Outdoor-Rink-Renewal-Program.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "size_ft": {
+        "length": 118,
+        "width": 65
+      },
+      "nets": true,
+      "lights": true,
+      "warming_house": true,
+      "hours_note": "Lights 5–10 pm daily once the ice is ready. The city aims to open for Christmas. Heated shack hours are weather permitting.",
+      "notes": "A boarded rink. A Priority 1 rink: the city floods and scrapes it twice a week.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has only a Sunningdale Walking Park some 400 m from Daffodil Drive, and Daffodil Drive comes back as the whole street."
+    },
+    {
+      "id": "ca-sk-moose-jaw-veterans-peace-park",
+      "name": "Veterans Peace Park Outdoor Rink",
+      "address": "1600 block Admiral Cres",
+      "city": "Moose Jaw",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+      "sources": [
+        {
+          "name": "City of Moose Jaw — Outdoor Rinks & Crokicurl",
+          "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moose Jaw — Outdoor Rink Renewal Plan 2026 (pdf)",
+          "url": "https://moosejaw.ca/wp-content/uploads/2026/01/2026-Outdoor-Rink-Renewal-Program.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "size_ft": {
+        "length": 142,
+        "width": 70
+      },
+      "nets": true,
+      "lights": true,
+      "hours_note": "Posted as open or closed on the city’s outdoor rinks page.",
+      "notes": "A boarded rink. Flooded by the Sunningdale/VLA Community Association.",
+      "warming_house": false,
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name, and the block or intersection the city gives does not geocode."
+    },
+    {
+      "id": "ca-sk-moose-jaw-west-end-park",
+      "name": "West End Park Outdoor Rink",
+      "address": "1020 Athabasca St W",
+      "city": "Moose Jaw",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+      "sources": [
+        {
+          "name": "City of Moose Jaw — Outdoor Rinks & Crokicurl",
+          "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moose Jaw — Outdoor Rink Renewal Plan 2026 (pdf)",
+          "url": "https://moosejaw.ca/wp-content/uploads/2026/01/2026-Outdoor-Rink-Renewal-Program.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "size_ft": {
+        "length": 190,
+        "width": 72
+      },
+      "nets": true,
+      "lights": true,
+      "warming_house": true,
+      "hours_note": "Lights 5–10 pm daily once the ice is ready. The city aims to open for Christmas. Heated shack hours are weather permitting.",
+      "notes": "A boarded rink. A Priority 1 rink: the city floods and scrapes it twice a week.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "The address comes back from OpenStreetMap as the whole street, and the venue is not there by name."
+    },
+    {
+      "id": "ca-sk-moose-jaw-wood-lily",
+      "name": "Wood Lily Outdoor Rink",
+      "address": "466 Wood Lily Dr",
+      "city": "Moose Jaw",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+      "sources": [
+        {
+          "name": "City of Moose Jaw — Outdoor Rinks & Crokicurl",
+          "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moose Jaw — Outdoor Rink Renewal Plan 2026 (pdf)",
+          "url": "https://moosejaw.ca/wp-content/uploads/2026/01/2026-Outdoor-Rink-Renewal-Program.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "size_ft": {
+        "length": 154,
+        "width": 62
+      },
+      "nets": true,
+      "lights": true,
+      "hours_note": "Posted as open or closed on the city’s outdoor rinks page.",
+      "notes": "A boarded rink. Flooded by the Sunningdale/VLA/West Park Community Association.",
+      "warming_house": false,
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "The address comes back from OpenStreetMap as the whole street, and the venue is not there by name."
+    },
+    {
+      "id": "ca-sk-prince-albert-carlton-park",
+      "name": "Carlton Park Outdoor Rinks",
+      "address": "3100 Dunn Dr",
+      "city": "Prince Albert",
+      "kind": "natural",
+      "sheets": 3,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+      "sources": [
+        {
+          "name": "City of Prince Albert — Community Clubs",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince Albert — Free Winter/Spring Activities, January–April 2026 (pdf)",
+          "url": "https://www.citypa.ca/media/gbbn2id1/2026-winterspring-free-programs-brochure.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince Albert — Skating",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/skating/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "lights": true,
+      "warming_house": true,
+      "pickup": true,
+      "hours_note": "Shinny Mon–Fri 4–9 pm, Sat & Sun 1–8 pm. First week of December to first week of March, weather permitting.",
+      "notes": "A lit rink with shinny hours, a pleasure rink with a warm-up area, and a mini rink for learners.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Prince Albert’s community clubs, arenas and parks are not in OpenStreetMap by name, and the address returns nothing or the whole street."
+    },
+    {
+      "id": "ca-sk-prince-albert-crescent-acres",
+      "name": "Crescent Acres Outdoor Rink",
+      "address": "1691 Olive Diefenbaker Dr",
+      "city": "Prince Albert",
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+      "sources": [
+        {
+          "name": "City of Prince Albert — Community Clubs",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince Albert — Free Winter/Spring Activities, January–April 2026 (pdf)",
+          "url": "https://www.citypa.ca/media/gbbn2id1/2026-winterspring-free-programs-brochure.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince Albert — Skating",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/skating/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Weekdays 4–9 pm, weekends 10 am–9 pm.",
+      "notes": "The club’s membership mentions unlimited use of the rink at scheduled times; the city lists the rink as free.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Prince Albert’s community clubs, arenas and parks are not in OpenStreetMap by name, and the address returns nothing or the whole street."
+    },
+    {
+      "id": "ca-sk-prince-albert-crescent-heights",
+      "name": "Crescent Heights Outdoor Rink",
+      "address": "998 Branion Dr",
+      "city": "Prince Albert",
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+      "sources": [
+        {
+          "name": "City of Prince Albert — Community Clubs",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince Albert — Free Winter/Spring Activities, January–April 2026 (pdf)",
+          "url": "https://www.citypa.ca/media/gbbn2id1/2026-winterspring-free-programs-brochure.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince Albert — Skating",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/skating/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "size_ft": {
+        "length": 200,
+        "width": 85
+      },
+      "lights": true,
+      "warming_house": true,
+      "pickup": true,
+      "phone": "306-764-1716",
+      "hours_note": "Weekdays 4–9 pm, weekends 1–9 pm.",
+      "notes": "A lit hockey rink just west of the club, next to John Diefenbaker School, with a dressing room. The city says many games of pick-up shinny happen here.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Prince Albert’s community clubs, arenas and parks are not in OpenStreetMap by name, and the address returns nothing or the whole street."
+    },
+    {
+      "id": "ca-sk-prince-albert-east-end",
+      "name": "East End Outdoor Rink",
+      "address": "300 12th Ave E",
+      "city": "Prince Albert",
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+      "sources": [
+        {
+          "name": "City of Prince Albert — Community Clubs",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince Albert — Skating",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/skating/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "On the city’s list of outdoor rinks; the club’s own entry describes only its arena.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Prince Albert’s community clubs, arenas and parks are not in OpenStreetMap by name, and the address returns nothing or the whole street."
+    },
+    {
+      "id": "ca-sk-prince-albert-east-hill",
+      "name": "East Hill Outdoor Rink",
+      "address": "290 23rd St E",
+      "city": "Prince Albert",
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+      "sources": [
+        {
+          "name": "City of Prince Albert — Community Clubs",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince Albert — Free Winter/Spring Activities, January–April 2026 (pdf)",
+          "url": "https://www.citypa.ca/media/gbbn2id1/2026-winterspring-free-programs-brochure.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince Albert — Skating",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/skating/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "lights": true,
+      "phone": "306-764-1299",
+      "hours_note": "Daily 8 am–9 pm.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Prince Albert’s community clubs, arenas and parks are not in OpenStreetMap by name, and the address returns nothing or the whole street."
+    },
+    {
+      "id": "ca-sk-prince-albert-hazeldell",
+      "name": "Hazeldell Outdoor Rink",
+      "address": "309 3rd Ave NW",
+      "city": "Prince Albert",
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+      "sources": [
+        {
+          "name": "City of Prince Albert — Community Clubs",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince Albert — Free Winter/Spring Activities, January–April 2026 (pdf)",
+          "url": "https://www.citypa.ca/media/gbbn2id1/2026-winterspring-free-programs-brochure.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince Albert — Skating",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/skating/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "warming_house": true,
+      "hours_note": "Warm-up room weekdays 3–9 pm, weekends noon–8 pm.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Prince Albert’s community clubs, arenas and parks are not in OpenStreetMap by name, and the address returns nothing or the whole street."
+    },
+    {
+      "id": "ca-sk-prince-albert-midtown",
+      "name": "Midtown Outdoor Rinks",
+      "address": "540 9th St E",
+      "city": "Prince Albert",
+      "kind": "natural",
+      "sheets": 3,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+      "sources": [
+        {
+          "name": "City of Prince Albert — Community Clubs",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince Albert — Free Winter/Spring Activities, January–April 2026 (pdf)",
+          "url": "https://www.citypa.ca/media/gbbn2id1/2026-winterspring-free-programs-brochure.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince Albert — Skating",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/skating/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "Weekdays 4–9 pm, weekends 1–8 pm.",
+      "notes": "A large rink for shinny and skating, a pleasure ice surface and a beginner surface.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Prince Albert’s community clubs, arenas and parks are not in OpenStreetMap by name, and the address returns nothing or the whole street."
+    },
+    {
+      "id": "ca-sk-prince-albert-nordale",
+      "name": "Nordale Outdoor Rink",
+      "address": "1306 6th Ave NW",
+      "city": "Prince Albert",
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+      "sources": [
+        {
+          "name": "City of Prince Albert — Community Clubs",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince Albert — Free Winter/Spring Activities, January–April 2026 (pdf)",
+          "url": "https://www.citypa.ca/media/gbbn2id1/2026-winterspring-free-programs-brochure.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince Albert — Skating",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/skating/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "lights": true,
+      "warming_house": true,
+      "phone": "306-764-5900",
+      "hours_note": "Daily 9 am–10 pm, lit 5–10 pm. Warm-up room Tue & Thu 6–9 pm, Sat & Sun 1–5 pm.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Prince Albert’s community clubs, arenas and parks are not in OpenStreetMap by name, and the address returns nothing or the whole street."
+    },
+    {
+      "id": "ca-sk-prince-albert-west-hill",
+      "name": "West Hill Outdoor Rink",
+      "address": "2320 6th Ave W",
+      "city": "Prince Albert",
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+      "sources": [
+        {
+          "name": "City of Prince Albert — Community Clubs",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/community-clubs/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Prince Albert — Skating",
+          "url": "https://www.citypa.ca/parks-recreation-and-culture/skating/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Mon–Fri 4–9 pm, Sat & Sun noon–9 pm.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Prince Albert’s community clubs, arenas and parks are not in OpenStreetMap by name, and the address returns nothing or the whole street."
+    },
+    {
+      "id": "ca-sk-regina-mcdermid-park",
+      "name": "McDermid Park Outdoor Rink",
+      "address": "125 Toronto St",
+      "city": "Regina",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "lights": true,
+      "warming_house": true,
+      "hours_note": "Shelter: Mon, Wed & Fri 6–9 pm, Sat 2–5 pm, Sun 11 am–2 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "notes": "Non-boarded. No hard pucks: the city allows them on boarded ice only. Button-activated lights.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "The address comes back from OpenStreetMap as the whole street, and the venue is not there by name."
+    },
+    {
+      "id": "ca-sk-regina-mount-pleasant-park-shinny",
+      "name": "Mount Pleasant Park Shinny Site",
+      "address": "Winnipeg St N and 9th Ave",
+      "city": "Regina",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "lights": true,
+      "pickup": true,
+      "hours_note": "First come, first served.",
+      "notes": "One of the city’s six shinny sites. Push-button lights; the people who use it look after the ice.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "The city gives an intersection, which does not geocode; the only Mount Pleasant in OpenStreetMap is an off-leash dog park on Ring Road."
+    },
+    {
+      "id": "ca-sk-regina-speed-skating-oval",
+      "name": "Regina Speed Skating Oval",
+      "address": "750 Winnipeg St",
+      "city": "Regina",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "lights": true,
+      "hours_note": "Open to the public Wed, Fri, Sat & Sun 4–11 pm. Typically mid-December to mid-February.",
+      "notes": "Non-boarded. No hard pucks: the city allows them on boarded ice only. Button-activated lights. At Mount Pleasant Sport Park. A speed skating oval, not a hockey rink.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Neither the oval nor Mount Pleasant Sport Park is in OpenStreetMap by name, and 750 Winnipeg Street comes back as the whole street."
+    },
+    {
+      "id": "ca-sk-saskatoon-alexander-macgillivray-young-park",
+      "name": "Alexander MacGillivray Young Park Outdoor Rink",
+      "address": "155 Stonebridge Common",
+      "city": "Saskatoon",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue 6–8 pm, Sat & Sun 12–2 pm. Closing time is posted at the rink.",
+      "notes": "Run by Stonebridge community association volunteers. Open to hockey and shinny outside the skating-only times.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "The address comes back from OpenStreetMap as the whole street, and the venue is not there by name."
+    },
+    {
+      "id": "ca-sk-saskatoon-city-park",
+      "name": "City Park Outdoor Rink",
+      "address": "710 Duke St",
+      "city": "Saskatoon",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 6–8 pm, Sun 12–2 pm. Closing time is posted at the rink.",
+      "notes": "Run by City Park community association volunteers. Open to hockey and shinny outside the skating-only times.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "The address comes back from OpenStreetMap as the whole street, and the venue is not there by name."
+    },
+    {
+      "id": "ca-sk-saskatoon-hampton-village",
+      "name": "Hampton Village Outdoor Rink",
+      "address": "203 Hampton Cl",
+      "city": "Saskatoon",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Thu 6–8 pm, Sat & Sun 2–4 pm. Closing time is posted at the rink.",
+      "notes": "Run by Hampton Village community association volunteers. Open to hockey and shinny outside the skating-only times.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "The address comes back from OpenStreetMap as the whole street, and the venue is not there by name."
+    },
+    {
+      "id": "ca-sk-saskatoon-idylwyld-park",
+      "name": "Idylwyld Park Outdoor Rink",
+      "address": "223 Poplar Cres",
+      "city": "Saskatoon",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue 7–9 pm, Sat & Sun 2–4 pm. Closing time is posted at the rink.",
+      "notes": "Run by Nutana community association volunteers. Open to hockey and shinny outside the skating-only times.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "The address comes back from OpenStreetMap as the whole street, and the venue is not there by name."
+    },
+    {
+      "id": "ca-sk-yorkton-heritage-heights-park",
+      "name": "Heritage Heights Park Outdoor Rink",
+      "city": "Yorkton",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://shapeyourcity.yorkton.ca/outdoor-rinks",
+      "sources": [
+        {
+          "name": "City of Yorkton — Outdoor Rinks (Shape your City)",
+          "url": "https://shapeyourcity.yorkton.ca/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — Outdoor Rinks: How?",
+          "url": "https://shapeyourcity.yorkton.ca/outdoor-rinks/forum_topics/how-2",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — February Break Activity Guide (2026)",
+          "url": "https://shapeyourcity.yorkton.ca/february-break",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — Heritage Heights Park",
+          "url": "https://www.yorkton.ca/parks-and-facilities/parks-facilities-details-page/?facilityId=TNT-COY-00000273-81BF51D4-72B0-4293-8918-89DE15436E62",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "nets": true,
+      "lights": true,
+      "phone": "306-786-1750",
+      "hours_note": "Motion-activated lights dusk to 10:30 pm nightly. Not supervised.",
+      "notes": "Flooded by city crews on a multi-use asphalt pad. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name; the city’s park page gives only a post office box."
+    },
+    {
+      "id": "ca-sk-yorkton-knights-of-columbus-park",
+      "name": "Knights of Columbus Park Outdoor Rink",
+      "address": "Circlebrooke Dr",
+      "city": "Yorkton",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://shapeyourcity.yorkton.ca/outdoor-rinks",
+      "sources": [
+        {
+          "name": "City of Yorkton — Outdoor Rinks (Shape your City)",
+          "url": "https://shapeyourcity.yorkton.ca/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — Outdoor Rinks: How?",
+          "url": "https://shapeyourcity.yorkton.ca/outdoor-rinks/forum_topics/how-2",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — February Break Activity Guide (2026)",
+          "url": "https://shapeyourcity.yorkton.ca/february-break",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — Knights of Columbus Park",
+          "url": "https://www.yorkton.ca/parks-and-facilities/parks-facilities-details-page/?facilityId=TNT-COY-00000273-21A5F937-EFCF-42E3-BF3A-92208D64B74F",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "nets": true,
+      "lights": true,
+      "phone": "306-786-1750",
+      "hours_note": "Motion-activated lights dusk to 10:30 pm nightly. Not supervised.",
+      "notes": "Flooded by city crews on a multi-use asphalt pad. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name, and the block or intersection the city gives does not geocode."
+    },
+    {
+      "id": "ca-sk-yorkton-silver-heights-park",
+      "name": "Silver Heights Park Outdoor Rink",
+      "address": "Sunset Dr N",
+      "city": "Yorkton",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://shapeyourcity.yorkton.ca/outdoor-rinks",
+      "sources": [
+        {
+          "name": "City of Yorkton — Outdoor Rinks (Shape your City)",
+          "url": "https://shapeyourcity.yorkton.ca/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — Outdoor Rinks: How?",
+          "url": "https://shapeyourcity.yorkton.ca/outdoor-rinks/forum_topics/how-2",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — February Break Activity Guide (2026)",
+          "url": "https://shapeyourcity.yorkton.ca/february-break",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — Silver Heights Park",
+          "url": "https://www.yorkton.ca/parks-and-facilities/parks-facilities-details-page/?facilityId=TNT-COY-00000273-5D2B87F2-034A-429E-A691-D90A52607C4B",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "nets": true,
+      "lights": true,
+      "phone": "306-786-1750",
+      "hours_note": "Motion-activated lights dusk to 10:30 pm nightly. Not supervised.",
+      "notes": "Flooded by city crews on a multi-use asphalt pad. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name, and the block or intersection the city gives does not geocode."
+    },
+    {
+      "id": "ca-sk-yorkton-ukrainian-pioneer-park",
+      "name": "Ukrainian Pioneer Park Outdoor Rink",
+      "address": "1st Ave N",
+      "city": "Yorkton",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://shapeyourcity.yorkton.ca/outdoor-rinks",
+      "sources": [
+        {
+          "name": "City of Yorkton — Outdoor Rinks (Shape your City)",
+          "url": "https://shapeyourcity.yorkton.ca/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — Outdoor Rinks: How?",
+          "url": "https://shapeyourcity.yorkton.ca/outdoor-rinks/forum_topics/how-2",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — February Break Activity Guide (2026)",
+          "url": "https://shapeyourcity.yorkton.ca/february-break",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — Ukrainian Pioneer Park",
+          "url": "https://www.yorkton.ca/parks-and-facilities/parks-facilities-details-page/?facilityId=TNT-COY-00000273-7089706F-B2A0-4BA7-955A-12578E8923B5",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "nets": true,
+      "lights": true,
+      "phone": "306-786-1750",
+      "hours_note": "Motion-activated lights dusk to 10:30 pm nightly. Not supervised.",
+      "notes": "Flooded by city crews on a multi-use asphalt pad. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name, and the block or intersection the city gives does not geocode."
+    },
+    {
       "id": "us-ak-anchorage-bonnie-cusack",
       "name": "Bonnie Cusack Memorial Rinks",
       "city": "Anchorage",

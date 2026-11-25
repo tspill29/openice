@@ -2,10 +2,10 @@
   "summary": {
     "places": 567,
     "done": 178,
-    "partial": 134,
+    "partial": 140,
     "closed": 110,
-    "todo": 145,
-    "rinks": 1090
+    "todo": 139,
+    "rinks": 1188
   },
   "targets": [
     {
@@ -4068,49 +4068,49 @@
       "key": "SK/Saskatoon",
       "region": "SK",
       "place": "Saskatoon",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 50,
+      "status": "partial",
+      "note": "Every rink in the city’s Outdoor Rinks table is in except City Park, Hampton Village, Idylwyld Park and Alexander MacGillivray Young Park, parked in data/rinks/_pending.json (whole street in OpenStreetMap), plus the Meewasin rink and the Clarence Downey oval. The table gives no boards, lights or kind, and the city calls its embedded Google map the comprehensive list; the map was not read. Skating-only times are 2025-26. No page gives a price for skating at Meewasin. Checked 2026-11-25."
     },
     {
       "key": "SK/Regina",
       "region": "SK",
       "place": "Regina",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 42,
+      "status": "partial",
+      "note": "Every rink on the city’s Arenas & Outdoor Skating Rinks page is in except McDermid Park and the Speed Skating Oval, parked in data/rinks/_pending.json with the Mount Pleasant shinny site (whole street, or not in OpenStreetMap by name). The Al Ritchie Arena and Varsity Park shinny sites are folded into Gocki Park and Varsity Park. Kind is unknown: the page never says how the ice is made. Checked 2026-11-25."
     },
     {
       "key": "SK/Prince Albert",
       "region": "SK",
       "place": "Prince Albert",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink in the dataset yet. All nine outdoor rinks are sourced from the city’s Community Clubs page and parked in data/rinks/_pending.json: OpenStreetMap has none of the clubs, arenas or parks by name, and the addresses return nothing or a whole street. Needs a person to place them. Checked 2026-11-25."
     },
     {
       "key": "SK/Moose Jaw",
       "region": "SK",
       "place": "Moose Jaw",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 4,
+      "status": "partial",
+      "note": "East End, Smith, Regal Heights and the Wakamow oval are in, from the city’s Outdoor Rinks page and its 2026 renewal plan. Sunningdale, Moose Square, West End, Kinfield, Clark Gillies, West Park, Veterans Peace Park and Wood Lily are parked in data/rinks/_pending.json (not in OpenStreetMap by name, or whole street). The Westheath rink (61 Wellington Dr) was under construction for 2026-27; the plan decommissions the Elgin and Henleaze pads and may hand West End, Smith, Kinfield and Clark Gillies to the community, so recheck in December. No price given. Checked 2026-11-25."
     },
     {
       "key": "SK/Swift Current",
       "region": "SK",
       "place": "Swift Current",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city’s Outdoor Rinks & Crokicurl page (swiftcurrent.ca/divisions/community-services/recreation/recreational-facilities/outdoor-rinks) and its /i-want-to/find/outdoor-rinks copy both answered 403 on 2026-11-25, so nothing was read. Search listings name Highland, Sheldon Kennedy, Westside, North Hill, Southside and John A. Dyer, with schedules as city PDFs; read those in a browser."
     },
     {
       "key": "SK/Yorkton",
       "region": "SK",
       "place": "Yorkton",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 2,
+      "status": "partial",
+      "note": "Weinmaster Park and the Patrick Park pathway are in. Heritage Heights, Knights of Columbus, Silver Heights and Ukrainian Pioneer parks are sourced and parked in data/rinks/_pending.json (not in OpenStreetMap by name; the city gives only a street). Boards are unknown: the How page mentions rink boards in general. No price given. Checked 2026-11-25."
     },
     {
       "key": "SK/North Battleford",

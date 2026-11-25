@@ -1,0 +1,3545 @@
+{
+  "rinks": [
+    {
+      "id": "ca-sk-moose-jaw-kinsmen-east-end-park",
+      "name": "Kinsmen East End Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 50.39411,
+      "lon": -105.51243,
+      "address": "9th Ave and Ominica St E",
+      "city": "Moose Jaw",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "size_ft": {
+        "length": 132,
+        "width": 60
+      },
+      "boards": "full",
+      "nets": true,
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Lights 5–10 pm daily once the ice is ready. The city aims to open for Christmas. Heated shack hours are weather permitting.",
+      "maintainer": "city",
+      "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+      "notes": "A boarded rink. A Priority 1 rink: the city floods and scrapes it twice a week.",
+      "sources": [
+        {
+          "name": "City of Moose Jaw — Outdoor Rinks & Crokicurl",
+          "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moose Jaw — Outdoor Rink Renewal Plan 2026 (pdf)",
+          "url": "https://moosejaw.ca/wp-content/uploads/2026/01/2026-Outdoor-Rink-Renewal-Program.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-moose-jaw-kinsmen-regal-heights-park",
+      "name": "Kinsmen Regal Heights Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 50.40324,
+      "lon": -105.57772,
+      "address": "1400 block 13th Ave NW",
+      "city": "Moose Jaw",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "size_ft": {
+        "length": 150,
+        "width": 66
+      },
+      "boards": "full",
+      "nets": true,
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Lights 5–10 pm daily once the ice is ready. The city aims to open for Christmas. Heated shack hours are weather permitting.",
+      "maintainer": "city",
+      "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+      "notes": "A boarded rink. A Priority 1 rink: the city floods and scrapes it twice a week.",
+      "sources": [
+        {
+          "name": "City of Moose Jaw — Outdoor Rinks & Crokicurl",
+          "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moose Jaw — Outdoor Rink Renewal Plan 2026 (pdf)",
+          "url": "https://moosejaw.ca/wp-content/uploads/2026/01/2026-Outdoor-Rink-Renewal-Program.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-moose-jaw-smith-park",
+      "name": "Smith Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 50.3781,
+      "lon": -105.57034,
+      "address": "1200 block Hastings St",
+      "city": "Moose Jaw",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "size_ft": {
+        "length": 190,
+        "width": 80
+      },
+      "boards": "full",
+      "nets": true,
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Lights 5–10 pm daily once the ice is ready. The city aims to open for Christmas. Heated shack hours are weather permitting.",
+      "maintainer": "city",
+      "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+      "notes": "A boarded rink. A Priority 1 rink: the city floods and scrapes it twice a week. The 2026 plan would hand it to the community once the new South Hill rink is built.",
+      "sources": [
+        {
+          "name": "City of Moose Jaw — Outdoor Rinks & Crokicurl",
+          "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moose Jaw — Outdoor Rink Renewal Plan 2026 (pdf)",
+          "url": "https://moosejaw.ca/wp-content/uploads/2026/01/2026-Outdoor-Rink-Renewal-Program.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-moose-jaw-wakamow-valley-oval",
+      "name": "Wakamow Valley Skating Oval",
+      "kind": "flooded",
+      "lat": 50.38381,
+      "lon": -105.51968,
+      "address": "Kiwanis River Park, 305 River Dr",
+      "city": "Moose Jaw",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "none",
+      "nets": false,
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Open to the public at any time in season.",
+      "maintainer": "city",
+      "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+      "notes": "A 400 m skating oval in Kiwanis River Park, not a hockey rink, with a pavilion shelter. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of Moose Jaw — Outdoor Rinks & Crokicurl",
+          "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Moose Jaw — Outdoor Rink Renewal Plan 2026 (pdf)",
+          "url": "https://moosejaw.ca/wp-content/uploads/2026/01/2026-Outdoor-Rink-Renewal-Program.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-assiniboine-park",
+      "name": "Assiniboine Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.42495,
+      "lon": -104.62263,
+      "address": "3355 Robinson St",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 6–9 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Non-boarded. No hard pucks: the city allows them on boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-coronation-park-school",
+      "name": "Coronation Park School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.47519,
+      "lon": -104.62556,
+      "address": "3105 4th Ave N",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 4–8 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Boarded. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-crescent-park",
+      "name": "Crescent Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.44246,
+      "lon": -104.56699,
+      "address": "1109 14th Ave E",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "cost": "free",
+      "hours_note": "Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Non-boarded. No hard pucks: the city allows them on boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-dieppe-park",
+      "name": "Dieppe Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.45833,
+      "lon": -104.68034,
+      "address": "145 Dorothy St",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "cost": "free",
+      "hours_note": "Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Non-boarded. No hard pucks: the city allows them on boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-dr-a-e-perry",
+      "name": "Dr. A.E. Perry Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.40236,
+      "lon": -104.63191,
+      "address": "40 Cowie Rd",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "cost": "free",
+      "hours_note": "Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Boarded. Hard pucks on the boarded ice only. Button-activated lights. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-eastview-park",
+      "name": "Eastview Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 50.46422,
+      "lon": -104.59028,
+      "address": "945 Broder St",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 6–9 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "A boarded and a non-boarded rink. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-elsie-dorsey-school",
+      "name": "Elsie Dorsey School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.40965,
+      "lon": -104.59833,
+      "address": "4199 Castle Rd",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon & Thu 6–8 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Non-boarded. No hard pucks: the city allows them on boarded ice only. Button-activated lights. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-fairchild-park",
+      "name": "Fairchild Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.40762,
+      "lon": -104.6562,
+      "address": "5350 Aerodrome Rd",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 6–8 pm, Sat 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Boarded. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-fuhrmann-park",
+      "name": "Fuhrmann Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.48706,
+      "lon": -104.65715,
+      "address": "170 Fuhrmann Cres",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 6–9 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Non-boarded. No hard pucks: the city allows them on boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-glen-elm-park",
+      "name": "Glen Elm Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 50.4529,
+      "lon": -104.56712,
+      "address": "1601 Bond St",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "free",
+      "hours_note": "Typically mid-December to mid-February, and usually kept into March for the Outdoor Hockey League.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "A boarded and a non-boarded rink. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-glencairn-park",
+      "name": "Glencairn Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 50.4567,
+      "lon": -104.54247,
+      "address": "1418 Brown St",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "free",
+      "hours_note": "Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "A boarded and a non-boarded rink. Hard pucks on the boarded ice only. Button-activated lights. The city also calls it the Judge Bryant Rink.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-gocki-park",
+      "name": "Gocki Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.4434,
+      "lon": -104.58751,
+      "address": "2201 Edgar St",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 6–9 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February, and usually kept into March for the Outdoor Hockey League.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Boarded. Hard pucks on the boarded ice only. Button-activated lights. The city also lists a shinny site at this address, under Al Ritchie Arena; it does not say whether that is the same sheet.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-grassick-playground",
+      "name": "Grassick Playground Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 50.46372,
+      "lon": -104.62614,
+      "address": "901 Garnet St",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Wed & Fri 6–9 pm, Sat 1–5 pm, closed in extreme cold. Typically mid-December to mid-February, and usually kept into March for the Outdoor Hockey League.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "A boarded and a non-boarded rink. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-hind-park",
+      "name": "Hind Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.48611,
+      "lon": -104.68138,
+      "address": "20 Hind St",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "warming_house": false,
+      "cost": "free",
+      "hours_note": "Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Non-boarded. No hard pucks: the city allows them on boarded ice only. Button-activated lights. No shelter.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-horizon-station-park",
+      "name": "Horizon Station Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.42854,
+      "lon": -104.51707,
+      "address": "4701 Buckingham Dr",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 6–9 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "A boarded rink and a skating loop. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-imperial-school",
+      "name": "Imperial School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.47551,
+      "lon": -104.60796,
+      "address": "302 Broad St N",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Tue–Fri 6–9 pm, Sat & Sun 12–5 pm, closed in extreme cold. Typically mid-December to mid-February, and usually kept into March for the Outdoor Hockey League.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Boarded. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-lakeview-park",
+      "name": "Lakeview Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 50.4325,
+      "lon": -104.62898,
+      "address": "2910 Athol St",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 5–9 pm, Sat & Sun 9:30 am–9:30 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "A boarded and a non-boarded rink. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-leboldus-high-school-shinny",
+      "name": "LeBoldus High School Shinny Site",
+      "kind": "unknown",
+      "lat": 50.41978,
+      "lon": -104.61437,
+      "address": "2330 25th Ave",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "First come, first served.",
+      "maintainer": "volunteer",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "One of the city’s six shinny sites. Push-button lights; the people who use it look after the ice.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-leslie-park",
+      "name": "Leslie Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 50.44769,
+      "lon": -104.63479,
+      "address": "3820 Victoria Ave",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Tue–Fri 6–9 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February, and usually kept into March for the Outdoor Hockey League.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "A boarded and a non-boarded rink. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-litzenberger-park",
+      "name": "Litzenberger Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 50.48921,
+      "lon": -104.64925,
+      "address": "100 Rink Ave",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 6–9 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "A boarded and a non-boarded rink. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-maat-park",
+      "name": "Maat Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.5071,
+      "lon": -104.65275,
+      "address": "1701 N Elks Rd",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "none",
+      "lights": false,
+      "warming_house": false,
+      "cost": "free",
+      "hours_note": "Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Non-boarded. No hard pucks: the city allows them on boarded ice only. The city lists no lights and no shelter here.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-mable-brown-park",
+      "name": "Mable Brown Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.4668,
+      "lon": -104.6819,
+      "address": "255 Mikkelson Dr",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 5–9 pm, Sat & Sun 1–9 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Non-boarded. No hard pucks: the city allows them on boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-mahon-arena-shinny",
+      "name": "Mahon Arena Shinny Site",
+      "kind": "unknown",
+      "lat": 50.45292,
+      "lon": -104.55533,
+      "address": "130 Brotherton Ave",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "First come, first served.",
+      "maintainer": "volunteer",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "One of the city’s six shinny sites. Push-button lights; the people who use it look after the ice.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-mclurg-school-park",
+      "name": "McLurg School Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.47229,
+      "lon": -104.6805,
+      "address": "201 Fulton Dr",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "cost": "free",
+      "hours_note": "Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Non-boarded. No hard pucks: the city allows them on boarded ice only. Button-activated lights. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-mcmurchy-park",
+      "name": "McMurchy Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.48039,
+      "lon": -104.62872,
+      "address": "250 N Garnet St",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Wed & Fri 6–8 pm, Sat & Sun 1–5 pm and 6–8 pm, closed in extreme cold. Typically mid-December to mid-February, and usually kept into March for the Outdoor Hockey League.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Boarded. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-mcnab-park",
+      "name": "McNab Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.44978,
+      "lon": -104.64727,
+      "address": "4802 11th Ave",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 4–7:30 pm, Sat & Sun 1–5:30 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Non-boarded. No hard pucks: the city allows them on boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-mcveety-park",
+      "name": "McVeety Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 50.41991,
+      "lon": -104.60676,
+      "address": "1851 Jubilee Ave",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 6–8:30 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "A boarded and a non-boarded rink. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-mike-badham-park",
+      "name": "Mike Badham Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 50.40227,
+      "lon": -104.61062,
+      "address": "2606 Grant Rd",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon & Thu 6–8 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "A boarded and a non-boarded rink. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-mj-coldwell",
+      "name": "M.J. Coldwell Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.49064,
+      "lon": -104.61091,
+      "address": "115 Fairview Rd",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "cost": "free",
+      "hours_note": "Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Boarded. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-rochdale-park",
+      "name": "Rochdale Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 50.4954,
+      "lon": -104.67823,
+      "address": "1127 Arnason St",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 6–9 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "A boarded and a non-boarded rink. Hard pucks on the boarded ice only. Button-activated lights. At the North West Leisure Centre.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-rosemont-school-park",
+      "name": "Rosemont School Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 50.46365,
+      "lon": -104.65739,
+      "address": "5240 4th Ave",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon, Tue, Thu & Fri 5–9 pm, Sat & Sun 1–9 pm, closed in extreme cold. Typically mid-December to mid-February, and usually kept into March for the Outdoor Hockey League.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "A boarded and a non-boarded rink. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-ruth-m-buck-park",
+      "name": "Ruth M. Buck Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 50.47651,
+      "lon": -104.671,
+      "address": "6310 7th Ave N",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Tue & Thu 6–9 pm, Sat 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "A boarded and a non-boarded rink. Hard pucks on the boarded ice only. Button-activated lights. Placed at Ruth M. Buck School.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-sheldon-williams-shinny",
+      "name": "Sheldon Williams Shinny Site",
+      "kind": "unknown",
+      "lat": 50.43684,
+      "lon": -104.63609,
+      "address": "2601 Coronation St",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "First come, first served.",
+      "maintainer": "volunteer",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "One of the city’s six shinny sites. Push-button lights; the people who use it look after the ice.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-sherwood-park",
+      "name": "Sherwood Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.47893,
+      "lon": -104.64965,
+      "address": "20 Wakefield Cres",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 6–9 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Boarded. Hard pucks on the boarded ice only. Button-activated lights. At Elsie Mironuck School. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-stan-oxelgren-memorial-park",
+      "name": "Stan Oxelgren Memorial Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 50.49023,
+      "lon": -104.63302,
+      "address": "849 Argyle St N",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Fri 6–9 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "A boarded and a non-boarded rink. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-university-park",
+      "name": "University Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.43144,
+      "lon": -104.56325,
+      "address": "177 Windfield Rd",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 6–9 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Boarded. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-varsity-park",
+      "name": "Varsity Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.42349,
+      "lon": -104.54691,
+      "address": "2635 Phillip Rd",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Non-boarded. No hard pucks: the city allows them on boarded ice only. Button-activated lights. The city also lists a shinny site here (2600 Philip Road), kept up by whoever uses it.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-victoria-park",
+      "name": "Pat Fiacco Plaza / Victoria Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.44804,
+      "lon": -104.61227,
+      "address": "2190 Victoria Ave",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 11 am–3 pm and 5–9 pm, Sat & Sun 11 am–9 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Non-boarded. No hard pucks: the city allows them on boarded ice only. Button-activated lights. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-westhill-park",
+      "name": "Westhill Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 50.48008,
+      "lon": -104.69943,
+      "address": "120 Dorion Rd",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "free",
+      "hours_note": "Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "A boarded and a non-boarded rink. Hard pucks on the boarded ice only. Button-activated lights. By Joanne Goulet Golf Course.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-wf-ready-park",
+      "name": "W.F. Ready Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 50.43841,
+      "lon": -104.54401,
+      "address": "2710 Helmsing St",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 6–9 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "A boarded and a non-boarded rink. Hard pucks on the boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-wilfred-walker-park",
+      "name": "Wilfred Walker Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.43984,
+      "lon": -104.55515,
+      "address": "1901 Laurier Cres",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Shelter: Mon–Fri 6–9 pm, Sat & Sun 1–5 pm, closed in extreme cold. Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Non-boarded. No hard pucks: the city allows them on boarded ice only. Button-activated lights.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-regina-williston-park",
+      "name": "Williston Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.48139,
+      "lon": -104.67844,
+      "address": "30 Williston Dr",
+      "city": "Regina",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "none",
+      "lights": false,
+      "warming_house": false,
+      "cost": "free",
+      "hours_note": "Typically mid-December to mid-February.",
+      "maintainer": "city",
+      "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+      "notes": "Non-boarded. No hard pucks: the city allows them on boarded ice only. The city lists no lights and no shelter here.",
+      "sources": [
+        {
+          "name": "City of Regina — Arenas & Outdoor Skating Rinks",
+          "url": "https://www.regina.ca/parks-recreation-culture/recreation-facilities/skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Regina — Outdoor Ice Supervision Schedule, December 2025–March 2026 (pdf)",
+          "url": "https://www.regina.ca/export/sites/Regina.ca/parks-recreation-culture/recreation-facilities/.galleries/pdfs/Outdoor-Ice-Supervision-Schedule.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-achs-park",
+      "name": "Achs Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.10229,
+      "lon": -106.66862,
+      "address": "110 Elm St",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Sat 1–3 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Queen Elizabeth / Exhibition community association volunteers. Open to hockey and shinny outside the skating-only times. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-alvin-buckwold-school",
+      "name": "Alvin Buckwold School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.09739,
+      "lon": -106.6156,
+      "address": "701 East Dr",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating-only times are posted by the community association. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Eastview community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-archibald-mcdonald-park",
+      "name": "Archibald McDonald Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.1411,
+      "lon": -106.71668,
+      "address": "1001 Northumberland Ave",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Thu 6–8 pm, Sat & Sun 1–3 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Massey Place community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the address the city gives, which is the school beside the park.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-bishop-filevich-school",
+      "name": "Bishop Filevich School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.13292,
+      "lon": -106.60153,
+      "address": "125 105th St W",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating-only times are posted by the community association. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Sutherland / Forest Grove community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is. The city prints 105 St W; OpenStreetMap has the school on 105th Street East.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-bishop-pocock-school",
+      "name": "Bishop Pocock School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.10687,
+      "lon": -106.59533,
+      "address": "227 Avondale Rd",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 6–8 pm, Sun 2–4 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Wildwood community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-bishop-roborecki-school",
+      "name": "Bishop Roborecki School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.13839,
+      "lon": -106.73563,
+      "address": "24 Pearson Pl",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Thu 6–8 pm, Sat & Sun 1–3 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Confederation Park community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-brevoort-park-school",
+      "name": "Brevoort Park School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.10902,
+      "lon": -106.61342,
+      "address": "2809 Early Dr",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Fri 6–8 pm, Sat & Sun 1–3 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Brevoort Park community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-briarwood-park",
+      "name": "Briarwood Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.10959,
+      "lon": -106.56478,
+      "address": "602 Briarwood Rd",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue 6:30–9:30 pm, Sun 4–7 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Briarwood community association volunteers. Open to hockey and shinny outside the skating-only times. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-brunskill-school",
+      "name": "Brunskill School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.12462,
+      "lon": -106.63755,
+      "address": "101 Wiggins Ave",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 6–8 pm, Sat 12–2 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Varsity View community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-buena-vista-school",
+      "name": "Buena Vista School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.11229,
+      "lon": -106.66909,
+      "address": "1306 Lorne Ave",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Mon 6–8 pm, Fri 8–10 pm, Sat & Sun 1–3 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Buena Vista community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-cardinal-leger-school",
+      "name": "Cardinal Leger School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.12136,
+      "lon": -106.59295,
+      "address": "141 Campion Cres",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Mon 6–8 pm, Wed 4–6 pm, Sat 12–2 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by College Park community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-caswell-community-school",
+      "name": "Caswell Community School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.13914,
+      "lon": -106.67241,
+      "address": "204 30th St W",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 7–9 pm, Sun 2–4 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Caswell Hill community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-clarence-downey-oval",
+      "name": "Clarence Downey Speed Skating Oval",
+      "kind": "unknown",
+      "lat": 52.11134,
+      "lon": -106.69805,
+      "address": "Dudley St and Avenue R S",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Public skating (2025-26 hours): Mon–Thu 11 am–5 pm and 7:30–8:30 pm, Sat & Sun 11 am–6 pm, closed Fri. Closed Dec 24–26, Dec 31 and Jan 1.",
+      "maintainer": "city",
+      "phone": "306-668-4693",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/skating-oval",
+      "notes": "A speed skating oval in the Gordie Howe Sports Complex, not a hockey rink.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Skating Oval",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/skating-oval",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-dr-john-g-egnatoff-school",
+      "name": "Dr. John G. Egnatoff School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.14036,
+      "lon": -106.57394,
+      "address": "225 Kenderdine Rd",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Mon & Wed 4–6 pm, Sat 10 am–12 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Erindale / Arbor Creek community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-dundonald-park",
+      "name": "Dundonald Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.14688,
+      "lon": -106.72881,
+      "address": "162 Wedge Rd",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Wed & Fri 7–9 pm, Sun 2–4 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Dundonald community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the address the city gives, which is the school beside the park.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-ecole-canadienne-francaise",
+      "name": "École Canadienne Française Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.09991,
+      "lon": -106.62513,
+      "address": "2320 Louise Ave",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Wed 4–6 pm, Sat & Sun 10 am–12 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by South Nutana Park community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the address.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-ecole-river-heights-school",
+      "name": "École River Heights School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.16356,
+      "lon": -106.63426,
+      "address": "60 Ravine Dr",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Mon & Wed 6:30–8:30 pm, Sat 12–3 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by River Heights community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-fairhaven-school",
+      "name": "Fairhaven School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.12282,
+      "lon": -106.73088,
+      "address": "495 Forrester Rd",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Thu 6–8 pm, Sat 1–3 pm, Sun 3–5 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Fairhaven community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-forest-grove-school",
+      "name": "Forest Grove School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.14337,
+      "lon": -106.58714,
+      "address": "501 115th St E",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating-only times are posted by the community association. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Sutherland / Forest Grove community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-funk-park",
+      "name": "Funk Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.16935,
+      "lon": -106.56922,
+      "address": "835 Evergreen Blvd",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Thu 6–8 pm, Sat & Sun 10 am–12 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Evergreen / Aspen Ridge community association volunteers. Open to hockey and shinny outside the skating-only times. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-greystone-heights-school",
+      "name": "Greystone Heights School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.11954,
+      "lon": -106.61302,
+      "address": "2721 Main St",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 6–8 pm, Sun 1–3 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Greystone Heights community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-henry-kelsey-school",
+      "name": "Henry Kelsey School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.14498,
+      "lon": -106.68796,
+      "address": "16 Valens Dr",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Wed 7–9 pm, Sat & Sun 1–3 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Hudson Bay Park / Mayfair community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-holliston-school",
+      "name": "Holliston School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.11092,
+      "lon": -106.62971,
+      "address": "3rd St E",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 6–8 pm, Sat 12–2 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Holliston community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-howard-coad-school",
+      "name": "Howard Coad School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.13423,
+      "lon": -106.70195,
+      "address": "431 Ave T N",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating-only times are posted by the community association. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Mount Royal community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-hugh-cairns-school",
+      "name": "Hugh Cairns School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.0953,
+      "lon": -106.63953,
+      "address": "2621 Cairns Ave",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Thu 7–9 pm, Fri 3:30–5 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Adelaide Park / Churchill community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-john-lake-school",
+      "name": "John Lake School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.0963,
+      "lon": -106.65834,
+      "address": "2606 Broadway Ave",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Mon, Wed & Fri 6–8 pm, Sun 1–3 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Avalon community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-king-george-school",
+      "name": "King George School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.11915,
+      "lon": -106.68668,
+      "address": "721 Ave K S",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue 6–8 pm, Sat 11 am–1 pm, Sun 2–4 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by King George community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-lakeview-park",
+      "name": "Lakeview Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.09495,
+      "lon": -106.59223,
+      "address": "203 Whiteshore Cres",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Sat 11:30 am–2:30 pm, Sun 12–3 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Lakeview community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the address the city gives, which is the school beside the park.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-lester-b-pearson-school",
+      "name": "Lester B. Pearson School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.13284,
+      "lon": -106.73968,
+      "address": "3620 Centennial Dr",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 7–9 pm, Sun 2–4 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Pacific Heights community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-meadowgreen-park",
+      "name": "Meadowgreen Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.12105,
+      "lon": -106.70913,
+      "address": "2420 18th St W",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 6–8 pm, Sun 1–4 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Meadowgreen community association volunteers. Open to hockey and shinny outside the skating-only times. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-meewasin-nutrien-plaza",
+      "name": "Cameco Meewasin Skating Rink @Nutrien Plaza",
+      "kind": "unknown",
+      "lat": 52.12609,
+      "lon": -106.65897,
+      "address": "Kiwanis Memorial Park, Spadina Crescent",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "unknown",
+      "cost_note": "Limited skate rentals by donation. Neither page gives a price for skating.",
+      "hours_note": "Mid-December to mid-March, depending on weather.",
+      "maintainer": "district",
+      "phone": "306-665-6887",
+      "url": "https://meewasin.com/skatingrink/",
+      "notes": "In Kiwanis Memorial Park beside the Delta Bessborough hotel, with a warm-up lodge, fire pit and washrooms. Run by Meewasin. Placed at the hotel.",
+      "sources": [
+        {
+          "name": "Meewasin — Cameco Meewasin Skating Rink @Nutrien Plaza",
+          "url": "https://meewasin.com/skatingrink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-montgomery-park",
+      "name": "Montgomery Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.11208,
+      "lon": -106.72971,
+      "address": "3302 Ortona St",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Fri 6–9 pm, Sat & Sun 1–4 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Montgomery Place community association volunteers. Open to hockey and shinny outside the skating-only times. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-north-park-wilson-school",
+      "name": "North Park Wilson School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.14779,
+      "lon": -106.65044,
+      "address": "1505 9th Ave N",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 6–8 pm, Sat 1–3 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by North Park / Richmond Heights community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-queen-elizabeth-school",
+      "name": "Queen Elizabeth School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.10608,
+      "lon": -106.65846,
+      "address": "1905 Eastlake Ave",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Sat 1–3 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Queen Elizabeth / Exhibition community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-seager-wheeler-park",
+      "name": "Seager Wheeler Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.14817,
+      "lon": -106.70781,
+      "address": "1410 Byers Cres",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Thu 6–8 pm, Sat & Sun 1–3 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Westview Heights community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the address the city gives, which is the school beside the park.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-silverspring-school",
+      "name": "Silverspring School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.1589,
+      "lon": -106.58917,
+      "address": "610 Konihowski Rd",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Wed 7–9 pm, Sat & Sun 2–4 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Silverspring community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-silverwood-heights-school",
+      "name": "Silverwood Heights School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.18196,
+      "lon": -106.62038,
+      "address": "403 Silverwood Rd",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating-only times are posted by the community association. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Silverwood Heights community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-sister-obrien-school",
+      "name": "Sister O’Brien School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.18354,
+      "lon": -106.62041,
+      "address": "451 Silverwood Rd",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating-only times are posted by the community association. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Silverwood Heights community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-st-angela-school",
+      "name": "St. Angela School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.18154,
+      "lon": -106.63201,
+      "address": "302 Russell Rd",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating-only times are posted by the community association. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Silverwood Heights community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-st-augustine-school",
+      "name": "St. Augustine School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.12064,
+      "lon": -106.57583,
+      "address": "602 Boychuk Dr",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Mon, Wed & Fri 6:30–8:30 pm, Sat & Sun 1–3 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by East College Park community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-st-george-school",
+      "name": "St. George School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.17473,
+      "lon": -106.6161,
+      "address": "748 Redberry Rd",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Wed 4–6 pm, Sat 2–4 pm, Sun 4–6 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Lawson Heights community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-st-john-school",
+      "name": "St. John School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.11164,
+      "lon": -106.69182,
+      "address": "1205 Ave N S",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Mon 6–8 pm, Thu 5:30–7:30 pm, Sun 12:30–2:30 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Holiday Park community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-st-luke-school",
+      "name": "St. Luke School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.09419,
+      "lon": -106.57562,
+      "address": "275 Emmeline Rd",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Wed 7–9 pm, Sat & Sun 1–3 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Lakeridge community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-st-marguerite-school",
+      "name": "St. Marguerite School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.12132,
+      "lon": -106.74611,
+      "address": "1235 McCormack Rd",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Mon & Wed 7–9 pm, Sun 2–4 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Parkridge community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-st-philip-school",
+      "name": "St. Philip School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.10599,
+      "lon": -106.64206,
+      "address": "1901 Haultain Ave",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Wed & Fri 7–9 pm, Sun 2–4 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Adelaide Park / Churchill community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-st-therese-of-lisieux-school",
+      "name": "St. Thérèse of Lisieux School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.09051,
+      "lon": -106.55127,
+      "address": "123 Olson Lane",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating-only times are posted by the community association. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Rosewood community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-sutherland-school",
+      "name": "Sutherland School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.13865,
+      "lon": -106.60479,
+      "address": "1008 Egbert Ave",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating-only times are posted by the community association. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Sutherland / Forest Grove community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-victoria-school",
+      "name": "Victoria School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.11928,
+      "lon": -106.65538,
+      "address": "639 Broadway Ave",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Wed 6–8 pm, Sat & Sun 2–4 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Nutana community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-wallace-park",
+      "name": "Wallace Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.148,
+      "lon": -106.55967,
+      "address": "805 Stensrud Rd",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Thu 4–6 pm, Sat 9–11 am, Sun 2–4 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Willowgrove / University Heights community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the address the city gives, which is the school beside the park.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-saskatoon-westmount-school",
+      "name": "Westmount School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.13433,
+      "lon": -106.68515,
+      "address": "411 Ave J N",
+      "city": "Saskatoon",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 4–6 pm, Sat 2–4 pm. Closing time is posted at the rink.",
+      "maintainer": "volunteer",
+      "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+      "notes": "Run by Westmount community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Saskatoon — Outdoor Rinks",
+          "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-yorkton-patrick-park-pathway",
+      "name": "Patrick Park Skating Pathway",
+      "kind": "flooded",
+      "lat": 51.20445,
+      "lon": -102.47019,
+      "address": "King St W",
+      "city": "Yorkton",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Lights dusk to dawn.",
+      "maintainer": "city",
+      "phone": "306-786-1750",
+      "url": "https://shapeyourcity.yorkton.ca/february-break",
+      "notes": "A skating loop of about 0.5 km, flooded weekly with a Zamboni; not a hockey rink. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of Yorkton — February Break Activity Guide (2026)",
+          "url": "https://shapeyourcity.yorkton.ca/february-break",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — Outdoor Rinks (Shape your City)",
+          "url": "https://shapeyourcity.yorkton.ca/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — Patrick Park",
+          "url": "https://www.yorkton.ca/parks-and-facilities/parks-facilities-details-page/?facilityId=TNT-COY-00000273-C7B64900-DD02-4A1C-BCA7-199FF2A29A46",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-yorkton-weinmaster-park",
+      "name": "Weinmaster Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 51.21494,
+      "lon": -102.43484,
+      "address": "Morrison Dr",
+      "city": "Yorkton",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "nets": true,
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Motion-activated lights dusk to 10:30 pm nightly. Not supervised.",
+      "maintainer": "city",
+      "phone": "306-786-1750",
+      "url": "https://shapeyourcity.yorkton.ca/outdoor-rinks",
+      "notes": "Flooded by city crews on a multi-use asphalt pad. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of Yorkton — Outdoor Rinks (Shape your City)",
+          "url": "https://shapeyourcity.yorkton.ca/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — Outdoor Rinks: How?",
+          "url": "https://shapeyourcity.yorkton.ca/outdoor-rinks/forum_topics/how-2",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — February Break Activity Guide (2026)",
+          "url": "https://shapeyourcity.yorkton.ca/february-break",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Yorkton — Weinmaster Park",
+          "url": "https://www.yorkton.ca/parks-and-facilities/parks-facilities-details-page/?facilityId=TNT-COY-00000273-BA81B0FC-BF94-4C40-8210-559856161A09",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}
