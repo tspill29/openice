@@ -58,6 +58,18 @@ which to drive from, and it guessed wrong on every two-filter query measured.
 The seed runs `ANALYZE` too — it rewrites the whole table, so statistics from
 the last release describe a table that no longer exists.
 
+Two smaller index corrections came out of the same look, in
+`api/migrations/0008_rating_flag_indexes.sql`. `rating` and `flag` are both
+`PRIMARY KEY (something, device_id)`, which SQLite gives an index of its own, so
+the single-column indexes 0001 and 0002 added over `rink_id` and `report_id`
+each duplicated a prefix of one. The rating one is now `(rink_id, stars)`, which
+makes the aggregate in `getRink` — the app's hottest endpoint — read index
+entries and not table rows; the flag one is dropped, because its only read is a
+`COUNT(*)` that the primary key's index already covered. Neither is fixing
+anything today: production has no ratings or flags, and the numbers are
+microseconds. It is in on the same grounds as 0005 and 0007, rows read and write
+cost, and because an index that duplicates the primary key is worth not having.
+
 Every write — a condition report, a rating, a flag, a submission, a photo — used
 to be three round trips: does the thing exist, has this device spent its hourly
 budget, then the write. A D1 round trip from the Worker measures about 40 ms, so
@@ -153,7 +165,7 @@ condition report, and a shared bucket would mean it deleted the dataset.
 npm test
 ```
 
-141 tests, run inside workerd with real D1 and R2 bindings rather than stubs
+144 tests, run inside workerd with real D1 and R2 bindings rather than stubs
 (`@cloudflare/vitest-plugin`). That is deliberate: the two things that have
 actually bitten this Worker were SQL that local SQLite accepts and remote D1
 rejects, and an R2 object that was not there. A mock has an opinion about

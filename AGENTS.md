@@ -89,7 +89,7 @@ cd api; npm run typecheck; if ($?) { npm test }
 | `scripts/boxes.mjs`         | where each region is, for bounded geocoding |
 | `scripts/seed.mjs`          | geocode + emit every `data/rinks/*.json` |
 | `api/scripts/seed-sql.mjs`  | the SQL that loads the snapshot into D1, D1's statement limit, the search-index rebuild and the `ANALYZE` that follows it |
-| `api/migrations/`           | the D1 schema, one file per change; 0005, 0006 and 0007 carry the query-cost measurements |
+| `api/migrations/`           | the D1 schema, one file per change; 0005 to 0008 carry the query-cost measurements |
 | `scripts/validate.mjs`      | schema + the rules a schema can't say |
 | `scripts/snapshot.mjs`      | merge regions into the app bundle and the Worker |
 | `api/src/index.ts`          | the whole Worker |

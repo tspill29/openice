@@ -343,6 +343,39 @@ describe('the listing orders from an index, not a sort', () => {
   // order the index returns the right rinks on the wrong page, which no
   // assertion about the results of a small test would catch. SEARCH_REBUILD is
   // what the release runs, so this is a test of the release.
+  // Migration 0008. `rating` and `flag` are both PRIMARY KEY (something,
+  // device_id), so an index on just the first column duplicated one SQLite had
+  // already made. The rating index was widened to carry `stars` so the
+  // aggregate in getRink reads index entries and not table rows; the flag one
+  // was dropped, because COUNT(*) needs no columns and the primary key's index
+  // was already covering for it.
+  //
+  // Both are about which rows the query touches, which only a plan shows: the
+  // answers were right before and are right after, so nothing else here would
+  // notice either index going missing or coming back.
+  it('answers the rating aggregate from the index alone', async () => {
+    const plan = await planFor(
+      "SELECT COUNT(*) AS n, ROUND(AVG(stars), 2) AS avg FROM rating WHERE rink_id = 'x'",
+    );
+    expect(plan).toContain('COVERING INDEX');
+    expect(plan).toContain('rating_rink_stars_idx');
+  });
+
+  it('counts flags from the primary key, with no second index to keep', async () => {
+    const plan = await planFor("SELECT COUNT(*) AS n FROM flag WHERE report_id = 'x'");
+    expect(plan).toContain('COVERING INDEX');
+    expect(plan).toContain('sqlite_autoindex_flag_1');
+  });
+
+  // And that the two really are gone, rather than still being maintained on
+  // every write while the plans happen to prefer something else.
+  it('keeps no index that duplicates a prefix of its primary key', async () => {
+    const { results } = await env.DB.prepare(
+      "SELECT name FROM sqlite_master WHERE type = 'index' AND name IN ('rating_rink_idx', 'flag_report_idx')",
+    ).all<{ name: string }>();
+    expect(results ?? []).toEqual([]);
+  });
+
   // 0005 covered the order and the region filter; 0007 covers the other four.
   // A filter with no index of its own is checked row by row as SQLite walks
   // rink_name_idx, so the rows read are 50 / (the fraction that match) and a
