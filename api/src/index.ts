@@ -686,6 +686,62 @@ async function getPhoto(key: string, env: Env): Promise<Response> {
 }
 
 
+/**
+ * Photo keys that still belong to a report.
+ *
+ * A HIDDEN report keeps its photo. Hiding is reversible by a human reviewer,
+ * and deleting the evidence would make the review pointless. Only a photo with
+ * no row at all is an orphan, which is what a half-finished `postPhoto` leaves
+ * behind: the R2 put lands and the D1 update does not.
+ */
+async function keptPhotoKeys(env: Env): Promise<Set<string>> {
+  const { results } = await env.DB.prepare(
+    'SELECT photo_url FROM condition_report WHERE photo_url IS NOT NULL',
+  ).all<{ photo_url: string }>();
+  return new Set((results ?? []).map((r) => r.photo_url.slice('/v1/photos/'.length)));
+}
+
+/**
+ * Delete every photo in R2 that no report refers to.
+ *
+ * Every page of the bucket, not just the first. `list` caps a page at 1000
+ * objects and says whether it truncated; this took one page and stopped, so
+ * from the 1001st photo onward the rest of the bucket could never be swept and
+ * R2 would have grown without a bound and without a complaint. There are no
+ * photos yet, so the ceiling was ahead of us rather than behind.
+ *
+ * `pageSize` is here so a test can force the loop to go round more than once
+ * without putting a thousand objects in a bucket; nothing else passes it.
+ */
+export async function sweepOrphanedPhotos(
+  env: Env,
+  { pageSize = 1000 }: { pageSize?: number } = {},
+): Promise<number> {
+  let cursor: string | undefined;
+  // Read the reports only once, and only if there is anything to compare them
+  // against: an empty bucket should not cost a query.
+  let kept: Set<string> | null = null;
+  let swept = 0;
+
+  for (;;) {
+    const page = await env.PHOTOS.list({ limit: pageSize, cursor });
+    if (page.objects.length === 0) break;
+
+    kept ??= await keptPhotoKeys(env);
+    const orphans = page.objects.map((o) => o.key).filter((key) => !kept!.has(key));
+    if (orphans.length) {
+      // At most `pageSize` keys, which is R2's own cap on a bulk delete.
+      await env.PHOTOS.delete(orphans);
+      swept += orphans.length;
+    }
+
+    if (!page.truncated) break;
+    cursor = page.cursor;
+  }
+
+  return swept;
+}
+
 async function route(request: Request, env: Env): Promise<Response> {
   const url = new URL(request.url);
   const path = url.pathname.replace(/\/+$/, '') || '/';
@@ -784,28 +840,14 @@ export default {
 
   /**
    * Nightly housekeeping: drop spent write budgets, and delete photos whose
-   * report no longer exists.
-   *
-   * A HIDDEN report keeps its photo. Hiding is reversible by a human reviewer,
-   * and deleting the evidence would make the review pointless. Only a photo
-   * with no row at all is an orphan.
+   * report no longer exists. See `sweepOrphanedPhotos` for what counts as an
+   * orphan and why a hidden report keeps its photo.
    */
   async scheduled(_event: ScheduledController, env: Env): Promise<void> {
     const cutoff = new Date(Date.now() - 48 * 3600 * 1000).toISOString().slice(0, 13);
     await env.DB.prepare('DELETE FROM write_budget WHERE bucket < ?').bind(cutoff).run();
 
-    const listed = await env.PHOTOS.list({ limit: 1000 });
-    if (listed.objects.length === 0) return;
-
-    const { results } = await env.DB.prepare(
-      'SELECT photo_url FROM condition_report WHERE photo_url IS NOT NULL',
-    ).all<{ photo_url: string }>();
-    const kept = new Set((results ?? []).map((r) => r.photo_url.slice('/v1/photos/'.length)));
-
-    const orphans = listed.objects.map((o) => o.key).filter((key) => !kept.has(key));
-    if (orphans.length) {
-      await env.PHOTOS.delete(orphans);
-      console.log(`swept ${orphans.length} orphaned photo(s)`);
-    }
+    const swept = await sweepOrphanedPhotos(env);
+    if (swept) console.log(`swept ${swept} orphaned photo(s)`);
   },
 } satisfies ExportedHandler<Env>;

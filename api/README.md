@@ -115,7 +115,7 @@ condition report, and a shared bucket would mean it deleted the dataset.
 npm test
 ```
 
-95 tests, run inside workerd with real D1 and R2 bindings rather than stubs
+99 tests, run inside workerd with real D1 and R2 bindings rather than stubs
 (`@cloudflare/vitest-plugin`). That is deliberate: the two things that have
 actually bitten this Worker were SQL that local SQLite accepts and remote D1
 rejects, and an R2 object that was not there. A mock has an opinion about
@@ -133,6 +133,7 @@ something in it broke or could break silently:
 | `moderation` | A flagged report that stays readable, or a hidden report whose photo still serves |
 | `writes` | A write with no device id, a rating outside 1–5, a submission under terms we never showed |
 | `seed` | `scripts/seed-sql.mjs` against real D1: a second run that drops a rink and cascades its reports, the refusal of an empty dataset, and the statement that must not grow with the rink count |
+| `sweep` | The nightly orphaned-photo sweep, driven with a page size of 2 so the pagination is real: it used to take one page of the bucket and stop, which from the 1001st photo on left the rest unsweepable |
 | `routing` | A wrong method answering 200, and the nightly sweep deleting the dataset |
 
 Storage is shared within a test file — this plugin version has no per-test reset
