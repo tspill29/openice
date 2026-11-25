@@ -3,6 +3,7 @@
 import { region as ak } from './us-ak.mjs';
 import { region as caAb } from './ca-ab.mjs';
 import { region as caBc } from './ca-bc.mjs';
+import { region as caMb } from './ca-mb.mjs';
 import { region as caOn } from './ca-on.mjs';
 import { region as caQc } from './ca-qc.mjs';
 import { region as co } from './us-co.mjs';
@@ -32,4 +33,4 @@ import { region as wa } from './us-wa.mjs';
 import { region as wi } from './us-wi.mjs';
 import { region as wy } from './us-wy.mjs';
 
-export const regions = [ak, caAb, caBc, caOn, caQc, co, ct, ia, id, il, in_, ma, me, mi, mn, mt, nd, ne, nh, nj, ny, oh, or, pa, ri, sd, ut, vt, wa, wi, wy];
+export const regions = [ak, caAb, caBc, caMb, caOn, caQc, co, ct, ia, id, il, in_, ma, me, mi, mn, mt, nd, ne, nh, nj, ny, oh, or, pa, ri, sd, ut, vt, wa, wi, wy];

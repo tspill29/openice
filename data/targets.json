@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 177,
-    "partial": 129,
+    "done": 178,
+    "partial": 134,
     "closed": 110,
-    "todo": 151,
-    "rinks": 1034
+    "todo": 145,
+    "rinks": 1090
   },
   "targets": [
     {
@@ -3182,7 +3182,7 @@
       "place": "Hamilton",
       "rinks": 3,
       "status": "partial",
-      "note": "Three of the four city-staffed rinks are in; Freelton Community Park is parked in data/rinks/_pending.json (not in OpenStreetMap, no address given). Missing: the volunteer community rinks. hamilton.ca/outdoorice (2026-11-24) still listed 41 parks from 2025-26, when volunteers had until Jan 5, 2026 to sign up; add them once the 2026-27 list is posted. Kind is unknown: the page never says how the ice is made. Checked 2026-11-25."
+      "note": "Three of the four city-staffed rinks are in; Freelton Community Park is parked in data/rinks/_pending.json (not in OpenStreetMap, no address given). Missing: the volunteer community rinks. hamilton.ca/outdoorice (2026-11-24) still listed 41 parks from 2025-26, when volunteers had until Jan 5, 2026 to sign up; add them once the 2026-27 list is posted. Kind is unknown: the page never says how the ice is made."
     },
     {
       "key": "ON/London",
@@ -3972,49 +3972,49 @@
       "key": "MB/Winnipeg",
       "region": "MB",
       "place": "Winnipeg",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 43,
+      "status": "partial",
+      "note": "Every pond and pleasure rink on the city’s winter skating page (legacy.winnipeg.ca PleasureRinks.stm, dated March 24, 2026, all still marked closed) is in except Bridgwater Lakes, Shoreham Bay and Parc Trottier, parked in data/rinks/_pending.json with the CN Stage rink and the river trail at The Forks. Missing: the community centres’ rinks, which is where the hockey boards are; the city lists none and points to each centre. \"Free\" and \"flooded\" come from city stories of 2023 and 2025, not the list. Checked 2026-11-25."
     },
     {
       "key": "MB/Brandon",
       "region": "MB",
       "place": "Brandon",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 5,
+      "status": "partial",
+      "note": "Five places are in. Central, Green Acres, Westridge and the Skating Oval are parked in data/rinks/_pending.json (whole street, or no house number, in OpenStreetMap). North End is in as unverified: the athletic fields page lists its two lit rinks, the outdoor ice rinks page does not. Boards and lights at East End and West End are unknown, and no price is given except at the oval. Checked 2026-11-25."
     },
     {
       "key": "MB/Steinbach",
       "region": "MB",
       "place": "Steinbach",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 2,
+      "status": "done",
       "note": null
     },
     {
       "key": "MB/Portage la Prairie",
       "region": "MB",
       "place": "Portage la Prairie",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 3,
+      "status": "partial",
+      "note": "Koko Platz is in from the club’s own pages, and Red River College and North Memorial School are in as unverified: the only city page naming the four city rinks is a January 2024 notice. Prosvita Park and McKay Playground (the park was rebuilt in late 2025) are parked in data/rinks/_pending.json. Koko Platz’s site says the 2021 fire left the community with no outdoor skating, which does not fit four city rinks. Recheck city-plap.com news in December. Checked 2026-11-25."
     },
     {
       "key": "MB/Winkler",
       "region": "MB",
       "place": "Winkler",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 3,
+      "status": "partial",
+      "note": "Three of the four rinks on playwinkler.ca/outdoor-rinks are in; Snowdrop Drive is parked in data/rinks/_pending.json (street only). The city’s older page (cityofwinkler.ca/p/winkler-arena-outdoor-rinks), which a search listing says adds Lion Fred Rietze Memorial Park, answers 500. Checked 2026-11-25."
     },
     {
       "key": "MB/Selkirk",
       "region": "MB",
       "place": "Selkirk",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink in the dataset yet. The city’s one rink (Water Tower Park, 368 Jemima St, free, mid-December through February) is sourced from its Outdoor Rink page and parked in data/rinks/_pending.json: OpenStreetMap has no house numbers on Jemima Street, and not the park, the arena or the curling club by name. Checked 2026-11-25."
     },
     {
       "key": "MB/Morden",

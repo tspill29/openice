@@ -1,0 +1,2279 @@
+{
+  "rinks": [
+    {
+      "id": "ca-mb-brandon-community-sportsplex",
+      "name": "Brandon’s Community Sportsplex Outdoor Rink",
+      "kind": "unknown",
+      "lat": 49.86702,
+      "lon": -99.94845,
+      "address": "30 Knowlton Dr",
+      "city": "Brandon",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "full",
+      "nets": true,
+      "cost": "unknown",
+      "hours_note": "Daily 9 am–10 pm when it opened in December 2024; the city’s page gives no hours now.",
+      "maintainer": "city",
+      "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
+      "notes": "On the track infield, with boards, netting and hockey nets. Unsupervised; no body contact.",
+      "sources": [
+        {
+          "name": "City of Brandon — Outdoor Ice Rinks",
+          "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "bdnmb.ca — North Hill Outdoor Rink is NOW OPEN (City of Brandon announcement, Dec. 24, 2024)",
+          "url": "https://bdnmb.ca/north-hill-outdoor-rink-is-now-open/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-brandon-east-end",
+      "name": "East End Community Centre Rink",
+      "kind": "unknown",
+      "lat": 49.84282,
+      "lon": -99.93298,
+      "address": "405 Park St",
+      "city": "Brandon",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Run by the community centre; hours vary.",
+      "maintainer": "volunteer",
+      "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
+      "sources": [
+        {
+          "name": "City of Brandon — Outdoor Ice Rinks",
+          "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-brandon-north-end",
+      "name": "North End Community Centre Rink",
+      "kind": "unknown",
+      "lat": 49.85237,
+      "lon": -99.95649,
+      "address": "1313 Stickney Ave",
+      "city": "Brandon",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.brandon.ca/parks-recreation/parks-greenspaces/athletic-fields-diamonds-courts/",
+      "notes": "The city’s athletic fields page lists a lit hockey rink and a lit ice skating rink at North End Park, but its outdoor ice rinks page does not list the site.",
+      "sources": [
+        {
+          "name": "City of Brandon — Athletic Fields, Diamonds & Courts",
+          "url": "https://www.brandon.ca/parks-recreation/parks-greenspaces/athletic-fields-diamonds-courts/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "ca-mb-brandon-valleyview",
+      "name": "Valleyview Community Centre Rink",
+      "kind": "unknown",
+      "lat": 49.8453,
+      "lon": -99.97917,
+      "address": "77 Whillier Dr",
+      "city": "Brandon",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 2,
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Run by the community centre; hours vary.",
+      "maintainer": "volunteer",
+      "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
+      "notes": "The centre’s page lists hockey and skating rinks in winter: two sheets, the hockey one boarded.",
+      "sources": [
+        {
+          "name": "City of Brandon — Outdoor Ice Rinks",
+          "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Brandon — Valleyview Community Centre",
+          "url": "https://www.brandon.ca/parks-recreation/facilities-rentals/community-centres/valleyview/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-brandon-west-end",
+      "name": "West End Community Centre Rink",
+      "kind": "unknown",
+      "lat": 49.846,
+      "lon": -99.96851,
+      "address": "247 23rd St",
+      "city": "Brandon",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Run by the community centre; hours vary.",
+      "maintainer": "volunteer",
+      "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
+      "sources": [
+        {
+          "name": "City of Brandon — Outdoor Ice Rinks",
+          "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-portage-la-prairie-koko-platz",
+      "name": "Koko Platz Recreation Club Outdoor Rink",
+      "kind": "flooded",
+      "lat": 49.95368,
+      "lon": -98.29102,
+      "address": "6 Garrioch Park Dr",
+      "city": "Portage la Prairie",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "restrooms": true,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "fee",
+      "cost_note": "Drop-in CA$5 a skate; members skate free, and kids 5 and under are free.",
+      "season": {
+        "opens": "11-01",
+        "closes": "03-31"
+      },
+      "hours_note": "November–March, weather dependent. Mon–Fri 5–9 pm, Sat–Sun 1–9 pm, split between public skating, sticks and pucks, and shared ice. Outside those hours skate at your own risk; lights off at 10 pm.",
+      "maintainer": "volunteer",
+      "url": "https://www.kokoplatzrecclub.com/hours-of-operation",
+      "notes": "New rink, volunteer-run, reopened winter 2025 after a 2021 fire. Washrooms and a change room during open hours. The city’s 2026 guide gives different weekend hours.",
+      "sources": [
+        {
+          "name": "Koko Platz Recreation Club — Hours of Operation",
+          "url": "https://www.kokoplatzrecclub.com/hours-of-operation",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Koko Platz Recreation Club",
+          "url": "https://www.kokoplatzrecclub.com/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Koko Platz Recreation Club — Contact",
+          "url": "https://www.kokoplatzrecclub.com/contact-7",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Portage la Prairie — City Guide, January to June 2026 (pdf)",
+          "url": "https://cdnc.heyzine.com/flip-book/pdf/310c08a355ad318f8095cb30ea854c86d76228d6.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-portage-la-prairie-north-memorial-school",
+      "name": "North Memorial School Outdoor Rink",
+      "kind": "flooded",
+      "lat": 49.98182,
+      "lon": -98.28246,
+      "address": "6th Ave and 6th St NE",
+      "city": "Portage la Prairie",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.city-plap.com/news/posts/outdoor-skating-rinks/",
+      "notes": "One of four rinks the city said in January 2024 that it boards, floods and cleans for public use. No later notice was found.",
+      "sources": [
+        {
+          "name": "City of Portage la Prairie — Outdoor Skating Rinks (Jan. 23, 2024)",
+          "url": "https://www.city-plap.com/news/posts/outdoor-skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "ca-mb-portage-la-prairie-red-river-college",
+      "name": "Red River College Outdoor Rink",
+      "kind": "flooded",
+      "lat": 49.97181,
+      "lon": -98.28224,
+      "address": "Saskatchewan Ave and 5th St SE",
+      "city": "Portage la Prairie",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.city-plap.com/news/posts/outdoor-skating-rinks/",
+      "notes": "One of four rinks the city said in January 2024 that it boards, floods and cleans for public use. No later notice was found.",
+      "sources": [
+        {
+          "name": "City of Portage la Prairie — Outdoor Skating Rinks (Jan. 23, 2024)",
+          "url": "https://www.city-plap.com/news/posts/outdoor-skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "ca-mb-steinbach-jake-epp-library",
+      "name": "Jake Epp Library Outdoor Rink",
+      "kind": "unknown",
+      "lat": 49.5286,
+      "lon": -96.68445,
+      "address": "255 Elmdale St",
+      "city": "Steinbach",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://storymaps.arcgis.com/stories/6f1f463582c946ddb5ce76e606fae0db",
+      "notes": "Pleasure skating only, beside the library. Bordered by bales, with lights for evening skating and a warming hut. Weather permitting.",
+      "sources": [
+        {
+          "name": "City of Steinbach — Recreation Facilities (StoryMap)",
+          "url": "https://storymaps.arcgis.com/stories/6f1f463582c946ddb5ce76e606fae0db",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-steinbach-southeast-event-centre",
+      "name": "Outdoor Rink by Southeast Event Centre",
+      "kind": "unknown",
+      "lat": 49.52691,
+      "lon": -96.68154,
+      "address": "321 Elmdale St",
+      "city": "Steinbach",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://storymaps.arcgis.com/stories/6f1f463582c946ddb5ce76e606fae0db",
+      "notes": "For both skating and shinny, at Elmdale St and Barkman Ave; beach volleyball courts in summer. Weather permitting. Placed at the T.G. Smith Centre, which the event centre adjoins.",
+      "sources": [
+        {
+          "name": "City of Steinbach — Recreation Facilities (StoryMap)",
+          "url": "https://storymaps.arcgis.com/stories/6f1f463582c946ddb5ce76e606fae0db",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Steinbach — Facility & Park Rentals",
+          "url": "https://www.steinbach.ca/recreation-culture/facility-park-rentals/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Steinbach — Volleyball Courts, Dog Water Fountains, and Parks Washrooms Closing for the Season (Oct. 6, 2026)",
+          "url": "https://www.steinbach.ca/news/posts/volleyball-courts-dog-water-fountains-and-parks-washrooms-closing-for-the-season/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winkler-emerado-park",
+      "name": "RCU Outdoor Rink (Emerado Park)",
+      "kind": "unknown",
+      "lat": 49.16702,
+      "lon": -97.94173,
+      "address": "675 Prairie View Dr",
+      "city": "Winkler",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Warming shack daily 10 am–10 pm in season.",
+      "maintainer": "city",
+      "url": "https://playwinkler.ca/outdoor-rinks",
+      "sources": [
+        {
+          "name": "PLAYwinkler (City of Winkler) — Outdoor Rinks",
+          "url": "https://playwinkler.ca/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winkler-meridian-exhibition-centre",
+      "name": "Meridian Exhibition Centre Outdoor Rink",
+      "kind": "unknown",
+      "lat": 49.18777,
+      "lon": -97.94781,
+      "address": "Grandeur Ave and Park St",
+      "city": "Winkler",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open throughout the season.",
+      "maintainer": "city",
+      "url": "https://playwinkler.ca/outdoor-rinks",
+      "notes": "West of the Meridian Exhibition Centre; placed at the centre.",
+      "sources": [
+        {
+          "name": "PLAYwinkler (City of Winkler) — Outdoor Rinks",
+          "url": "https://playwinkler.ca/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winkler-winkler-elementary-school",
+      "name": "Winkler Elementary School Outdoor Rink",
+      "kind": "unknown",
+      "lat": 49.18126,
+      "lon": -97.94441,
+      "address": "9th St and Mountain Ave",
+      "city": "Winkler",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open throughout the season.",
+      "maintainer": "city",
+      "url": "https://playwinkler.ca/outdoor-rinks",
+      "sources": [
+        {
+          "name": "PLAYwinkler (City of Winkler) — Outdoor Rinks",
+          "url": "https://playwinkler.ca/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-abdo-and-samira-el-tassi-park",
+      "name": "Abdo and Samira El Tassi Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.9047,
+      "lon": -97.10163,
+      "address": "100 Elmwood Rd",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-archambault-park",
+      "name": "Archambault Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.91859,
+      "lon": -97.04204,
+      "address": "224 Rutledge Cres",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-belair-park",
+      "name": "Belair Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.83274,
+      "lon": -97.15806,
+      "address": "15 Belair Rd",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-brentford-park",
+      "name": "Brentford Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.82736,
+      "lon": -97.09574,
+      "address": "70 Brentford Rd",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-bunns-creek-centennial-park",
+      "name": "Bunn’s Creek Centennial Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.94763,
+      "lon": -97.05729,
+      "address": "365 McIvor Ave",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "The map pin is the middle of the park; the city does not say where in it the ice is. A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-byng-park",
+      "name": "Byng Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.85069,
+      "lon": -97.14875,
+      "address": "913 Byng Pl",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-caron-park",
+      "name": "Caron Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.86979,
+      "lon": -97.32195,
+      "address": "50 Cass St",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-central-park",
+      "name": "Central Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.89629,
+      "lon": -97.14861,
+      "address": "400 Cumberland Ave",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-colish-tot-lot",
+      "name": "Colish Tot Lot Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.93916,
+      "lon": -97.15311,
+      "address": "19 Colish Dr",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-coronation-park",
+      "name": "Coronation Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.87851,
+      "lon": -97.12417,
+      "address": "41 St. Mary’s Rd",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-crescent-drive-park",
+      "name": "Crescent Drive Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.83573,
+      "lon": -97.13401,
+      "address": "781 Crescent Dr",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "The map pin is the middle of the park; the city does not say where in it the ice is. A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-eaglewood-park",
+      "name": "Eaglewood Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.77981,
+      "lon": -97.19758,
+      "address": "110 Eaglewood Dr",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-elmwood-park",
+      "name": "Elmwood Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.91869,
+      "lon": -97.11563,
+      "address": "380 Henderson Hwy",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-fort-rouge-leisure-centre",
+      "name": "Fort Rouge Leisure Centre Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.8634,
+      "lon": -97.1351,
+      "address": "625 Osborne St",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-frasers-grove-park",
+      "name": "Fraser’s Grove Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.93821,
+      "lon": -97.10334,
+      "address": "85 Fraser’s Grove",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-garden-grove-park",
+      "name": "Garden Grove Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.93972,
+      "lon": -97.21704,
+      "address": "2370 Burrows Ave",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-hap-hopkinson-park",
+      "name": "Hap Hopkinson Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.90349,
+      "lon": -97.07455,
+      "address": "1043 Manhattan Ave",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-harbourview-recreation-complex",
+      "name": "Harbourview Recreation Complex Skating Surface",
+      "kind": "unknown",
+      "lat": 49.933,
+      "lon": -97.01656,
+      "address": "1867 Springfield Rd",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Open daily 9 am–9 pm when the ice is ready. Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "Listed with the skating ponds, but the city says the surface has moved to the southwest parking lot because the pond’s water level fluctuates. No organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-harrow-park",
+      "name": "Harrow Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.86375,
+      "lon": -97.16202,
+      "address": "1000 Fleet Ave",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-helen-promislow-park",
+      "name": "Helen Promislow Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.94117,
+      "lon": -97.11992,
+      "address": "295 Kingsbury Ave",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-kildonan-park-skating-pond",
+      "name": "Kildonan Park Skating Pond",
+      "kind": "pond",
+      "lat": 49.94369,
+      "lon": -97.10238,
+      "address": "2015 Main St",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Open daily 8 am–9:30 pm when the ice is ready. Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A park skating pond. The map pin is the middle of the park; the city does not say where in it the ice is. No organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-kingston-park",
+      "name": "Kingston Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.85327,
+      "lon": -97.13751,
+      "address": "320 Kingston Cr",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-kirkbridge-park",
+      "name": "Kirkbridge Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.78841,
+      "lon": -97.1697,
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "On the north side of the west parking lot, off Bairdmore Blvd. A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-leicester-square-park",
+      "name": "Leicester Square Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.88741,
+      "lon": -97.25082,
+      "address": "27 Leicester Square",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-lismore-park",
+      "name": "Lismore Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.919,
+      "lon": -97.2056,
+      "address": "1815 Lismore Ave",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-magnus-eliason-rec-centre",
+      "name": "Magnus Eliason Rec Centre Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.89192,
+      "lon": -97.15662,
+      "address": "430 Langside St",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-old-market-square",
+      "name": "Old Market Square Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.89866,
+      "lon": -97.14037,
+      "address": "275 Bannatyne Ave",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-parc-de-la-seigneurie",
+      "name": "Parc De La Seigneurie Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.83538,
+      "lon": -97.05154,
+      "address": "175 De La Seigneurie Blvd",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-parc-de-moissac",
+      "name": "Parc de Moissac Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.76551,
+      "lon": -97.14848,
+      "address": "920 St Gabriel Ave",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-paulicelli-park",
+      "name": "Paulicelli Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.88851,
+      "lon": -97.0303,
+      "address": "152 Atwood St",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-primrose-park",
+      "name": "Primrose Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.939,
+      "lon": -97.14086,
+      "address": "46 Primrose Cres",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "OpenStreetMap has it as Primrose Tot Lot. A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-pritchard-playground",
+      "name": "Pritchard Playground Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.91418,
+      "lon": -97.13617,
+      "address": "295 Pritchard Ave",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-robertson-park",
+      "name": "Robertson Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.93463,
+      "lon": -97.15989,
+      "address": "665 Radford St",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "OpenStreetMap has it as John Yuzyk Park. A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-royalwood-park",
+      "name": "Royalwood Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.834,
+      "lon": -97.07795,
+      "address": "254 Shorehill Dr",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-sir-john-franklin-park",
+      "name": "Sir John Franklin Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.87733,
+      "lon": -97.19469,
+      "address": "1405 Wellington Cres",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-sir-winston-churchill-park",
+      "name": "Sir Winston Churchill Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.89715,
+      "lon": -96.96564,
+      "address": "150 John Duncan Dr",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-st-vital-park-duck-pond",
+      "name": "St. Vital Park Duck Pond",
+      "kind": "pond",
+      "lat": 49.82858,
+      "lon": -97.14215,
+      "address": "190 River Rd",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Open daily 9 am–9 pm when the ice is ready. Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A park skating pond; the city lists change facilities. No organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-tamarind-park",
+      "name": "Tamarind Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.94738,
+      "lon": -97.09299,
+      "address": "25 Tamarind Dr",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-tanoak-tot-lot",
+      "name": "Tanoak Tot Lot Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.94758,
+      "lon": -97.13441,
+      "address": "53 Hillhouse Rd",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-the-forks-canopy",
+      "name": "The Forks Canopy Rink",
+      "kind": "refrigerated",
+      "lat": 49.88704,
+      "lon": -97.13131,
+      "address": "1 Forks Market Rd",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "cost": "free",
+      "cost_note": "Skate rental CA$8 adults, CA$4 children and seniors.",
+      "hours_note": "Open or closed is posted on the Skating Trail & Park Conditions page. Skate rental daily 10 am–10 pm, weather permitting.",
+      "maintainer": "private",
+      "url": "https://www.theforks.com/attractions/the-forks-market-plaza",
+      "notes": "An artificially cooled rink under the canopy near The Forks Market; The Forks calls it perfect for beginners. Over a kilometre of groomed skating trail leads on to the CN Stage rink. Placed at the market.",
+      "sources": [
+        {
+          "name": "The Forks — The Canopy",
+          "url": "https://www.theforks.com/attractions/the-forks-market-plaza",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "The Forks — Winter Park",
+          "url": "https://www.theforks.com/attractions/winter-park-at-the-forks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "The Forks — Skating Trail & Park Conditions",
+          "url": "https://www.theforks.com/events/skating-trail-and-park-conditions",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "The Forks — Iceland Skate Rentals",
+          "url": "https://www.theforks.com/attractions/iceland-skate-rentals",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-tikinagaan-park",
+      "name": "Tikina’gaan Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.85793,
+      "lon": -97.09031,
+      "address": "100 Comanche Rd",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-vimy-ridge-memorial-park",
+      "name": "Vimy Ridge Memorial Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.88529,
+      "lon": -97.16726,
+      "address": "821 Preston Ave",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-winnipeg-voyageur-park",
+      "name": "Voyageur Park Pleasure Rink",
+      "kind": "flooded",
+      "lat": 49.89699,
+      "lon": -97.29827,
+      "address": "71 Voyageur Ave",
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    }
+  ]
+}

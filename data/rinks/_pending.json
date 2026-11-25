@@ -1865,6 +1865,393 @@
       "blocked_on": "The park is not in OpenStreetMap, and \"2451 Blackburn Rd\" comes back as the whole road."
     },
     {
+      "id": "ca-mb-brandon-central",
+      "name": "Central Community Centre Rink",
+      "address": "529 4th St",
+      "city": "Brandon",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
+      "sources": [
+        {
+          "name": "City of Brandon — Outdoor Ice Rinks",
+          "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Run by the community centre; hours vary.",
+      "region": "MB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street, and the venue is not there by name."
+    },
+    {
+      "id": "ca-mb-brandon-green-acres",
+      "name": "Green Acres Community Centre Rink",
+      "address": "411 Queens Ave E",
+      "city": "Brandon",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
+      "sources": [
+        {
+          "name": "City of Brandon — Outdoor Ice Rinks",
+          "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Run by the community centre; hours vary.",
+      "region": "MB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street, and the venue is not there by name."
+    },
+    {
+      "id": "ca-mb-brandon-skating-oval",
+      "name": "Brandon Skating Oval",
+      "address": "McGregor Ave",
+      "city": "Brandon",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
+      "sources": [
+        {
+          "name": "City of Brandon — Outdoor Ice Rinks",
+          "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Brandon — Athletic Fields, Diamonds & Courts",
+          "url": "https://www.brandon.ca/parks-recreation/parks-greenspaces/athletic-fields-diamonds-courts/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "lights": true,
+      "warming_house": true,
+      "restrooms": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "hours_note": "Lights go off at 11 pm. Unsupervised.",
+      "notes": "A skating oval and ice paths through the Waterfall of Lights, immediately west of the Community Services Complex. Warming shacks, portable washrooms and fire pits. No sticks or pucks.",
+      "region": "MB",
+      "country": "CA",
+      "blocked_on": "The city gives only McGregor Avenue, which comes back as the whole street; the oval and Canada Games Park are not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-mb-brandon-westridge",
+      "name": "Westridge Community Centre Rink",
+      "address": "32 Willowdale Cres",
+      "city": "Brandon",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
+      "sources": [
+        {
+          "name": "City of Brandon — Outdoor Ice Rinks",
+          "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Brandon — Westridge Community Centre",
+          "url": "https://www.brandon.ca/parks-recreation/facilities-rentals/community-centres/westridge/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Mon–Fri 8 am–9 pm, Sat–Sun noon–9 pm; open to the public.",
+      "region": "MB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street, and the venue is not there by name."
+    },
+    {
+      "id": "ca-mb-portage-la-prairie-mckay-playground",
+      "name": "McKay Playground Outdoor Rink",
+      "address": "15th St NW and McKay Ave",
+      "city": "Portage la Prairie",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.city-plap.com/news/posts/outdoor-skating-rinks/",
+      "sources": [
+        {
+          "name": "City of Portage la Prairie — Outdoor Skating Rinks (Jan. 23, 2024)",
+          "url": "https://www.city-plap.com/news/posts/outdoor-skating-rinks/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "unverified",
+      "notes": "One of four rinks the city said in January 2024 that it boards, floods and cleans for public use. No later notice was found.",
+      "region": "MB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name, and the intersection the city gives does not geocode."
+    },
+    {
+      "id": "ca-mb-portage-la-prairie-prosvita-park",
+      "name": "Prosvita Park Outdoor Rink",
+      "address": "7th Ave and 3rd St NW",
+      "city": "Portage la Prairie",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.city-plap.com/news/posts/outdoor-skating-rinks/",
+      "sources": [
+        {
+          "name": "City of Portage la Prairie — Outdoor Skating Rinks (Jan. 23, 2024)",
+          "url": "https://www.city-plap.com/news/posts/outdoor-skating-rinks/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "unverified",
+      "notes": "One of four rinks the city said in January 2024 that it boards, floods and cleans for public use. No later notice was found.",
+      "region": "MB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name, and the intersection the city gives does not geocode."
+    },
+    {
+      "id": "ca-mb-selkirk-water-tower-park",
+      "name": "Water Tower Park Outdoor Rink",
+      "address": "368 Jemima St",
+      "city": "Selkirk",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://www.myselkirk.ca/parks-recreation/recreation-facilities/outdoor-rink/",
+      "sources": [
+        {
+          "name": "City of Selkirk — Outdoor Rink",
+          "url": "https://www.myselkirk.ca/parks-recreation/recreation-facilities/outdoor-rink/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "skate_rental": false,
+      "hours_note": "Typically mid-December through February, weather permitting.",
+      "notes": "Across from the Selkirk Arena; casual skating and friendly hockey share the ice. The Kin Centre is sometimes open to change in, with no set hours.",
+      "region": "MB",
+      "country": "CA",
+      "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street, and the venue is not there by name."
+    },
+    {
+      "id": "ca-mb-winkler-snowdrop-drive",
+      "name": "Snowdrop Drive Outdoor Rink",
+      "address": "Snowdrop Dr",
+      "city": "Winkler",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://playwinkler.ca/outdoor-rinks",
+      "sources": [
+        {
+          "name": "PLAYwinkler (City of Winkler) — Outdoor Rinks",
+          "url": "https://playwinkler.ca/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "Open throughout the season.",
+      "region": "MB",
+      "country": "CA",
+      "blocked_on": "The city gives only the street, which comes back as the whole street."
+    },
+    {
+      "id": "ca-mb-winnipeg-bridgwater-lakes",
+      "name": "Bridgwater Lakes Pleasure Rink",
+      "address": "Bridge Lake Dr and Sablewood Rd North",
+      "city": "Winnipeg",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "region": "MB",
+      "country": "CA",
+      "blocked_on": "The city gives an intersection, which does not geocode; the name comes back as the whole neighbourhood."
+    },
+    {
+      "id": "ca-mb-winnipeg-nestaweya-river-trail",
+      "name": "Nestaweya River Trail and Forks Port Rink",
+      "city": "Winnipeg",
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "private",
+      "url": "https://www.theforks.com/attractions/nestaweya-river-trail",
+      "sources": [
+        {
+          "name": "The Forks — Nestaweya River Trail",
+          "url": "https://www.theforks.com/attractions/nestaweya-river-trail",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "The Forks — Skating Trail & Park Conditions",
+          "url": "https://www.theforks.com/events/skating-trail-and-park-conditions",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "The Forks — Attractions",
+          "url": "https://www.theforks.com/attractions",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "skate_rental": true,
+      "hours_note": "Posted section by section on the Skating Trail & Park Conditions page.",
+      "notes": "A naturally frozen skating trail on the Red and Assiniboine rivers, with a rink at The Forks Port.",
+      "region": "MB",
+      "country": "CA",
+      "blocked_on": "A trail on two rivers with no single spot; neither the trail nor The Forks Port is in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-mb-winnipeg-parc-trottier",
+      "name": "Parc Trottier Pleasure Rink",
+      "address": "West end of Dorge Dr, south of Gendreau Ave",
+      "city": "Winnipeg",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "region": "MB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap under the name; the city describes the spot by streets, which does not geocode."
+    },
+    {
+      "id": "ca-mb-winnipeg-shoreham-bay",
+      "name": "Shoreham Bay Pleasure Rink",
+      "address": "Shoreham Bay",
+      "city": "Winnipeg",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+      "sources": [
+        {
+          "name": "City of Winnipeg — Winter skating (park ponds and pleasure rinks)",
+          "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Outdoor winter fun abounds for everyone this holiday season (Dec. 22, 2023)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/outdoor-winter-fun-abounds-everyone-holiday-season",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Winnipeg — Free winter activities around Winnipeg (Dec. 19, 2025)",
+          "url": "https://www.winnipeg.ca/people-culture/our-city-our-stories/free-winter-activities-around-winnipeg",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "notes": "A city pleasure rink: no organized hockey.",
+      "region": "MB",
+      "country": "CA",
+      "blocked_on": "The city gives only the street, which comes back as the whole street."
+    },
+    {
+      "id": "ca-mb-winnipeg-the-forks-cn-stage",
+      "name": "CN Stage Rink, The Forks",
+      "city": "Winnipeg",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "private",
+      "url": "https://www.theforks.com/attractions/winter-park-at-the-forks",
+      "sources": [
+        {
+          "name": "The Forks — Winter Park",
+          "url": "https://www.theforks.com/attractions/winter-park-at-the-forks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "The Forks — Skating Trail & Park Conditions",
+          "url": "https://www.theforks.com/events/skating-trail-and-park-conditions",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "The Forks — Attractions",
+          "url": "https://www.theforks.com/attractions",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "Open or closed is posted on the Skating Trail & Park Conditions page.",
+      "notes": "The shinny rink of The Forks’ Winter Park, reached by about a kilometre of groomed skating trail.",
+      "region": "MB",
+      "country": "CA",
+      "blocked_on": "Not in OpenStreetMap as CN Stage, and The Forks gives no address for it."
+    },
+    {
       "id": "ca-on-brampton-amore-italian-park",
       "name": "Amore Italian Park Rink",
       "address": "70 Halliford Pl.",
