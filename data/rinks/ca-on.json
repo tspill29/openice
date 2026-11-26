@@ -1,6 +1,664 @@
 {
   "rinks": [
     {
+      "id": "ca-on-barrie-bayshore-park",
+      "name": "Bayshore Park Rink",
+      "kind": "unknown",
+      "lat": 44.3582,
+      "lon": -79.63043,
+      "address": "296 Pine Drive",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "May open, weather permitting. Not guaranteed to operate.",
+      "maintainer": "volunteer",
+      "url": "https://www.barrie.ca/rinks",
+      "notes": "Volunteer-maintained rink under a signed agreement with the city (2025/26 list). Condition varies with weather, terrain and volunteers.",
+      "sources": [
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-bear-creek-park",
+      "name": "Bear Creek Park Rink",
+      "kind": "unknown",
+      "lat": 44.36401,
+      "lon": -79.71277,
+      "address": "25 Bear Creek Drive",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "May open, weather permitting. Not guaranteed to operate.",
+      "maintainer": "volunteer",
+      "url": "https://www.barrie.ca/rinks",
+      "notes": "Volunteer-maintained rink under a signed agreement with the city (2025/26 list). Condition varies with weather, terrain and volunteers.",
+      "sources": [
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-circle-at-the-centre",
+      "name": "Circle at the Centre Ice Rink",
+      "kind": "refrigerated",
+      "lat": 44.39094,
+      "lon": -79.6866,
+      "address": "70 Collier Street",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "skate_rental": true,
+      "pickup": false,
+      "cost": "unknown",
+      "hours_note": "10 am–10 pm daily, weather permitting; cleared by staff each morning.",
+      "maintainer": "city",
+      "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/circle-centre-ice-rink",
+      "notes": "Artificial (chiller) rink at City Hall, maintained by city staff. Pleasure skating only, no hockey. Parking and washrooms; no change rooms. Skate rental CA$15 adult / CA$10 child for two hours; sharpening CA$10.",
+      "sources": [
+        {
+          "name": "City of Barrie — Circle at the Centre Ice Rink",
+          "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/circle-centre-ice-rink",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-coronation-park",
+      "name": "Coronation Park Rink",
+      "kind": "unknown",
+      "lat": 44.35552,
+      "lon": -79.61465,
+      "address": "38 Coronation Parkway",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "May open, weather permitting. Not guaranteed to operate.",
+      "maintainer": "volunteer",
+      "url": "https://www.barrie.ca/rinks",
+      "notes": "Volunteer-maintained rink under a signed agreement with the city (2025/26 list). Condition varies with weather, terrain and volunteers.",
+      "sources": [
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-dunsmore-park",
+      "name": "Dunsmore Park Rink",
+      "kind": "unknown",
+      "lat": 44.41263,
+      "lon": -79.65677,
+      "address": "165 Dunsmore Lane",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "May open, weather permitting. Not guaranteed to operate.",
+      "maintainer": "volunteer",
+      "url": "https://www.barrie.ca/rinks",
+      "notes": "Volunteer-maintained rink under a signed agreement with the city (2025/26 list). Condition varies with weather, terrain and volunteers.",
+      "sources": [
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-ferndale-park",
+      "name": "Ferndale Park Ice Rink",
+      "kind": "flooded",
+      "lat": 44.35949,
+      "lon": -79.71683,
+      "address": "150 Ferndale Drive South",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Weather dependent. City staff plow and flood Monday–Friday, 7:30 am–4 pm.",
+      "maintainer": "city",
+      "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/ferndale-park-ice-rink",
+      "notes": "Natural outdoor rink, no refrigeration; relies on steady cold. Maintained by city staff.",
+      "sources": [
+        {
+          "name": "City of Barrie — Ferndale Park Ice Rink",
+          "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/ferndale-park-ice-rink",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-greenfield-park",
+      "name": "Greenfield Park Rink",
+      "kind": "unknown",
+      "lat": 44.36744,
+      "lon": -79.67762,
+      "address": "11 Greenfield Avenue",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "May open, weather permitting. Not guaranteed to operate.",
+      "maintainer": "volunteer",
+      "url": "https://www.barrie.ca/rinks",
+      "notes": "Volunteer-maintained rink under a signed agreement with the city (2025/26 list). Condition varies with weather, terrain and volunteers.",
+      "sources": [
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-heritage-park-pond",
+      "name": "Heritage Park Pond Rink",
+      "kind": "natural",
+      "lat": 44.38795,
+      "lon": -79.68675,
+      "address": "5 Simcoe Street",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": false,
+      "cost": "unknown",
+      "hours_note": "Hours depend on the weather and change without notice.",
+      "maintainer": "city",
+      "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/heritage-park-pond-rink",
+      "notes": "Natural rink at Heritage Park, maintained by Parks and Forestry Operations. Pleasure skating only, no hockey. Parking on site.",
+      "sources": [
+        {
+          "name": "City of Barrie — Heritage Park Pond Rink",
+          "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/heritage-park-pond-rink",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-holly-community-park",
+      "name": "Holly Community Park Ice Rink",
+      "kind": "flooded",
+      "lat": 44.33909,
+      "lon": -79.71413,
+      "address": "207 Emms Drive",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Weather dependent. City staff plow and flood Monday–Friday, 7:30 am–4 pm.",
+      "maintainer": "city",
+      "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/holly-community-park-ice-rink",
+      "notes": "Natural outdoor rink, no refrigeration; relies on steady cold. Maintained by city staff.",
+      "sources": [
+        {
+          "name": "City of Barrie — Holly Community Park Ice Rink",
+          "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/holly-community-park-ice-rink",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-lampman-lane-park",
+      "name": "Lampman Lane Park Ice Rink",
+      "kind": "flooded",
+      "lat": 44.39087,
+      "lon": -79.72623,
+      "address": "59 Lampman Lane",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Weather dependent. City staff plow and flood Monday–Friday, 7:30 am–4 pm.",
+      "maintainer": "city",
+      "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/lampman-lane-park-ice-rink",
+      "notes": "Natural outdoor rink, no refrigeration; relies on steady cold. Maintained by city staff.",
+      "sources": [
+        {
+          "name": "City of Barrie — Lampman Lane Park Ice Rink",
+          "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/lampman-lane-park-ice-rink",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-loyalist-park",
+      "name": "Loyalist Park Rink",
+      "kind": "unknown",
+      "lat": 44.36674,
+      "lon": -79.62641,
+      "address": "40 Loyalist Court",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "May open, weather permitting. Not guaranteed to operate.",
+      "maintainer": "volunteer",
+      "url": "https://www.barrie.ca/rinks",
+      "notes": "Volunteer-maintained rink under a signed agreement with the city (2025/26 list). Condition varies with weather, terrain and volunteers.",
+      "sources": [
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-queens-park",
+      "name": "Queen’s Park Rink",
+      "kind": "unknown",
+      "lat": 44.39064,
+      "lon": -79.69593,
+      "address": "55 Ross Street",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "May open, weather permitting. Not guaranteed to operate.",
+      "maintainer": "volunteer",
+      "url": "https://www.barrie.ca/rinks",
+      "notes": "Volunteer-maintained rink under a signed agreement with the city (2025/26 list). Condition varies with weather, terrain and volunteers.",
+      "sources": [
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-redpath-park",
+      "name": "Redpath Park Ice Rink",
+      "kind": "flooded",
+      "lat": 44.40444,
+      "lon": -79.69899,
+      "address": "70 Carlton Road",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "size_ft": {
+        "length": 164,
+        "width": 49
+      },
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Weather dependent. City staff plow and flood Monday–Friday, 7:30 am–4 pm.",
+      "maintainer": "city",
+      "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/redpath-park-ice-rink",
+      "notes": "Natural outdoor rink, 50 m by 15 m, no refrigeration; relies on steady cold. Maintained by city Parks staff.",
+      "sources": [
+        {
+          "name": "City of Barrie — Redpath Park Ice Rink",
+          "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/redpath-park-ice-rink",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-sandringham-park",
+      "name": "Sandringham Park Rink",
+      "kind": "unknown",
+      "lat": 44.3588,
+      "lon": -79.61899,
+      "address": "101 Sandringham Drive",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "May open, weather permitting. Not guaranteed to operate.",
+      "maintainer": "volunteer",
+      "url": "https://www.barrie.ca/rinks",
+      "notes": "Volunteer-maintained rink under a signed agreement with the city (2025/26 list). Condition varies with weather, terrain and volunteers.",
+      "sources": [
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-shalom-park",
+      "name": "Shalom Park Rink",
+      "kind": "unknown",
+      "lat": 44.33326,
+      "lon": -79.65707,
+      "address": "50 Shalom Way",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "May open, weather permitting. Not guaranteed to operate.",
+      "maintainer": "volunteer",
+      "url": "https://www.barrie.ca/rinks",
+      "notes": "Volunteer-maintained rink under a signed agreement with the city (2025/26 list). Condition varies with weather, terrain and volunteers.",
+      "sources": [
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-shear-park",
+      "name": "Shear Park Ice Rink",
+      "kind": "flooded",
+      "lat": 44.36942,
+      "lon": -79.69216,
+      "address": "21 Holgate Street",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Weather dependent. City staff plow and flood Monday–Friday, 7:30 am–4 pm.",
+      "maintainer": "city",
+      "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/shear-park-ice-rink",
+      "notes": "Natural outdoor rink, no refrigeration; relies on steady cold. Maintained by city staff.",
+      "sources": [
+        {
+          "name": "City of Barrie — Shear Park Ice Rink",
+          "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/shear-park-ice-rink",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-stollar-park",
+      "name": "Stollar Park Rink",
+      "kind": "unknown",
+      "lat": 44.41926,
+      "lon": -79.69026,
+      "address": "245 Livingstone Street East",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "May open, weather permitting. Not guaranteed to operate.",
+      "maintainer": "volunteer",
+      "url": "https://www.barrie.ca/rinks",
+      "notes": "Volunteer-maintained rink under a signed agreement with the city (2025/26 list). Condition varies with weather, terrain and volunteers.",
+      "sources": [
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-tollendale-woods-park",
+      "name": "Tollendale Woods Park Rink",
+      "kind": "unknown",
+      "lat": 44.37486,
+      "lon": -79.65383,
+      "address": "40 Royal Oak Drive",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "May open, weather permitting. Not guaranteed to operate.",
+      "maintainer": "volunteer",
+      "url": "https://www.barrie.ca/rinks",
+      "notes": "Volunteer-maintained rink under a signed agreement with the city (2025/26 list). Condition varies with weather, terrain and volunteers.",
+      "sources": [
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-barrie-will-dwyer-park",
+      "name": "Will Dwyer Park Community Ice Rink",
+      "kind": "refrigerated",
+      "lat": 44.37728,
+      "lon": -79.68919,
+      "address": "95 Lakeshore Drive",
+      "city": "Barrie",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open for hockey 10 am–10 pm daily, weather permitting; cleared by staff each morning.",
+      "maintainer": "city",
+      "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/will-dwyer-park-community-ice-rink",
+      "notes": "Artificial (chiller) rink for shinny hockey only; a basketball court in summer. No staff on site, so shovels are left for users. Heated washrooms in the Centennial Park building.",
+      "sources": [
+        {
+          "name": "City of Barrie — Will Dwyer Park Community Ice Rink",
+          "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/will-dwyer-park-community-ice-rink",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-on-brampton-boreham-park",
       "name": "Boreham Park Rink",
       "kind": "unknown",
@@ -501,6 +1159,46 @@
           "name": "City of Brampton — Outdoor Skating",
           "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
           "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-burlington-rotary-centennial-pond",
+      "name": "Burlington Rotary Centennial Pond",
+      "kind": "unknown",
+      "lat": 43.32036,
+      "lon": -79.80019,
+      "address": "1340 Lakeshore Road",
+      "city": "Burlington",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "pickup": false,
+      "cost": "free",
+      "hours_note": "Winter, daily 10 am–10 pm, weather permitting. Resurfaced 12:30, 2:30, 5:30 and 8:30 pm for half an hour.",
+      "maintainer": "city",
+      "phone": "905-335-7738 ext. 8587",
+      "url": "https://www.burlington.ca/parks-and-facilities/details/?facilityId=TNT-COB-00000420-3C95AFE3-3B32-4937-8740-00E33B7159A4",
+      "notes": "A 10,000 sq ft water feature next to Discovery Landing, skated in winter. Free, no reservation. No hockey nets, sticks or pucks; no figure moves or backwards skating. Free skate lending (first come, first served). The phone line gives ice conditions.",
+      "sources": [
+        {
+          "name": "City of Burlington — Burlington Rotary Centennial Pond (facility details)",
+          "url": "https://www.burlington.ca/parks-and-facilities/details/?facilityId=TNT-COB-00000420-3C95AFE3-3B32-4937-8740-00E33B7159A4",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Burlington — Skating",
+          "url": "https://www.burlington.ca/en/recreation/skating.aspx",
+          "retrieved": "2026-11-26"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",
@@ -1603,6 +2301,619 @@
           "name": "City of Hamilton — Hamilton kicks off winter with outdoor rinks (Nov. 19, 2025)",
           "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/hamilton-kicks-winter-outdoor-rinks-and-recreation",
           "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kingston-cataraqui-woods-park",
+      "name": "Cataraqui Woods Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 44.26381,
+      "lon": -76.57917,
+      "address": "805 Cataraqui Woods Dr",
+      "city": "Kingston",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": false,
+      "cost": "unknown",
+      "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "maintainer": "city",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+      "notes": "City-operated, unstaffed; no change room or washroom.",
+      "sources": [
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kingston-city-park",
+      "name": "City Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 44.22562,
+      "lon": -76.4887,
+      "address": "33 Bagot St",
+      "city": "Kingston",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "maintainer": "city",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+      "notes": "City-operated and staffed, with a change room and washroom.",
+      "sources": [
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kingston-hemlock-downs-park",
+      "name": "Hemlock Downs Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 44.30932,
+      "lon": -76.45087,
+      "address": "550 Aragon Rd",
+      "city": "Kingston",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": false,
+      "cost": "unknown",
+      "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "maintainer": "volunteer",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+      "notes": "A community rink on city land run by volunteers, who prepare and keep the ice; the city puts up the boards. No change room or washroom.",
+      "sources": [
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kingston-henderson-park",
+      "name": "Henderson Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 44.22834,
+      "lon": -76.5771,
+      "address": "800 Henderson Dr",
+      "city": "Kingston",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": false,
+      "cost": "unknown",
+      "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "maintainer": "city",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+      "notes": "City-operated, unstaffed; no change room or washroom.",
+      "sources": [
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kingston-kingston-east-community-centre",
+      "name": "Kingston East Community Centre Outdoor Rink",
+      "kind": "flooded",
+      "lat": 44.25461,
+      "lon": -76.45894,
+      "address": "779 Grenadier Dr.",
+      "city": "Kingston",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": false,
+      "cost": "unknown",
+      "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "maintainer": "city",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+      "notes": "City-operated, unstaffed; no change room or washroom.",
+      "sources": [
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kingston-markers-acres-park",
+      "name": "Markers Acres Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 44.26641,
+      "lon": -76.49009,
+      "address": "201 Conacher Dr",
+      "city": "Kingston",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": false,
+      "cost": "unknown",
+      "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "maintainer": "city",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+      "notes": "City-operated, unstaffed; no change room or washroom.",
+      "sources": [
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kingston-mcburney-park",
+      "name": "McBurney Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 44.23582,
+      "lon": -76.48825,
+      "address": "151 Ordnance St",
+      "city": "Kingston",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "maintainer": "city",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+      "notes": "City-operated and staffed, with a change room and washroom.",
+      "sources": [
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kingston-molly-mcglynn-park",
+      "name": "Molly McGlynn Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 44.26647,
+      "lon": -76.44834,
+      "address": "300 Rose Abbey Dr",
+      "city": "Kingston",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": false,
+      "cost": "unknown",
+      "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "maintainer": "volunteer",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+      "notes": "A community rink on city land run by volunteers, who prepare and keep the ice; the city puts up the boards. No change room or washroom.",
+      "sources": [
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kingston-oconnor-park",
+      "name": "O’Connor Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 44.25624,
+      "lon": -76.52478,
+      "address": "268 Old Quarry Rd",
+      "city": "Kingston",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": false,
+      "cost": "unknown",
+      "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "maintainer": "city",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+      "notes": "City-operated, unstaffed; no change room or washroom.",
+      "sources": [
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kingston-pierson",
+      "name": "Pierson Community Outdoor Rink",
+      "kind": "unknown",
+      "lat": 44.30192,
+      "lon": -76.32977,
+      "address": "1630 Joyceville Rd",
+      "city": "Kingston",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": false,
+      "cost": "unknown",
+      "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "maintainer": "volunteer",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+      "notes": "A community rink on city land run by volunteers, who prepare and keep the ice; the city puts up the boards. No change room or washroom.",
+      "sources": [
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kingston-polson-park",
+      "name": "Polson Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 44.23521,
+      "lon": -76.52914,
+      "address": "153 Robert Wallace Dr",
+      "city": "Kingston",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "maintainer": "city",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+      "notes": "City-operated and staffed, with a change room and washroom.",
+      "sources": [
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kingston-shannons-corners-park",
+      "name": "Shannon’s Corners Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 44.31819,
+      "lon": -76.50283,
+      "address": "2400 Perth Rd",
+      "city": "Kingston",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": false,
+      "cost": "unknown",
+      "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "maintainer": "city",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+      "notes": "City-operated, unstaffed; no change room or washroom.",
+      "sources": [
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kingston-springer-market-square",
+      "name": "Springer Market Square Rink",
+      "kind": "refrigerated",
+      "lat": 44.23001,
+      "lon": -76.4812,
+      "address": "King St East (City Hall)",
+      "city": "Kingston",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "Daily 8 am–10 pm in season; opens earlier than the other rinks because it is refrigerated.",
+      "maintainer": "city",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/skating/skating-in-the-square/",
+      "notes": "Free skating at City Hall, monitored by arena operators. Accessible washrooms in the lower Market Wing of City Hall; the rink page says there are no changing rooms.",
+      "sources": [
+        {
+          "name": "City of Kingston — Skating in the Square",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/skating/skating-in-the-square/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kingston-third-avenue-park",
+      "name": "Third Avenue Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 44.24524,
+      "lon": -76.50545,
+      "address": "131 Third Ave",
+      "city": "Kingston",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": false,
+      "cost": "unknown",
+      "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "maintainer": "city",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+      "notes": "City-operated, unstaffed; no change room or washroom.",
+      "sources": [
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kingston-victoria-park",
+      "name": "Victoria Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 44.23351,
+      "lon": -76.49884,
+      "address": "487 Brock St",
+      "city": "Kingston",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "maintainer": "city",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+      "notes": "City-operated and staffed, with a change room and washroom.",
+      "sources": [
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kingston-woodbine-park",
+      "name": "Woodbine Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 44.25991,
+      "lon": -76.60384,
+      "address": "1180 Woodbine Rd",
+      "city": "Kingston",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "maintainer": "city",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+      "notes": "City-operated and staffed, with a change room and washroom.",
+      "sources": [
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",
@@ -3211,6 +4522,404 @@
       "status": "seasonal"
     },
     {
+      "id": "ca-on-oakville-bloomfield-park",
+      "name": "Bloomfield Park Rink",
+      "kind": "unknown",
+      "lat": 43.44367,
+      "lon": -79.74704,
+      "address": "2531 Westoak Trails Boulevard",
+      "city": "Oakville",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mid-December to March, weather permitting. Snow clearing starts within 24 hours after a snowfall; stay off on mild days.",
+      "maintainer": "city",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+      "notes": "Unrefrigerated neighbourhood rink maintained by the town. CSA hockey helmets strongly recommended.",
+      "sources": [
+        {
+          "name": "Town of Oakville — Outdoor Ice Rinks",
+          "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-oakville-clearview-park",
+      "name": "Clearview Park Rink",
+      "kind": "unknown",
+      "lat": 43.50112,
+      "lon": -79.65986,
+      "address": "1260 Sir David Drive",
+      "city": "Oakville",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mid-December to March, weather permitting. Snow clearing starts within 24 hours after a snowfall; stay off on mild days.",
+      "maintainer": "city",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+      "notes": "Unrefrigerated neighbourhood rink maintained by the town. CSA hockey helmets strongly recommended.",
+      "sources": [
+        {
+          "name": "Town of Oakville — Outdoor Ice Rinks",
+          "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-oakville-coronation-park",
+      "name": "Coronation Park Rink",
+      "kind": "unknown",
+      "lat": 43.40786,
+      "lon": -79.69251,
+      "address": "1426 Lakeshore Road West",
+      "city": "Oakville",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mid-December to March, weather permitting. Snow clearing starts within 24 hours after a snowfall; stay off on mild days.",
+      "maintainer": "city",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+      "notes": "Unrefrigerated neighbourhood rink maintained by the town. CSA hockey helmets strongly recommended.",
+      "sources": [
+        {
+          "name": "Town of Oakville — Outdoor Ice Rinks",
+          "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-oakville-glenashton-park",
+      "name": "Glenashton Park Rink",
+      "kind": "unknown",
+      "lat": 43.48811,
+      "lon": -79.70121,
+      "address": "1051 Glenashton Drive",
+      "city": "Oakville",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mid-December to March, weather permitting. Snow clearing starts within 24 hours after a snowfall; stay off on mild days.",
+      "maintainer": "city",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+      "notes": "Unrefrigerated neighbourhood rink maintained by the town. CSA hockey helmets strongly recommended.",
+      "sources": [
+        {
+          "name": "Town of Oakville — Outdoor Ice Rinks",
+          "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-oakville-langtry-park",
+      "name": "Langtry Park Rink",
+      "kind": "unknown",
+      "lat": 43.42448,
+      "lon": -79.73412,
+      "address": "2186 Brays Lane",
+      "city": "Oakville",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mid-December to March, weather permitting. Snow clearing starts within 24 hours after a snowfall; stay off on mild days.",
+      "maintainer": "city",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+      "notes": "Unrefrigerated neighbourhood rink maintained by the town. CSA hockey helmets strongly recommended.",
+      "sources": [
+        {
+          "name": "Town of Oakville — Outdoor Ice Rinks",
+          "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-oakville-millbank-park",
+      "name": "Millbank Park Rink",
+      "kind": "unknown",
+      "lat": 43.47484,
+      "lon": -79.7179,
+      "address": "166 Glenashton Drive",
+      "city": "Oakville",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mid-December to March, weather permitting. Snow clearing starts within 24 hours after a snowfall; stay off on mild days.",
+      "maintainer": "city",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+      "notes": "Unrefrigerated neighbourhood rink maintained by the town. CSA hockey helmets strongly recommended.",
+      "sources": [
+        {
+          "name": "Town of Oakville — Outdoor Ice Rinks",
+          "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-oakville-nautical-park",
+      "name": "Nautical Park Rink",
+      "kind": "unknown",
+      "lat": 43.38631,
+      "lon": -79.72773,
+      "address": "355 Nautical Boulevard",
+      "city": "Oakville",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mid-December to March, weather permitting. Snow clearing starts within 24 hours after a snowfall; stay off on mild days.",
+      "maintainer": "city",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+      "notes": "Unrefrigerated neighbourhood rink maintained by the town. CSA hockey helmets strongly recommended.",
+      "sources": [
+        {
+          "name": "Town of Oakville — Outdoor Ice Rinks",
+          "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-oakville-sixteen-hollow-park",
+      "name": "Sixteen Hollow Park Rink",
+      "kind": "unknown",
+      "lat": 43.45189,
+      "lon": -79.73401,
+      "address": "2140 Westoak Trails Boulevard",
+      "city": "Oakville",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mid-December to March, weather permitting. Snow clearing starts within 24 hours after a snowfall; stay off on mild days.",
+      "maintainer": "city",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+      "notes": "Unrefrigerated neighbourhood rink maintained by the town. CSA hockey helmets strongly recommended.",
+      "sources": [
+        {
+          "name": "Town of Oakville — Outdoor Ice Rinks",
+          "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-oakville-trafalgar-park",
+      "name": "Trafalgar Park Outdoor Rink",
+      "kind": "refrigerated",
+      "lat": 43.43936,
+      "lon": -79.67884,
+      "address": "133 Rebecca Street",
+      "city": "Oakville",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Mid-December to March, weather permitting. Schedule posted on site, with dedicated pleasure-skating and stick-and-puck hours.",
+      "maintainer": "city",
+      "phone": "905-338-4406",
+      "url": "https://www.oakville.ca/parks-recreation-culture/programs-activities/skating/",
+      "notes": "Refrigerated pad at Trafalgar Park Community Centre. Free, first come first served; no pre-registration. Helmet and skate rental at the centre.",
+      "sources": [
+        {
+          "name": "Town of Oakville — Skating",
+          "url": "https://www.oakville.ca/parks-recreation-culture/programs-activities/skating/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Town of Oakville — Outdoor Ice Rinks",
+          "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-oakville-wallace-park",
+      "name": "Wallace Park Outdoor Rink",
+      "kind": "refrigerated",
+      "lat": 43.45168,
+      "lon": -79.67016,
+      "address": "245 Reynolds Street",
+      "city": "Oakville",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Mid-December to March, weather permitting.",
+      "maintainer": "city",
+      "url": "https://www.oakville.ca/parks-recreation-culture/programs-activities/skating/",
+      "notes": "Refrigerated and unsupervised. Pickup hockey only, no organized games; CSA hockey helmet mandatory for pickup hockey.",
+      "sources": [
+        {
+          "name": "Town of Oakville — Skating",
+          "url": "https://www.oakville.ca/parks-recreation-culture/programs-activities/skating/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Town of Oakville — Outdoor Ice Rinks",
+          "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-oakville-william-rose-park",
+      "name": "William Rose Park Rink",
+      "kind": "unknown",
+      "lat": 43.49401,
+      "lon": -79.71968,
+      "address": "455 Wheat Boom Drive",
+      "city": "Oakville",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mid-December to March, weather permitting. Snow clearing starts within 24 hours after a snowfall; stay off on mild days.",
+      "maintainer": "city",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+      "notes": "Unrefrigerated neighbourhood rink maintained by the town. CSA hockey helmets strongly recommended.",
+      "sources": [
+        {
+          "name": "Town of Oakville — Outdoor Ice Rinks",
+          "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-oakville-windrush-park",
+      "name": "Windrush Park Rink",
+      "kind": "unknown",
+      "lat": 43.4382,
+      "lon": -79.72859,
+      "address": "1225 Windrush Drive",
+      "city": "Oakville",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mid-December to March, weather permitting. Snow clearing starts within 24 hours after a snowfall; stay off on mild days.",
+      "maintainer": "city",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+      "notes": "Unrefrigerated neighbourhood rink maintained by the town. CSA hockey helmets strongly recommended.",
+      "sources": [
+        {
+          "name": "Town of Oakville — Outdoor Ice Rinks",
+          "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-on-ottawa-ben-franklin-place",
       "name": "Ben Franklin Place Rink",
       "kind": "refrigerated",
@@ -3380,6 +5089,138 @@
           "name": "City of Ottawa — Outdoor skating rink rules",
           "url": "https://ottawa.ca/en/recreation-and-parks/register-courses-and-camps/skating/outdoor-rinks/outdoor-skating-rink-rules",
           "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-richmond-hill-bayview-hill",
+      "name": "Bayview Hill Skating Rink",
+      "kind": "unknown",
+      "lat": 43.86963,
+      "lon": -79.402,
+      "address": "114 Spadina Road",
+      "city": "Richmond Hill",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": false,
+      "pickup": false,
+      "cost": "free",
+      "hours_note": "10 am–10 pm daily, weather permitting.",
+      "maintainer": "city",
+      "url": "https://www.richmondhill.ca/en/things-to-do/Outdoor-Skating.aspx",
+      "notes": "Outside Bayview Hill Community Centre. Free, no registration, unsupervised. No hockey or shinny.",
+      "sources": [
+        {
+          "name": "City of Richmond Hill — Outdoor Skating",
+          "url": "https://www.richmondhill.ca/en/things-to-do/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-richmond-hill-lake-wilcox",
+      "name": "Lake Wilcox Rink",
+      "kind": "lake",
+      "lat": 43.95128,
+      "lon": -79.42941,
+      "city": "Richmond Hill",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Winter, weather permitting.",
+      "maintainer": "city",
+      "url": "https://www.richmondhill.ca/en/things-to-do/Outdoor-Skating.aspx",
+      "notes": "A city-run natural ice rink in front of the Richmond Hill Canoe Club at the north end of Lake Wilcox Park. The city does not monitor the rest of the lake. Nearest parking is the north lot off Olde Bayview Avenue.",
+      "sources": [
+        {
+          "name": "City of Richmond Hill — Outdoor Skating",
+          "url": "https://www.richmondhill.ca/en/things-to-do/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-richmond-hill-mill-pond",
+      "name": "Mill Pond",
+      "kind": "pond",
+      "lat": 43.87812,
+      "lon": -79.4554,
+      "address": "Mill Street and Trench Street",
+      "city": "Richmond Hill",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Winter, weather permitting.",
+      "maintainer": "city",
+      "url": "https://www.richmondhill.ca/en/things-to-do/Outdoor-Skating.aspx",
+      "notes": "Natural pond ice monitored by the city, one of only two natural waters it monitors. Free parking on Mill Street across from the pond.",
+      "sources": [
+        {
+          "name": "City of Richmond Hill — Outdoor Skating",
+          "url": "https://www.richmondhill.ca/en/things-to-do/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-richmond-hill-richmond-green-skate-trail",
+      "name": "Richmond Green Skate Trail",
+      "kind": "unknown",
+      "lat": 43.89867,
+      "lon": -79.40136,
+      "address": "1300 Elgin Mills Road East",
+      "city": "Richmond Hill",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "skate_rental": false,
+      "pickup": false,
+      "cost": "free",
+      "hours_note": "10 am–10 pm daily, weather permitting.",
+      "maintainer": "city",
+      "url": "https://www.richmondhill.ca/en/things-to-do/Outdoor-Skating.aspx",
+      "notes": "A 250 m (820 ft) looped skate trail next to Tom Graham Arena, lit for evening skating. Free, no registration, unsupervised. No hockey or shinny. Helmets mandatory for children 5 and under.",
+      "sources": [
+        {
+          "name": "City of Richmond Hill — Outdoor Skating",
+          "url": "https://www.richmondhill.ca/en/things-to-do/Outdoor-Skating.aspx",
+          "retrieved": "2026-11-26"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",
@@ -6341,6 +8182,80 @@
           "name": "City of Waterloo — Find an outdoor skating rink",
           "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
           "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-windsor-city-hall-square",
+      "name": "City Hall Square Ice Rink",
+      "kind": "refrigerated",
+      "lat": 42.31665,
+      "lon": -83.03551,
+      "address": "350 City Hall Square West",
+      "city": "Windsor",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Free, unsupervised public skating about December 13 to March 1, daily 7:30 am–10:30 pm, weather permitting. The city was targeting a Nov. 28, 2026 opening.",
+      "maintainer": "city",
+      "url": "https://citywindsor.ca/residents/recreation/arenas/rinks/city-hall-square-ice-rink",
+      "notes": "Set up by city staff, who switch on refrigeration once the matting is down. Replaced the Charles Clark Square rink.",
+      "sources": [
+        {
+          "name": "City of Windsor — City Hall Square Ice Rink",
+          "url": "https://citywindsor.ca/residents/recreation/arenas/rinks/city-hall-square-ice-rink",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Windsor — Skating",
+          "url": "https://citywindsor.ca/residents/recreation/Skating",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-windsor-lanspeary-lions",
+      "name": "Lanspeary Lions Outdoor Rink",
+      "kind": "unknown",
+      "lat": 42.31003,
+      "lon": -83.01517,
+      "address": "1250 Langlois Avenue",
+      "city": "Windsor",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Free public skating about December 1 to March 1: Mondays 5–7 pm and Sundays 12–2 pm, weather permitting. The city was targeting a Nov. 30, 2026 opening.",
+      "maintainer": "city",
+      "url": "https://citywindsor.ca/residents/recreation/arenas/rinks/lions-outdoor-rink",
+      "notes": "Run by city staff; the city says ice depends heavily on the weather. Ice rentals through 519-253-2300 ext. 2714.",
+      "sources": [
+        {
+          "name": "City of Windsor — Lanspeary Lions Outdoor Rink",
+          "url": "https://citywindsor.ca/residents/recreation/arenas/rinks/lions-outdoor-rink",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Windsor — Skating",
+          "url": "https://citywindsor.ca/residents/recreation/Skating",
+          "retrieved": "2026-11-26"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",

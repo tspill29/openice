@@ -4550,6 +4550,30 @@
       "country": "CA"
     },
     {
+      "id": "ca-on-barrie-veterans-woods-park",
+      "name": "Veteran’s Woods Park Rink",
+      "address": "411 Veteran’s Drive",
+      "city": "Barrie",
+      "q": "Veterans Woods Park, Barrie, Ontario",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.barrie.ca/rinks",
+      "sources": [
+        {
+          "name": "City of Barrie — Outdoor Rinks",
+          "url": "https://www.barrie.ca/rinks",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "May open, weather permitting. Not guaranteed to operate.",
+      "notes": "Volunteer-maintained rink under a signed agreement with the city (2025/26 list). Condition varies with weather, terrain and volunteers.",
+      "blocked_on": "Geocoder returned nothing for \"Veterans Woods Park, Barrie, Ontario\"."
+    },
+    {
       "id": "ca-on-brampton-amore-italian-park",
       "name": "Amore Italian Park Rink",
       "address": "70 Halliford Pl.",
@@ -4588,6 +4612,36 @@
           "retrieved": "2026-11-24"
         }
       ]
+    },
+    {
+      "id": "ca-on-kingston-john-brewer",
+      "name": "John Brewer Community Outdoor Rink",
+      "address": "3513 Brewers Mills Rd",
+      "city": "Kingston",
+      "q": "3513 Brewers Mills Road, Kingston, Ontario",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+      "sources": [
+        {
+          "name": "City of Kingston — Outdoor Rinks Map and Status",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Kingston — Arenas and Rinks",
+          "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "restrooms": false,
+      "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "notes": "A community rink on city land run by volunteers, who prepare and keep the ice; the city puts up the boards. No change room or washroom.",
+      "blocked_on": "Geocoder returned nothing for \"3513 Brewers Mills Road, Kingston, Ontario\"."
     },
     {
       "id": "ca-on-kitchener-ludolph-park",
@@ -4636,6 +4690,54 @@
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
       "blocked_on": "Geocoder returned nothing for \"Max Becker Commons, Kitchener, Ontario\"."
+    },
+    {
+      "id": "ca-on-oakville-george-savage-park",
+      "name": "George Savage Park Rink",
+      "address": "3200 George Savage Avenue",
+      "city": "Oakville",
+      "q": "George Savage Park, Oakville, Ontario",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+      "sources": [
+        {
+          "name": "Town of Oakville — Outdoor Ice Rinks",
+          "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Mid-December to March, weather permitting. Snow clearing starts within 24 hours after a snowfall; stay off on mild days.",
+      "notes": "Unrefrigerated neighbourhood rink maintained by the town. CSA hockey helmets strongly recommended.",
+      "blocked_on": "Geocoder returned nothing for \"George Savage Park, Oakville, Ontario\"."
+    },
+    {
+      "id": "ca-on-oakville-old-abbey-lane-park",
+      "name": "Old Abbey Lane Park Rink",
+      "address": "1110 Old Abbey Lane",
+      "city": "Oakville",
+      "q": "Old Abbey Lane Park, Oakville, Ontario",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+      "sources": [
+        {
+          "name": "Town of Oakville — Outdoor Ice Rinks",
+          "url": "https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Mid-December to March, weather permitting. Snow clearing starts within 24 hours after a snowfall; stay off on mild days.",
+      "notes": "Unrefrigerated neighbourhood rink maintained by the town. CSA hockey helmets strongly recommended.",
+      "blocked_on": "Geocoder returned nothing for \"Old Abbey Lane Park, Oakville, Ontario\"."
     },
     {
       "id": "ca-on-vaughan-cortellucci-square-skating-trail",

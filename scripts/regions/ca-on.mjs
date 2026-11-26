@@ -799,6 +799,396 @@ const GUELPH_RINKS = [
   gu('Wolfond Park', '230 Arthur Street North'),
 ];
 
+// ---------------------------------------------------------------------------
+// Windsor. Two city rinks; the Charles Clark Square rink closed for good in
+// 2022 and City Hall Square replaced it. Read 2026-11-26.
+const WINDSOR_SKATING = {
+  name: 'City of Windsor — Skating',
+  url: 'https://citywindsor.ca/residents/recreation/Skating',
+  retrieved: '2026-11-26',
+};
+const WINDSOR_LIONS = {
+  name: 'City of Windsor — Lanspeary Lions Outdoor Rink',
+  url: 'https://citywindsor.ca/residents/recreation/arenas/rinks/lions-outdoor-rink',
+  retrieved: '2026-11-26',
+};
+const WINDSOR_CITY_HALL = {
+  name: 'City of Windsor — City Hall Square Ice Rink',
+  url: 'https://citywindsor.ca/residents/recreation/arenas/rinks/city-hall-square-ice-rink',
+  retrieved: '2026-11-26',
+};
+
+const WINDSOR_RINKS = [
+  rink({
+    city: 'Windsor',
+    slug: 'lanspeary-lions',
+    name: 'Lanspeary Lions Outdoor Rink',
+    address: '1250 Langlois Avenue',
+    q: 'Lanspeary Park, Windsor, Ontario',
+    source: WINDSOR_LIONS,
+    sources: [WINDSOR_LIONS, WINDSOR_SKATING],
+    cost: 'free',
+    hours_note: 'Free public skating about December 1 to March 1: Mondays 5–7 pm and Sundays 12–2 pm, weather permitting. The city was targeting a Nov. 30, 2026 opening.',
+    notes: 'Run by city staff; the city says ice depends heavily on the weather. Ice rentals through 519-253-2300 ext. 2714.',
+  }),
+  rink({
+    city: 'Windsor',
+    slug: 'city-hall-square',
+    name: 'City Hall Square Ice Rink',
+    address: '350 City Hall Square West',
+    q: 'Windsor City Hall, Windsor, Ontario',
+    source: WINDSOR_CITY_HALL,
+    sources: [WINDSOR_CITY_HALL, WINDSOR_SKATING],
+    kind: 'refrigerated',
+    cost: 'free',
+    hours_note: 'Free, unsupervised public skating about December 13 to March 1, daily 7:30 am–10:30 pm, weather permitting. The city was targeting a Nov. 28, 2026 opening.',
+    notes: 'Set up by city staff, who switch on refrigeration once the matting is down. Replaced the Charles Clark Square rink.',
+  }),
+];
+
+// Oakville. Two refrigerated rinks and twelve unrefrigerated neighbourhood
+// rinks the town maintains. The page read 2026-11-26 still showed all closed
+// for the season. Residents may also run rinks the town does not list.
+const OAKVILLE = {
+  name: 'Town of Oakville — Outdoor Ice Rinks',
+  url: 'https://www.oakville.ca/parks-recreation-culture/parks-gardens-trails/parks/outdoor-ice-rinks/',
+  retrieved: '2026-11-26',
+};
+const OAKVILLE_SKATING = {
+  name: 'Town of Oakville — Skating',
+  url: 'https://www.oakville.ca/parks-recreation-culture/programs-activities/skating/',
+  retrieved: '2026-11-26',
+};
+
+const oak = (park, address, q) =>
+  rink({
+    city: 'Oakville',
+    name: `${park} Rink`,
+    slug: slugify(park),
+    address,
+    q: q ?? parkQ(park, 'Oakville'),
+    source: OAKVILLE,
+    hours_note: 'Mid-December to March, weather permitting. Snow clearing starts within 24 hours after a snowfall; stay off on mild days.',
+    notes: 'Unrefrigerated neighbourhood rink maintained by the town. CSA hockey helmets strongly recommended.',
+  });
+
+const OAKVILLE_RINKS = [
+  rink({
+    city: 'Oakville',
+    slug: 'trafalgar-park',
+    name: 'Trafalgar Park Outdoor Rink',
+    address: '133 Rebecca Street',
+    q: 'Trafalgar Park, Oakville, Ontario',
+    source: OAKVILLE_SKATING,
+    sources: [OAKVILLE_SKATING, OAKVILLE],
+    kind: 'refrigerated',
+    cost: 'free',
+    pickup: true,
+    skate_rental: true,
+    phone: '905-338-4406',
+    hours_note: 'Mid-December to March, weather permitting. Schedule posted on site, with dedicated pleasure-skating and stick-and-puck hours.',
+    notes: 'Refrigerated pad at Trafalgar Park Community Centre. Free, first come first served; no pre-registration. Helmet and skate rental at the centre.',
+  }),
+  rink({
+    city: 'Oakville',
+    slug: 'wallace-park',
+    name: 'Wallace Park Outdoor Rink',
+    address: '245 Reynolds Street',
+    q: 'Wallace Park, Oakville, Ontario',
+    source: OAKVILLE_SKATING,
+    sources: [OAKVILLE_SKATING, OAKVILLE],
+    kind: 'refrigerated',
+    pickup: true,
+    hours_note: 'Mid-December to March, weather permitting.',
+    notes: 'Refrigerated and unsupervised. Pickup hockey only, no organized games; CSA hockey helmet mandatory for pickup hockey.',
+  }),
+  oak('Bloomfield Park', '2531 Westoak Trails Boulevard', '2531 Westoak Trails Boulevard, Oakville, Ontario'),
+  oak('Clearview Park', '1260 Sir David Drive'),
+  oak('Coronation Park', '1426 Lakeshore Road West'),
+  oak('George Savage Park', '3200 George Savage Avenue'),
+  oak('Glenashton Park', '1051 Glenashton Drive', '1051 Glenashton Drive, Oakville, Ontario'),
+  oak('Langtry Park', '2186 Brays Lane', '2186 Brays Lane, Oakville, Ontario'),
+  oak('Millbank Park', '166 Glenashton Drive'),
+  oak('Nautical Park', '355 Nautical Boulevard'),
+  oak('Old Abbey Lane Park', '1110 Old Abbey Lane'),
+  oak('Sixteen Hollow Park', '2140 Westoak Trails Boulevard'),
+  oak('William Rose Park', '455 Wheat Boom Drive'),
+  oak('Windrush Park', '1225 Windrush Drive'),
+];
+
+// Burlington. One city skating surface, the Rotary Centennial Pond, a water
+// feature that is skated in winter. The Cogeco Neighbourhood Rink Program has
+// volunteer rinks in city parks but the city publishes no list of them.
+const BURLINGTON_SKATING = {
+  name: 'City of Burlington — Skating',
+  url: 'https://www.burlington.ca/en/recreation/skating.aspx',
+  retrieved: '2026-11-26',
+};
+const BURLINGTON_POND = {
+  name: 'City of Burlington — Burlington Rotary Centennial Pond (facility details)',
+  url: 'https://www.burlington.ca/parks-and-facilities/details/?facilityId=TNT-COB-00000420-3C95AFE3-3B32-4937-8740-00E33B7159A4',
+  retrieved: '2026-11-26',
+};
+
+const BURLINGTON_RINKS = [
+  rink({
+    city: 'Burlington',
+    slug: 'rotary-centennial-pond',
+    name: 'Burlington Rotary Centennial Pond',
+    address: '1340 Lakeshore Road',
+    q: '1340 Lakeshore Road, Burlington, Ontario',
+    source: BURLINGTON_POND,
+    sources: [BURLINGTON_POND, BURLINGTON_SKATING],
+    cost: 'free',
+    pickup: false,
+    skate_rental: true,
+    phone: '905-335-7738 ext. 8587',
+    hours_note: 'Winter, daily 10 am–10 pm, weather permitting. Resurfaced 12:30, 2:30, 5:30 and 8:30 pm for half an hour.',
+    notes: 'A 10,000 sq ft water feature next to Discovery Landing, skated in winter. Free, no reservation. No hockey nets, sticks or pucks; no figure moves or backwards skating. Free skate lending (first come, first served). The phone line gives ice conditions.',
+  }),
+];
+
+// Richmond Hill. The Outdoor Skating page read 2026-11-26 was still the
+// 2025-26 season, every site closed. Hockey and shinny are not permitted on
+// the trail or the Bayview Hill rink; both are free and resurfaced by Zamboni.
+const RICHMOND_HILL = {
+  name: 'City of Richmond Hill — Outdoor Skating',
+  url: 'https://www.richmondhill.ca/en/things-to-do/Outdoor-Skating.aspx',
+  retrieved: '2026-11-26',
+};
+
+const RICHMOND_HILL_RINKS = [
+  rink({
+    city: 'Richmond Hill',
+    slug: 'richmond-green-skate-trail',
+    name: 'Richmond Green Skate Trail',
+    address: '1300 Elgin Mills Road East',
+    q: 'Richmond Green Sports Centre, Richmond Hill, Ontario',
+    source: RICHMOND_HILL,
+    cost: 'free',
+    boards: 'none',
+    pickup: false,
+    lights: true,
+    skate_rental: false,
+    hours_note: '10 am–10 pm daily, weather permitting.',
+    notes: 'A 250 m (820 ft) looped skate trail next to Tom Graham Arena, lit for evening skating. Free, no registration, unsupervised. No hockey or shinny. Helmets mandatory for children 5 and under.',
+  }),
+  rink({
+    city: 'Richmond Hill',
+    slug: 'bayview-hill',
+    name: 'Bayview Hill Skating Rink',
+    address: '114 Spadina Road',
+    q: 'Bayview Hill Community Centre, Richmond Hill, Ontario',
+    source: RICHMOND_HILL,
+    cost: 'free',
+    pickup: false,
+    skate_rental: false,
+    hours_note: '10 am–10 pm daily, weather permitting.',
+    notes: 'Outside Bayview Hill Community Centre. Free, no registration, unsupervised. No hockey or shinny.',
+  }),
+  rink({
+    city: 'Richmond Hill',
+    slug: 'mill-pond',
+    name: 'Mill Pond',
+    address: 'Mill Street and Trench Street',
+    q: 'Mill Pond Park, Richmond Hill, Ontario',
+    source: RICHMOND_HILL,
+    kind: 'pond',
+    hours_note: 'Winter, weather permitting.',
+    notes: 'Natural pond ice monitored by the city, one of only two natural waters it monitors. Free parking on Mill Street across from the pond.',
+  }),
+  rink({
+    city: 'Richmond Hill',
+    slug: 'lake-wilcox',
+    name: 'Lake Wilcox Rink',
+    q: 'Lake Wilcox Park, Richmond Hill, Ontario',
+    source: RICHMOND_HILL,
+    kind: 'lake',
+    hours_note: 'Winter, weather permitting.',
+    notes: 'A city-run natural ice rink in front of the Richmond Hill Canoe Club at the north end of Lake Wilcox Park. The city does not monitor the rest of the lake. Nearest parking is the north lot off Olde Bayview Avenue.',
+  }),
+];
+
+// Barrie. Eight city rinks on barrie.ca/rinks, each with its own page: two
+// artificial (chiller) rinks, six natural ones. Plus twelve volunteer rinks
+// with signed agreements for 2025/26, the newest list posted on 2026-11-26;
+// they "may open, weather permitting" and are not guaranteed.
+const BARRIE = {
+  name: 'City of Barrie — Outdoor Rinks',
+  url: 'https://www.barrie.ca/rinks',
+  retrieved: '2026-11-26',
+};
+const BARRIE_PAGE = 'https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/';
+const barrieSrc = (slug, title) => ({ name: `City of Barrie — ${title}`, url: `${BARRIE_PAGE}${slug}`, retrieved: '2026-11-26' });
+
+const bnat = (title, slug, park, address, extra = {}) =>
+  rink({
+    city: 'Barrie',
+    name: title,
+    slug: slugify(park),
+    address,
+    q: parkQ(park, 'Barrie'),
+    source: barrieSrc(slug, title),
+    sources: [barrieSrc(slug, title), BARRIE],
+    kind: 'flooded',
+    hours_note: 'Weather dependent. City staff plow and flood Monday–Friday, 7:30 am–4 pm.',
+    notes: 'Natural outdoor rink, no refrigeration; relies on steady cold. Maintained by city staff.',
+    ...extra,
+  });
+
+const bvol = (park, address, q) =>
+  rink({
+    city: 'Barrie',
+    name: `${park} Rink`,
+    slug: slugify(park),
+    address,
+    q: q ?? parkQ(park, 'Barrie'),
+    source: BARRIE,
+    maintainer: 'volunteer',
+    hours_note: 'May open, weather permitting. Not guaranteed to operate.',
+    notes: 'Volunteer-maintained rink under a signed agreement with the city (2025/26 list). Condition varies with weather, terrain and volunteers.',
+  });
+
+const BARRIE_RINKS = [
+  rink({
+    city: 'Barrie',
+    slug: 'circle-at-the-centre',
+    name: 'Circle at the Centre Ice Rink',
+    address: '70 Collier Street',
+    q: 'Barrie City Hall, Barrie, Ontario',
+    source: barrieSrc('circle-centre-ice-rink', 'Circle at the Centre Ice Rink'),
+    sources: [barrieSrc('circle-centre-ice-rink', 'Circle at the Centre Ice Rink'), BARRIE],
+    kind: 'refrigerated',
+    pickup: false,
+    restrooms: true,
+    skate_rental: true,
+    hours_note: '10 am–10 pm daily, weather permitting; cleared by staff each morning.',
+    notes: 'Artificial (chiller) rink at City Hall, maintained by city staff. Pleasure skating only, no hockey. Parking and washrooms; no change rooms. Skate rental CA$15 adult / CA$10 child for two hours; sharpening CA$10.',
+  }),
+  rink({
+    city: 'Barrie',
+    slug: 'will-dwyer-park',
+    name: 'Will Dwyer Park Community Ice Rink',
+    address: '95 Lakeshore Drive',
+    q: '95 Lakeshore Drive, Barrie, Ontario',
+    source: barrieSrc('will-dwyer-park-community-ice-rink', 'Will Dwyer Park Community Ice Rink'),
+    sources: [barrieSrc('will-dwyer-park-community-ice-rink', 'Will Dwyer Park Community Ice Rink'), BARRIE],
+    kind: 'refrigerated',
+    pickup: true,
+    restrooms: true,
+    hours_note: 'Open for hockey 10 am–10 pm daily, weather permitting; cleared by staff each morning.',
+    notes: 'Artificial (chiller) rink for shinny hockey only; a basketball court in summer. No staff on site, so shovels are left for users. Heated washrooms in the Centennial Park building.',
+  }),
+  bnat('Ferndale Park Ice Rink', 'ferndale-park-ice-rink', 'Ferndale Park', '150 Ferndale Drive South'),
+  rink({
+    city: 'Barrie',
+    slug: 'heritage-park-pond',
+    name: 'Heritage Park Pond Rink',
+    address: '5 Simcoe Street',
+    q: 'Heritage Park, Barrie, Ontario',
+    source: barrieSrc('heritage-park-pond-rink', 'Heritage Park Pond Rink'),
+    sources: [barrieSrc('heritage-park-pond-rink', 'Heritage Park Pond Rink'), BARRIE],
+    kind: 'natural',
+    pickup: false,
+    hours_note: 'Hours depend on the weather and change without notice.',
+    notes: 'Natural rink at Heritage Park, maintained by Parks and Forestry Operations. Pleasure skating only, no hockey. Parking on site.',
+  }),
+  bnat('Holly Community Park Ice Rink', 'holly-community-park-ice-rink', 'Holly Community Park', '207 Emms Drive', { q: '207 Emms Drive, Barrie, Ontario' }),
+  bnat('Lampman Lane Park Ice Rink', 'lampman-lane-park-ice-rink', 'Lampman Lane Park', '59 Lampman Lane', { q: '59 Lampman Lane, Barrie, Ontario' }),
+  bnat('Redpath Park Ice Rink', 'redpath-park-ice-rink', 'Redpath Park', '70 Carlton Road', {
+    size_ft: { length: 164, width: 49 },
+    notes: 'Natural outdoor rink, 50 m by 15 m, no refrigeration; relies on steady cold. Maintained by city Parks staff.',
+  }),
+  bnat('Shear Park Ice Rink', 'shear-park-ice-rink', 'Shear Park', '21 Holgate Street', { q: '21 Holgate Street, Barrie, Ontario' }),
+  bvol('Bayshore Park', '296 Pine Drive', "296 Pine Drive, Barrie, Ontario"),
+  bvol('Bear Creek Park', '25 Bear Creek Drive'),
+  bvol('Coronation Park', '38 Coronation Parkway'),
+  bvol('Dunsmore Park', '165 Dunsmore Lane'),
+  bvol('Greenfield Park', '11 Greenfield Avenue'),
+  bvol('Loyalist Park', '40 Loyalist Court', "40 Loyalist Court, Barrie, Ontario"),
+  bvol('Queen’s Park', '55 Ross Street', "55 Ross Street, Barrie, Ontario"),
+  bvol('Sandringham Park', '101 Sandringham Drive'),
+  bvol('Shalom Park', '50 Shalom Way'),
+  bvol('Stollar Park', '245 Livingstone Street East'),
+  bvol('Tollendale Woods Park', '40 Royal Oak Drive', "40 Royal Oak Drive, Barrie, Ontario"),
+  bvol('Veteran’s Woods Park', '411 Veteran’s Drive', 'Veterans Woods Park, Barrie, Ontario'),
+];
+
+// Kingston. The Outdoor Rinks Map and Status page carries its list in an
+// embedded city map (layer "City of Kingston Outdoor Rinks", last edited
+// 2026-03-21); names, addresses, hours and facilities come from it. The
+// Arenas and Rinks page says the ice is built up over cold days and flooded,
+// except at Springer Market Square, which is refrigerated. Community rinks are
+// run by volunteers on city land, and the city puts up their boards.
+const KINGSTON_MAP = {
+  name: 'City of Kingston — Outdoor Rinks Map and Status',
+  url: 'https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/',
+  retrieved: '2026-11-26',
+};
+const KINGSTON_ARENAS = {
+  name: 'City of Kingston — Arenas and Rinks',
+  url: 'https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/',
+  retrieved: '2026-11-26',
+};
+const KINGSTON_SQUARE = {
+  name: 'City of Kingston — Skating in the Square',
+  url: 'https://www.cityofkingston.ca/activities-and-recreation/skating/skating-in-the-square/',
+  retrieved: '2026-11-26',
+};
+
+const kgBase = (name) => name.replace(/ (Community )?Outdoor Rink$/, '');
+const kg = (name, address, { staffed, community, park } = {}) =>
+  rink({
+    city: 'Kingston',
+    name,
+    slug: slugify(kgBase(name)),
+    address,
+    q: parkQ(park ?? kgBase(name), 'Kingston'),
+    source: KINGSTON_MAP,
+    sources: [KINGSTON_MAP, KINGSTON_ARENAS],
+    ...(community ? { maintainer: 'volunteer' } : { kind: 'flooded' }),
+    restrooms: Boolean(staffed),
+    hours_note: '7 am–9 pm in season. No set opening date; depends on a run of very cold days.',
+    notes: community
+      ? 'A community rink on city land run by volunteers, who prepare and keep the ice; the city puts up the boards. No change room or washroom.'
+      : staffed
+        ? 'City-operated and staffed, with a change room and washroom.'
+        : 'City-operated, unstaffed; no change room or washroom.',
+  });
+
+const KINGSTON_RINKS = [
+  rink({
+    city: 'Kingston',
+    slug: 'springer-market-square',
+    name: 'Springer Market Square Rink',
+    address: 'King St East (City Hall)',
+    q: 'Springer Market Square, Kingston, Ontario',
+    source: KINGSTON_SQUARE,
+    sources: [KINGSTON_SQUARE, KINGSTON_ARENAS, KINGSTON_MAP],
+    kind: 'refrigerated',
+    cost: 'free',
+    restrooms: true,
+    hours_note: 'Daily 8 am–10 pm in season; opens earlier than the other rinks because it is refrigerated.',
+    notes: 'Free skating at City Hall, monitored by arena operators. Accessible washrooms in the lower Market Wing of City Hall; the rink page says there are no changing rooms.',
+  }),
+  kg('Polson Park Outdoor Rink', '153 Robert Wallace Dr', { staffed: true }),
+  kg('Woodbine Park Outdoor Rink', '1180 Woodbine Rd', { staffed: true }),
+  kg('McBurney Park Outdoor Rink', '151 Ordnance St', { staffed: true }),
+  kg('Victoria Park Outdoor Rink', '487 Brock St', { staffed: true }),
+  kg('City Park Outdoor Rink', '33 Bagot St', { staffed: true }),
+  kg('Cataraqui Woods Park Outdoor Rink', '805 Cataraqui Woods Dr'),
+  kg('O’Connor Park Outdoor Rink', '268 Old Quarry Rd'),
+  kg('Shannon’s Corners Park Outdoor Rink', '2400 Perth Rd', { park: '2400 Perth Road' }),
+  kg('Henderson Park Outdoor Rink', '800 Henderson Dr'),
+  kg('Third Avenue Park Outdoor Rink', '131 Third Ave'),
+  kg('Markers Acres Park Outdoor Rink', '201 Conacher Dr'),
+  kg('Kingston East Community Centre Outdoor Rink', '779 Grenadier Dr.', { park: 'Kingston East Community Centre' }),
+  kg('Hemlock Downs Park Outdoor Rink', '550 Aragon Rd', { community: true, park: '550 Aragon Road' }),
+  kg('Molly McGlynn Park Outdoor Rink', '300 Rose Abbey Dr', { community: true }),
+  kg('Pierson Community Outdoor Rink', '1630 Joyceville Rd', { community: true, park: '1630 Joyceville Road' }),
+  kg('John Brewer Community Outdoor Rink', '3513 Brewers Mills Rd', { community: true, park: '3513 Brewers Mills Road' }),
+];
+
 // Known, sourced and not placed.
 const PARKED = [
   {
@@ -832,6 +1222,7 @@ export const region = {
   country: 'CA',
   timezone: 'America/Toronto',
   records: [...TORONTO_RINKS, ...OTTAWA_RINKS, ...MISSISSAUGA_RINKS, ...BRAMPTON_RINKS, ...HAMILTON_RINKS, ...LONDON_RINKS,
-    ...MARKHAM_RINKS, ...VAUGHAN_RINKS, ...KITCHENER_RINKS, ...WATERLOO_RINKS, ...CAMBRIDGE_RINKS, ...GUELPH_RINKS],
+    ...MARKHAM_RINKS, ...VAUGHAN_RINKS, ...KITCHENER_RINKS, ...WATERLOO_RINKS, ...CAMBRIDGE_RINKS, ...GUELPH_RINKS,
+    ...WINDSOR_RINKS, ...OAKVILLE_RINKS, ...BURLINGTON_RINKS, ...RICHMOND_HILL_RINKS, ...BARRIE_RINKS, ...KINGSTON_RINKS],
   pending: PARKED,
 };

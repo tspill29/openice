@@ -2,10 +2,10 @@
   "summary": {
     "places": 567,
     "done": 204,
-    "partial": 196,
+    "partial": 202,
     "closed": 123,
-    "todo": 44,
-    "rinks": 1455
+    "todo": 38,
+    "rinks": 1509
   },
   "targets": [
     {
@@ -3244,49 +3244,49 @@
       "key": "ON/Windsor",
       "region": "ON",
       "place": "Windsor",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 2,
+      "status": "partial",
+      "note": "Both city rinks on citywindsor.ca/residents/recreation/Skating are in: Lanspeary Lions (1250 Langlois Ave.) and the refrigerated City Hall Square rink (read 2026-11-26). Charles Clark Square closed for good in 2022. Missing: nothing listed, but no page says how the Lanspeary ice is made or whether either rink has boards or allows shinny."
     },
     {
       "key": "ON/Oakville",
       "region": "ON",
       "place": "Oakville",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 12,
+      "status": "partial",
+      "note": "The two refrigerated rinks (Trafalgar Park, Wallace Park) and 10 of the 12 town-maintained unrefrigerated rinks on oakville.ca Outdoor Ice Rinks are in (read 2026-11-26, still showing last season closed). George Savage Park and Old Abbey Lane Park are parked in data/rinks/_pending.json: neither park is in OpenStreetMap by name and both addresses come back as the whole street. Resident-run neighbourhood rinks are not listed by the town. Boards and price are unstated for the neighbourhood rinks."
     },
     {
       "key": "ON/Burlington",
       "region": "ON",
       "place": "Burlington",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "The Rotary Centennial Pond is in (burlington.ca skating page and facility page, read 2026-11-26). Missing: the Cogeco Neighbourhood Rink Program volunteer rinks. The city installs boards and liners for them in city parks but publishes no names or locations; 2027 applications close Dec. 1, 2026. The pond page never says whether the ice is refrigerated."
     },
     {
       "key": "ON/Richmond Hill",
       "region": "ON",
       "place": "Richmond Hill",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 4,
+      "status": "partial",
+      "note": "All four sites on richmondhill.ca Outdoor Skating are in (Richmond Green skate trail, Bayview Hill rink, Mill Pond, Lake Wilcox), read 2026-11-26 while the page still showed the 2025-26 season. Older city news releases mention rinks at Rouge Crest, Crosby and Town parks; the current page does not list them, so they were not added. The page does not say how the trail and Bayview Hill ice is made."
     },
     {
       "key": "ON/Barrie",
       "region": "ON",
       "place": "Barrie",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 19,
+      "status": "partial",
+      "note": "All eight city rinks on barrie.ca/rinks and 11 of its 12 volunteer rinks are in (read 2026-11-26). The volunteer list is the 2025/26 one, as the 2026/27 agreements were not yet posted; refresh it when they are. Veteran’s Woods Park is parked in data/rinks/_pending.json: not in OpenStreetMap by name, and 411 Veteran’s Drive comes back as the whole street. No page says which rinks have boards."
     },
     {
       "key": "ON/Kingston",
       "region": "ON",
       "place": "Kingston",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 16,
+      "status": "partial",
+      "note": "Springer Market Square and 15 of the 16 other rinks are in, from the city map embedded on cityofkingston.ca Outdoor Rinks Map and Status (layer last edited 2026-03-21) and the Arenas and Rinks page (read 2026-11-26). John Brewer Community Outdoor Rink (3513 Brewers Mills Rd) is parked in data/rinks/_pending.json: the address does not geocode. Boards: only the community rinks are said to get them (from the city), and their size is not given. Hockey or pleasure use is unstated everywhere."
     },
     {
       "key": "ON/Greater Sudbury",
