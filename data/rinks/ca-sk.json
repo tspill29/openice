@@ -1,6 +1,106 @@
 {
   "rinks": [
     {
+      "id": "ca-sk-estevan-rusty-duce",
+      "name": "Rusty Duce Outdoor Rink",
+      "kind": "unknown",
+      "lat": 49.14851,
+      "lon": -103.00144,
+      "address": "Nicholson Rd",
+      "city": "Estevan",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://estevan.ca/2018/02/19/rusty-duce-outdoor-rink/",
+      "notes": "Maintained by the Lions Club and its volunteers with support from city staff; heated building and washrooms on site. The city’s page is dated 2018 and gives no hours. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of Estevan — Rusty Duce Outdoor Rink",
+          "url": "https://estevan.ca/2018/02/19/rusty-duce-outdoor-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-humboldt-st-dominic",
+      "name": "St. Dominic School Outdoor Rink",
+      "kind": "natural",
+      "lat": 52.1931,
+      "lon": -105.12129,
+      "address": "100 block of 6th St",
+      "city": "Humboldt",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "306-682-2597",
+      "url": "https://humboldt.ca/parks-and-trails/",
+      "notes": "The city’s one outdoor rink: natural ice, open seasonally as conditions allow, with lights and a small shelter for lacing skates. Not supervised. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of Humboldt — Parks, Trails & Outdoor Activities",
+          "url": "https://humboldt.ca/parks-and-trails/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-martensville-sports-centre",
+      "name": "Martensville Sports Centre Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.28834,
+      "lon": -106.68243,
+      "address": "555 Main St",
+      "city": "Martensville",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Open 24 hours in season unless closed for a rental, maintenance or weather. Warm-up shack 8 am–11 pm. Skating only, no sticks or pucks: Wed 5–8 pm, Sat 2–5 pm.",
+      "maintainer": "city",
+      "url": "https://www.martensville.ca/parks-recreation/outdoor-recreation-facilities/outdoor-skating-rinks/",
+      "notes": "Beside the Martensville Sports Centre. Sticks and pucks are allowed outside the skating-only times.",
+      "sources": [
+        {
+          "name": "City of Martensville — Outdoor Skating Rinks",
+          "url": "https://www.martensville.ca/parks-recreation/outdoor-recreation-facilities/outdoor-skating-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-sk-moose-jaw-kinsmen-east-end-park",
       "name": "Kinsmen East End Park Outdoor Rink",
       "kind": "flooded",
@@ -162,6 +262,142 @@
         {
           "name": "City of Moose Jaw — Outdoor Rink Renewal Plan 2026 (pdf)",
           "url": "https://moosejaw.ca/wp-content/uploads/2026/01/2026-Outdoor-Rink-Renewal-Program.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-north-battleford-connaught",
+      "name": "Connaught Community School Outdoor Rink",
+      "kind": "flooded",
+      "lat": 52.76988,
+      "lon": -108.288,
+      "address": "8th Ave & 108th St",
+      "city": "North Battleford",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "pickup": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "306-445-1700",
+      "url": "https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/",
+      "notes": "Flooded and scraped daily by the city, weather permitting; used for skating, hockey and broomball. Lit for night play. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of North Battleford — Outdoor Rinks",
+          "url": "https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-north-battleford-killdeer-park",
+      "name": "Killdeer Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 52.79684,
+      "lon": -108.30735,
+      "address": "Killdeer Dr & Blue Jay Crescent",
+      "city": "North Battleford",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": false,
+      "pickup": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "306-445-1700",
+      "url": "https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/",
+      "notes": "Flooded and scraped daily by the city, weather permitting; used for skating, hockey and broomball. No lights. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of North Battleford — Outdoor Rinks",
+          "url": "https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-north-battleford-senator-jenny-spyglass",
+      "name": "Senator Jenny Spyglass Outdoor Arena",
+      "kind": "flooded",
+      "lat": 52.78638,
+      "lon": -108.29251,
+      "address": "Next to the Access Communications Centre, 1902 104th St",
+      "city": "North Battleford",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "pickup": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "306-445-1700",
+      "url": "https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/",
+      "notes": "Flooded and scraped daily by the city, weather permitting; used for skating, hockey and broomball. Lit for night play. Placed at the Access Communications Centre, which the rink is next to.",
+      "sources": [
+        {
+          "name": "City of North Battleford — Outdoor Rinks",
+          "url": "https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-north-battleford-st-marys",
+      "name": "St. Mary’s School Outdoor Rink",
+      "kind": "flooded",
+      "lat": 52.77701,
+      "lon": -108.28333,
+      "address": "14th Ave & 111th St",
+      "city": "North Battleford",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "pickup": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "phone": "306-445-1700",
+      "url": "https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/",
+      "notes": "Flooded and scraped daily by the city, weather permitting; used for skating, hockey and broomball. Lit for night play. Placed at the school; the city does not say where on the grounds the ice is.",
+      "sources": [
+        {
+          "name": "City of North Battleford — Outdoor Rinks",
+          "url": "https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/",
           "retrieved": "2026-11-25"
         },
         {
@@ -3437,6 +3673,145 @@
         {
           "name": "City of Saskatoon — Outdoor Rinks",
           "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-warman-fire-hall",
+      "name": "Fire Hall Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.32412,
+      "lon": -106.58045,
+      "address": "4th St W",
+      "city": "Warman",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "full",
+      "nets": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://warman.ca/557/Outdoor-Skating-Areas",
+      "notes": "Next to the Fire Hall on 4th Street West, with arena boards and hockey nets. Unsupervised. Placed at the fire hall.",
+      "sources": [
+        {
+          "name": "City of Warman — Outdoor Skating & Shinny Areas",
+          "url": "https://warman.ca/557/Outdoor-Skating-Areas",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-warman-lions-park",
+      "name": "Lion’s Park Skating Area",
+      "kind": "unknown",
+      "lat": 52.32094,
+      "lon": -106.56884,
+      "address": "9th Ave N",
+      "city": "Warman",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "boards": "unknown",
+      "nets": false,
+      "pickup": false,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://warman.ca/557/Outdoor-Skating-Areas",
+      "notes": "Near the spray park; no hockey nets, as it is meant for public skating only. Unsupervised. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of Warman — Outdoor Skating & Shinny Areas",
+          "url": "https://warman.ca/557/Outdoor-Skating-Areas",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-warman-prairie-oasis-park",
+      "name": "Prairie Oasis Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 52.31415,
+      "lon": -106.58584,
+      "city": "Warman",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "size_ft": {
+        "length": 175,
+        "width": 75
+      },
+      "boards": "unknown",
+      "nets": true,
+      "warming_house": true,
+      "pickup": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://warman.ca/557/Outdoor-Skating-Areas",
+      "notes": "The city’s largest outdoor sheet, with a warm-up shack and its own Zamboni to clear the ice. Hockey nets are put out for shinny. Unsupervised. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of Warman — Outdoor Skating & Shinny Areas",
+          "url": "https://warman.ca/557/Outdoor-Skating-Areas",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-sk-weyburn-jubilee-park",
+      "name": "Jubilee Park Rink",
+      "kind": "unknown",
+      "lat": 49.6702,
+      "lon": -103.84365,
+      "address": "583 13th St NE",
+      "city": "Weyburn",
+      "region": "SK",
+      "country": "CA",
+      "timezone": "America/Regina",
+      "sheets": 1,
+      "size_ft": {
+        "length": 200,
+        "width": 85
+      },
+      "boards": "full",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Mid-December to mid-February. Public skating 10 am–3 pm; open ice with sticks and pucks 3–10 pm. The 2026-27 schedule was still to be announced.",
+      "maintainer": "city",
+      "url": "https://weyburn.ca/arenas/",
+      "notes": "A multi-use concrete pad with dasher boards and benches, run by the Parks and Leisure Department. The Credit Union Spark Centre has change rooms with access to the rink in winter. The map pin is the middle of Jubilee Park; the city does not say where in it the rink is.",
+      "sources": [
+        {
+          "name": "City of Weyburn — Arenas",
+          "url": "https://weyburn.ca/arenas/",
           "retrieved": "2026-11-25"
         },
         {

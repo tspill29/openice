@@ -9241,6 +9241,42 @@
       "source": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures"
     },
     {
+      "id": "ca-sk-estevan-rusty-duce",
+      "name": "Rusty Duce Outdoor Rink",
+      "region": "SK",
+      "city": "Estevan",
+      "kind": "unknown",
+      "maintainer": "volunteer",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://estevan.ca/2018/02/19/rusty-duce-outdoor-rink/"
+    },
+    {
+      "id": "ca-sk-humboldt-st-dominic",
+      "name": "St. Dominic School Outdoor Rink",
+      "region": "SK",
+      "city": "Humboldt",
+      "kind": "natural",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://humboldt.ca/parks-and-trails/"
+    },
+    {
+      "id": "ca-sk-martensville-sports-centre",
+      "name": "Martensville Sports Centre Outdoor Rink",
+      "region": "SK",
+      "city": "Martensville",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.martensville.ca/parks-recreation/outdoor-recreation-facilities/outdoor-skating-rinks/"
+    },
+    {
       "id": "ca-sk-moose-jaw-kinsmen-east-end-park",
       "name": "Kinsmen East End Park Outdoor Rink",
       "region": "SK",
@@ -9287,6 +9323,54 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/"
+    },
+    {
+      "id": "ca-sk-north-battleford-connaught",
+      "name": "Connaught Community School Outdoor Rink",
+      "region": "SK",
+      "city": "North Battleford",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Closed for the season\".",
+      "source": "https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/"
+    },
+    {
+      "id": "ca-sk-north-battleford-killdeer-park",
+      "name": "Killdeer Park Outdoor Rink",
+      "region": "SK",
+      "city": "North Battleford",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Closed for the season\".",
+      "source": "https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/"
+    },
+    {
+      "id": "ca-sk-north-battleford-senator-jenny-spyglass",
+      "name": "Senator Jenny Spyglass Outdoor Arena",
+      "region": "SK",
+      "city": "North Battleford",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Closed for the season\".",
+      "source": "https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/"
+    },
+    {
+      "id": "ca-sk-north-battleford-st-marys",
+      "name": "St. Mary’s School Outdoor Rink",
+      "region": "SK",
+      "city": "North Battleford",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Closed for the season\".",
+      "source": "https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/"
     },
     {
       "id": "ca-sk-regina-assiniboine-park",
@@ -10391,6 +10475,54 @@
       "verdict": "yes",
       "why": "Operator page says \"Ice Report\".",
       "source": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks"
+    },
+    {
+      "id": "ca-sk-warman-fire-hall",
+      "name": "Fire Hall Outdoor Rink",
+      "region": "SK",
+      "city": "Warman",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://warman.ca/557/Outdoor-Skating-Areas"
+    },
+    {
+      "id": "ca-sk-warman-lions-park",
+      "name": "Lion’s Park Skating Area",
+      "region": "SK",
+      "city": "Warman",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://warman.ca/557/Outdoor-Skating-Areas"
+    },
+    {
+      "id": "ca-sk-warman-prairie-oasis-park",
+      "name": "Prairie Oasis Park Outdoor Rink",
+      "region": "SK",
+      "city": "Warman",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://warman.ca/557/Outdoor-Skating-Areas"
+    },
+    {
+      "id": "ca-sk-weyburn-jubilee-park",
+      "name": "Jubilee Park Rink",
+      "region": "SK",
+      "city": "Weyburn",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://weyburn.ca/arenas/"
     },
     {
       "id": "ca-sk-yorkton-patrick-park-pathway",

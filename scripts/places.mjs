@@ -695,6 +695,12 @@ export const PARTIAL = {
     'No rink added. The city’s Outdoor Rinks & Crokicurl page (swiftcurrent.ca/divisions/community-services/recreation/recreational-facilities/outdoor-rinks) and its /i-want-to/find/outdoor-rinks copy both answered 403 on 2026-11-25, so nothing was read. Search listings name Highland, Sheldon Kennedy, Westside, North Hill, Southside and John A. Dyer, with schedules as city PDFs; read those in a browser.',
   'SK/Yorkton':
     'Weinmaster Park and the Patrick Park pathway are in. Heritage Heights, Knights of Columbus, Silver Heights and Ukrainian Pioneer parks are sourced and parked in data/rinks/_pending.json (not in OpenStreetMap by name; the city gives only a street). Boards are unknown: the How page mentions rink boards in general. No price given. Checked 2026-11-25.',
+  'SK/North Battleford':
+    'Connaught, Killdeer Park, St. Mary’s and the Senator Jenny Spyglass Outdoor Arena are in, from the city’s Outdoor Rinks page. Fairview Heights and Riverview are sourced and parked in data/rinks/_pending.json (the city gives only intersections). No boards or price given. Checked 2026-11-25.',
+  'SK/Estevan':
+    'Rusty Duce is in, from the city’s 2018 rink page. Westview (First Street) is sourced and parked in data/rinks/_pending.json (not in OpenStreetMap by name), and whether it runs this season is unconfirmed. Missing: the Kin Hillside rink, which has no city page; local news (sasktoday.ca, which refused the read) is the only mention found. No hours, boards or price. Checked 2026-11-25.',
+  'SK/Humboldt':
+    'St. Dominic School is in, from the city’s Parks, Trails & Outdoor Activities page. The page says a new outdoor rink at Centennial Park, near the skateboard park, is being built; add it when the city lists it as open. Checked 2026-11-25.',
   'NS/Halifax':
     'The Emera Oval is in. Missing: the volunteer rinks. The city’s Outdoor Community Rink Program page took 2026 applications until Oct. 11, 2026 and lists no rinks, and neither does its 2026 handbook; add them if a list is posted. The city no longer tests lake ice and asks residents to stay off frozen lakes, so no lakes were added. Boards unknown. Checked 2026-11-25.',
   'NS/Antigonish':

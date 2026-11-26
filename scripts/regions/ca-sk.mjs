@@ -494,6 +494,154 @@ const YORKTON_RINKS = [
   }),
 ];
 
+// ---------------------------------------------------------------------------
+// Second batch, 2026-11-25: North Battleford, Warman, Martensville, Estevan, Weyburn
+// and Humboldt, each from the city's own page read that day.
+const NB = src('City of North Battleford — Outdoor Rinks', 'https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/');
+const WARMAN = src('City of Warman — Outdoor Skating & Shinny Areas', 'https://warman.ca/557/Outdoor-Skating-Areas');
+const MARTENSVILLE = src('City of Martensville — Outdoor Skating Rinks', 'https://www.martensville.ca/parks-recreation/outdoor-recreation-facilities/outdoor-skating-rinks/');
+const ESTEVAN_RUSTY = src('City of Estevan — Rusty Duce Outdoor Rink', 'https://estevan.ca/2018/02/19/rusty-duce-outdoor-rink/');
+const ESTEVAN_WESTVIEW = src('City of Estevan — Westview Outdoor Rink', 'https://estevan.ca/2018/02/19/westview-outdoor-rink/');
+const WEYBURN = src('City of Weyburn — Arenas', 'https://weyburn.ca/arenas/');
+const HUMBOLDT = src('City of Humboldt — Parks, Trails & Outdoor Activities', 'https://humboldt.ca/parks-and-trails/');
+
+// North Battleford: six rinks, "flooded and scraped daily" weather permitting, and
+// suitable for skating, hockey and broomball. The city gives intersections, not
+// addresses, and says nothing about boards or price.
+function nb(slug, name, at, q, lit, extra = '') {
+  return rink({
+    city: 'North Battleford',
+    slug,
+    name,
+    address: at,
+    q,
+    sources: [NB],
+    kind: 'flooded',
+    pickup: true,
+    lights: lit,
+    phone: '306-445-1700',
+    notes: `Flooded and scraped daily by the city, weather permitting; used for skating, hockey and broomball. ${lit ? 'Lit for night play.' : 'No lights.'}${extra}`,
+  });
+}
+
+const NORTH_BATTLEFORD_RINKS = [
+  nb('connaught', 'Connaught Community School Outdoor Rink', '8th Ave & 108th St', 'Connaught School, North Battleford, Saskatchewan', true, ` ${AT_SCHOOL}`),
+  nb('fairview-heights', 'Fairview Heights Outdoor Rink', 'Ross Crescent & Clements Dr', 'Ross Crescent & Clements Drive, North Battleford, Saskatchewan', false),
+  nb('killdeer-park', 'Killdeer Park Outdoor Rink', 'Killdeer Dr & Blue Jay Crescent', 'Killdeer Park, North Battleford, Saskatchewan', false, ` ${MIDDLE}`),
+  nb('riverview', 'Riverview Outdoor Rink', '7th Ave & 100th St', '7th Avenue & 100th Street, North Battleford, Saskatchewan', false),
+  nb('senator-jenny-spyglass', 'Senator Jenny Spyglass Outdoor Arena', 'Next to the Access Communications Centre, 1902 104th St', 'Access Communications Centre, North Battleford, Saskatchewan', true, ' Placed at the Access Communications Centre, which the rink is next to.'),
+  nb('st-marys', 'St. Mary’s School Outdoor Rink', '14th Ave & 111th St', 'St. Mary School, North Battleford, Saskatchewan', true, ` ${AT_SCHOOL}`),
+];
+
+const WARMAN_RINKS = [
+  rink({
+    city: 'Warman',
+    slug: 'prairie-oasis-park',
+    name: 'Prairie Oasis Park Outdoor Rink',
+    q: 'Prairie Oasis Park, Warman, Saskatchewan',
+    sources: [WARMAN],
+    nets: true,
+    pickup: true,
+    warming_house: true,
+    size_ft: { length: 175, width: 75 },
+    notes: `The city’s largest outdoor sheet, with a warm-up shack and its own Zamboni to clear the ice. Hockey nets are put out for shinny. Unsupervised. ${MIDDLE}`,
+  }),
+  rink({
+    city: 'Warman',
+    slug: 'fire-hall',
+    name: 'Fire Hall Outdoor Rink',
+    address: '4th St W',
+    q: 'Warman Fire Hall, Warman, Saskatchewan',
+    sources: [WARMAN],
+    boards: 'full',
+    nets: true,
+    notes: 'Next to the Fire Hall on 4th Street West, with arena boards and hockey nets. Unsupervised. Placed at the fire hall.',
+  }),
+  rink({
+    city: 'Warman',
+    slug: 'lions-park',
+    name: 'Lion’s Park Skating Area',
+    address: '9th Ave N',
+    q: 'Lions Park, Warman, Saskatchewan',
+    sources: [WARMAN],
+    nets: false,
+    pickup: false,
+    notes: `Near the spray park; no hockey nets, as it is meant for public skating only. Unsupervised. ${MIDDLE}`,
+  }),
+];
+
+const MARTENSVILLE_RINKS = [
+  rink({
+    city: 'Martensville',
+    slug: 'sports-centre',
+    name: 'Martensville Sports Centre Outdoor Rink',
+    address: '555 Main St',
+    q: 'Martensville Sports Centre, Martensville, Saskatchewan',
+    sources: [MARTENSVILLE],
+    pickup: true,
+    warming_house: true,
+    hours_note: 'Open 24 hours in season unless closed for a rental, maintenance or weather. Warm-up shack 8 am–11 pm. Skating only, no sticks or pucks: Wed 5–8 pm, Sat 2–5 pm.',
+    notes: 'Beside the Martensville Sports Centre. Sticks and pucks are allowed outside the skating-only times.',
+  }),
+];
+
+const ESTEVAN_RINKS = [
+  rink({
+    city: 'Estevan',
+    slug: 'rusty-duce',
+    name: 'Rusty Duce Outdoor Rink',
+    address: 'Nicholson Rd',
+    q: 'Rusty Duce Memorial Park, Estevan, Saskatchewan',
+    sources: [ESTEVAN_RUSTY],
+    maintainer: 'volunteer',
+    warming_house: true,
+    notes: `Maintained by the Lions Club and its volunteers with support from city staff; heated building and washrooms on site. The city’s page is dated 2018 and gives no hours. ${MIDDLE}`,
+  }),
+  rink({
+    city: 'Estevan',
+    slug: 'westview',
+    name: 'Westview Outdoor Rink',
+    address: 'First St',
+    q: 'Westview Outdoor Rink, Estevan, Saskatchewan',
+    sources: [ESTEVAN_WESTVIEW],
+    maintainer: 'volunteer',
+    warming_house: true,
+    notes: 'Maintained by community volunteers with support from the city; warm-up building on site. The city’s page is dated 2018 and gives no hours; whether it runs this season was not confirmed.',
+  }),
+];
+
+const WEYBURN_RINKS = [
+  rink({
+    city: 'Weyburn',
+    slug: 'jubilee-park',
+    name: 'Jubilee Park Rink',
+    address: '583 13th St NE',
+    q: 'Jubilee Park, Weyburn, Saskatchewan',
+    sources: [WEYBURN],
+    boards: 'full',
+    pickup: true,
+    size_ft: { length: 200, width: 85 },
+    hours_note: 'Mid-December to mid-February. Public skating 10 am–3 pm; open ice with sticks and pucks 3–10 pm. The 2026-27 schedule was still to be announced.',
+    notes: 'A multi-use concrete pad with dasher boards and benches, run by the Parks and Leisure Department. The Credit Union Spark Centre has change rooms with access to the rink in winter. The map pin is the middle of Jubilee Park; the city does not say where in it the rink is.',
+  }),
+];
+
+const HUMBOLDT_RINKS = [
+  rink({
+    city: 'Humboldt',
+    slug: 'st-dominic',
+    name: 'St. Dominic School Outdoor Rink',
+    address: '100 block of 6th St',
+    q: 'St. Dominic School, Humboldt, Saskatchewan',
+    sources: [HUMBOLDT],
+    kind: 'natural',
+    lights: true,
+    warming_house: true,
+    phone: '306-682-2597',
+    notes: `The city’s one outdoor rink: natural ice, open seasonally as conditions allow, with lights and a small shelter for lacing skates. Not supervised. ${AT_SCHOOL}`,
+  }),
+];
+
 // Known, sourced and not placed.
 const WHOLE_STREET = 'The address comes back from OpenStreetMap as the whole street, and the venue is not there by name.';
 const NOT_FOUND = 'Not in OpenStreetMap under the name, and the block or intersection the city gives does not geocode.';
@@ -518,10 +666,16 @@ const BLOCKED = {
   'ca-sk-yorkton-knights-of-columbus-park': NOT_FOUND,
   'ca-sk-yorkton-silver-heights-park': NOT_FOUND,
   'ca-sk-yorkton-ukrainian-pioneer-park': NOT_FOUND,
+  'ca-sk-north-battleford-fairview-heights': 'The city gives only an intersection, which does not geocode; Clements Drive comes back as the whole street.',
+  'ca-sk-north-battleford-riverview': 'The city gives only an intersection, which does not geocode; Riverview comes back as the neighbourhood centre.',
+  'ca-sk-estevan-westview': 'The city gives only First Street; the rink is not in OpenStreetMap by name.',
   ...Object.fromEntries(PRINCE_ALBERT_RINKS.map((r) => [r.id, PA_NONE])),
 };
 
-const ALL = [...SASKATOON_RINKS, ...REGINA_RINKS, ...REGINA_SHINNY, ...PRINCE_ALBERT_RINKS, ...MOOSE_JAW_RINKS, ...YORKTON_RINKS];
+const ALL = [
+  ...SASKATOON_RINKS, ...REGINA_RINKS, ...REGINA_SHINNY, ...PRINCE_ALBERT_RINKS, ...MOOSE_JAW_RINKS, ...YORKTON_RINKS,
+  ...NORTH_BATTLEFORD_RINKS, ...WARMAN_RINKS, ...MARTENSVILLE_RINKS, ...ESTEVAN_RINKS, ...WEYBURN_RINKS, ...HUMBOLDT_RINKS,
+];
 
 export const region = {
   file: 'ca-sk',

@@ -4346,6 +4346,31 @@
       "blocked_on": "The ring is not in OpenStreetMap and the city gives no street address; \"Plaines d’Abraham\" is a point for the whole plateau."
     },
     {
+      "id": "ca-sk-estevan-westview",
+      "name": "Westview Outdoor Rink",
+      "address": "First St",
+      "city": "Estevan",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://estevan.ca/2018/02/19/westview-outdoor-rink/",
+      "sources": [
+        {
+          "name": "City of Estevan — Westview Outdoor Rink",
+          "url": "https://estevan.ca/2018/02/19/westview-outdoor-rink/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "warming_house": true,
+      "notes": "Maintained by community volunteers with support from the city; warm-up building on site. The city’s page is dated 2018 and gives no hours; whether it runs this season was not confirmed.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "The city gives only First Street; the rink is not in OpenStreetMap by name."
+    },
+    {
       "id": "ca-sk-moose-jaw-clark-gillies",
       "name": "Clark Gillies Outdoor Rink",
       "address": "Ross Cres and Oxford St E",
@@ -4638,6 +4663,60 @@
       "region": "SK",
       "country": "CA",
       "blocked_on": "The address comes back from OpenStreetMap as the whole street, and the venue is not there by name."
+    },
+    {
+      "id": "ca-sk-north-battleford-fairview-heights",
+      "name": "Fairview Heights Outdoor Rink",
+      "address": "Ross Crescent & Clements Dr",
+      "city": "North Battleford",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/",
+      "sources": [
+        {
+          "name": "City of North Battleford — Outdoor Rinks",
+          "url": "https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "lights": false,
+      "phone": "306-445-1700",
+      "notes": "Flooded and scraped daily by the city, weather permitting; used for skating, hockey and broomball. No lights.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "The city gives only an intersection, which does not geocode; Clements Drive comes back as the whole street."
+    },
+    {
+      "id": "ca-sk-north-battleford-riverview",
+      "name": "Riverview Outdoor Rink",
+      "address": "7th Ave & 100th St",
+      "city": "North Battleford",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/",
+      "sources": [
+        {
+          "name": "City of North Battleford — Outdoor Rinks",
+          "url": "https://www.cityofnb.ca/parks-recreation-culture/parks-trails-and-sports-fields/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "lights": false,
+      "phone": "306-445-1700",
+      "notes": "Flooded and scraped daily by the city, weather permitting; used for skating, hockey and broomball. No lights.",
+      "region": "SK",
+      "country": "CA",
+      "blocked_on": "The city gives only an intersection, which does not geocode; Riverview comes back as the neighbourhood centre."
     },
     {
       "id": "ca-sk-prince-albert-carlton-park",
