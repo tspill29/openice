@@ -5922,6 +5922,97 @@
       "blocked_on": "The town hall’s current address, 15 Mercedes Drive, comes back as a whole street, and OpenStreetMap still has the town hall at 39 Lowther Drive, its earlier address. The town says only \"Town Hall\" for the rink."
     },
     {
+      "id": "ca-qc-blainville-parc-dalencon",
+      "name": "Parc d’Alençon",
+      "address": "1330, rue d’Alençon",
+      "city": "Blainville",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://blainville.ca/carte-interactive/alencon",
+      "sources": [
+        {
+          "name": "Ville de Blainville — Carte interactive, Parc d’Alençon",
+          "url": "https://blainville.ca/carte-interactive/alencon",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Blainville — Arénas et patinoires",
+          "url": "https://blainville.ca/activites/installations-recreatives/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "A boarded rink. Park open 6 am-11:30 pm.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "\"1330, rue d’Alençon\" comes back as the whole street and the park is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-qc-drummondville-patinoire-frank-gougeon",
+      "name": "Patinoire Frank-Gougeon",
+      "address": "116, rue des Lilas",
+      "city": "Drummondville",
+      "kind": "unknown",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/patinoires-exterieures/",
+      "sources": [
+        {
+          "name": "Ville de Drummondville — Patinoires extérieures",
+          "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/patinoires-exterieures/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Drummondville — Carte des arénas, patinoires et sentiers (couche Patinoire extérieure)",
+          "url": "https://services2.arcgis.com/KA7KPpSUStuHLY6U/arcgis/rest/services/Patinoire_ext%C3%A9rieure_vue/FeatureServer/2",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "lights": true,
+      "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school holidays noon-5 pm and 6-9 pm.",
+      "notes": "A boarded rink, with a small second surface beside it. The city map lists a chalet.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "\"116, rue des Lilas\" is not in OpenStreetMap, nor is the street or a park of that name."
+    },
+    {
+      "id": "ca-qc-drummondville-patinoire-joly",
+      "name": "Patinoire Joly",
+      "address": "400, rue Joly",
+      "city": "Drummondville",
+      "kind": "unknown",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/patinoires-exterieures/",
+      "sources": [
+        {
+          "name": "Ville de Drummondville — Patinoires extérieures",
+          "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/patinoires-exterieures/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Drummondville — Carte des arénas, patinoires et sentiers (couche Patinoire extérieure)",
+          "url": "https://services2.arcgis.com/KA7KPpSUStuHLY6U/arcgis/rest/services/Patinoire_ext%C3%A9rieure_vue/FeatureServer/2",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "lights": true,
+      "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school holidays noon-5 pm and 6-9 pm.",
+      "notes": "A boarded rink, with a small second surface beside it. The city map lists a chalet.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "\"400, rue Joly\" comes back as the whole street and the rink is not in OpenStreetMap by name."
+    },
+    {
       "id": "ca-qc-levis-parc-de-la-prairie-du-centre-ville",
       "name": "Patinoire extérieure - Parc de la Prairie (du Centre-ville)",
       "address": "rue Arlette-Fortin",
@@ -6333,6 +6424,148 @@
       "region": "QC",
       "country": "CA",
       "blocked_on": "\"250, rue Bois-de-Boulogne\" comes back as the whole street and the park is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-qc-saint-hyacinthe-patinoire-multisports-bruno-gervais",
+      "name": "Patinoire multisports Bruno-Gervais",
+      "city": "Saint-Hyacinthe",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.st-hyacinthe.ca/loisirs-et-culture/installations-recreatives/patinoires",
+      "sources": [
+        {
+          "name": "Ville de Saint-Hyacinthe — Patinoires",
+          "url": "https://www.st-hyacinthe.ca/loisirs-et-culture/installations-recreatives/patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "A permanent multisport rink run by the Sainte-Rosalie neighbourhood recreation corporation, which gives the hours. The city gives no address.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives no address and the rink is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-qc-saint-hyacinthe-patinoire-multisports-david-savard",
+      "name": "Patinoire multisports David-Savard",
+      "city": "Saint-Hyacinthe",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.st-hyacinthe.ca/loisirs-et-culture/installations-recreatives/patinoires",
+      "sources": [
+        {
+          "name": "Ville de Saint-Hyacinthe — Patinoires",
+          "url": "https://www.st-hyacinthe.ca/loisirs-et-culture/installations-recreatives/patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "A permanent multisport rink run by the Bourg-Joli neighbourhood recreation corporation, which gives the hours. The city gives no address.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives no address and the rink is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-qc-saint-hyacinthe-patinoire-multisports-michel-archambault",
+      "name": "Patinoire multisports Michel-Archambault",
+      "city": "Saint-Hyacinthe",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.st-hyacinthe.ca/loisirs-et-culture/installations-recreatives/patinoires",
+      "sources": [
+        {
+          "name": "Ville de Saint-Hyacinthe — Patinoires",
+          "url": "https://www.st-hyacinthe.ca/loisirs-et-culture/installations-recreatives/patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "A permanent multisport rink run by the La Providence neighbourhood recreation corporation, which gives the hours. The city gives no address.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives no address and the rink is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-qc-saint-hyacinthe-patinoire-permanente-saint-joseph",
+      "name": "Patinoire permanente Saint-Joseph",
+      "city": "Saint-Hyacinthe",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.st-hyacinthe.ca/loisirs-et-culture/installations-recreatives/patinoires",
+      "sources": [
+        {
+          "name": "Ville de Saint-Hyacinthe — Patinoires",
+          "url": "https://www.st-hyacinthe.ca/loisirs-et-culture/installations-recreatives/patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "A permanent multisport rink run by the Saint-Joseph neighbourhood recreation corporation, which gives the hours. The city gives no address.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives no address and the rink is not in OpenStreetMap by name; the Saint-Joseph corporation’s office address is not said to be the rink."
+    },
+    {
+      "id": "ca-qc-saint-hyacinthe-patinoire-permanente-saint-thomas-daquin",
+      "name": "Patinoire permanente Saint-Thomas-d’Aquin",
+      "city": "Saint-Hyacinthe",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.st-hyacinthe.ca/loisirs-et-culture/installations-recreatives/patinoires",
+      "sources": [
+        {
+          "name": "Ville de Saint-Hyacinthe — Patinoires",
+          "url": "https://www.st-hyacinthe.ca/loisirs-et-culture/installations-recreatives/patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "A permanent multisport rink run by the Saint-Thomas-d’Aquin neighbourhood recreation corporation, which gives the hours. The city gives no address.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives no address and the rink is not in OpenStreetMap by name; the corporation’s office address is not said to be the rink."
+    },
+    {
+      "id": "ca-qc-saint-jerome-ecole-secondaire-des-studios",
+      "name": "École secondaire des Studios",
+      "city": "Saint-Jérôme",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://www.vsj.ca/installations-sportives/patinoires-exterieures/",
+      "sources": [
+        {
+          "name": "Ville de Saint-Jérôme — Patinoires extérieures",
+          "url": "https://www.vsj.ca/installations-sportives/patinoires-exterieures/",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "lights": true,
+      "pickup": true,
+      "warming_house": false,
+      "hours_note": "Used by the school Mon-Fri 8 am-5 pm.",
+      "notes": "A hockey rink. No attendant. The city gives no address.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives no address and the school is not in OpenStreetMap by name."
     },
     {
       "id": "ca-qc-terrebonne-patinoire-du-parc-gerome",

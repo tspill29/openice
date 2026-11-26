@@ -1343,6 +1343,380 @@ const REPENTIGNY = [
   rep('de la Seigneurie', 'BR', { hours: REP_LATE }),
 ];
 
+// ---------------------------------------------------------------------------
+// Drummondville. The outdoor rinks page sends skaters to the city's ArcGIS map
+// for the list; its layer gives each rink's type ("Patinoire (grande bande)",
+// a boarded rink), address, lights, chalet and hours. "PetiteSurface: Oui" is a
+// second, small surface beside the rink. The two refrigerated rinks and the two
+// ice trails have pages of their own. No price anywhere; nothing on how the
+// neighbourhood ice is made.
+const DRM_BASE = 'https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires';
+const DRM_EXT = src2('Ville de Drummondville — Patinoires extérieures', `${DRM_BASE}/patinoires-exterieures/`);
+const DRM_MAP = src2(
+  'Ville de Drummondville — Carte des arénas, patinoires et sentiers (couche Patinoire extérieure)',
+  'https://services2.arcgis.com/KA7KPpSUStuHLY6U/arcgis/rest/services/Patinoire_ext%C3%A9rieure_vue/FeatureServer/2',
+);
+const DRM_TRAILS = src2('Ville de Drummondville — Sentiers glacés', `${DRM_BASE}/sentiers-glaces/`);
+const DRM_STD = 'Mon-Fri 4-9 pm; Sat, Sun and school holidays noon-5 pm and 6-9 pm.';
+const DRM_COLD = 'Set periods of free skating and free hockey daily; parent-and-child hockey Sat and Sun mornings. Building open Mon-Fri noon-9 pm, Sat and Sun 9:30 am-9 pm.';
+function drm(name, address, { small = true, hours = DRM_STD, more, ...rest } = {}) {
+  return rink({
+    city: 'Drummondville',
+    name,
+    address,
+    sheets: small ? 2 : 1,
+    boards: 'full',
+    lights: true,
+    hours_note: hours,
+    url: DRM_EXT.url,
+    sources: [DRM_EXT, DRM_MAP],
+    notes: join(`A boarded rink${small ? ', with a small second surface beside it' : ''}. The city map lists a chalet.`, more),
+    ...rest,
+  });
+}
+const drmCold = (name, page, address, q, where) =>
+  rink({
+    city: 'Drummondville',
+    name,
+    address,
+    q,
+    kind: 'refrigerated',
+    pickup: true,
+    warming_house: true,
+    restrooms: true,
+    skate_rental: true,
+    hours_note: DRM_COLD,
+    url: `${DRM_BASE}/${page}/`,
+    sources: [src2(`Ville de Drummondville — ${name} (patinoire réfrigérée)`, `${DRM_BASE}/${page}/`)],
+    notes: `A refrigerated rink${where}. Skates, helmets with cages and skating aids are lent; helmets are compulsory during hockey.`,
+  });
+const drmTrail = (name, slug, address, q, hours, what) =>
+  rink({
+    city: 'Drummondville',
+    name,
+    slug,
+    address,
+    q,
+    boards: 'none',
+    lights: true,
+    warming_house: true,
+    restrooms: true,
+    pickup: false,
+    hours_note: hours,
+    url: DRM_TRAILS.url,
+    sources: [DRM_TRAILS, DRM_MAP],
+    notes: `${what} Free skating only. Skating aids lent.`,
+  });
+
+const DRUMMONDVILLE = [
+  drmCold('Patinoire de la Seigneurie', 'patinoire-de-la-seigneurie', '2500, rue de l’Intendant', "2500 rue de l'Intendant, Drummondville, Québec", ''),
+  drmCold('Patinoire Victor-Pepin', 'patinoire-victor-pepin', '269, rue Lindsay', undefined, ' downtown'),
+  drmTrail(
+    'Sentier glacé du parc de la Seigneurie',
+    'sentier-parc-de-la-seigneurie',
+    '2500, rue de l’Intendant',
+    "2500 rue de l'Intendant, Drummondville, Québec",
+    'Mon-Fri noon-9 pm; Sat and Sun 9:30 am-9 pm.',
+    'An ice trail of two connected loops, about 200 m (660 ft).',
+  ),
+  drmTrail(
+    'Sentier glacé du parc Bellevue',
+    'sentier-parc-bellevue',
+    '570, 101e Avenue',
+    undefined,
+    'Mon-Fri 4-9 pm; Sat and Sun noon-5 pm and 6-9 pm.',
+    'An ice trail of about 550 m (1,800 ft).',
+  ),
+  drm('Patinoire Guillemette', '1100, rue Victorin', {
+    small: false,
+    hours: 'Mon-Fri 3-9 pm (Tue from 4:15 pm); Sat, Sun and school holidays 10 am-9 pm.',
+    more: 'The map also shows a skating path.',
+  }),
+  drm('Patinoire Gérard-Perron', '138, rue St-Albert', { pickup: false, more: 'Boot hockey only (hockey bottine), per the city map.' }),
+  drm('Patinoire Jean-Gamelin', null, {
+    q: 'Parc Jean-Gamelin, Drummondville, Québec',
+    hours: 'Mon-Fri 5-9 pm; Sat, Sun and school holidays 10 am-9 pm.',
+    more: 'At the corner of rue Principale and rue Chantal.',
+  }),
+  drm('Patinoire Simard', '4755, rue Simard'),
+  drm('Patinoire St-Georges', '2343, rue Raphaël-Nolet', { more: 'The map also shows a skating path.' }),
+  drm('Patinoire Christ-Roi', '860, 112e Avenue'),
+  drm('Patinoire St-Jean-Baptiste', '114, 18e Avenue'),
+  drm('Patinoire Frank-Gougeon', '116, rue des Lilas'),
+  drm('Patinoire Michel-Houle', null, {
+    q: 'Parc Michel-Houle, Drummondville, Québec',
+    hours: 'Mon-Fri 4:15-9:15 pm; Sat and Sun 11 am-8 pm; school holidays noon-9 pm.',
+    more: 'At the corner of rue Michel-Houle and rue Tessier.',
+  }),
+  drm('Patinoire Boisbriand', '1080, rue Clair'),
+  drm('Patinoire des Bénévoles', '2750, boul. Mercure', { q: '2750 boulevard Mercure, Drummondville, Québec' }),
+  drm('Patinoire Joly', '400, rue Joly'),
+  drm('Patinoire Boivin', '2220, rue St-Denis'),
+  drm('Patinoire Jardin-des-Galeries', '1530, rue d’Athène', {
+    small: false,
+    q: 'Parc du Jardin-des-Galeries, Drummondville, Québec',
+    notes: 'A boarded rink. The city map lists no chalet.',
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Saint-Jérôme. The outdoor rinks page lists every site with what is on it
+// ("patinoire de hockey"), whether it has a pavillon and whether staff are
+// there, and says access is free and every rink is lit. The Bleu Blanc Bouge
+// rink is refrigerated and roofed, on a page of its own.
+const SJ = src2('Ville de Saint-Jérôme — Patinoires extérieures', 'https://www.vsj.ca/installations-sportives/patinoires-exterieures/');
+const SJ_BBB = src2('Ville de Saint-Jérôme — Patinoire Bleu Blanc Bouge', 'https://www.vsj.ca/installations-sportives/patinoire-bleu-blanc-bouge/');
+const SJ_PAV = 'Pavilion usually open Mon-Fri 5-10 pm, Sat and Sun 11 am-10 pm.';
+function sj(park, address, { pav, staff, school, hockey = 1, ring, q, more, ...rest } = {}) {
+  const what = ring ? `${hockey} hockey rinks and an ice ring` : hockey > 1 ? `${hockey} hockey rinks` : 'a hockey rink';
+  return rink({
+    city: 'Saint-Jérôme',
+    name: park,
+    address,
+    q: q ?? `${address}, Saint-Jérôme, Québec`,
+    sheets: hockey + (ring ? 1 : 0),
+    boards: 'full',
+    cost: 'free',
+    lights: true,
+    pickup: true,
+    warming_house: pav,
+    hours_note: join(school && `Used by the school Mon-Fri 8 am-${school}.`, pav && SJ_PAV) || undefined,
+    url: SJ.url,
+    sources: [SJ],
+    notes: join(`${what[0].toUpperCase()}${what.slice(1)}.`, staff ? 'Staffed.' : 'No attendant.', more),
+    ...rest,
+  });
+}
+
+const SAINT_JEROME = [
+  sj('École primaire Mariboisé', '195, rue Duvernay', { pav: false, school: '5 pm' }),
+  sj('École secondaire des Studios', null, {
+    pav: false,
+    school: '5 pm',
+    q: 'École secondaire des Studios, Saint-Jérôme, Québec',
+    more: 'The city gives no address.',
+  }),
+  sj('École secondaire Émilien-Frenette', '109, rue Marie-Victorin', { pav: false, school: '5 pm' }),
+  sj('Parc de La Salette', '999, rue de l’Église', { pav: true, school: '4 pm', q: "999 rue de l'Église, Saint-Jérôme, Québec" }),
+  sj('Parc de la Source', '450, boulevard de La Salette', { pav: true, staff: true, school: '4 pm' }),
+  sj('Parc des Eaux-Vives', null, { pav: false, q: 'Parc des Eaux-Vives, Saint-Jérôme, Québec', more: 'On rue des Eaux-Vives; no house number given.' }),
+  rink({
+    city: 'Saint-Jérôme',
+    name: 'Parc du boulevard Lafontaine',
+    address: '2108, boul. Lafontaine',
+    q: '2108 boulevard Lafontaine, Saint-Jérôme, Québec',
+    cost: 'free',
+    lights: true,
+    pickup: false,
+    warming_house: true,
+    hours_note: SJ_PAV,
+    url: SJ.url,
+    sources: [SJ],
+    notes: 'Free skating only; hockey not allowed. No attendant.',
+  }),
+  sj('Parc du Lac-Claude', '1052, rue de la Canardière', { pav: true, q: 'Parc du Lac-Claude, Saint-Jérôme, Québec' }),
+  rink({
+    city: 'Saint-Jérôme',
+    name: 'Patinoire Bleu Blanc Bouge',
+    address: '451, rue Melançon',
+    q: '451 rue Melançon, Saint-Jérôme, Québec',
+    kind: 'refrigerated',
+    boards: 'full',
+    cost: 'free',
+    lights: true,
+    pickup: true,
+    warming_house: true,
+    restrooms: true,
+    url: SJ_BBB.url,
+    sources: [SJ_BBB, SJ],
+    notes: 'A refrigerated multisport rink under a permanent wooden roof in parc Honorine-Melançon, lined for ringette. Free hockey and ringette need a booking (up to 30 players, open 48 h ahead); free skating needs none. The Robert-Bob-Vermette pavilion has changing rooms, toilets and an equipment-loan counter.',
+  }),
+  sj('Parc Honorine-Melançon', '451, rue Melançon', { pav: true, staff: true, more: 'Beside the Bleu Blanc Bouge rink.' }),
+  sj('Parc Jacques-Locas', '535, rue Filion', { pav: true, staff: true, school: '5 pm', hockey: 2, ring: true }),
+  sj('Parc Locas', null, { pav: true, staff: true, school: '4 pm', q: 'Parc Locas, Saint-Jérôme, Québec', more: 'On 118e Avenue; no house number given.' }),
+  sj('Parc Schulz', '2052, boulevard Schulz', { pav: true, staff: true, school: '4 pm', q: 'Parc Schulz, Saint-Jérôme, Québec' }),
+];
+
+// ---------------------------------------------------------------------------
+// Granby. The city's winter-activities page redirects to Granby Multi-Sports,
+// the paramunicipal body that runs its recreation (page updated 2026-11-25). It
+// lists six outdoor rinks under one schedule of free skating and free hockey,
+// the covered rink at Place du Marché, and three ice surfaces at parc
+// Daniel-Johnson. No price, nothing on boards or on how the ice is made.
+const GBY = src2('Granby Multi-Sports (Ville de Granby) — Activités hivernales', 'https://granbymultisports.ca/activites-hivernales/');
+const GBY_HOURS =
+  'Rinks and pavilions Mon-Fri 5:30-9 pm; Sat, Sun and school holidays 12:30-4:30 pm and 6-9 pm. Free hockey Mon-Fri 7:30-9 pm, weekends 2:30-4:30 pm and 7:30-9 pm; free skating the rest.';
+const gby = (name, address) =>
+  rink({ city: 'Granby', name, address, pickup: true, hours_note: GBY_HOURS, url: GBY.url, sources: [GBY], notes: 'Set periods of free skating and free hockey.' });
+
+const GRANBY = [
+  gby('École Saint-Luc', '250, rue Desjardins Nord'),
+  gby('École Eurêka', '220, rue Yvan-Duquette'),
+  gby('Parc Immaculée-Conception (LICI)', '481, rue Saint-Vincent'),
+  gby('Parc Jérémia-Duhamel', '58, 9e Rang Est'),
+  gby('Parc Forand', '5, rue Carmen'),
+  gby('École de l’Assomption', '161, rue Albert'),
+  rink({
+    city: 'Granby',
+    name: 'Place du Marché',
+    address: '160, rue Principale',
+    hours_note: 'Mon-Fri 4-9 pm; Sat and Sun 9 am-9 pm.',
+    url: GBY.url,
+    sources: [GBY],
+    notes: 'A covered outdoor rink (patinoire extérieure couverte) downtown.',
+  }),
+  rink({
+    city: 'Granby',
+    name: 'Sentiers glacés du parc Daniel-Johnson',
+    slug: 'parc-daniel-johnson',
+    address: '230, rue Drummond',
+    sheets: 3,
+    boards: 'none',
+    hours_note: 'Daily 9 am-9 pm; early-season hours may vary.',
+    url: GBY.url,
+    sources: [GBY],
+    notes: 'A lit ice ring, an unlit ice ring and an unlit ice square on the ring.',
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Blainville. The arenas-and-rinks page names no outdoor rink (on 2026-11-26 it
+// said only that they were closed for the season); the interactive map's
+// "Patinoires et anneaux de glace" category lists the parks, and each park's
+// map page lists "Patinoire avec bandes", "Patinoire sans bandes" or "Anneau de
+// glace". "Patinoire permanente (patins à roues alignées)" is an in-line pad and
+// is left out, as is "Espace hivernal", which shares the Parc équestre address
+// and whose page lists no equipment. No price, nothing on how the ice is made.
+const BLV = src2('Ville de Blainville — Arénas et patinoires', 'https://blainville.ca/activites/installations-recreatives/arenas-et-patinoires');
+const BLV_PARK = (park, slug) => src2(`Ville de Blainville — Carte interactive, ${park}`, `https://blainville.ca/carte-interactive/${slug}`);
+function blv(park, slug, address, { open, ring, q } = {}) {
+  const extra = open ? ' and an unboarded rink' : ring ? ' and an ice ring' : '';
+  return rink({
+    city: 'Blainville',
+    name: park,
+    address,
+    ...(q ? { q } : {}),
+    sheets: extra ? 2 : 1,
+    boards: 'full',
+    url: `https://blainville.ca/carte-interactive/${slug}`,
+    sources: [BLV_PARK(park, slug), BLV],
+    notes: `A boarded rink${extra}. Park open 6 am-11:30 pm.`,
+  });
+}
+
+const BLAINVILLE = [
+  blv('Parc Blainville', 'blainville', '425, 22e Avenue Est'),
+  blv('Parc Chante-Bois', 'chante-bois', '38, 84e Avenue Est', { open: true, q: 'Parc Chante-Bois, Blainville, Québec' }),
+  blv('Parc d’Alençon', 'alencon', '1330, rue d’Alençon'),
+  blv('Parc de Fontainebleau', 'fontainebleau', '43, boulevard de Fontainebleau', { open: true }),
+  blv('Parc des Bolivars', 'bolivars', '1276, boulevard Céloron', { q: 'Parc des Bolivars, Blainville, Québec' }),
+  blv('Parc des Hirondelles', 'hirondelles', '41, rue Paul-Mainguy', { open: true }),
+  blv('Parc Dubreuil', 'dubreuil', '80, rue Dubreuil', { open: true }),
+  blv('Parc équestre', 'parc-equestre', '1025, chemin du Plan-Bouchard', { ring: true }),
+  blv('Parc Henri-Dunant', 'henri-dunant', '190, rue Marie-Chapleau'),
+  blv('Parc Jacques-Viger', 'jacques-viger', '75, rue Alain'),
+  blv('Parc Marc-Aurèle-Fortin', 'marc-aurele-fortin', '1330, rue Maurice-Cullen'),
+  blv('Parc Pedro-Da Silva', 'pedro-da-silva', '401, chemin de la Côte-Saint-Louis Est'),
+];
+
+// ---------------------------------------------------------------------------
+// Saint-Hyacinthe. The rinks page names two city sites (Les Salines and
+// Casimir-Dessaulles) and five permanent multisport rinks run by neighbourhood
+// recreation corporations, with no addresses for those. It also says every
+// corporation builds a boarded rink and a free-skating surface each winter,
+// free, with a heated room, but not where; those are not here.
+const STH = src2('Ville de Saint-Hyacinthe — Patinoires', 'https://www.st-hyacinthe.ca/loisirs-et-culture/installations-recreatives/patinoires');
+const STH_PERM = (name, quarter, q) =>
+  rink({
+    city: 'Saint-Hyacinthe',
+    name,
+    q,
+    maintainer: 'volunteer',
+    url: STH.url,
+    sources: [STH],
+    notes: `A permanent multisport rink run by the ${quarter} neighbourhood recreation corporation, which gives the hours. The city gives no address.`,
+  });
+
+const SAINT_HYACINTHE = [
+  rink({
+    city: 'Saint-Hyacinthe',
+    name: 'Parc Casimir-Dessaulles',
+    address: '700, avenue de l’Hôtel-de-Ville',
+    q: 'Parc Casimir-Dessaulles, Saint-Hyacinthe, Québec',
+    boards: 'none',
+    restrooms: true,
+    hours_note: 'Daily 11 am-9 pm, weather permitting; closes 6 pm Dec. 24 and 31, closed Dec. 25 and Jan. 1. Conditions: 450 778-5855.',
+    url: STH.url,
+    sources: [STH],
+    notes: 'An ice ring and a 250 m (820 ft) ice trail downtown, with music and lit trees. Changing room in a trailer, toilets under the Léon-Ringuet kiosk, an attendant on site.',
+  }),
+  rink({
+    city: 'Saint-Hyacinthe',
+    name: 'Parc Les Salines',
+    address: '5330, rue Martineau',
+    skate_rental: true,
+    url: STH.url,
+    sources: [STH, src2('Ville de Saint-Hyacinthe — Parc Les Salines', 'https://www.st-hyacinthe.ca/loisirs-et-culture/installations-recreatives/parc-les-salines')],
+    notes: 'Listed among the city’s winter outdoor rinks; the park page says nothing more about it. Skates and skating aids rent for CA$5 an hour.',
+  }),
+  STH_PERM('Patinoire multisports David-Savard', 'Bourg-Joli', 'Patinoire David-Savard, Saint-Hyacinthe, Québec'),
+  STH_PERM('Patinoire multisports Michel-Archambault', 'La Providence', 'Patinoire Michel-Archambault, Saint-Hyacinthe, Québec'),
+  STH_PERM('Patinoire multisports Bruno-Gervais', 'Sainte-Rosalie', 'Patinoire Bruno-Gervais, Saint-Hyacinthe, Québec'),
+  STH_PERM('Patinoire permanente Saint-Joseph', 'Saint-Joseph', 'Patinoire Saint-Joseph, Saint-Hyacinthe, Québec'),
+  STH_PERM('Patinoire permanente Saint-Thomas-d’Aquin', 'Saint-Thomas-d’Aquin', "Patinoire Saint-Thomas-d'Aquin, Saint-Hyacinthe, Québec"),
+];
+
+// ---------------------------------------------------------------------------
+// Rimouski. The outdoor-conditions page (still showing last season closed on
+// 2026-11-26) lists eleven rinks beside the neighbourhood community centres,
+// each with an address and the same maintenance closures, and the ice paths at
+// parc Beauséjour, which it says are free. It names free skating, free hockey
+// and family hockey periods at the rinks. No boards, no price, nothing on how
+// the ice is made.
+const RIM = src2('Ville de Rimouski — Conditions des installations extérieures', 'https://rimouski.ca/loisirs-culture/sports-et-plein-air/conditions-des-installations-exterieures');
+const RIM_ICE = src2('Ville de Rimouski — Arénas et patinoires', 'https://rimouski.ca/loisirs-culture/sports-et-plein-air/arenas-et-patinoires');
+const RIM_CLOSED = 'Closed for maintenance daily 9 pm-8 am, Mon-Fri 3-5 pm and Sat 4:45-6:15 pm; otherwise open when conditions allow. Info-patinoires 418 724-3217.';
+const rim = (sector, address, slug) =>
+  rink({
+    city: 'Rimouski',
+    name: `Patinoire extérieure - ${sector}`,
+    slug: `patinoire-${slugify(sector)}`,
+    address,
+    pickup: true,
+    hours_note: RIM_CLOSED,
+    url: `https://rimouski.ca/carte-interactive/sports-et-plein-air/arenas-et-patinoires/${slug}`,
+    sources: [RIM, RIM_ICE],
+    notes: 'Beside the community centre, with set times for free skating, free hockey and family hockey.',
+  });
+
+const RIMOUSKI = [
+  rim('Nazareth', '455, rue Cartier', 'patinoire-nazareth'),
+  rim('Pointe-au-Père', '400, avenue J.-Roger-Lebel', 'patinoire-pointe-au-pere'),
+  rim('Rimouski-Est', '25, 3e Avenue', 'patinoire-rimouski-est'),
+  rim('Sacré-Cœur', '148, rue du Rocher-Blanc', 'patinoire-sacre-coeur'),
+  rim('Sainte-Agnès Nord', '129, rue Talbot', 'patinoire-sainte-agnes-nord'),
+  rim('Sainte-Agnès Sud', '305, rue Elzéar-Sasseville', 'patinoire-sainte-agnes-sud'),
+  rim('Sainte-Blandine/Mont-Lebel', '19, rue du Pavillon', 'patinoire-sainte-blandinemont-lebel'),
+  rim('Sainte-Odile', '505, rue des Écarts', 'patinoire-sainte-odile'),
+  rim('Saint-Pie-X', '280, boulevard Arthur-Buies Est', 'patinoire-saint-pie-x'),
+  rim('Saint-Robert', '358, avenue Sirois', 'patinoire-saint-robert'),
+  rim('Terrasse Arthur-Buies', '387, rue des Passereaux', 'patinoire-terrasse-arthur-buies'),
+  rink({
+    city: 'Rimouski',
+    name: 'Allées glacées du parc Beauséjour',
+    slug: 'allees-glacees-parc-beausejour',
+    q: 'Parc Beauséjour, Rimouski, Québec',
+    boards: 'none',
+    cost: 'free',
+    pickup: false,
+    stick_and_puck: false,
+    hours_note: 'Mon-Fri noon-8:30 pm; Sat and Sun 10 am-8:30 pm; closed for upkeep outside those hours.',
+    url: 'https://rimouski.ca/carte-interactive/sports-et-plein-air/arenas-et-patinoires/allees-glacees-du-parc-beausejour',
+    sources: [RIM, RIM_ICE],
+    notes: 'Nearly a kilometre (3,300 ft) of ice paths. No sticks, pucks, sleds or dogs; strollers allowed.',
+  }),
+];
+
 // The house number is not in OpenStreetMap, or (the bare word "Québec" being the
 // province too) a street of the same name elsewhere answered. The park by name
 // is the right place, and each of these was checked against the borough the city lists.
@@ -1425,11 +1799,21 @@ const BLOCKED = {
   'ca-qc-trois-rivieres-etang-du-parc-jean-guy-talbot': 'The city gives no address and the park is not in OpenStreetMap by name.',
   'ca-qc-trois-rivieres-patinoire-du-parc-de-lecole-le-ptit-bonheur': 'The city gives no address and the school is not in OpenStreetMap by name.',
   'ca-qc-terrebonne-patinoire-du-parc-gerome': 'The city gives no address and the park is not in OpenStreetMap by name.',
+  'ca-qc-drummondville-patinoire-frank-gougeon': '"116, rue des Lilas" is not in OpenStreetMap, nor is the street or a park of that name.',
+  'ca-qc-drummondville-patinoire-joly': '"400, rue Joly" comes back as the whole street and the rink is not in OpenStreetMap by name.',
+  'ca-qc-saint-jerome-ecole-secondaire-des-studios': 'The city gives no address and the school is not in OpenStreetMap by name.',
+  'ca-qc-blainville-parc-dalencon': '"1330, rue d’Alençon" comes back as the whole street and the park is not in OpenStreetMap by name.',
+  'ca-qc-saint-hyacinthe-patinoire-multisports-david-savard': 'The city gives no address and the rink is not in OpenStreetMap by name.',
+  'ca-qc-saint-hyacinthe-patinoire-multisports-michel-archambault': 'The city gives no address and the rink is not in OpenStreetMap by name.',
+  'ca-qc-saint-hyacinthe-patinoire-multisports-bruno-gervais': 'The city gives no address and the rink is not in OpenStreetMap by name.',
+  'ca-qc-saint-hyacinthe-patinoire-permanente-saint-joseph': 'The city gives no address and the rink is not in OpenStreetMap by name; the Saint-Joseph corporation’s office address is not said to be the rink.',
+  'ca-qc-saint-hyacinthe-patinoire-permanente-saint-thomas-daquin': 'The city gives no address and the rink is not in OpenStreetMap by name; the corporation’s office address is not said to be the rink.',
 };
 
 const ALL = [
   ...MONTREAL, ...QUEBEC, ...LAVAL_RINKS, ...GATINEAU, ...LONGUEUIL, ...SHERBROOKE,
   ...SAGUENAY, ...LEVIS, ...TROIS_RIVIERES, ...TERREBONNE, ...BROSSARD, ...REPENTIGNY,
+  ...DRUMMONDVILLE, ...SAINT_JEROME, ...GRANBY, ...BLAINVILLE, ...SAINT_HYACINTHE, ...RIMOUSKI,
 ];
 const PARKED = ALL.filter((r) => BLOCKED[r.id]).map(({ q, ...r }) => ({ ...r, region: 'QC', country: 'CA', blocked_on: BLOCKED[r.id] }));
 
