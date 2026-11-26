@@ -738,6 +738,69 @@ const WHITEWAY_RINK = rink({
   notes: 'Over 30 km (about 19 mi) of looping trails cleared on the frozen lake, groomed for skating, skate and classic skiing, fatbiking and walking; the world’s longest skating track since 2014, per Guinness. Toby Creek Nordic Ski Club keeps it and has an ice thickness policy. Access at Kinsmen Beach in Invermere and at Windermere Beach; the pin is Kinsmen Beach.',
 });
 
+// Kelowna, Williams Lake and Rossland, added 2026-11-25. kelowna.ca refuses a
+// direct fetch, so its Stuart Park page was read in a browser. It names
+// neighbourhood rinks "later in the season" but lists none.
+const KELOWNA_STUART = {
+  name: 'City of Kelowna — Stuart Park',
+  url: 'https://www.kelowna.ca/parks-recreation/parks-beaches/parks-beaches-listing/stuart-park',
+  retrieved: READ,
+};
+const WL_COUNCIL = {
+  name: 'City of Williams Lake — Council Highlights, December 2, 2025',
+  url: 'https://www.williamslake.ca/m/newsflash/home/detail/929',
+  retrieved: READ,
+};
+const WL_NEWS = {
+  name: 'My Cariboo Now — Williams Lake Council is looking to make Outdoor Skating Rink an Annual Attraction (Feb. 19, 2025)',
+  url: 'https://www.mycariboonow.com/106007/news/williams-lake-council-is-looking-to-make-outdoor-skating-rink-an-annual-attraction',
+  retrieved: READ,
+};
+const ROSSLAND = {
+  name: 'City of Rossland — Parks & Fields (Outdoor Ice Skating Rink)',
+  url: 'https://rossland.ca/recreation/parks-fields/',
+  retrieved: READ,
+};
+
+const KELOWNA_RINK = rink({
+  city: 'Kelowna',
+  slug: 'stuart-park',
+  name: 'Stuart Park Outdoor Ice Rink',
+  address: '1430 Water St',
+  q: 'Stuart Park, Kelowna, British Columbia',
+  sources: [KELOWNA_STUART],
+  cost: 'free',
+  pickup: false,
+  stick_and_puck: false,
+  hours_note: 'Daily 6 am to 11 pm through the winter, weather and maintenance permitting. Ice maintenance Mondays 6–8 am and several half-hour floods a day. The page still carried last season’s closing notice (Feb. 27) on 2026-11-25; no 2026-27 opening date found.',
+  phone: '250-649-9186',
+  notes: 'Downtown. Leisure skating only: no sticks, hockey or stick and puck at any time. Skate, helmet and EZ-bar rental on site, cash only (adults CA$8, 12 and under CA$6, helmets and EZ bars CA$2); the phone number is for rentals. A gas fire pit at the north end; a live camera shows conditions. Helmets recommended. The city does not say how the ice is made.',
+});
+
+const WILLIAMS_LAKE_RINK = rink({
+  city: 'Williams Lake',
+  slug: 'scout-island-lake-rink',
+  name: 'Scout Island Lake Rink',
+  q: 'Scout Island Nature Centre, Williams Lake, British Columbia',
+  sources: [WL_COUNCIL, WL_NEWS],
+  kind: 'lake',
+  hours_note: 'Only when the lake ice allows. In Dec. 2025 council kept the rink going "depending on weather and staff resources"; no 2026-27 announcement found.',
+  notes: 'A rink the city clears on the frozen lake along the shoreline of Scout Island Beach, with pathways along the shore that volunteers have helped clear. Not supervised; check the ice and stay off slush, cracks and thin spots. The pin is the Scout Island park.',
+});
+
+const ROSSLAND_RINK = rink({
+  city: 'Rossland',
+  slug: 'outdoor-ice-rink',
+  name: 'Rossland Outdoor Ice Rink',
+  address: '3rd Avenue and Spokane Street',
+  q: 'Rossland City Hall, Rossland, British Columbia',
+  sources: [ROSSLAND],
+  cost: 'free',
+  season: { opens: '12-15', closes: '03-15' },
+  hours_note: 'Usually mid-December to mid-March, weather permitting. No play after 10 pm.',
+  notes: 'Across 3rd Avenue from City Hall; the pin is City Hall. The city says conditions change with the weather and does not say how the ice is made or whether it has boards.',
+});
+
 const BLOCKED = {
   'ca-bc-golden-dogwood-park-outdoor-rink':
     'Dogwood Park is not in OpenStreetMap under that name, and the town gives only "5th St South".',
@@ -759,7 +822,7 @@ const BLOCKED = {
     'The rink is not in OpenStreetMap, and Wasa School Road comes back as the whole road. No operator page since 2014 was found either; ask the Wasa and District Lions.',
 };
 
-const ALL = [VANCOUVER, ...PRINCE_GEORGE, KAMLOOPS_LOOP, VERNON_RINK, PENTICTON_RINK, WHISTLER_RINK, ...CRANBROOK, ...NELSON_RINKS, ...GOLDEN_RINKS, ...FORT_ST_JOHN, SMITHERS_RINK, ...QUESNEL_RINKS, DAWSON_CREEK_ARK, WHITEWAY_RINK];
+const ALL = [VANCOUVER, ...PRINCE_GEORGE, KAMLOOPS_LOOP, VERNON_RINK, PENTICTON_RINK, WHISTLER_RINK, ...CRANBROOK, ...NELSON_RINKS, ...GOLDEN_RINKS, ...FORT_ST_JOHN, SMITHERS_RINK, ...QUESNEL_RINKS, DAWSON_CREEK_ARK, WHITEWAY_RINK, KELOWNA_RINK, WILLIAMS_LAKE_RINK, ROSSLAND_RINK];
 const PARKED = ALL.filter((r) => BLOCKED[r.id]).map(({ q, ...r }) => ({ ...r, region: 'BC', country: 'CA', blocked_on: BLOCKED[r.id] }));
 
 export const region = {

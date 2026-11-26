@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 196,
+    "done": 198,
     "partial": 170,
     "closed": 122,
-    "todo": 79,
-    "rinks": 1278
+    "todo": 77,
+    "rinks": 1281
   },
   "targets": [
     {
@@ -3660,9 +3660,9 @@
       "key": "BC/Kelowna",
       "region": "BC",
       "place": "Kelowna",
-      "rinks": 0,
+      "rinks": 1,
       "status": "partial",
-      "note": "No rink added. kelowna.ca served a bot-verification page (HTTP 403) to a direct fetch on 2026-11-25, so no operator page was read. Search listings describe a free city rink at Stuart Park (1430 Water St.), leisure skating only with no sticks; not confirmed for 2026-27. Read kelowna.ca/stuartpark by hand. Neighbourhood rinks were not checked."
+      "note": "Stuart Park is in, from the city’s park page read in a browser (kelowna.ca answers 403 to a direct fetch); it still showed last season’s Feb. 27 closing on 2026-11-25. Missing: the neighbourhood rinks, which that page says may open later in the season but does not name, and which the city’s site search did not list. Checked 2026-11-25."
     },
     {
       "key": "BC/Prince George",
@@ -3788,16 +3788,16 @@
       "key": "BC/Williams Lake",
       "region": "BC",
       "place": "Williams Lake",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
       "key": "BC/Rossland",
       "region": "BC",
       "place": "Rossland",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {

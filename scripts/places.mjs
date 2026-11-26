@@ -614,7 +614,7 @@ export const PARTIAL = {
   'QC/Longueuil':
     'Twenty-one of the 24 sites on the winter page’s embedded list (2025-26) are in. Parc Catherine-Primot, Parc Laviolette and Parc de Normandie are parked: no addresses given and none in OpenStreetMap. The city does not say how the ice is made, nor which rinks have boards beyond its four-season list. Checked 2026-11-25.',
   'BC/Kelowna':
-    'No rink added. kelowna.ca served a bot-verification page (HTTP 403) to a direct fetch on 2026-11-25, so no operator page was read. Search listings describe a free city rink at Stuart Park (1430 Water St.), leisure skating only with no sticks; not confirmed for 2026-27. Read kelowna.ca/stuartpark by hand. Neighbourhood rinks were not checked.',
+    'Stuart Park is in, from the city’s park page read in a browser (kelowna.ca answers 403 to a direct fetch); it still showed last season’s Feb. 27 closing on 2026-11-25. Missing: the neighbourhood rinks, which that page says may open later in the season but does not name, and which the city’s site search did not list. Checked 2026-11-25.',
   'BC/Prince George':
     'Every rink on the city’s skating page and its rink dashboard is in except Blackburn Park, parked in data/rinks/_pending.json (not in OpenStreetMap, whole road for the address). The two lists disagree: Harry Loder and Pinecone are only on the page (headed tentative), Nusdeh Yoh only on the dashboard; the community associations page says 28 rinks, the two lists hold 26. No page says which rinks have boards or lights. The oval is placed at the CN Centre it sits behind. Checked 2026-11-25.',
   'BC/Kamloops':

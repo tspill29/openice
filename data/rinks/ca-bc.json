@@ -552,6 +552,41 @@
       "status": "seasonal"
     },
     {
+      "id": "ca-bc-kelowna-stuart-park",
+      "name": "Stuart Park Outdoor Ice Rink",
+      "kind": "unknown",
+      "lat": 49.88881,
+      "lon": -119.49713,
+      "address": "1430 Water St",
+      "city": "Kelowna",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Daily 6 am to 11 pm through the winter, weather and maintenance permitting. Ice maintenance Mondays 6–8 am and several half-hour floods a day. The page still carried last season’s closing notice (Feb. 27) on 2026-11-25; no 2026-27 opening date found.",
+      "maintainer": "city",
+      "phone": "250-649-9186",
+      "url": "https://www.kelowna.ca/parks-recreation/parks-beaches/parks-beaches-listing/stuart-park",
+      "notes": "Downtown. Leisure skating only: no sticks, hockey or stick and puck at any time. Skate, helmet and EZ-bar rental on site, cash only (adults CA$8, 12 and under CA$6, helmets and EZ bars CA$2); the phone number is for rentals. A gas fire pit at the north end; a live camera shows conditions. Helmets recommended. The city does not say how the ice is made.",
+      "sources": [
+        {
+          "name": "City of Kelowna — Stuart Park",
+          "url": "https://www.kelowna.ca/parks-recreation/parks-beaches/parks-beaches-listing/stuart-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-bc-nelson-lions-uphill-park",
       "name": "Lions Uphill Park",
       "kind": "flooded",
@@ -1747,6 +1782,42 @@
       "status": "seasonal"
     },
     {
+      "id": "ca-bc-rossland-outdoor-ice-rink",
+      "name": "Rossland Outdoor Ice Rink",
+      "kind": "unknown",
+      "lat": 49.08044,
+      "lon": -117.80102,
+      "address": "3rd Avenue and Spokane Street",
+      "city": "Rossland",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "season": {
+        "opens": "12-15",
+        "closes": "03-15"
+      },
+      "hours_note": "Usually mid-December to mid-March, weather permitting. No play after 10 pm.",
+      "maintainer": "city",
+      "url": "https://rossland.ca/recreation/parks-fields/",
+      "notes": "Across 3rd Avenue from City Hall; the pin is City Hall. The city says conditions change with the weather and does not say how the ice is made or whether it has boards.",
+      "sources": [
+        {
+          "name": "City of Rossland — Parks & Fields (Outdoor Ice Skating Rink)",
+          "url": "https://rossland.ca/recreation/parks-fields/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-bc-vancouver-robson-square",
       "name": "Robson Square Ice Rink",
       "kind": "refrigerated",
@@ -1876,6 +1947,42 @@
         {
           "name": "Tourism Whistler — Ice Skating in Whistler",
           "url": "https://www.whistler.com/activities/ice-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-bc-williams-lake-scout-island-lake-rink",
+      "name": "Scout Island Lake Rink",
+      "kind": "lake",
+      "lat": 52.1203,
+      "lon": -122.1191,
+      "city": "Williams Lake",
+      "region": "BC",
+      "country": "CA",
+      "timezone": "America/Vancouver",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Only when the lake ice allows. In Dec. 2025 council kept the rink going \"depending on weather and staff resources\"; no 2026-27 announcement found.",
+      "maintainer": "city",
+      "url": "https://www.williamslake.ca/m/newsflash/home/detail/929",
+      "notes": "A rink the city clears on the frozen lake along the shoreline of Scout Island Beach, with pathways along the shore that volunteers have helped clear. Not supervised; check the ice and stay off slush, cracks and thin spots. The pin is the Scout Island park.",
+      "sources": [
+        {
+          "name": "City of Williams Lake — Council Highlights, December 2, 2025",
+          "url": "https://www.williamslake.ca/m/newsflash/home/detail/929",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "My Cariboo Now — Williams Lake Council is looking to make Outdoor Skating Rink an Annual Attraction (Feb. 19, 2025)",
+          "url": "https://www.mycariboonow.com/106007/news/williams-lake-council-is-looking-to-make-outdoor-skating-rink-an-annual-attraction",
           "retrieved": "2026-11-25"
         },
         {

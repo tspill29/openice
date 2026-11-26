@@ -1237,6 +1237,18 @@
       "source": "https://www.kamloops.ca/recreation-culture/parks-sports-fields/riverside-park-outdoor-skating-facility"
     },
     {
+      "id": "ca-bc-kelowna-stuart-park",
+      "name": "Stuart Park Outdoor Ice Rink",
+      "region": "BC",
+      "city": "Kelowna",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "The operator page could not be read (HTTP 403).",
+      "source": "https://www.kelowna.ca/parks-recreation/parks-beaches/parks-beaches-listing/stuart-park"
+    },
+    {
       "id": "ca-bc-nelson-lions-uphill-park",
       "name": "Lions Uphill Park",
       "region": "BC",
@@ -1573,6 +1585,18 @@
       "source": "https://www.princegeorge.ca/parks-recreation/arenas-skating"
     },
     {
+      "id": "ca-bc-rossland-outdoor-ice-rink",
+      "name": "Rossland Outdoor Ice Rink",
+      "region": "BC",
+      "city": "Rossland",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://rossland.ca/recreation/parks-fields/"
+    },
+    {
       "id": "ca-bc-vancouver-robson-square",
       "name": "Robson Square Ice Rink",
       "region": "BC",
@@ -1607,6 +1631,18 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://www.whistler.ca/parks-recreation-culture/activities-and-schedules/outdoor-skating/"
+    },
+    {
+      "id": "ca-bc-williams-lake-scout-island-lake-rink",
+      "name": "Scout Island Lake Rink",
+      "region": "BC",
+      "city": "Williams Lake",
+      "kind": "lake",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.williamslake.ca/m/newsflash/home/detail/929"
     },
     {
       "id": "ca-mb-brandon-community-sportsplex",
