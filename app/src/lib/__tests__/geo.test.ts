@@ -153,4 +153,56 @@ describe('nearest', () => {
     const tagged = byDistance(rinks, DOWNTOWN).map((r) => r.id);
     expect(nearest(rinks, DOWNTOWN, rinks.length).map((r) => r.id)).toEqual(tagged);
   });
+
+  // `nearest` keeps only `max` candidates rather than sorting all of them, so
+  // the thing worth testing is not that the answer is close to sorting -- it is
+  // that it IS sorting, every time, down to which of two equally distant rinks
+  // it picks. Anything less and the map swaps pins between two pans that landed
+  // on the same frame.
+  describe('selects exactly what sorting would', () => {
+    /** A spread of rinks with no clustering, so no `max` lands on a tie. */
+    function spread(n: number): Rink[] {
+      const out: Rink[] = [];
+      for (let i = 0; i < n; i += 1) {
+        // Irrational-ish steps, so distances are distinct and the input order
+        // has nothing to do with the distance order.
+        out.push(at(`r${i}`, 30 + ((i * 7.13) % 25), -120 + ((i * 11.37) % 50)));
+      }
+      return out;
+    }
+
+    it.each([1, 2, 7, 249, 250, 251, 999, 1000])('for max = %i', (max) => {
+      const rinks = spread(1000);
+      const want = byDistance(rinks, DOWNTOWN)
+        .slice(0, max)
+        .map((r) => r.id);
+      expect(nearest(rinks, DOWNTOWN, max).map((r) => r.id)).toEqual(want);
+    });
+
+    it('breaks a tie by input order, as a stable sort does', () => {
+      // Three rinks on the same spot. Whichever two come first in the input are
+      // the two that must come back, in that order.
+      const same = [
+        at('third', 45, -93.265),
+        at('first', 44.99, -93.265),
+        at('second', 44.99, -93.265),
+      ];
+      expect(nearest(same, DOWNTOWN, 2).map((r) => r.id)).toEqual(['first', 'second']);
+      expect(nearest(same, DOWNTOWN, 3).map((r) => r.id)).toEqual(['first', 'second', 'third']);
+    });
+
+    it('still matches sorting when most of the set is duplicated coordinates', () => {
+      // The real dataset holds rinks at identical coordinates -- a plaza with
+      // two surfaces, a park that flooded two sheets -- so the tie-break has to
+      // hold when ties are the common case and the cut falls inside one.
+      const clustered: Rink[] = [];
+      for (let i = 0; i < 600; i += 1) {
+        clustered.push(at(`c${i}`, 45 + Math.floor(i / 40) * 0.5, -93.265));
+      }
+      const want = byDistance(clustered, DOWNTOWN)
+        .slice(0, 250)
+        .map((r) => r.id);
+      expect(nearest(clustered, DOWNTOWN, 250).map((r) => r.id)).toEqual(want);
+    });
+  });
 });

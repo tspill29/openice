@@ -66,26 +66,118 @@ export function anyWithin(rinks: readonly Coords[], from: Coords, miles: number)
 /**
  * The `max` nearest to `from`, nearest first.
  *
- * Each distance is computed once and sorted on, rather than recomputed inside
- * the comparator. A comparator that measures is the easiest version to write
- * and does O(n log n) haversines instead of n: sorting 20,000 candidates took
- * 35.55 ms that way and 10.83 ms this way, and the map does it on every pan and
- * zoom, so it is the difference between a gesture that settles and one that
- * stutters.
+ * The map calls this on every pan and zoom, and only when more rinks are in
+ * frame than it will draw -- so `max` is 250 and the input is everything
+ * visible, which zoomed out is the whole dataset. That asymmetry is the whole
+ * design: this keeps the best 250 seen so far in a max-heap keyed on distance,
+ * so slot 0 is the worst one kept and one compare rejects a candidate that
+ * cannot make the cut. The 19,750 rinks that lose are never copied and never
+ * sorted.
+ *
+ * It replaced a version that measured each rink once into a `{mi, item}` pair
+ * -- already the right call, and the reason the haversine count is unchanged
+ * here -- but then sorted all of them to take the first 250. Same real dataset
+ * grown by jittering coordinates, the lower-48 frame the map opens on, median
+ * of 200 runs and 40 at the largest size:
+ *
+ *             in frame    sorting all    keeping 250
+ *    1,899       1,525        0.47 ms        0.21 ms    2.2x
+ *    5,000       4,020        1.34 ms        0.38 ms    3.5x
+ *   20,000      15,860        6.40 ms        1.10 ms    5.8x
+ *
+ * Desktop V8; a phone is three to five times slower, so at the size the builder
+ * is aimed at this is the difference between a pan that drops frames and one
+ * that does not. It also allocates 250 slots in two typed arrays instead of
+ * 20,000 objects, which is the part that matters on a device under memory
+ * pressure: the old version made garbage proportional to the dataset on every
+ * gesture.
+ *
+ * Ties are broken by input order, so the result is exactly what sorting gave --
+ * not merely the same rinks. That is not tidiness. Two pans that land on the
+ * same frame must choose the same pins, or pins swap places under the skater's
+ * thumb for no reason; and the dataset really does hold rinks at identical
+ * coordinates, so the tie is not hypothetical. Since `i` only grows, a
+ * candidate tied with the worst one kept always loses, which is why the
+ * `d < mi[0]` test below needs no tie case of its own.
  *
  * The items come back as they went in, untagged. The map wants rinks to put
  * pins on and `byDistance` is the one that tags, so adding `distance_mi` here
  * would mean copying every candidate to throw all but `max` of them away.
  */
 export function nearest<T extends Coords>(items: readonly T[], from: Coords, max: number): T[] {
-  const keyed = new Array<{ mi: number; item: T }>(items.length);
-  for (let i = 0; i < items.length; i += 1) {
-    keyed[i] = { mi: distanceMiles(from, items[i]), item: items[i] };
-  }
-  keyed.sort((a, b) => a.mi - b.mi);
+  const n = items.length;
+  const k = Math.min(max, n);
+  if (k <= 0) return [];
 
-  const out = new Array<T>(Math.min(max, keyed.length));
-  for (let i = 0; i < out.length; i += 1) out[i] = keyed[i].item;
+  // The best `k` seen so far, as a max-heap on (distance, input index). Two
+  // parallel typed arrays rather than an array of objects: the heap is the one
+  // thing here that is touched n times, and this way nothing is allocated per
+  // candidate.
+  const mi = new Float64Array(k);
+  const idx = new Int32Array(k);
+  let size = 0;
+
+  /** Does slot `a` come later than slot `b` in the order being selected by? */
+  function after(a: number, b: number): boolean {
+    return mi[a] > mi[b] || (mi[a] === mi[b] && idx[a] > idx[b]);
+  }
+
+  function swap(a: number, b: number): void {
+    const d = mi[a];
+    mi[a] = mi[b];
+    mi[b] = d;
+    const i = idx[a];
+    idx[a] = idx[b];
+    idx[b] = i;
+  }
+
+  /** Sift the leaf at `leaf` up until its parent is no nearer than it. */
+  function up(leaf: number): void {
+    let j = leaf;
+    while (j > 0) {
+      const parent = (j - 1) >> 1;
+      if (!after(j, parent)) break;
+      swap(parent, j);
+      j = parent;
+    }
+  }
+
+  /** Sift the root down until both children are nearer than it. */
+  function down(): void {
+    let j = 0;
+    for (;;) {
+      const left = 2 * j + 1;
+      if (left >= size) break;
+      const right = left + 1;
+      const child = right < size && after(right, left) ? right : left;
+      if (!after(child, j)) break;
+      swap(j, child);
+      j = child;
+    }
+  }
+
+  for (let i = 0; i < n; i += 1) {
+    const d = distanceMiles(from, items[i]);
+    if (size < k) {
+      mi[size] = d;
+      idx[size] = i;
+      size += 1;
+      up(size - 1);
+    } else if (d < mi[0]) {
+      mi[0] = d;
+      idx[0] = i;
+      down();
+    }
+  }
+
+  // A heap is ordered at its root and nowhere else, and the caller wants them
+  // nearest first. Sorting `k` slots is the only sort left.
+  const slots = Array.from({ length: size }, (_, i) => i).sort(
+    (a, b) => mi[a] - mi[b] || idx[a] - idx[b],
+  );
+
+  const out = new Array<T>(size);
+  for (let i = 0; i < size; i += 1) out[i] = items[idx[slots[i]]];
   return out;
 }
 
