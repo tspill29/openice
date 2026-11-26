@@ -2,10 +2,10 @@
   "summary": {
     "places": 567,
     "done": 198,
-    "partial": 175,
+    "partial": 181,
     "closed": 123,
-    "todo": 71,
-    "rinks": 1289
+    "todo": 65,
+    "rinks": 1320
   },
   "targets": [
     {
@@ -3852,49 +3852,49 @@
       "key": "AB/Grande Prairie",
       "region": "AB",
       "place": "Grande Prairie",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 6,
+      "status": "partial",
+      "note": "Six of the eleven rinks on the city’s Outdoor Rinks table are in. Hillside, the MCC Skating Oval, Alexander Forbes, Muskoseepi Pond and the Aquatera Community Skating Oval (not city run) are parked in data/rinks/_pending.json: whole-street hits or not in OpenStreetMap by name, and Muskoseepi Park is too big to stand for its pond. The table gives lights and whether hockey is allowed, never boards or a price. Checked 2026-11-25."
     },
     {
       "key": "AB/Airdrie",
       "region": "AB",
       "place": "Airdrie",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 4,
+      "status": "partial",
+      "note": "Four of the fourteen named rinks are in (Fletcher, Plainsmen Arena/Jensen Park, Town and Country Centre, Chinook Winds). The other ten are parked in data/rinks/_pending.json: most are named only by a street or a green space at a corner, and the street comes back whole. Missing: the three natural ice surfaces the city counts, which its map marks but the page never names. No price given. Checked 2026-11-25."
     },
     {
       "key": "AB/Sherwood Park",
       "region": "AB",
       "place": "Sherwood Park",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 9,
+      "status": "partial",
+      "note": "Nine of the seventeen Sherwood Park sites on Strathcona County’s Outdoor skating page are in. Brentwood, Davidson Creek, Estates Sports Park, Fountain Creek, Helen Lavender, Heritage Hills, Mills Haven and Sherwood Heights are parked in data/rinks/_pending.json (only the neighbourhood, a street or nothing comes back). The county’s nine rural sites (Ardrossan, South Cooking Lake and others) are not on the place list and were not added. No price or ice-making method given. Checked 2026-11-25."
     },
     {
       "key": "AB/Spruce Grove",
       "region": "AB",
       "place": "Spruce Grove",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 6,
+      "status": "partial",
+      "note": "Six of the ten surfaces on the city’s Ice Surfaces - Outdoor page are in. Aspenglen and Lakewood rinks and the Fairway and Westview (Woodside Park) leisure ice are parked in data/rinks/_pending.json: whole-street hit or not in OpenStreetMap by name. Checked 2026-11-25."
     },
     {
       "key": "AB/Fort McMurray",
       "region": "AB",
       "place": "Fort McMurray",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The municipality points to its parks map for rink locations, and every rink page sits on facilities.rmwb.ca, which no longer resolves in DNS (checked 2026-11-25). The only list-like source read was a Dec. 12, 2024 news post with no rink names. Needs the current rmwb.ca rink list."
     },
     {
       "key": "AB/Leduc",
       "region": "AB",
       "place": "Leduc",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 6,
+      "status": "partial",
+      "note": "Six of the ten surfaces on the city’s Outdoor Ice Surfaces page are in, placed with the city’s map. Telford Skating Oval, the golf club oval, Black Stone Rink and Southfork Rink are parked in data/rinks/_pending.json (not in OpenStreetMap by name, or only a lake or golf course too big to stand for it). The page does not say how the ice is made or what it costs. Checked 2026-11-25."
     },
     {
       "key": "AB/Okotoks",

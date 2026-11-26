@@ -510,6 +510,230 @@ const MEDICINE_HAT_RINKS = [
   mh('Southridge Park', undefined, { pond: true, seeking: true }),
 ];
 
+// ---------------------------------------------------------------------------
+// Grande Prairie. The city's table gives lights (until 10 pm) and whether hockey
+// is allowed, nothing about boards. Aquatera supplies the rink program's water,
+// so the city rinks are flooded; the pond is a pond.
+const GRANDE_PRAIRIE = src('City of Grande Prairie — Outdoor Rinks', 'https://cityofgp.com/parks-recreation/gyms-ice-fields/outdoor-rinks');
+function gp(name, address, lights, hockey, { pond, slug, ...rest } = {}) {
+  return rink({
+    city: 'Grande Prairie',
+    slug: slug ?? slugify(name),
+    name: pond || /oval/i.test(name) ? name : `${name} Outdoor Rink`,
+    address,
+    sources: [GRANDE_PRAIRIE],
+    kind: pond ? 'pond' : 'flooded',
+    lights,
+    ...(hockey ? { pickup: true, stick_and_puck: true } : { stick_and_puck: false }),
+    phone: '780-538-0300',
+    hours_note: `Opens once the ice is thick enough; the city posts open or closed on its AccessNow dashboard.${lights ? ' Lights until 10 pm.' : ''}`,
+    notes: `${hockey ? 'Hockey allowed.' : 'No hockey.'} Maintained by City of Grande Prairie Parks Operations.`,
+    ...rest,
+  });
+}
+const GRANDE_PRAIRIE_RINKS = [
+  gp('Alexander Forbes', '7240 Poplar Drive', true, true, { q: 'Alexander Forbes School, Grande Prairie, Alberta' }),
+  gp('Crystal Park', '9351 116 Avenue', true, true, { q: 'Crystal Park School, Grande Prairie, Alberta' }),
+  gp('Hillside', '9410 106 Avenue', true, true),
+  gp('I.V. Macklin', '8876 108 Avenue', false, false, { slug: 'iv-macklin', q: 'I.V. Macklin School, Grande Prairie, Alberta' }),
+  gp('J.C. Mackie Park', '108 Avenue & 111 Street', true, false, { slug: 'jc-mackie-park', q: 'J.C. Mackie Park, Grande Prairie, Alberta' }),
+  gp('MCC Skating Oval', '9839 103 Avenue', false, false),
+  gp('Montrose', '6431 98 Street', true, true),
+  gp('Muskoseepi Pond', undefined, true, false, {
+    pond: true,
+    q: 'Muskoseepi Park, Grande Prairie, Alberta',
+    notes: 'A pond in Muskoseepi Park. No hockey. Maintained by City of Grande Prairie Parks Operations.',
+  }),
+  gp('Swanavon', '8908 100 Street', true, true),
+  gp('Parkside', '9617 91A Avenue', false, false),
+  rink({
+    city: 'Grande Prairie',
+    slug: 'aquatera-community-skating-oval',
+    name: 'Aquatera Community Skating Oval',
+    address: '10 Knowledge Way',
+    q: 'Community Knowledge Campus, Grande Prairie, Alberta',
+    sources: [GRANDE_PRAIRIE],
+    maintainer: 'private',
+    stick_and_puck: false,
+    hours_note: 'Mondays, Wednesdays and Fridays 6:30–8 pm, per the city’s table. Aquatera posts updates on its Facebook page.',
+    notes: 'At the Community Knowledge Campus. Not operated by the city. No hockey.',
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Airdrie. The city floods once it holds -10°C for a week and requires helmets.
+// The page names eight snowbank rinks (it says seven) and six boarded ones. The
+// three natural ice surfaces are on its map but not named on the page.
+const AIRDRIE = src('City of Airdrie — Outdoor ice rinks', 'https://www.airdrie.ca/index.cfm?serviceID=2103');
+const AIR_HOURS = 'Flooded once the temperature holds at -10°C (14°F) for a week. First come, first served; the city does not book outdoor rinks.';
+const AIR_SNOW = 'A snowbank rink for passive skating; the city discourages sticks, balls and pucks. Helmets are a condition of use.';
+const AIR_BOARD = 'A boarded rink. Helmets are a condition of use.';
+function air(name, boarded, { q, place, where, ...rest } = {}) {
+  return rink({
+    city: 'Airdrie',
+    slug: slugify(name),
+    name: `${name} ${boarded ? 'Boarded Rink' : 'Snowbank Rink'}`,
+    q: q ?? `${place ?? name}, Airdrie, Alberta`,
+    sources: [AIRDRIE],
+    kind: 'flooded',
+    boards: boarded ? 'full' : 'none',
+    ...(boarded ? {} : { pickup: false }),
+    phone: '311',
+    hours_note: AIR_HOURS,
+    notes: `${where ? `${where} ` : ''}${boarded ? AIR_BOARD : AIR_SNOW}`,
+    ...rest,
+  });
+}
+const AIRDRIE_RINKS = [
+  air('Bayview Way Park', false, { q: 'Bayview Way, Airdrie, Alberta', where: 'At the tennis courts, Bayview Way and Bayview Street.' }),
+  air('Fletcher Regional Park', false, { place: 'Fletcher Park' }),
+  air('Midtown', false, { q: 'Midtown Drive, Airdrie, Alberta', where: 'Green space at Midtown Dr and Midtown Rd.' }),
+  air('Northeast Regional Park', false, { place: 'North East Regional Park' }),
+  air('Plainsmen Arena / Jensen Park', false, { q: 'Plainsmen Arena, Airdrie, Alberta' }),
+  air('Ravenswood', false, { q: 'Ravensmoor Way, Airdrie, Alberta', where: 'Green space at Ravensmoor Cm and Ravensmoor Way.' }),
+  air('Town and Country Centre', false, { q: 'Airdrie Town and Country Centre, Airdrie, Alberta' }),
+  air('Windsong', false, { place: 'Windstone Park', where: 'Green space near Windstone Ave.' }),
+  air('Bayside Drive', true),
+  air('Big Springs Crescent', true, { where: 'In the Big Springs Crescent green space.' }),
+  air('Chinook Winds Regional Park', true),
+  air('East Lake Regional Park', true),
+  air('Kings Heights Drive', true),
+  air('Monklands Regional Park', true),
+];
+
+// ---------------------------------------------------------------------------
+// Sherwood Park (Strathcona County). The county's table: boards, snowbank,
+// path, lights, shelter, heat. A boarded rink beside a snowbank rink is two
+// sheets; a path is mentioned, not counted. Shelter with heat is the county's
+// heated change facility, which it says closes at 9 pm.
+const STRATHCONA = src('Strathcona County — Outdoor skating', 'https://www.strathcona.ca/recreation-events/activities/outdoor-skating/');
+// cols: B boards, S snowbank, P path, L lights, W shelter, H heat.
+function sp(name, cols, { q, slug, extra, ...rest } = {}) {
+  const has = (c) => cols.includes(c);
+  const B = has('B'), S = has('S'), P = has('P');
+  const parts = [B && 'a boarded rink', S && 'a snowbank rink', P && 'a skating path'].filter(Boolean);
+  const list = parts.length > 1 ? `${parts.slice(0, -1).join(', ')} and ${parts.at(-1)}` : parts[0];
+  const warm = has('H') && has('W');
+  return rink({
+    city: 'Sherwood Park',
+    slug: slug ?? slugify(name),
+    name: /path|track/i.test(name) ? name : `${name} Outdoor Rink${B && S ? 's' : ''}`,
+    q: q ?? `${name}, Sherwood Park, Alberta`,
+    sources: [STRATHCONA],
+    sheets: B && S ? 2 : 1,
+    boards: B ? 'full' : 'none',
+    maintainer: 'county',
+    lights: has('L'),
+    ...(B ? { pickup: true, stick_and_puck: true } : { pickup: false, stick_and_puck: false }),
+    ...(warm ? { warming_house: true } : has('W') ? {} : { warming_house: false }),
+    phone: '780-467-2211',
+    hours_note: `Mon–Fri 4–10 pm, weekends and holidays 1–10 pm${warm ? '; the change facility closes at 9 pm' : ''}. Closed above 5°C (41°F) or below -20°C (-4°F). Maintenance daily 6 am–2:30 pm.`,
+    notes: `${list[0].toUpperCase()}${list.slice(1)}.${B ? ' Sticks and pucks on the boarded rink only.' : ' Leisure skating; no sticks or pucks.'}${has('W') && !warm ? ' The county lists a shelter, not heated.' : ''}${extra ? ` ${extra}` : ''}`,
+    ...rest,
+  });
+}
+const SHERWOOD_PARK_RINKS = [
+  sp('Brentwood', 'BSLWH', { q: 'Brentwood Park, Sherwood Park, Alberta', extra: 'Bookable weekends 11 am–1 pm.' }),
+  sp('Cloverbar Ranch', 'SPL'),
+  sp('Pasta Pantry Skate Path at Emerald Hills Regional Park', 'SPWH', { slug: 'emerald-hills-skate-path', q: 'Emerald Hills Regional Park, Sherwood Park, Alberta' }),
+  sp('Davidson Creek', 'S'),
+  sp('Estates Sports Park', 'S'),
+  sp('Fountain Creek', 'S'),
+  sp('Helen Lavender Park', 'SLW'),
+  sp('Heritage Hills Sports Park', 'BSLW'),
+  sp('Kinsmen/Westboro Park', 'BSLWH', { slug: 'kinsmen-westboro-park', address: '1011 Strathcona Drive', q: 'Kinsmen Westboro Park, Sherwood Park, Alberta' }),
+  sp('McGhan Park', 'BSPL', { address: '751 Meadowview Drive' }),
+  sp('McPherson Park', 'S'),
+  sp('Mills Haven', 'BL'),
+  sp('Rainbow Park', 'SW'),
+  sp('Sedum Park', 'S'),
+  sp('Sherwood Heights', 'BSLWH', { address: '50 Spruce Avenue', q: 'Sherwood Heights Athletic Park, Sherwood Park, Alberta' }),
+  sp('Sin Bin Skate Track at Broadmoor Lake Park', 'PL', { slug: 'broadmoor-lake-sin-bin-skate-track', q: 'Broadmoor Lake Park, Sherwood Park, Alberta' }),
+  sp('Strathcona Athletic Park', 'BSLWH', { extra: 'Bookable weekends 11 am–1 pm.' }),
+];
+
+// ---------------------------------------------------------------------------
+// Spruce Grove. Free, unscheduled, flooded daily by city staff; benches but no
+// shelters. Sticks and pucks only at the three neighbourhood rinks.
+const SPRUCE_GROVE = src('City of Spruce Grove — Ice Surfaces - Outdoor', 'https://www.sprucegrove.org/community/sports-recreation/ice-surfaces-outdoor/');
+function sg(name, address, { rinkSize, toilets, oval, q, where, ...rest } = {}) {
+  const hockey = !!rinkSize;
+  return rink({
+    city: 'Spruce Grove',
+    slug: slugify(name),
+    name,
+    address,
+    ...(q ? { q } : {}),
+    sources: [SPRUCE_GROVE],
+    kind: 'flooded',
+    cost: 'free',
+    boards: hockey ? 'full' : 'none',
+    ...(hockey
+      ? { pickup: true, stick_and_puck: true, size_ft: { length: Math.round(rinkSize[0] * 3.281), width: Math.round(rinkSize[1] * 3.281) } }
+      : { pickup: false, stick_and_puck: false }),
+    restrooms: !!toilets,
+    warming_house: false,
+    phone: '780-962-7584',
+    hours_note: 'Closes daily at 10 pm. Flooded and inspected daily, weather permitting, except statutory holidays.',
+    notes: [
+      hockey ? `A boarded rink, ${rinkSize[0]} m × ${rinkSize[1]} m.` : oval ? `A skating oval, ${oval} m around; no sticks or pucks.` : 'Leisure ice; no sticks or pucks.',
+      toilets ? 'Portable toilets.' : '',
+      where ?? '',
+      'Helmets recommended.',
+    ]
+      .filter(Boolean)
+      .join(' '),
+    ...rest,
+  });
+}
+const SPRUCE_GROVE_RINKS = [
+  sg('Aspenglen Rink', '180 Grove Drive', { rinkSize: [55, 26] }),
+  sg('Brookwood Rink', '460 King Street', { rinkSize: [60, 26], toilets: true }),
+  sg('Lakewood Rink', undefined, { rinkSize: [55, 26], toilets: true, q: 'Lakewood Park, Spruce Grove, Alberta', where: 'In Lakewood Park on McLeod Avenue.' }),
+  sg('Central Park Skating Oval', '454 King Street', { oval: 196, toilets: true, q: 'Central Park, Spruce Grove, Alberta' }),
+  sg('Jubilee Park Skating Oval', '510 Grove Drive', { oval: 457, toilets: true, q: 'Jubilee Park, Spruce Grove, Alberta' }),
+  sg('Fairway Park Leisure Ice', undefined, { q: 'Fairway Park, Spruce Grove, Alberta' }),
+  sg('McKean Park Leisure Ice', undefined, { q: 'McKean Park, Spruce Grove, Alberta' }),
+  sg('Spruce Ridge Park Leisure Ice', undefined, { q: 'Spruce Ridge Park, Spruce Grove, Alberta' }),
+  sg('Westview Park Leisure Ice', undefined, { q: 'Woodside Park, Spruce Grove, Alberta', where: 'The city gives the location as Woodside Park.' }),
+  sg('Dillon Park Leisure Ice', undefined, { q: 'Dillon Park, Spruce Grove, Alberta' }),
+];
+
+// ---------------------------------------------------------------------------
+// Leduc. The page splits recreational skating ice from hockey ice and gives no
+// addresses; the city's map places them. It does not say how the ice is made
+// or what it costs.
+const LEDUC = src('City of Leduc — Outdoor Ice Surfaces', 'https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces');
+const LEDUC_MAP = src('City of Leduc — Outdoor Ice Surfaces map (pdf)', 'https://www.leduc.ca/wp-content/uploads/2025/03/Leduc-Outdoor-Ice-Surfaces.pdf');
+function ld(name, hockey, place, { slug, ...rest } = {}) {
+  return rink({
+    city: 'Leduc',
+    slug: slug ?? slugify(name),
+    name,
+    q: `${place}, Leduc, Alberta`,
+    sources: [LEDUC, LEDUC_MAP],
+    ...(hockey ? { boards: 'full', pickup: true, stick_and_puck: true } : {}),
+    phone: '780-980-7133',
+    hours_note: '5 am–11 pm when weather and ice allow. The city posts open or closed by surface on its page.',
+    notes: hockey ? 'Outdoor hockey ice. Nets go out only once temperatures hold below -10°C (14°F).' : 'Listed by the city as recreational skating ice.',
+    ...rest,
+  });
+}
+const LEDUC_RINKS = [
+  ld('Telford Skating Oval', false, 'Telford Lake'),
+  ld('Golf Club Skating Oval', false, 'Leduc Golf and Country Club', {
+    notes: 'Listed by the city as recreational skating ice ("Golf Course"); its map puts it at the Leduc Golf & Country Club.',
+  }),
+  ld('Harry Bienert Park Skating Ice', false, 'Harry Bienert Park', { slug: 'harry-bienert-park' }),
+  ld('Caledonia Park Skating Ice', false, 'Caledonia Park School', { slug: 'caledonia-park' }),
+  ld('Christ the King Skating Ice', false, 'Christ The King School', { slug: 'christ-the-king' }),
+  ld('Mark Hayduk Park Rink', true, 'Mark Hayduk Park', { slug: 'mark-hayduk-park' }),
+  ld('Kinsmen Rink', true, 'Kinsmen Park'),
+  ld('Lions Rink at Aileen Faller Park', true, 'Aileen Faller Park', { slug: 'lions-rink-aileen-faller-park' }),
+  ld('Black Stone Rink', true, 'Black Stone Park'),
+  ld('Southfork Rink', true, 'Southfork Park'),
+];
+
 // Known, sourced and not placed.
 const WHOLE_STREET = 'OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it.';
 const NOT_FOUND = 'Not in OpenStreetMap under the name, and the address or intersection the city gives does not geocode.';
@@ -533,9 +757,41 @@ const BLOCKED = {
   'ca-ab-medicine-hat-palliser-park': 'Not in OpenStreetMap under the name, and "47 Palliser Way NE" comes back as the whole street.',
   'ca-ab-medicine-hat-celebration-park': 'Not in OpenStreetMap under the name, and the city gives no address.',
   'ca-ab-medicine-hat-southridge-park': 'Not in OpenStreetMap under the name, and the city gives no address.',
+  // 2026-11-25 additions.
+  'ca-ab-grande-prairie-alexander-forbes': 'Alexander Forbes School is not in OpenStreetMap by name.',
+  'ca-ab-grande-prairie-hillside': '"9410 106 Avenue" comes back as the whole avenue, and there is no Hillside park or school by name.',
+  'ca-ab-grande-prairie-mcc-skating-oval': '"9839 103 Avenue" comes back as the whole avenue, and the oval is not in OpenStreetMap by name.',
+  'ca-ab-grande-prairie-muskoseepi-pond': 'Muskoseepi Park is a long river-valley park; its centre is not the pond, and the city gives no closer location.',
+  'ca-ab-grande-prairie-aquatera-community-skating-oval': 'Neither the oval nor the Community Knowledge Campus is in OpenStreetMap by name, and "10 Knowledge Way" was not found.',
+  'ca-ab-airdrie-bayview-way-park': 'The city names a street corner; the query returns the whole of Bayview Way.',
+  'ca-ab-airdrie-midtown': 'The city names a green space at a street corner; the query returns the whole of Midtown Drive.',
+  'ca-ab-airdrie-northeast-regional-park': NOT_FOUND,
+  'ca-ab-airdrie-ravenswood': 'The city names a green space at a street corner; the query returns the whole of Ravensmoor Way.',
+  'ca-ab-airdrie-windsong': 'The city says a green space near Windstone Ave; OpenStreetMap has only the street Windstone Park SW.',
+  'ca-ab-airdrie-bayside-drive': 'The city gives only a street name, and Bayside Drive comes back as the whole street.',
+  'ca-ab-airdrie-big-springs-crescent': 'The city gives only a street name, and Big Springs Crescent comes back as the whole street.',
+  'ca-ab-airdrie-east-lake-regional-park': 'Not in OpenStreetMap under the name. There is an East Lake Park, but nothing read says it is the same one.',
+  'ca-ab-airdrie-kings-heights-drive': 'The city gives only a street name, and Kings Heights Drive comes back as the whole street.',
+  'ca-ab-airdrie-monklands-regional-park': 'Not in OpenStreetMap under the name. There is a Monklands Soccer Park, but nothing read says the rink is there.',
+  'ca-ab-sherwood-park-brentwood': 'The query returns the Brentwood neighbourhood, not a park, and the county gives no address.',
+  'ca-ab-sherwood-park-davidson-creek': 'The query returns the Davidson Creek neighbourhood, not a park, and the county gives no address.',
+  'ca-ab-sherwood-park-estates-sports-park': NOT_FOUND,
+  'ca-ab-sherwood-park-fountain-creek': NOT_FOUND,
+  'ca-ab-sherwood-park-helen-lavender-park': 'The query returns Helen Lavender Lane, a street, not the park.',
+  'ca-ab-sherwood-park-heritage-hills-sports-park': 'Not in OpenStreetMap under the name; only the Heritage Hills neighbourhood is.',
+  'ca-ab-sherwood-park-mills-haven': 'The query returns the Mills Haven neighbourhood, not a park, and the county gives no address.',
+  'ca-ab-sherwood-park-sherwood-heights': 'The county gives 50 Spruce Avenue for Sherwood Heights Athletic Park; neither the park name nor the address geocodes, only the neighbourhood.',
+  'ca-ab-spruce-grove-aspenglen-rink': '"180 Grove Drive" comes back as the whole street, and the rink is not in OpenStreetMap by name.',
+  'ca-ab-spruce-grove-lakewood-rink': 'Lakewood Park is not in OpenStreetMap by name; the query returns a bank on Highway 16A.',
+  'ca-ab-spruce-grove-fairway-park-leisure-ice': NOT_FOUND,
+  'ca-ab-spruce-grove-westview-park-leisure-ice': 'Neither Westview Park nor Woodside Park, which the city gives as the location, is in OpenStreetMap by name.',
+  'ca-ab-leduc-telford-skating-oval': 'The oval is not in OpenStreetMap by name, and Telford Lake is too large to stand for it.',
+  'ca-ab-leduc-golf-club-skating-oval': 'The oval is not in OpenStreetMap by name, and the golf course is too large to stand for it.',
+  'ca-ab-leduc-black-stone-rink': NOT_FOUND,
+  'ca-ab-leduc-southfork-rink': 'Not in OpenStreetMap under the name; the query returns the Southfork Community Garden, a different place.',
 };
 
-const ALL = [...CALGARY_CITY, ...CALGARY_ADOPTED, ...EDMONTON_RINKS, ...RED_DEER_RINKS, ...LETHBRIDGE_ICE, ...ST_ALBERT_RINKS, ...MEDICINE_HAT_RINKS];
+const ALL = [...CALGARY_CITY, ...CALGARY_ADOPTED, ...EDMONTON_RINKS, ...RED_DEER_RINKS, ...LETHBRIDGE_ICE, ...ST_ALBERT_RINKS, ...MEDICINE_HAT_RINKS, ...GRANDE_PRAIRIE_RINKS, ...AIRDRIE_RINKS, ...SHERWOOD_PARK_RINKS, ...SPRUCE_GROVE_RINKS, ...LEDUC_RINKS];
 const PARKED = ALL.filter((r) => BLOCKED[r.id]).map(({ q, ...r }) => ({ ...r, region: 'AB', country: 'CA', blocked_on: BLOCKED[r.id] }));
 
 export const region = {

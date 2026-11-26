@@ -1,6 +1,137 @@
 {
   "rinks": [
     {
+      "id": "ca-ab-airdrie-chinook-winds-regional-park",
+      "name": "Chinook Winds Regional Park Boarded Rink",
+      "kind": "flooded",
+      "lat": 51.26696,
+      "lon": -114.03605,
+      "city": "Airdrie",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Flooded once the temperature holds at -10°C (14°F) for a week. First come, first served; the city does not book outdoor rinks.",
+      "maintainer": "city",
+      "phone": "311",
+      "url": "https://www.airdrie.ca/index.cfm?serviceID=2103",
+      "notes": "A boarded rink. Helmets are a condition of use.",
+      "sources": [
+        {
+          "name": "City of Airdrie — Outdoor ice rinks",
+          "url": "https://www.airdrie.ca/index.cfm?serviceID=2103",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-airdrie-fletcher-regional-park",
+      "name": "Fletcher Regional Park Snowbank Rink",
+      "kind": "flooded",
+      "lat": 51.29566,
+      "lon": -114.01783,
+      "city": "Airdrie",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "pickup": false,
+      "cost": "unknown",
+      "hours_note": "Flooded once the temperature holds at -10°C (14°F) for a week. First come, first served; the city does not book outdoor rinks.",
+      "maintainer": "city",
+      "phone": "311",
+      "url": "https://www.airdrie.ca/index.cfm?serviceID=2103",
+      "notes": "A snowbank rink for passive skating; the city discourages sticks, balls and pucks. Helmets are a condition of use.",
+      "sources": [
+        {
+          "name": "City of Airdrie — Outdoor ice rinks",
+          "url": "https://www.airdrie.ca/index.cfm?serviceID=2103",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-airdrie-plainsmen-arena-jensen-park",
+      "name": "Plainsmen Arena / Jensen Park Snowbank Rink",
+      "kind": "flooded",
+      "lat": 51.29171,
+      "lon": -114.00746,
+      "city": "Airdrie",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "pickup": false,
+      "cost": "unknown",
+      "hours_note": "Flooded once the temperature holds at -10°C (14°F) for a week. First come, first served; the city does not book outdoor rinks.",
+      "maintainer": "city",
+      "phone": "311",
+      "url": "https://www.airdrie.ca/index.cfm?serviceID=2103",
+      "notes": "A snowbank rink for passive skating; the city discourages sticks, balls and pucks. Helmets are a condition of use.",
+      "sources": [
+        {
+          "name": "City of Airdrie — Outdoor ice rinks",
+          "url": "https://www.airdrie.ca/index.cfm?serviceID=2103",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-airdrie-town-and-country-centre",
+      "name": "Town and Country Centre Snowbank Rink",
+      "kind": "flooded",
+      "lat": 51.29734,
+      "lon": -114.00519,
+      "city": "Airdrie",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "pickup": false,
+      "cost": "unknown",
+      "hours_note": "Flooded once the temperature holds at -10°C (14°F) for a week. First come, first served; the city does not book outdoor rinks.",
+      "maintainer": "city",
+      "phone": "311",
+      "url": "https://www.airdrie.ca/index.cfm?serviceID=2103",
+      "notes": "A snowbank rink for passive skating; the city discourages sticks, balls and pucks. Helmets are a condition of use.",
+      "sources": [
+        {
+          "name": "City of Airdrie — Outdoor ice rinks",
+          "url": "https://www.airdrie.ca/index.cfm?serviceID=2103",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-ab-calgary-adopt-meadowlark",
       "name": "Meadowlark Adopt-a-Rink",
       "kind": "flooded",
@@ -666,6 +797,447 @@
         {
           "name": "City of Edmonton — Victoria Park",
           "url": "https://www.edmonton.ca/activities_parks_recreation/parks_rivervalley/victoria-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-grande-prairie-crystal-park",
+      "name": "Crystal Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 55.18419,
+      "lon": -118.77549,
+      "address": "9351 116 Avenue",
+      "city": "Grande Prairie",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "Opens once the ice is thick enough; the city posts open or closed on its AccessNow dashboard. Lights until 10 pm.",
+      "maintainer": "city",
+      "phone": "780-538-0300",
+      "url": "https://cityofgp.com/parks-recreation/gyms-ice-fields/outdoor-rinks",
+      "notes": "Hockey allowed. Maintained by City of Grande Prairie Parks Operations.",
+      "sources": [
+        {
+          "name": "City of Grande Prairie — Outdoor Rinks",
+          "url": "https://cityofgp.com/parks-recreation/gyms-ice-fields/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-grande-prairie-iv-macklin",
+      "name": "I.V. Macklin Outdoor Rink",
+      "kind": "flooded",
+      "lat": 55.17949,
+      "lon": -118.76139,
+      "address": "8876 108 Avenue",
+      "city": "Grande Prairie",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Opens once the ice is thick enough; the city posts open or closed on its AccessNow dashboard.",
+      "maintainer": "city",
+      "phone": "780-538-0300",
+      "url": "https://cityofgp.com/parks-recreation/gyms-ice-fields/outdoor-rinks",
+      "notes": "No hockey. Maintained by City of Grande Prairie Parks Operations.",
+      "sources": [
+        {
+          "name": "City of Grande Prairie — Outdoor Rinks",
+          "url": "https://cityofgp.com/parks-recreation/gyms-ice-fields/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-grande-prairie-jc-mackie-park",
+      "name": "J.C. Mackie Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 55.1764,
+      "lon": -118.83244,
+      "address": "108 Avenue & 111 Street",
+      "city": "Grande Prairie",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Opens once the ice is thick enough; the city posts open or closed on its AccessNow dashboard. Lights until 10 pm.",
+      "maintainer": "city",
+      "phone": "780-538-0300",
+      "url": "https://cityofgp.com/parks-recreation/gyms-ice-fields/outdoor-rinks",
+      "notes": "No hockey. Maintained by City of Grande Prairie Parks Operations.",
+      "sources": [
+        {
+          "name": "City of Grande Prairie — Outdoor Rinks",
+          "url": "https://cityofgp.com/parks-recreation/gyms-ice-fields/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-grande-prairie-montrose",
+      "name": "Montrose Outdoor Rink",
+      "kind": "flooded",
+      "lat": 55.13798,
+      "lon": -118.78461,
+      "address": "6431 98 Street",
+      "city": "Grande Prairie",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "Opens once the ice is thick enough; the city posts open or closed on its AccessNow dashboard. Lights until 10 pm.",
+      "maintainer": "city",
+      "phone": "780-538-0300",
+      "url": "https://cityofgp.com/parks-recreation/gyms-ice-fields/outdoor-rinks",
+      "notes": "Hockey allowed. Maintained by City of Grande Prairie Parks Operations.",
+      "sources": [
+        {
+          "name": "City of Grande Prairie — Outdoor Rinks",
+          "url": "https://cityofgp.com/parks-recreation/gyms-ice-fields/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-grande-prairie-parkside",
+      "name": "Parkside Outdoor Rink",
+      "kind": "flooded",
+      "lat": 55.16164,
+      "lon": -118.78288,
+      "address": "9617 91A Avenue",
+      "city": "Grande Prairie",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Opens once the ice is thick enough; the city posts open or closed on its AccessNow dashboard.",
+      "maintainer": "city",
+      "phone": "780-538-0300",
+      "url": "https://cityofgp.com/parks-recreation/gyms-ice-fields/outdoor-rinks",
+      "notes": "No hockey. Maintained by City of Grande Prairie Parks Operations.",
+      "sources": [
+        {
+          "name": "City of Grande Prairie — Outdoor Rinks",
+          "url": "https://cityofgp.com/parks-recreation/gyms-ice-fields/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-grande-prairie-swanavon",
+      "name": "Swanavon Outdoor Rink",
+      "kind": "flooded",
+      "lat": 55.1615,
+      "lon": -118.79507,
+      "address": "8908 100 Street",
+      "city": "Grande Prairie",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "Opens once the ice is thick enough; the city posts open or closed on its AccessNow dashboard. Lights until 10 pm.",
+      "maintainer": "city",
+      "phone": "780-538-0300",
+      "url": "https://cityofgp.com/parks-recreation/gyms-ice-fields/outdoor-rinks",
+      "notes": "Hockey allowed. Maintained by City of Grande Prairie Parks Operations.",
+      "sources": [
+        {
+          "name": "City of Grande Prairie — Outdoor Rinks",
+          "url": "https://cityofgp.com/parks-recreation/gyms-ice-fields/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-leduc-caledonia-park",
+      "name": "Caledonia Park Skating Ice",
+      "kind": "unknown",
+      "lat": 53.24508,
+      "lon": -113.52611,
+      "city": "Leduc",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "5 am–11 pm when weather and ice allow. The city posts open or closed by surface on its page.",
+      "maintainer": "city",
+      "phone": "780-980-7133",
+      "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
+      "notes": "Listed by the city as recreational skating ice.",
+      "sources": [
+        {
+          "name": "City of Leduc — Outdoor Ice Surfaces",
+          "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Leduc — Outdoor Ice Surfaces map (pdf)",
+          "url": "https://www.leduc.ca/wp-content/uploads/2025/03/Leduc-Outdoor-Ice-Surfaces.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-leduc-christ-the-king",
+      "name": "Christ the King Skating Ice",
+      "kind": "unknown",
+      "lat": 53.24991,
+      "lon": -113.52072,
+      "city": "Leduc",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "5 am–11 pm when weather and ice allow. The city posts open or closed by surface on its page.",
+      "maintainer": "city",
+      "phone": "780-980-7133",
+      "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
+      "notes": "Listed by the city as recreational skating ice.",
+      "sources": [
+        {
+          "name": "City of Leduc — Outdoor Ice Surfaces",
+          "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Leduc — Outdoor Ice Surfaces map (pdf)",
+          "url": "https://www.leduc.ca/wp-content/uploads/2025/03/Leduc-Outdoor-Ice-Surfaces.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-leduc-harry-bienert-park",
+      "name": "Harry Bienert Park Skating Ice",
+      "kind": "unknown",
+      "lat": 53.26974,
+      "lon": -113.5741,
+      "city": "Leduc",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "5 am–11 pm when weather and ice allow. The city posts open or closed by surface on its page.",
+      "maintainer": "city",
+      "phone": "780-980-7133",
+      "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
+      "notes": "Listed by the city as recreational skating ice.",
+      "sources": [
+        {
+          "name": "City of Leduc — Outdoor Ice Surfaces",
+          "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Leduc — Outdoor Ice Surfaces map (pdf)",
+          "url": "https://www.leduc.ca/wp-content/uploads/2025/03/Leduc-Outdoor-Ice-Surfaces.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-leduc-kinsmen-rink",
+      "name": "Kinsmen Rink",
+      "kind": "unknown",
+      "lat": 53.2561,
+      "lon": -113.55459,
+      "city": "Leduc",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "full",
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "5 am–11 pm when weather and ice allow. The city posts open or closed by surface on its page.",
+      "maintainer": "city",
+      "phone": "780-980-7133",
+      "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
+      "notes": "Outdoor hockey ice. Nets go out only once temperatures hold below -10°C (14°F).",
+      "sources": [
+        {
+          "name": "City of Leduc — Outdoor Ice Surfaces",
+          "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Leduc — Outdoor Ice Surfaces map (pdf)",
+          "url": "https://www.leduc.ca/wp-content/uploads/2025/03/Leduc-Outdoor-Ice-Surfaces.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-leduc-lions-rink-aileen-faller-park",
+      "name": "Lions Rink at Aileen Faller Park",
+      "kind": "unknown",
+      "lat": 53.25919,
+      "lon": -113.57776,
+      "city": "Leduc",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "full",
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "5 am–11 pm when weather and ice allow. The city posts open or closed by surface on its page.",
+      "maintainer": "city",
+      "phone": "780-980-7133",
+      "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
+      "notes": "Outdoor hockey ice. Nets go out only once temperatures hold below -10°C (14°F).",
+      "sources": [
+        {
+          "name": "City of Leduc — Outdoor Ice Surfaces",
+          "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Leduc — Outdoor Ice Surfaces map (pdf)",
+          "url": "https://www.leduc.ca/wp-content/uploads/2025/03/Leduc-Outdoor-Ice-Surfaces.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-leduc-mark-hayduk-park",
+      "name": "Mark Hayduk Park Rink",
+      "kind": "unknown",
+      "lat": 53.24238,
+      "lon": -113.50237,
+      "city": "Leduc",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "full",
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "5 am–11 pm when weather and ice allow. The city posts open or closed by surface on its page.",
+      "maintainer": "city",
+      "phone": "780-980-7133",
+      "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
+      "notes": "Outdoor hockey ice. Nets go out only once temperatures hold below -10°C (14°F).",
+      "sources": [
+        {
+          "name": "City of Leduc — Outdoor Ice Surfaces",
+          "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Leduc — Outdoor Ice Surfaces map (pdf)",
+          "url": "https://www.leduc.ca/wp-content/uploads/2025/03/Leduc-Outdoor-Ice-Surfaces.pdf",
           "retrieved": "2026-11-25"
         },
         {
@@ -2533,6 +3105,554 @@
         {
           "name": "City of Red Deer — Outdoor Rink Classifications and Standards of Practice (pdf)",
           "url": "https://www.reddeer.ca/media/reddeerca/recreation-and-culture/outdoor-facilities/Outdoor-Rink-Classifications-and-Standards-of-Practice.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-sherwood-park-broadmoor-lake-sin-bin-skate-track",
+      "name": "Sin Bin Skate Track at Broadmoor Lake Park",
+      "kind": "unknown",
+      "lat": 53.52697,
+      "lon": -113.30437,
+      "city": "Sherwood Park",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "warming_house": false,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Mon–Fri 4–10 pm, weekends and holidays 1–10 pm. Closed above 5°C (41°F) or below -20°C (-4°F). Maintenance daily 6 am–2:30 pm.",
+      "maintainer": "county",
+      "phone": "780-467-2211",
+      "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+      "notes": "A skating path. Leisure skating; no sticks or pucks.",
+      "sources": [
+        {
+          "name": "Strathcona County — Outdoor skating",
+          "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-sherwood-park-cloverbar-ranch",
+      "name": "Cloverbar Ranch Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.55065,
+      "lon": -113.28522,
+      "city": "Sherwood Park",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "warming_house": false,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Mon–Fri 4–10 pm, weekends and holidays 1–10 pm. Closed above 5°C (41°F) or below -20°C (-4°F). Maintenance daily 6 am–2:30 pm.",
+      "maintainer": "county",
+      "phone": "780-467-2211",
+      "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+      "notes": "A snowbank rink and a skating path. Leisure skating; no sticks or pucks.",
+      "sources": [
+        {
+          "name": "Strathcona County — Outdoor skating",
+          "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-sherwood-park-emerald-hills-skate-path",
+      "name": "Pasta Pantry Skate Path at Emerald Hills Regional Park",
+      "kind": "unknown",
+      "lat": 53.56552,
+      "lon": -113.28587,
+      "city": "Sherwood Park",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "lights": false,
+      "warming_house": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Mon–Fri 4–10 pm, weekends and holidays 1–10 pm; the change facility closes at 9 pm. Closed above 5°C (41°F) or below -20°C (-4°F). Maintenance daily 6 am–2:30 pm.",
+      "maintainer": "county",
+      "phone": "780-467-2211",
+      "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+      "notes": "A snowbank rink and a skating path. Leisure skating; no sticks or pucks.",
+      "sources": [
+        {
+          "name": "Strathcona County — Outdoor skating",
+          "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-sherwood-park-kinsmen-westboro-park",
+      "name": "Kinsmen/Westboro Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 53.52222,
+      "lon": -113.32444,
+      "address": "1011 Strathcona Drive",
+      "city": "Sherwood Park",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "Mon–Fri 4–10 pm, weekends and holidays 1–10 pm; the change facility closes at 9 pm. Closed above 5°C (41°F) or below -20°C (-4°F). Maintenance daily 6 am–2:30 pm.",
+      "maintainer": "county",
+      "phone": "780-467-2211",
+      "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+      "notes": "A boarded rink and a snowbank rink. Sticks and pucks on the boarded rink only.",
+      "sources": [
+        {
+          "name": "Strathcona County — Outdoor skating",
+          "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-sherwood-park-mcghan-park",
+      "name": "McGhan Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 53.54534,
+      "lon": -113.25851,
+      "address": "751 Meadowview Drive",
+      "city": "Sherwood Park",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": false,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "Mon–Fri 4–10 pm, weekends and holidays 1–10 pm. Closed above 5°C (41°F) or below -20°C (-4°F). Maintenance daily 6 am–2:30 pm.",
+      "maintainer": "county",
+      "phone": "780-467-2211",
+      "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+      "notes": "A boarded rink, a snowbank rink and a skating path. Sticks and pucks on the boarded rink only.",
+      "sources": [
+        {
+          "name": "Strathcona County — Outdoor skating",
+          "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-sherwood-park-mcpherson-park",
+      "name": "McPherson Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.51659,
+      "lon": -113.26141,
+      "city": "Sherwood Park",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "lights": false,
+      "warming_house": false,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Mon–Fri 4–10 pm, weekends and holidays 1–10 pm. Closed above 5°C (41°F) or below -20°C (-4°F). Maintenance daily 6 am–2:30 pm.",
+      "maintainer": "county",
+      "phone": "780-467-2211",
+      "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+      "notes": "A snowbank rink. Leisure skating; no sticks or pucks.",
+      "sources": [
+        {
+          "name": "Strathcona County — Outdoor skating",
+          "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-sherwood-park-rainbow-park",
+      "name": "Rainbow Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.51742,
+      "lon": -113.28027,
+      "city": "Sherwood Park",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "lights": false,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Mon–Fri 4–10 pm, weekends and holidays 1–10 pm. Closed above 5°C (41°F) or below -20°C (-4°F). Maintenance daily 6 am–2:30 pm.",
+      "maintainer": "county",
+      "phone": "780-467-2211",
+      "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+      "notes": "A snowbank rink. Leisure skating; no sticks or pucks. The county lists a shelter, not heated.",
+      "sources": [
+        {
+          "name": "Strathcona County — Outdoor skating",
+          "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-sherwood-park-sedum-park",
+      "name": "Sedum Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 53.56513,
+      "lon": -113.24976,
+      "city": "Sherwood Park",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "lights": false,
+      "warming_house": false,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Mon–Fri 4–10 pm, weekends and holidays 1–10 pm. Closed above 5°C (41°F) or below -20°C (-4°F). Maintenance daily 6 am–2:30 pm.",
+      "maintainer": "county",
+      "phone": "780-467-2211",
+      "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+      "notes": "A snowbank rink. Leisure skating; no sticks or pucks.",
+      "sources": [
+        {
+          "name": "Strathcona County — Outdoor skating",
+          "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-sherwood-park-strathcona-athletic-park",
+      "name": "Strathcona Athletic Park Outdoor Rinks",
+      "kind": "unknown",
+      "lat": 53.52625,
+      "lon": -113.2647,
+      "city": "Sherwood Park",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "Mon–Fri 4–10 pm, weekends and holidays 1–10 pm; the change facility closes at 9 pm. Closed above 5°C (41°F) or below -20°C (-4°F). Maintenance daily 6 am–2:30 pm.",
+      "maintainer": "county",
+      "phone": "780-467-2211",
+      "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+      "notes": "A boarded rink and a snowbank rink. Sticks and pucks on the boarded rink only. Bookable weekends 11 am–1 pm.",
+      "sources": [
+        {
+          "name": "Strathcona County — Outdoor skating",
+          "url": "https://www.strathcona.ca/recreation-events/activities/outdoor-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-spruce-grove-brookwood-rink",
+      "name": "Brookwood Rink",
+      "kind": "flooded",
+      "lat": 53.55037,
+      "lon": -113.8967,
+      "address": "460 King Street",
+      "city": "Spruce Grove",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "size_ft": {
+        "length": 197,
+        "width": 85
+      },
+      "boards": "full",
+      "warming_house": false,
+      "restrooms": true,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "free",
+      "hours_note": "Closes daily at 10 pm. Flooded and inspected daily, weather permitting, except statutory holidays.",
+      "maintainer": "city",
+      "phone": "780-962-7584",
+      "url": "https://www.sprucegrove.org/community/sports-recreation/ice-surfaces-outdoor/",
+      "notes": "A boarded rink, 60 m × 26 m. Portable toilets. Helmets recommended.",
+      "sources": [
+        {
+          "name": "City of Spruce Grove — Ice Surfaces - Outdoor",
+          "url": "https://www.sprucegrove.org/community/sports-recreation/ice-surfaces-outdoor/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-spruce-grove-central-park-skating-oval",
+      "name": "Central Park Skating Oval",
+      "kind": "flooded",
+      "lat": 53.54739,
+      "lon": -113.89962,
+      "address": "454 King Street",
+      "city": "Spruce Grove",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "warming_house": false,
+      "restrooms": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Closes daily at 10 pm. Flooded and inspected daily, weather permitting, except statutory holidays.",
+      "maintainer": "city",
+      "phone": "780-962-7584",
+      "url": "https://www.sprucegrove.org/community/sports-recreation/ice-surfaces-outdoor/",
+      "notes": "A skating oval, 196 m around; no sticks or pucks. Portable toilets. Helmets recommended.",
+      "sources": [
+        {
+          "name": "City of Spruce Grove — Ice Surfaces - Outdoor",
+          "url": "https://www.sprucegrove.org/community/sports-recreation/ice-surfaces-outdoor/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-spruce-grove-dillon-park-leisure-ice",
+      "name": "Dillon Park Leisure Ice",
+      "kind": "flooded",
+      "lat": 53.56502,
+      "lon": -113.92431,
+      "city": "Spruce Grove",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "warming_house": false,
+      "restrooms": false,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Closes daily at 10 pm. Flooded and inspected daily, weather permitting, except statutory holidays.",
+      "maintainer": "city",
+      "phone": "780-962-7584",
+      "url": "https://www.sprucegrove.org/community/sports-recreation/ice-surfaces-outdoor/",
+      "notes": "Leisure ice; no sticks or pucks. Helmets recommended.",
+      "sources": [
+        {
+          "name": "City of Spruce Grove — Ice Surfaces - Outdoor",
+          "url": "https://www.sprucegrove.org/community/sports-recreation/ice-surfaces-outdoor/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-spruce-grove-jubilee-park-skating-oval",
+      "name": "Jubilee Park Skating Oval",
+      "kind": "flooded",
+      "lat": 53.5594,
+      "lon": -113.86954,
+      "address": "510 Grove Drive",
+      "city": "Spruce Grove",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "warming_house": false,
+      "restrooms": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Closes daily at 10 pm. Flooded and inspected daily, weather permitting, except statutory holidays.",
+      "maintainer": "city",
+      "phone": "780-962-7584",
+      "url": "https://www.sprucegrove.org/community/sports-recreation/ice-surfaces-outdoor/",
+      "notes": "A skating oval, 457 m around; no sticks or pucks. Portable toilets. Helmets recommended.",
+      "sources": [
+        {
+          "name": "City of Spruce Grove — Ice Surfaces - Outdoor",
+          "url": "https://www.sprucegrove.org/community/sports-recreation/ice-surfaces-outdoor/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-spruce-grove-mckean-park-leisure-ice",
+      "name": "McKean Park Leisure Ice",
+      "kind": "flooded",
+      "lat": 53.55642,
+      "lon": -113.91309,
+      "city": "Spruce Grove",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "warming_house": false,
+      "restrooms": false,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Closes daily at 10 pm. Flooded and inspected daily, weather permitting, except statutory holidays.",
+      "maintainer": "city",
+      "phone": "780-962-7584",
+      "url": "https://www.sprucegrove.org/community/sports-recreation/ice-surfaces-outdoor/",
+      "notes": "Leisure ice; no sticks or pucks. Helmets recommended.",
+      "sources": [
+        {
+          "name": "City of Spruce Grove — Ice Surfaces - Outdoor",
+          "url": "https://www.sprucegrove.org/community/sports-recreation/ice-surfaces-outdoor/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-spruce-grove-spruce-ridge-park-leisure-ice",
+      "name": "Spruce Ridge Park Leisure Ice",
+      "kind": "flooded",
+      "lat": 53.55617,
+      "lon": -113.93871,
+      "city": "Spruce Grove",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "warming_house": false,
+      "restrooms": false,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Closes daily at 10 pm. Flooded and inspected daily, weather permitting, except statutory holidays.",
+      "maintainer": "city",
+      "phone": "780-962-7584",
+      "url": "https://www.sprucegrove.org/community/sports-recreation/ice-surfaces-outdoor/",
+      "notes": "Leisure ice; no sticks or pucks. Helmets recommended.",
+      "sources": [
+        {
+          "name": "City of Spruce Grove — Ice Surfaces - Outdoor",
+          "url": "https://www.sprucegrove.org/community/sports-recreation/ice-surfaces-outdoor/",
           "retrieved": "2026-11-25"
         },
         {
