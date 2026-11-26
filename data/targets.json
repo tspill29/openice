@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 210,
-    "partial": 226,
+    "done": 211,
+    "partial": 231,
     "closed": 123,
-    "todo": 8,
-    "rinks": 1832
+    "todo": 2,
+    "rinks": 1877
   },
   "targets": [
     {
@@ -3580,49 +3580,49 @@
       "key": "QC/Victoriaville",
       "region": "QC",
       "place": "Victoriaville",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 15,
+      "status": "partial",
+      "note": "Sixteen of the 17 sites on victoriaville.ca Patinoires et sentiers glacés are in (read 2026-11-26): 11 of the 12 park rinks, the Mgr-Grenier and Vélogare ice trails, and the refrigerated rink and natural ring at Terre-des-Jeunes. Parc du Curé-Larue is parked in data/rinks/_pending.json: no address given and not in OpenStreetMap by name. The page says there are 3 ice rings but not which; nothing on boards or ice-making at the park rinks."
     },
     {
       "key": "QC/Rouyn-Noranda",
       "region": "QC",
       "place": "Rouyn-Noranda",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 8,
+      "status": "partial",
+      "note": "Eight of the 21 rinks on rouyn-noranda.ca Arénas et patinoires are in (read 2026-11-26; its table was last updated Apr. 5, 2026, so recheck it for this season). The other 13 are parked in data/rinks/_pending.json: Montée du Sourire, Olivier, St-Luc, Lac-Dufault, Granada Éric-Desjardins, McWatters, Arntfield, Beaudry, Bellecombe, Cadillac, D’Alembert, Destor and Rollet. For those the city gives only a street, and the geocoder returns the street, a village centre or nothing. The page has a \"Voir sur la carte\" map that may give usable locations. No price, and nothing on ice-making except that Lac Osisko is lake ice."
     },
     {
       "key": "QC/Val-d’Or",
       "region": "QC",
       "place": "Val-d’Or",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 7,
+      "status": "partial",
+      "note": "Seven of the 14 outdoor rinks on ville.valdor.qc.ca/patinoire are in (read 2026-11-26). Parked in data/rinks/_pending.json: the Bleu Blanc Bouge rink (1350, 6e Rue comes back as the whole street), the pente de ski, Jacola, secteur Lemoine, Val-des-Bois, Sullivan and Louvicourt (the city gives a street or corner only). Missing: the Agnico Eagle ice trail at the Forêt récréative, whose own site was not read. Nothing on boards, price or ice-making at the neighbourhood rinks."
     },
     {
       "key": "QC/Mont-Tremblant",
       "region": "QC",
       "place": "Mont-Tremblant",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 4,
+      "status": "done",
       "note": null
     },
     {
       "key": "QC/Magog",
       "region": "QC",
       "place": "Magog",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 6,
+      "status": "partial",
+      "note": "The ice trail and all five city rinks on ville.magog.qc.ca Sentier glacé, patinoires et glissades are in (read 2026-11-26; conditions last updated Mar. 7, 2026). The neighbourhood Patinoire du Ruisseau is parked in data/rinks/_pending.json: the city links only a Google Maps short link and it is not in OpenStreetMap. Nothing on boards, ice-making or price at the rinks."
     },
     {
       "key": "QC/Westmount",
       "region": "QC",
       "place": "Westmount",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 5,
+      "status": "partial",
+      "note": "Five of the six park rinks on westmount.org Patinoires et hockey are in (read 2026-11-26, last season closed Mar. 20, 2026). Parc Staynor is parked in data/rinks/_pending.json: no address given and not in OpenStreetMap by name. The page says nothing on boards or how the ice is made."
     },
     {
       "key": "QC/Pointe-Claire",

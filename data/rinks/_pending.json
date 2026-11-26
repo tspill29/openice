@@ -6204,6 +6204,34 @@
       "blocked_on": "Not in OpenStreetMap; the city’s list gives no address."
     },
     {
+      "id": "ca-qc-magog-ruisseau",
+      "name": "Patinoire du Ruisseau",
+      "city": "Magog",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
+      "sources": [
+        {
+          "name": "Ville de Magog — Sentier glacé, patinoires et glissade municipale",
+          "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Magog — Sports et installations sportives",
+          "url": "https://www.ville.magog.qc.ca/culture-sports-communaute/sports-installations-sportives/",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "A neighbourhood rink kept and watched over by local residents, who set its hours.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city links only a Google Maps short link; the rink is not in OpenStreetMap by name and no address is given."
+    },
+    {
       "id": "ca-qc-montreal-parc-de-spalding",
       "name": "Parc de Spalding",
       "address": "7901, avenue Spalding",
@@ -6268,6 +6296,329 @@
       "region": "QC",
       "country": "CA",
       "blocked_on": "The ring is not in OpenStreetMap and the city gives no street address; \"Plaines d’Abraham\" is a point for the whole plateau."
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-arntfield",
+      "name": "Patinoire d’Arntfield",
+      "address": "15, rue Fugère",
+      "city": "Rouyn-Noranda",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Daily 8 am-11 pm when open.",
+      "warming_house": true,
+      "lights": true,
+      "notes": "At the community centre, with a heated shelter.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "\"15, rue Fugère\" is not in OpenStreetMap; only the village centre is."
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-beaudry",
+      "name": "Patinoire de Beaudry",
+      "city": "Rouyn-Noranda",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Daily 8 am-11 pm when open.",
+      "notes": "On rang des Cyprès.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"rang des Cyprès\", which comes back as the whole road."
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-bellecombe",
+      "name": "Patinoire de Bellecombe",
+      "city": "Rouyn-Noranda",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Daily 8 am-11 pm when open.",
+      "notes": "On rue Champagne.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"rue Champagne\", which comes back as the whole street."
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-cadillac",
+      "name": "Patinoire de Cadillac",
+      "city": "Rouyn-Noranda",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Daily 8 am-10 pm when open.",
+      "notes": "On 3e avenue Ouest.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"3e avenue Ouest\", which comes back as the whole street."
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-dalembert",
+      "name": "Patinoire de D’Alembert",
+      "city": "Rouyn-Noranda",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Daily 8 am-11 pm when open.",
+      "notes": "In the D’Alembert school yard on route d’Aiguebelle.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The D’Alembert school is not in OpenStreetMap; only the village centre is."
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-destor",
+      "name": "Patinoire de Destor",
+      "city": "Rouyn-Noranda",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Daily 8 am-11 pm when open.",
+      "notes": "Beside the church on rang du Parc.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The Destor church is not in OpenStreetMap; only the village centre is."
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-granada-eric-desjardins",
+      "name": "Granada - Patinoire Éric-Desjardins",
+      "city": "Rouyn-Noranda",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Daily 10 am-11 pm when open.",
+      "lights": true,
+      "notes": "On rue Lafortune in Granada, with boards and a shelter.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"rue Lafortune\"; OpenStreetMap has the Granada district but not the rink."
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-lac-dufault",
+      "name": "Patinoire du Lac-Dufault",
+      "city": "Rouyn-Noranda",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Daily 10 am-11 pm when open.",
+      "lights": true,
+      "notes": "On avenue de l’Amitié, with a shelter.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"avenue de l’Amitié\"; OpenStreetMap has the Lac-Dufault district and lake but not the rink."
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-mcwatters",
+      "name": "Patinoire McWatters",
+      "city": "Rouyn-Noranda",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Daily 10 am-11 pm when open.",
+      "lights": true,
+      "notes": "On rue McWatters, with boards and a shelter.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"rue McWatters\"; the park query answers with Parc des Générations, which the city does not name as the rink."
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-montee-du-sourire",
+      "name": "Patinoire de la Montée du Sourire",
+      "city": "Rouyn-Noranda",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Daily 10 am-11 pm when open.",
+      "lights": true,
+      "notes": "Montée du Sourire at rue Rioux.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"Montée du Sourire, rue Rioux\"; there is no park of that name in OpenStreetMap, and the query answers with the Notre-Dame-du-Sourire neighbourhood."
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-olivier",
+      "name": "Patinoire Olivier",
+      "city": "Rouyn-Noranda",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Daily 10 am-11 pm when open.",
+      "lights": true,
+      "notes": "Rue Lavallée at avenue Gilles-Ricard.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"rue Lavallée / avenue Gilles-Ricard\" and no park of that name is in OpenStreetMap."
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-rollet",
+      "name": "Patinoire de Rollet",
+      "city": "Rouyn-Noranda",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Daily 8 am-11 pm when open.",
+      "warming_house": true,
+      "lights": true,
+      "notes": "On rue Arseneault, with boards and a heated shelter.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"rue Arseneault\", which comes back as the whole street."
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-st-luc",
+      "name": "Patinoire St-Luc",
+      "city": "Rouyn-Noranda",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Daily 10 am-11 pm when open.",
+      "lights": true,
+      "notes": "On chemin St-Luc, with boards and a shelter.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"chemin St-Luc\" and no park of that name is in OpenStreetMap."
     },
     {
       "id": "ca-qc-saguenay-anneau-de-glace-du-parc-du-150e",
@@ -6661,6 +7012,234 @@
       "region": "QC",
       "country": "CA",
       "blocked_on": "The city gives no address and the school is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-qc-val-dor-bleu-blanc-bouge",
+      "name": "Patinoire Bleu Blanc Bouge",
+      "address": "1350, 6e Rue",
+      "city": "Val-d’Or",
+      "kind": "refrigerated",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://www.ville.valdor.qc.ca/patinoire",
+      "sources": [
+        {
+          "name": "Ville de Val-d’Or — Arénas et patinoires",
+          "url": "https://www.ville.valdor.qc.ca/patinoire",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "size_ft": {
+        "length": 200,
+        "width": 85
+      },
+      "pickup": true,
+      "skate_rental": true,
+      "phone": "819 824-9613 ext. 4298",
+      "hours_note": "Free daily 9 am-9 pm, late November to mid-March, with a weekly schedule of free hockey, free skating and family hockey. School and group bookings take priority.",
+      "notes": "A refrigerated (CO2) NHL-size rink under a wood and steel roof, with a pavilion. Skates, helmets and sticks are lent free against photo ID.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "\"1350, 6e Rue\" comes back as the whole street and the rink is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-qc-val-dor-jacola",
+      "name": "Patinoire Jacola",
+      "city": "Val-d’Or",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.ville.valdor.qc.ca/patinoire",
+      "sources": [
+        {
+          "name": "Ville de Val-d’Or — Arénas et patinoires",
+          "url": "https://www.ville.valdor.qc.ca/patinoire",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open until 10:30 pm.",
+      "notes": "On Place Jacola.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"Place Jacola\", which is a street in OpenStreetMap."
+    },
+    {
+      "id": "ca-qc-val-dor-louvicourt",
+      "name": "Patinoire de Louvicourt",
+      "city": "Val-d’Or",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.ville.valdor.qc.ca/patinoire",
+      "sources": [
+        {
+          "name": "Ville de Val-d’Or — Arénas et patinoires",
+          "url": "https://www.ville.valdor.qc.ca/patinoire",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open until 10:30 pm.",
+      "notes": "On route 117.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"route 117\"; Louvicourt comes back as the village centre."
+    },
+    {
+      "id": "ca-qc-val-dor-pente-de-ski",
+      "name": "Patinoire de la pente de ski",
+      "city": "Val-d’Or",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.ville.valdor.qc.ca/patinoire",
+      "sources": [
+        {
+          "name": "Ville de Val-d’Or — Arénas et patinoires",
+          "url": "https://www.ville.valdor.qc.ca/patinoire",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open until 10:30 pm.",
+      "notes": "At the end of rues Lefebvre and Ladouceur.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"the end of rues Lefebvre and Ladouceur\"; a street is not a rink."
+    },
+    {
+      "id": "ca-qc-val-dor-secteur-lemoine",
+      "name": "Patinoire du secteur Lemoine",
+      "city": "Val-d’Or",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.ville.valdor.qc.ca/patinoire",
+      "sources": [
+        {
+          "name": "Ville de Val-d’Or — Arénas et patinoires",
+          "url": "https://www.ville.valdor.qc.ca/patinoire",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open until 10:30 pm.",
+      "notes": "Rue Massicotte at rue Morin.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"Massicotte / Morin\", a corner that is not in OpenStreetMap; rue Massicotte alone is the whole street."
+    },
+    {
+      "id": "ca-qc-val-dor-sullivan",
+      "name": "Patinoire de Sullivan",
+      "city": "Val-d’Or",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.ville.valdor.qc.ca/patinoire",
+      "sources": [
+        {
+          "name": "Ville de Val-d’Or — Arénas et patinoires",
+          "url": "https://www.ville.valdor.qc.ca/patinoire",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open until 10:30 pm.",
+      "notes": "On rue Tremblay.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"rue Tremblay\", which comes back as the whole street."
+    },
+    {
+      "id": "ca-qc-val-dor-val-des-bois",
+      "name": "Patinoire de Val-des-Bois",
+      "city": "Val-d’Or",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.ville.valdor.qc.ca/patinoire",
+      "sources": [
+        {
+          "name": "Ville de Val-d’Or — Arénas et patinoires",
+          "url": "https://www.ville.valdor.qc.ca/patinoire",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open until 10:30 pm.",
+      "notes": "Rue Pilotte at chemin Val-des-Bois.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"Pilotte / chemin Val-des-Bois\", a corner that is not in OpenStreetMap; the chemin alone is the whole road."
+    },
+    {
+      "id": "ca-qc-victoriaville-parc-du-cure-larue",
+      "name": "Patinoire - Parc du Curé-Larue",
+      "city": "Victoriaville",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+      "sources": [
+        {
+          "name": "Ville de Victoriaville — Patinoires et sentiers glacés",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Victoriaville — Patinoires",
+          "url": "https://victoriaville.ca/sports-et-activites-physiques/patinoires",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "Opens when the weather allows. Rink pavilions Mon-Fri 6-9 pm, Sat and school holidays 10 am-9 pm, Sun 10 am-5 pm.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives no address and the park is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-qc-westmount-parc-staynor",
+      "name": "Patinoire - Parc Staynor",
+      "city": "Westmount",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
+      "sources": [
+        {
+          "name": "Ville de Westmount — Patinoires et hockey",
+          "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Closed 10 pm-8 am. Can open from mid-December, weather permitting.",
+      "notes": "Shared ice that cannot be booked. Warming stations vary by park.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives no address and Parc Staynor is not in OpenStreetMap by name."
     },
     {
       "id": "ca-sk-estevan-westview",

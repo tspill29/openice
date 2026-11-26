@@ -1717,6 +1717,304 @@ const RIMOUSKI = [
   }),
 ];
 
+
+// ---------------------------------------------------------------------------
+// Victoriaville. The city's rinks page (status updated 2026-11-25) lists twelve
+// neighbourhood park rinks, the ice trail at parc-école Mgr-Grenier, the
+// Vélogare ice trail at Place Sainte-Victoire and the Terre-des-Jeunes complex,
+// and the skating page says outdoor skating is free for all. The complex page
+// says refrigerated, with boards, plus a natural ice ring due later in the
+// winter. Nothing on boards or ice-making at the park rinks.
+const VIC = src2('Ville de Victoriaville — Patinoires et sentiers glacés', 'https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces');
+const VIC_FREE = src2('Ville de Victoriaville — Patinoires', 'https://victoriaville.ca/sports-et-activites-physiques/patinoires');
+const VIC_TDJ = src2('Ville de Victoriaville — Complexe multifonctionnel du parc Terre-des-Jeunes', 'https://victoriaville.ca/lieux-sportifs-et-parcs/complexe-multifonctionnel-du-parc-terre-des-jeunes');
+const VIC_PAV = 'Rink pavilions Mon-Fri 6-9 pm, Sat and school holidays 10 am-9 pm, Sun 10 am-5 pm.';
+const vic = (park) =>
+  rink({
+    city: 'Victoriaville',
+    name: `Patinoire - ${park}`,
+    slug: slugify(park),
+    q: `${park}, Victoriaville, Québec`,
+    cost: 'free',
+    url: VIC.url,
+    sources: [VIC, VIC_FREE],
+    notes: `Opens when the weather allows. ${VIC_PAV}`,
+  });
+
+const VICTORIAVILLE = [
+  ...['Parc Bellevue', 'Parc Catherine', 'Parc de l’Amitié', 'Parc de l’Île', 'Parc des Goélands', 'Parc du Carré Versailles',
+    'Parc du Curé-Larue', 'Parc Henri-Paul-Roux', 'Parc Hervé', 'Parc Lapierre', 'Parc Mgr-Milot', 'Parc Sainte-Famille'].map(vic),
+  rink({
+    city: 'Victoriaville',
+    name: 'Sentier glacé du parc-école Mgr-Grenier',
+    slug: 'sentier-glace-mgr-grenier',
+    q: 'École Mgr-Grenier, Victoriaville, Québec',
+    boards: 'none',
+    cost: 'free',
+    url: VIC.url,
+    sources: [VIC, VIC_FREE],
+    notes: 'An ice trail in the school park.',
+  }),
+  rink({
+    city: 'Victoriaville',
+    name: 'Sentier glacé de la Vélogare du Grand-Tronc',
+    slug: 'sentier-glace-velogare',
+    q: 'Place Sainte-Victoire, Victoriaville, Québec',
+    boards: 'none',
+    cost: 'free',
+    url: VIC.url,
+    sources: [VIC, VIC_FREE],
+    hours_note: 'Vélogare Mon-Fri noon-9 pm, Sat and school holidays 10 am-9 pm, Sun 10 am-5 pm.',
+    notes: 'An ice trail at Place Sainte-Victoire, by the Vélogare.',
+  }),
+  rink({
+    city: 'Victoriaville',
+    name: 'Patinoire réfrigérée du Complexe multifonctionnel du parc Terre-des-Jeunes',
+    slug: 'terre-des-jeunes',
+    q: 'Parc Terre-des-Jeunes, Victoriaville, Québec',
+    kind: 'refrigerated',
+    boards: 'full',
+    cost: 'free',
+    pickup: true,
+    warming_house: true,
+    restrooms: true,
+    skate_rental: true,
+    url: VIC_TDJ.url,
+    sources: [VIC_TDJ, VIC],
+    hours_note: 'Nov. 25, 2026 to Apr. 19, 2027, with daily free skating and free hockey periods. Restrooms 7:30 am-9 pm.',
+    notes: 'A refrigerated rink with boards and glass. The service pavilion has a warming area and lends skates free.',
+  }),
+  rink({
+    city: 'Victoriaville',
+    name: 'Rond de glace naturel du parc Terre-des-Jeunes',
+    slug: 'terre-des-jeunes-rond',
+    q: 'Parc Terre-des-Jeunes, Victoriaville, Québec',
+    kind: 'natural',
+    boards: 'none',
+    url: VIC_TDJ.url,
+    sources: [VIC_TDJ],
+    notes: 'A natural ice ring beside the refrigerated rink, due to open later in the winter.',
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Rouyn-Noranda. The arenas-and-rinks page lists 12 urban and 9 rural outdoor
+// rinks with a street and the features of each (lights, shelter, boards). Its
+// table was last updated Apr. 5, 2026, so it is last winter's. Lac Osisko opens
+// "if the temperature allows", which is lake ice. No price, nothing on how the
+// other ice is made.
+const RN = src2('Ville de Rouyn-Noranda — Arénas et patinoires', 'https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires');
+const rn = ({ name, slug, q, rural = false, hours, ...rest }) =>
+  rink({
+    city: 'Rouyn-Noranda',
+    name,
+    slug,
+    q: `${q}, Rouyn-Noranda, Québec`,
+    url: RN.url,
+    sources: [RN],
+    hours_note: hours ?? (rural ? 'Daily 8 am-11 pm when open.' : 'Daily 10 am-11 pm when open.'),
+    ...rest,
+  });
+
+const ROUYN = [
+  rn({ name: 'Patinoire Mouska', slug: 'mouska', q: 'Parc Mouska', lights: true, notes: 'On 15e Rue.' }),
+  rn({ name: 'Patinoire de l’école Iberville', slug: 'ecole-iberville', q: 'École Iberville', lights: true, notes: 'On rue Forbes, with a shelter.' }),
+  rn({ name: 'Patinoires du terrain de balle Jacques-Laperrière', slug: 'terrain-de-balle-jacques-laperriere', q: 'Aréna Jacques-Laperrière', sheets: 2, lights: true, restrooms: true, notes: 'Two sheets and an ice ring on avenue Dallaire, with a toilet block.' }),
+  rn({ name: 'Patinoire de la Montée du Sourire', slug: 'montee-du-sourire', q: 'Montée du Sourire', lights: true, notes: 'Montée du Sourire at rue Rioux.' }),
+  rn({ name: 'Patinoire Marie-Victorin', slug: 'marie-victorin', q: 'Parc Marie-Victorin', lights: true, notes: 'Avenue Régaudie at rue Marie-Victorin.' }),
+  rn({ name: 'Patinoire Olivier', slug: 'olivier', q: 'Parc Olivier', lights: true, notes: 'Rue Lavallée at avenue Gilles-Ricard.' }),
+  rn({ name: 'Patinoire St-Luc', slug: 'st-luc', q: 'Parc St-Luc', boards: 'full', lights: true, notes: 'On chemin St-Luc, with boards and a shelter.' }),
+  rn({ name: 'Patinoire du Lac-Dufault', slug: 'lac-dufault', q: 'Parc du Lac-Dufault', lights: true, notes: 'On avenue de l’Amitié, with a shelter.' }),
+  rn({ name: 'Granada - Patinoire Éric-Desjardins', slug: 'granada-eric-desjardins', q: 'Patinoire Éric-Desjardins', boards: 'full', lights: true, notes: 'On rue Lafortune in Granada, with boards and a shelter.' }),
+  rn({ name: 'Patinoire McWatters', slug: 'mcwatters', q: 'Parc McWatters', boards: 'full', lights: true, notes: 'On rue McWatters, with boards and a shelter.' }),
+  rn({ name: 'Patinoire d’Évain (terrain de tennis)', slug: 'evain', q: 'Centre communautaire d’Évain', lights: true, notes: 'On the tennis court at the community centre, rue Yvette-Leblanc, with a shelter.' }),
+  rn({ name: 'Patinoires du lac Osisko', slug: 'lac-osisko', q: 'Lac Osisko', kind: 'lake', sheets: 2, notes: 'Two sheets and an ice ring on the lake off avenue du Lac, with a shelter. Opens only if the temperature allows.' }),
+  rn({ name: 'Patinoire d’Arntfield', slug: 'arntfield', address: '15, rue Fugère', q: '15, rue Fugère', rural: true, warming_house: true, lights: true, notes: 'At the community centre, with a heated shelter.' }),
+  rn({ name: 'Patinoire de Beaudry', slug: 'beaudry', q: 'Rang des Cyprès', rural: true, notes: 'On rang des Cyprès.' }),
+  rn({ name: 'Patinoire de Bellecombe', slug: 'bellecombe', q: 'Rue Champagne, Bellecombe', rural: true, notes: 'On rue Champagne.' }),
+  rn({ name: 'Patinoire de Cadillac', slug: 'cadillac', q: '3e Avenue Ouest, Cadillac', rural: true, hours: 'Daily 8 am-10 pm when open.', notes: 'On 3e avenue Ouest.' }),
+  rn({ name: 'Patinoire de Cléricy', slug: 'clericy', address: '895, route d’Aiguebelle', q: '895, route d’Aiguebelle', rural: true, boards: 'full', warming_house: true, lights: true, notes: 'With boards and a heated shelter.' }),
+  rn({ name: 'Patinoire de D’Alembert', slug: 'dalembert', q: 'École de D’Alembert', rural: true, notes: 'In the D’Alembert school yard on route d’Aiguebelle.' }),
+  rn({ name: 'Patinoire de Destor', slug: 'destor', q: 'Église de Destor', rural: true, notes: 'Beside the church on rang du Parc.' }),
+  rn({ name: 'Patinoire de Mont-Brun', slug: 'mont-brun', q: 'École de Mont-Brun', rural: true, boards: 'full', warming_house: true, lights: true, notes: 'Beside the school on rang du Berger, with boards and a heated shelter.' }),
+  rn({ name: 'Patinoire de Rollet', slug: 'rollet', q: 'Rue Arseneault, Rollet', rural: true, boards: 'full', warming_house: true, lights: true, notes: 'On rue Arseneault, with boards and a heated shelter.' }),
+];
+
+// ---------------------------------------------------------------------------
+// Val-d’Or. The arenas-and-rinks page lists thirteen outdoor rinks by place and
+// cross-street, open until 10:30 pm, and gives the Bleu Blanc Bouge rink a
+// section of its own: refrigerated, NHL-size, roofed, free 9 am-9 pm. Nothing on
+// boards, price or ice-making at the others. The Agnico Eagle ice trail is run
+// by the Forêt récréative, and the city sends skaters to its site.
+const VD = src2('Ville de Val-d’Or — Arénas et patinoires', 'https://www.ville.valdor.qc.ca/patinoire');
+const vd = (name, slug, q, notes) =>
+  rink({
+    city: 'Val-d’Or',
+    name,
+    slug,
+    q: `${q}, Val-d'Or, Québec`,
+    url: VD.url,
+    sources: [VD],
+    hours_note: 'Open until 10:30 pm.',
+    notes,
+  });
+
+const VAL_DOR = [
+  vd('Patinoire du parc Lemoine', 'parc-lemoine', 'Parc Lemoine', 'On boulevard Hôtel-de-Ville.'),
+  vd('Patinoire du parc Bourlamaque', 'parc-bourlamaque', 'Parc Bourlamaque', 'Perry Drive at rue St-Jacques.'),
+  vd('Patinoire du parc Blouin', 'parc-blouin', 'Parc Blouin', 'On rue du Quai.'),
+  vd('Patinoire du parc L’Houmeau', 'parc-lhoumeau', 'Parc L’Houmeau', 'On boulevard des Pins.'),
+  vd('Patinoire de la pente de ski', 'pente-de-ski', 'Rue Ladouceur', 'At the end of rues Lefebvre and Ladouceur.'),
+  vd('Patinoire Jacola', 'jacola', 'Place Jacola', 'On Place Jacola.'),
+  vd('Patinoire du secteur Lemoine', 'secteur-lemoine', 'Rue Massicotte', 'Rue Massicotte at rue Morin.'),
+  vd('Patinoire de Val-Senneville', 'val-senneville', 'École St-Isidore, Val-Senneville', 'At École St-Isidore.'),
+  vd('Patinoire de Val-des-Bois', 'val-des-bois', 'Chemin Val-des-Bois', 'Rue Pilotte at chemin Val-des-Bois.'),
+  vd('Patinoire de Vassan', 'vassan', 'École Notre-Dame-de-l’Assomption, Vassan', 'At École Notre-Dame-de-l’Assomption.'),
+  vd('Patinoire de Dubuisson', 'dubuisson', 'Maison du Citoyen, Dubuisson', 'At the Maison du Citoyen.'),
+  vd('Patinoire de Sullivan', 'sullivan', 'Rue Tremblay, Sullivan', 'On rue Tremblay.'),
+  vd('Patinoire de Louvicourt', 'louvicourt', 'Louvicourt', 'On route 117.'),
+  rink({
+    city: 'Val-d’Or',
+    name: 'Patinoire Bleu Blanc Bouge',
+    slug: 'bleu-blanc-bouge',
+    address: '1350, 6e Rue',
+    q: "1350, 6e Rue, Val-d'Or, Québec",
+    kind: 'refrigerated',
+    size_ft: { length: 200, width: 85 },
+    cost: 'free',
+    pickup: true,
+    skate_rental: true,
+    phone: '819 824-9613 ext. 4298',
+    url: VD.url,
+    sources: [VD],
+    hours_note: 'Free daily 9 am-9 pm, late November to mid-March, with a weekly schedule of free hockey, free skating and family hockey. School and group bookings take priority.',
+    notes: 'A refrigerated (CO2) NHL-size rink under a wood and steel roof, with a pavilion. Skates, helmets and sticks are lent free against photo ID.',
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Mont-Tremblant. The arena-and-outdoor-rinks page (still showing "Fin de la
+// saison") lists the Espace public ice ring, the covered rink and a small rink
+// at parc Daniel-Lauzon and the Erik Guay sports islet rink, all free, each near
+// a heated room and toilets. The lac Mercier walking ring (walking only) and the
+// ice slide are not skating and are left out. Nothing on ice-making or boards.
+const MT = src2('Ville de Mont-Tremblant — Aréna et patinoires extérieures', 'https://vdmt.ca/activites-et-installations-culturelles-et-sportives/installations-sportives-et-activites-de-plein-air/arena-et-patinoires-exterieures');
+const MT_HOURS = 'Daily 10 am-9:30 pm; heated skate room 10 am-10 pm.';
+const mt = (fields) =>
+  rink({
+    city: 'Mont-Tremblant',
+    cost: 'free',
+    lights: true,
+    warming_house: true,
+    restrooms: true,
+    url: MT.url,
+    sources: [MT],
+    hours_note: MT_HOURS,
+    ...fields,
+  });
+
+const MONT_TREMBLANT = [
+  mt({
+    name: 'Anneau de glace de l’Espace public',
+    slug: 'espace-public',
+    address: '885, rue de Saint-Jovite',
+    q: '885, rue de Saint-Jovite, Mont-Tremblant, Québec',
+    boards: 'none',
+    pickup: false,
+    stick_and_puck: false,
+    notes: 'A free-skating ring downtown; hockey sticks not allowed. Fire pit and evening lights.',
+  }),
+  mt({
+    name: 'Patinoire couverte au parc Daniel-Lauzon',
+    slug: 'parc-daniel-lauzon',
+    address: '268, rue du Couvent',
+    q: 'Parc Daniel-Lauzon, Mont-Tremblant, Québec',
+    pickup: true,
+    notes: 'A covered rink in the Village sector, open to free hockey and free skating with hockey taking priority. Occasional supervision.',
+  }),
+  mt({
+    name: 'Petite patinoire au parc Daniel-Lauzon',
+    slug: 'parc-daniel-lauzon-petite',
+    address: '268, rue du Couvent',
+    q: 'Parc Daniel-Lauzon, Mont-Tremblant, Québec',
+    pickup: false,
+    stick_and_puck: false,
+    notes: 'Free skating only at all times; hockey sticks not allowed. Occasional supervision.',
+  }),
+  mt({
+    name: 'Patinoire de l’Îlot sportif Erik Guay',
+    slug: 'ilot-sportif-erik-guay',
+    address: '625, rue Cadieux',
+    q: '625, rue Cadieux, Mont-Tremblant, Québec',
+    pickup: true,
+    hours_note: `${MT_HOURS} The skate room is closed 10 am-3 pm on school days.`,
+    notes: 'Beside the Gilles-Cadieux arena; free hockey and free skating. Occasional supervision.',
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Magog. The ice-trail, rinks and slides page lists the two-loop lakeside ice
+// trail (free), five city rinks with hours, and one neighbourhood rink kept by
+// local residents. Its condition table was last updated Mar. 7, 2026.
+// Nothing on boards or ice-making, and no price for the rinks.
+const MAG = src2('Ville de Magog — Sentier glacé, patinoires et glissade municipale', 'https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/');
+const MAG_SPORTS = src2('Ville de Magog — Sports et installations sportives', 'https://www.ville.magog.qc.ca/culture-sports-communaute/sports-installations-sportives/');
+const MAG_RISK = 'Outside supervised hours the rink stays open at your own risk.';
+const MAG_PARK = `Mon-Fri 3:30-9 pm; Sat, Sun, holidays and school PD days 11 am-9 pm. ${MAG_RISK}`;
+const mag = ({ q, ...fields }) =>
+  rink({ city: 'Magog', q: `${q}, Magog, Québec`, url: MAG.url, sources: [MAG, MAG_SPORTS], ...fields });
+
+const MAGOG = [
+  mag({
+    name: 'Sentier glacé',
+    slug: 'sentier-glace',
+    q: 'Pointe Merry',
+    boards: 'none',
+    cost: 'free',
+    lights: true,
+    warming_house: true,
+    hours_note: 'Daily 8 am-9:45 pm (lit in the evening), weather and ice permitting.',
+    notes: 'A lit lakeside ice trail in two loops, pointe Merry and pointe Cabana, reached from the pointe Merry and Cabana parking lots; a chalet at each end for putting on skates and warming up.',
+  }),
+  mag({ name: 'Patinoire de la pointe Merry', slug: 'pointe-merry', q: 'Pointe Merry', hours_note: `Daily 8 am-9:45 pm. ${MAG_RISK}` }),
+  mag({ name: 'Patinoire des Hautes-Sources', slug: 'hautes-sources', q: 'Parc des Hautes-Sources', hours_note: MAG_PARK }),
+  mag({ name: 'Patinoire Maurice-Théroux', slug: 'maurice-theroux', q: 'Parc Maurice-Théroux', hours_note: MAG_PARK }),
+  mag({ name: 'Patinoire Omerville', slug: 'omerville', q: 'Parc Omerville', hours_note: MAG_PARK }),
+  mag({
+    name: 'Patinoire de l’école Princess Elizabeth',
+    slug: 'princess-elizabeth',
+    q: 'École Princess Elizabeth',
+    hours_note: `Mon-Fri 4-9 pm; Sat, Sun, holidays and school PD days 11 am-9 pm. ${MAG_RISK}`,
+  }),
+  mag({
+    name: 'Patinoire du Ruisseau',
+    slug: 'ruisseau',
+    q: 'Patinoire du Ruisseau',
+    maintainer: 'volunteer',
+    notes: 'A neighbourhood rink kept and watched over by local residents, who set its hours.',
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Westmount. The rinks-and-hockey page names six parks with outdoor rinks,
+// maintained December to March, free, closed 10 pm-8 am, and shows each one's
+// state (last season closed Mar. 20, 2026). No addresses, nothing on boards or
+// how the ice is made.
+const WM = src2('Ville de Westmount — Patinoires et hockey', 'https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey');
+const wm = (park) =>
+  rink({
+    city: 'Westmount',
+    name: `Patinoire - ${park}`,
+    slug: slugify(park),
+    q: `${park}, Westmount, Québec`,
+    cost: 'free',
+    url: WM.url,
+    sources: [WM],
+    hours_note: 'Closed 10 pm-8 am. Can open from mid-December, weather permitting.',
+    notes: 'Shared ice that cannot be booked. Warming stations vary by park.',
+  });
+
+const WESTMOUNT = ['Parc Devon', 'Parc King George', 'Parc Prince-Albert', 'Jardins Queen Elizabeth', 'Parc Staynor', 'Parc Westmount'].map(wm);
 // The house number is not in OpenStreetMap, or (the bare word "Québec" being the
 // province too) a street of the same name elsewhere answered. The park by name
 // is the right place, and each of these was checked against the borough the city lists.
@@ -1774,6 +2072,7 @@ const BY_NAME = {
   'ca-qc-terrebonne-patinoire-du-parc-de-larc-en-ciel': 'Parc Arc-en-Ciel, Terrebonne',
   'ca-qc-terrebonne-patinoire-du-parc-du-castelet': 'Parc Castelet, Terrebonne',
   'ca-qc-repentigny-parc-de-la-tourterelle': 'Parc Tourterelle, Repentigny',
+  'ca-qc-mont-tremblant-espace-public': 'Espace public, Mont-Tremblant, Québec',
 };
 
 // Known, sourced and not placed. Built above like the rest, then held back.
@@ -1808,12 +2107,36 @@ const BLOCKED = {
   'ca-qc-saint-hyacinthe-patinoire-multisports-bruno-gervais': 'The city gives no address and the rink is not in OpenStreetMap by name.',
   'ca-qc-saint-hyacinthe-patinoire-permanente-saint-joseph': 'The city gives no address and the rink is not in OpenStreetMap by name; the Saint-Joseph corporation’s office address is not said to be the rink.',
   'ca-qc-saint-hyacinthe-patinoire-permanente-saint-thomas-daquin': 'The city gives no address and the rink is not in OpenStreetMap by name; the corporation’s office address is not said to be the rink.',
+  'ca-qc-victoriaville-parc-du-cure-larue': 'The city gives no address and the park is not in OpenStreetMap by name.',
+  'ca-qc-rouyn-noranda-montee-du-sourire': 'The city gives only "Montée du Sourire, rue Rioux"; there is no park of that name in OpenStreetMap, and the query answers with the Notre-Dame-du-Sourire neighbourhood.',
+  'ca-qc-rouyn-noranda-olivier': 'The city gives only "rue Lavallée / avenue Gilles-Ricard" and no park of that name is in OpenStreetMap.',
+  'ca-qc-rouyn-noranda-st-luc': 'The city gives only "chemin St-Luc" and no park of that name is in OpenStreetMap.',
+  'ca-qc-rouyn-noranda-lac-dufault': 'The city gives only "avenue de l’Amitié"; OpenStreetMap has the Lac-Dufault district and lake but not the rink.',
+  'ca-qc-rouyn-noranda-granada-eric-desjardins': 'The city gives only "rue Lafortune"; OpenStreetMap has the Granada district but not the rink.',
+  'ca-qc-rouyn-noranda-mcwatters': 'The city gives only "rue McWatters"; the park query answers with Parc des Générations, which the city does not name as the rink.',
+  'ca-qc-rouyn-noranda-arntfield': '"15, rue Fugère" is not in OpenStreetMap; only the village centre is.',
+  'ca-qc-rouyn-noranda-beaudry': 'The city gives only "rang des Cyprès", which comes back as the whole road.',
+  'ca-qc-rouyn-noranda-bellecombe': 'The city gives only "rue Champagne", which comes back as the whole street.',
+  'ca-qc-rouyn-noranda-cadillac': 'The city gives only "3e avenue Ouest", which comes back as the whole street.',
+  'ca-qc-rouyn-noranda-dalembert': 'The D’Alembert school is not in OpenStreetMap; only the village centre is.',
+  'ca-qc-rouyn-noranda-destor': 'The Destor church is not in OpenStreetMap; only the village centre is.',
+  'ca-qc-rouyn-noranda-rollet': 'The city gives only "rue Arseneault", which comes back as the whole street.',
+  'ca-qc-val-dor-pente-de-ski': 'The city gives only "the end of rues Lefebvre and Ladouceur"; a street is not a rink.',
+  'ca-qc-val-dor-jacola': 'The city gives only "Place Jacola", which is a street in OpenStreetMap.',
+  'ca-qc-val-dor-secteur-lemoine': 'The city gives only "Massicotte / Morin", a corner that is not in OpenStreetMap; rue Massicotte alone is the whole street.',
+  'ca-qc-val-dor-val-des-bois': 'The city gives only "Pilotte / chemin Val-des-Bois", a corner that is not in OpenStreetMap; the chemin alone is the whole road.',
+  'ca-qc-val-dor-sullivan': 'The city gives only "rue Tremblay", which comes back as the whole street.',
+  'ca-qc-val-dor-louvicourt': 'The city gives only "route 117"; Louvicourt comes back as the village centre.',
+  'ca-qc-val-dor-bleu-blanc-bouge': '"1350, 6e Rue" comes back as the whole street and the rink is not in OpenStreetMap by name.',
+  'ca-qc-magog-ruisseau': 'The city links only a Google Maps short link; the rink is not in OpenStreetMap by name and no address is given.',
+  'ca-qc-westmount-parc-staynor': 'The city gives no address and Parc Staynor is not in OpenStreetMap by name.',
 };
 
 const ALL = [
   ...MONTREAL, ...QUEBEC, ...LAVAL_RINKS, ...GATINEAU, ...LONGUEUIL, ...SHERBROOKE,
   ...SAGUENAY, ...LEVIS, ...TROIS_RIVIERES, ...TERREBONNE, ...BROSSARD, ...REPENTIGNY,
   ...DRUMMONDVILLE, ...SAINT_JEROME, ...GRANBY, ...BLAINVILLE, ...SAINT_HYACINTHE, ...RIMOUSKI,
+  ...VICTORIAVILLE, ...ROUYN, ...VAL_DOR, ...MONT_TREMBLANT, ...MAGOG, ...WESTMOUNT,
 ];
 const PARKED = ALL.filter((r) => BLOCKED[r.id]).map(({ q, ...r }) => ({ ...r, region: 'QC', country: 'CA', blocked_on: BLOCKED[r.id] }));
 

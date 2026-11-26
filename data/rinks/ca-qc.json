@@ -8205,6 +8205,365 @@
       "status": "seasonal"
     },
     {
+      "id": "ca-qc-magog-hautes-sources",
+      "name": "Patinoire des Hautes-Sources",
+      "kind": "unknown",
+      "lat": 45.25642,
+      "lon": -72.12191,
+      "city": "Magog",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mon-Fri 3:30-9 pm; Sat, Sun, holidays and school PD days 11 am-9 pm. Outside supervised hours the rink stays open at your own risk.",
+      "maintainer": "city",
+      "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
+      "sources": [
+        {
+          "name": "Ville de Magog — Sentier glacé, patinoires et glissade municipale",
+          "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Magog — Sports et installations sportives",
+          "url": "https://www.ville.magog.qc.ca/culture-sports-communaute/sports-installations-sportives/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-magog-maurice-theroux",
+      "name": "Patinoire Maurice-Théroux",
+      "kind": "unknown",
+      "lat": 45.26864,
+      "lon": -72.13742,
+      "city": "Magog",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mon-Fri 3:30-9 pm; Sat, Sun, holidays and school PD days 11 am-9 pm. Outside supervised hours the rink stays open at your own risk.",
+      "maintainer": "city",
+      "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
+      "sources": [
+        {
+          "name": "Ville de Magog — Sentier glacé, patinoires et glissade municipale",
+          "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Magog — Sports et installations sportives",
+          "url": "https://www.ville.magog.qc.ca/culture-sports-communaute/sports-installations-sportives/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-magog-omerville",
+      "name": "Patinoire Omerville",
+      "kind": "unknown",
+      "lat": 45.28972,
+      "lon": -72.12009,
+      "city": "Magog",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mon-Fri 3:30-9 pm; Sat, Sun, holidays and school PD days 11 am-9 pm. Outside supervised hours the rink stays open at your own risk.",
+      "maintainer": "city",
+      "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
+      "sources": [
+        {
+          "name": "Ville de Magog — Sentier glacé, patinoires et glissade municipale",
+          "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Magog — Sports et installations sportives",
+          "url": "https://www.ville.magog.qc.ca/culture-sports-communaute/sports-installations-sportives/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-magog-pointe-merry",
+      "name": "Patinoire de la pointe Merry",
+      "kind": "unknown",
+      "lat": 45.26435,
+      "lon": -72.16098,
+      "city": "Magog",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Daily 8 am-9:45 pm. Outside supervised hours the rink stays open at your own risk.",
+      "maintainer": "city",
+      "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
+      "sources": [
+        {
+          "name": "Ville de Magog — Sentier glacé, patinoires et glissade municipale",
+          "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Magog — Sports et installations sportives",
+          "url": "https://www.ville.magog.qc.ca/culture-sports-communaute/sports-installations-sportives/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-magog-princess-elizabeth",
+      "name": "Patinoire de l’école Princess Elizabeth",
+      "kind": "unknown",
+      "lat": 45.26236,
+      "lon": -72.15371,
+      "city": "Magog",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Mon-Fri 4-9 pm; Sat, Sun, holidays and school PD days 11 am-9 pm. Outside supervised hours the rink stays open at your own risk.",
+      "maintainer": "city",
+      "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
+      "sources": [
+        {
+          "name": "Ville de Magog — Sentier glacé, patinoires et glissade municipale",
+          "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Magog — Sports et installations sportives",
+          "url": "https://www.ville.magog.qc.ca/culture-sports-communaute/sports-installations-sportives/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-magog-sentier-glace",
+      "name": "Sentier glacé",
+      "kind": "unknown",
+      "lat": 45.26435,
+      "lon": -72.16098,
+      "city": "Magog",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "warming_house": true,
+      "cost": "free",
+      "hours_note": "Daily 8 am-9:45 pm (lit in the evening), weather and ice permitting.",
+      "maintainer": "city",
+      "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
+      "notes": "A lit lakeside ice trail in two loops, pointe Merry and pointe Cabana, reached from the pointe Merry and Cabana parking lots; a chalet at each end for putting on skates and warming up.",
+      "sources": [
+        {
+          "name": "Ville de Magog — Sentier glacé, patinoires et glissade municipale",
+          "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Magog — Sports et installations sportives",
+          "url": "https://www.ville.magog.qc.ca/culture-sports-communaute/sports-installations-sportives/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-mont-tremblant-espace-public",
+      "name": "Anneau de glace de l’Espace public",
+      "kind": "unknown",
+      "lat": 46.11822,
+      "lon": -74.59304,
+      "address": "885, rue de Saint-Jovite",
+      "city": "Mont-Tremblant",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "warming_house": true,
+      "restrooms": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Daily 10 am-9:30 pm; heated skate room 10 am-10 pm.",
+      "maintainer": "city",
+      "url": "https://vdmt.ca/activites-et-installations-culturelles-et-sportives/installations-sportives-et-activites-de-plein-air/arena-et-patinoires-exterieures",
+      "notes": "A free-skating ring downtown; hockey sticks not allowed. Fire pit and evening lights.",
+      "sources": [
+        {
+          "name": "Ville de Mont-Tremblant — Aréna et patinoires extérieures",
+          "url": "https://vdmt.ca/activites-et-installations-culturelles-et-sportives/installations-sportives-et-activites-de-plein-air/arena-et-patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-mont-tremblant-ilot-sportif-erik-guay",
+      "name": "Patinoire de l’Îlot sportif Erik Guay",
+      "kind": "unknown",
+      "lat": 46.12598,
+      "lon": -74.58154,
+      "address": "625, rue Cadieux",
+      "city": "Mont-Tremblant",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Daily 10 am-9:30 pm; heated skate room 10 am-10 pm. The skate room is closed 10 am-3 pm on school days.",
+      "maintainer": "city",
+      "url": "https://vdmt.ca/activites-et-installations-culturelles-et-sportives/installations-sportives-et-activites-de-plein-air/arena-et-patinoires-exterieures",
+      "notes": "Beside the Gilles-Cadieux arena; free hockey and free skating. Occasional supervision.",
+      "sources": [
+        {
+          "name": "Ville de Mont-Tremblant — Aréna et patinoires extérieures",
+          "url": "https://vdmt.ca/activites-et-installations-culturelles-et-sportives/installations-sportives-et-activites-de-plein-air/arena-et-patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-mont-tremblant-parc-daniel-lauzon",
+      "name": "Patinoire couverte au parc Daniel-Lauzon",
+      "kind": "unknown",
+      "lat": 46.19508,
+      "lon": -74.62359,
+      "address": "268, rue du Couvent",
+      "city": "Mont-Tremblant",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "restrooms": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Daily 10 am-9:30 pm; heated skate room 10 am-10 pm.",
+      "maintainer": "city",
+      "url": "https://vdmt.ca/activites-et-installations-culturelles-et-sportives/installations-sportives-et-activites-de-plein-air/arena-et-patinoires-exterieures",
+      "notes": "A covered rink in the Village sector, open to free hockey and free skating with hockey taking priority. Occasional supervision.",
+      "sources": [
+        {
+          "name": "Ville de Mont-Tremblant — Aréna et patinoires extérieures",
+          "url": "https://vdmt.ca/activites-et-installations-culturelles-et-sportives/installations-sportives-et-activites-de-plein-air/arena-et-patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-mont-tremblant-parc-daniel-lauzon-petite",
+      "name": "Petite patinoire au parc Daniel-Lauzon",
+      "kind": "unknown",
+      "lat": 46.19508,
+      "lon": -74.62359,
+      "address": "268, rue du Couvent",
+      "city": "Mont-Tremblant",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "warming_house": true,
+      "restrooms": true,
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "free",
+      "hours_note": "Daily 10 am-9:30 pm; heated skate room 10 am-10 pm.",
+      "maintainer": "city",
+      "url": "https://vdmt.ca/activites-et-installations-culturelles-et-sportives/installations-sportives-et-activites-de-plein-air/arena-et-patinoires-exterieures",
+      "notes": "Free skating only at all times; hockey sticks not allowed. Occasional supervision.",
+      "sources": [
+        {
+          "name": "Ville de Mont-Tremblant — Aréna et patinoires extérieures",
+          "url": "https://vdmt.ca/activites-et-installations-culturelles-et-sportives/installations-sportives-et-activites-de-plein-air/arena-et-patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-qc-montreal-bbb-confederation",
       "name": "Patinoire Bleu Blanc Bouge du parc de la Confédération",
       "kind": "refrigerated",
@@ -14318,6 +14677,265 @@
       "status": "seasonal"
     },
     {
+      "id": "ca-qc-rouyn-noranda-clericy",
+      "name": "Patinoire de Cléricy",
+      "kind": "unknown",
+      "lat": 48.36047,
+      "lon": -78.74619,
+      "address": "895, route d’Aiguebelle",
+      "city": "Rouyn-Noranda",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Daily 8 am-11 pm when open.",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "notes": "With boards and a heated shelter.",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-ecole-iberville",
+      "name": "Patinoire de l’école Iberville",
+      "kind": "unknown",
+      "lat": 48.23497,
+      "lon": -79.00853,
+      "city": "Rouyn-Noranda",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Daily 10 am-11 pm when open.",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "notes": "On rue Forbes, with a shelter.",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-evain",
+      "name": "Patinoire d’Évain (terrain de tennis)",
+      "kind": "unknown",
+      "lat": 48.24161,
+      "lon": -79.13337,
+      "city": "Rouyn-Noranda",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Daily 10 am-11 pm when open.",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "notes": "On the tennis court at the community centre, rue Yvette-Leblanc, with a shelter.",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-lac-osisko",
+      "name": "Patinoires du lac Osisko",
+      "kind": "lake",
+      "lat": 48.24352,
+      "lon": -78.99886,
+      "city": "Rouyn-Noranda",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Daily 10 am-11 pm when open.",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "notes": "Two sheets and an ice ring on the lake off avenue du Lac, with a shelter. Opens only if the temperature allows.",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-marie-victorin",
+      "name": "Patinoire Marie-Victorin",
+      "kind": "unknown",
+      "lat": 48.22846,
+      "lon": -78.99082,
+      "city": "Rouyn-Noranda",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Daily 10 am-11 pm when open.",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "notes": "Avenue Régaudie at rue Marie-Victorin.",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-mont-brun",
+      "name": "Patinoire de Mont-Brun",
+      "kind": "unknown",
+      "lat": 48.37172,
+      "lon": -78.71844,
+      "city": "Rouyn-Noranda",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "warming_house": true,
+      "cost": "unknown",
+      "hours_note": "Daily 8 am-11 pm when open.",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "notes": "Beside the school on rang du Berger, with boards and a heated shelter.",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-mouska",
+      "name": "Patinoire Mouska",
+      "kind": "unknown",
+      "lat": 48.24642,
+      "lon": -79.03169,
+      "city": "Rouyn-Noranda",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Daily 10 am-11 pm when open.",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "notes": "On 15e Rue.",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-rouyn-noranda-terrain-de-balle-jacques-laperriere",
+      "name": "Patinoires du terrain de balle Jacques-Laperrière",
+      "kind": "unknown",
+      "lat": 48.23695,
+      "lon": -79.02317,
+      "city": "Rouyn-Noranda",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "lights": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Daily 10 am-11 pm when open.",
+      "maintainer": "city",
+      "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+      "notes": "Two sheets and an ice ring on avenue Dallaire, with a toilet block.",
+      "sources": [
+        {
+          "name": "Ville de Rouyn-Noranda — Arénas et patinoires",
+          "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-qc-saguenay-anneau-de-glace-du-foyer-des-loisirs-et-de-la-culture",
       "name": "Anneau de glace du Foyer des loisirs et de la culture",
       "kind": "unknown",
@@ -18981,6 +19599,904 @@
         {
           "name": "Ville de Trois-Rivières — Patinoires extérieures",
           "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-val-dor-dubuisson",
+      "name": "Patinoire de Dubuisson",
+      "kind": "unknown",
+      "lat": 48.11244,
+      "lon": -77.94862,
+      "city": "Val-d’Or",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open until 10:30 pm.",
+      "maintainer": "city",
+      "url": "https://www.ville.valdor.qc.ca/patinoire",
+      "notes": "At the Maison du Citoyen.",
+      "sources": [
+        {
+          "name": "Ville de Val-d’Or — Arénas et patinoires",
+          "url": "https://www.ville.valdor.qc.ca/patinoire",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-val-dor-parc-blouin",
+      "name": "Patinoire du parc Blouin",
+      "kind": "unknown",
+      "lat": 48.1221,
+      "lon": -77.78358,
+      "city": "Val-d’Or",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open until 10:30 pm.",
+      "maintainer": "city",
+      "url": "https://www.ville.valdor.qc.ca/patinoire",
+      "notes": "On rue du Quai.",
+      "sources": [
+        {
+          "name": "Ville de Val-d’Or — Arénas et patinoires",
+          "url": "https://www.ville.valdor.qc.ca/patinoire",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-val-dor-parc-bourlamaque",
+      "name": "Patinoire du parc Bourlamaque",
+      "kind": "unknown",
+      "lat": 48.0982,
+      "lon": -77.77269,
+      "city": "Val-d’Or",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open until 10:30 pm.",
+      "maintainer": "city",
+      "url": "https://www.ville.valdor.qc.ca/patinoire",
+      "notes": "Perry Drive at rue St-Jacques.",
+      "sources": [
+        {
+          "name": "Ville de Val-d’Or — Arénas et patinoires",
+          "url": "https://www.ville.valdor.qc.ca/patinoire",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-val-dor-parc-lemoine",
+      "name": "Patinoire du parc Lemoine",
+      "kind": "unknown",
+      "lat": 48.09729,
+      "lon": -77.8147,
+      "city": "Val-d’Or",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open until 10:30 pm.",
+      "maintainer": "city",
+      "url": "https://www.ville.valdor.qc.ca/patinoire",
+      "notes": "On boulevard Hôtel-de-Ville.",
+      "sources": [
+        {
+          "name": "Ville de Val-d’Or — Arénas et patinoires",
+          "url": "https://www.ville.valdor.qc.ca/patinoire",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-val-dor-parc-lhoumeau",
+      "name": "Patinoire du parc L’Houmeau",
+      "kind": "unknown",
+      "lat": 48.09256,
+      "lon": -77.79743,
+      "city": "Val-d’Or",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open until 10:30 pm.",
+      "maintainer": "city",
+      "url": "https://www.ville.valdor.qc.ca/patinoire",
+      "notes": "On boulevard des Pins.",
+      "sources": [
+        {
+          "name": "Ville de Val-d’Or — Arénas et patinoires",
+          "url": "https://www.ville.valdor.qc.ca/patinoire",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-val-dor-val-senneville",
+      "name": "Patinoire de Val-Senneville",
+      "kind": "unknown",
+      "lat": 48.18555,
+      "lon": -77.65675,
+      "city": "Val-d’Or",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open until 10:30 pm.",
+      "maintainer": "city",
+      "url": "https://www.ville.valdor.qc.ca/patinoire",
+      "notes": "At École St-Isidore.",
+      "sources": [
+        {
+          "name": "Ville de Val-d’Or — Arénas et patinoires",
+          "url": "https://www.ville.valdor.qc.ca/patinoire",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-val-dor-vassan",
+      "name": "Patinoire de Vassan",
+      "kind": "unknown",
+      "lat": 48.22876,
+      "lon": -77.93097,
+      "city": "Val-d’Or",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open until 10:30 pm.",
+      "maintainer": "city",
+      "url": "https://www.ville.valdor.qc.ca/patinoire",
+      "notes": "At École Notre-Dame-de-l’Assomption.",
+      "sources": [
+        {
+          "name": "Ville de Val-d’Or — Arénas et patinoires",
+          "url": "https://www.ville.valdor.qc.ca/patinoire",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-victoriaville-parc-bellevue",
+      "name": "Patinoire - Parc Bellevue",
+      "kind": "unknown",
+      "lat": 46.05596,
+      "lon": -71.93535,
+      "city": "Victoriaville",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+      "notes": "Opens when the weather allows. Rink pavilions Mon-Fri 6-9 pm, Sat and school holidays 10 am-9 pm, Sun 10 am-5 pm.",
+      "sources": [
+        {
+          "name": "Ville de Victoriaville — Patinoires et sentiers glacés",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Victoriaville — Patinoires",
+          "url": "https://victoriaville.ca/sports-et-activites-physiques/patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-victoriaville-parc-catherine",
+      "name": "Patinoire - Parc Catherine",
+      "kind": "unknown",
+      "lat": 46.06917,
+      "lon": -71.98333,
+      "city": "Victoriaville",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+      "notes": "Opens when the weather allows. Rink pavilions Mon-Fri 6-9 pm, Sat and school holidays 10 am-9 pm, Sun 10 am-5 pm.",
+      "sources": [
+        {
+          "name": "Ville de Victoriaville — Patinoires et sentiers glacés",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Victoriaville — Patinoires",
+          "url": "https://victoriaville.ca/sports-et-activites-physiques/patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-victoriaville-parc-de-lamitie",
+      "name": "Patinoire - Parc de l’Amitié",
+      "kind": "unknown",
+      "lat": 46.05994,
+      "lon": -71.98489,
+      "city": "Victoriaville",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+      "notes": "Opens when the weather allows. Rink pavilions Mon-Fri 6-9 pm, Sat and school holidays 10 am-9 pm, Sun 10 am-5 pm.",
+      "sources": [
+        {
+          "name": "Ville de Victoriaville — Patinoires et sentiers glacés",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Victoriaville — Patinoires",
+          "url": "https://victoriaville.ca/sports-et-activites-physiques/patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-victoriaville-parc-de-lile",
+      "name": "Patinoire - Parc de l’Île",
+      "kind": "unknown",
+      "lat": 46.05257,
+      "lon": -71.98433,
+      "city": "Victoriaville",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+      "notes": "Opens when the weather allows. Rink pavilions Mon-Fri 6-9 pm, Sat and school holidays 10 am-9 pm, Sun 10 am-5 pm.",
+      "sources": [
+        {
+          "name": "Ville de Victoriaville — Patinoires et sentiers glacés",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Victoriaville — Patinoires",
+          "url": "https://victoriaville.ca/sports-et-activites-physiques/patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-victoriaville-parc-des-goelands",
+      "name": "Patinoire - Parc des Goélands",
+      "kind": "unknown",
+      "lat": 46.08803,
+      "lon": -71.95407,
+      "city": "Victoriaville",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+      "notes": "Opens when the weather allows. Rink pavilions Mon-Fri 6-9 pm, Sat and school holidays 10 am-9 pm, Sun 10 am-5 pm.",
+      "sources": [
+        {
+          "name": "Ville de Victoriaville — Patinoires et sentiers glacés",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Victoriaville — Patinoires",
+          "url": "https://victoriaville.ca/sports-et-activites-physiques/patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-victoriaville-parc-du-carre-versailles",
+      "name": "Patinoire - Parc du Carré Versailles",
+      "kind": "unknown",
+      "lat": 46.06348,
+      "lon": -71.94742,
+      "city": "Victoriaville",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+      "notes": "Opens when the weather allows. Rink pavilions Mon-Fri 6-9 pm, Sat and school holidays 10 am-9 pm, Sun 10 am-5 pm.",
+      "sources": [
+        {
+          "name": "Ville de Victoriaville — Patinoires et sentiers glacés",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Victoriaville — Patinoires",
+          "url": "https://victoriaville.ca/sports-et-activites-physiques/patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-victoriaville-parc-henri-paul-roux",
+      "name": "Patinoire - Parc Henri-Paul-Roux",
+      "kind": "unknown",
+      "lat": 46.0645,
+      "lon": -71.93246,
+      "city": "Victoriaville",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+      "notes": "Opens when the weather allows. Rink pavilions Mon-Fri 6-9 pm, Sat and school holidays 10 am-9 pm, Sun 10 am-5 pm.",
+      "sources": [
+        {
+          "name": "Ville de Victoriaville — Patinoires et sentiers glacés",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Victoriaville — Patinoires",
+          "url": "https://victoriaville.ca/sports-et-activites-physiques/patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-victoriaville-parc-herve",
+      "name": "Patinoire - Parc Hervé",
+      "kind": "unknown",
+      "lat": 46.05265,
+      "lon": -72.01446,
+      "city": "Victoriaville",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+      "notes": "Opens when the weather allows. Rink pavilions Mon-Fri 6-9 pm, Sat and school holidays 10 am-9 pm, Sun 10 am-5 pm.",
+      "sources": [
+        {
+          "name": "Ville de Victoriaville — Patinoires et sentiers glacés",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Victoriaville — Patinoires",
+          "url": "https://victoriaville.ca/sports-et-activites-physiques/patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-victoriaville-parc-lapierre",
+      "name": "Patinoire - Parc Lapierre",
+      "kind": "unknown",
+      "lat": 46.04253,
+      "lon": -71.93038,
+      "city": "Victoriaville",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+      "notes": "Opens when the weather allows. Rink pavilions Mon-Fri 6-9 pm, Sat and school holidays 10 am-9 pm, Sun 10 am-5 pm.",
+      "sources": [
+        {
+          "name": "Ville de Victoriaville — Patinoires et sentiers glacés",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Victoriaville — Patinoires",
+          "url": "https://victoriaville.ca/sports-et-activites-physiques/patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-victoriaville-parc-mgr-milot",
+      "name": "Patinoire - Parc Mgr-Milot",
+      "kind": "unknown",
+      "lat": 46.04987,
+      "lon": -71.94424,
+      "city": "Victoriaville",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+      "notes": "Opens when the weather allows. Rink pavilions Mon-Fri 6-9 pm, Sat and school holidays 10 am-9 pm, Sun 10 am-5 pm.",
+      "sources": [
+        {
+          "name": "Ville de Victoriaville — Patinoires et sentiers glacés",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Victoriaville — Patinoires",
+          "url": "https://victoriaville.ca/sports-et-activites-physiques/patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-victoriaville-parc-sainte-famille",
+      "name": "Patinoire - Parc Sainte-Famille",
+      "kind": "unknown",
+      "lat": 46.06671,
+      "lon": -71.95817,
+      "city": "Victoriaville",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+      "notes": "Opens when the weather allows. Rink pavilions Mon-Fri 6-9 pm, Sat and school holidays 10 am-9 pm, Sun 10 am-5 pm.",
+      "sources": [
+        {
+          "name": "Ville de Victoriaville — Patinoires et sentiers glacés",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Victoriaville — Patinoires",
+          "url": "https://victoriaville.ca/sports-et-activites-physiques/patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-victoriaville-sentier-glace-mgr-grenier",
+      "name": "Sentier glacé du parc-école Mgr-Grenier",
+      "kind": "unknown",
+      "lat": 46.05704,
+      "lon": -71.9889,
+      "city": "Victoriaville",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+      "notes": "An ice trail in the school park.",
+      "sources": [
+        {
+          "name": "Ville de Victoriaville — Patinoires et sentiers glacés",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Victoriaville — Patinoires",
+          "url": "https://victoriaville.ca/sports-et-activites-physiques/patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-victoriaville-sentier-glace-velogare",
+      "name": "Sentier glacé de la Vélogare du Grand-Tronc",
+      "kind": "unknown",
+      "lat": 46.05657,
+      "lon": -71.95879,
+      "city": "Victoriaville",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "hours_note": "Vélogare Mon-Fri noon-9 pm, Sat and school holidays 10 am-9 pm, Sun 10 am-5 pm.",
+      "maintainer": "city",
+      "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+      "notes": "An ice trail at Place Sainte-Victoire, by the Vélogare.",
+      "sources": [
+        {
+          "name": "Ville de Victoriaville — Patinoires et sentiers glacés",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Victoriaville — Patinoires",
+          "url": "https://victoriaville.ca/sports-et-activites-physiques/patinoires",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-victoriaville-terre-des-jeunes",
+      "name": "Patinoire réfrigérée du Complexe multifonctionnel du parc Terre-des-Jeunes",
+      "kind": "refrigerated",
+      "lat": 46.04718,
+      "lon": -71.95431,
+      "city": "Victoriaville",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "full",
+      "warming_house": true,
+      "restrooms": true,
+      "skate_rental": true,
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Nov. 25, 2026 to Apr. 19, 2027, with daily free skating and free hockey periods. Restrooms 7:30 am-9 pm.",
+      "maintainer": "city",
+      "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/complexe-multifonctionnel-du-parc-terre-des-jeunes",
+      "notes": "A refrigerated rink with boards and glass. The service pavilion has a warming area and lends skates free.",
+      "sources": [
+        {
+          "name": "Ville de Victoriaville — Complexe multifonctionnel du parc Terre-des-Jeunes",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/complexe-multifonctionnel-du-parc-terre-des-jeunes",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Victoriaville — Patinoires et sentiers glacés",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-victoriaville-terre-des-jeunes-rond",
+      "name": "Rond de glace naturel du parc Terre-des-Jeunes",
+      "kind": "natural",
+      "lat": 46.04718,
+      "lon": -71.95431,
+      "city": "Victoriaville",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/complexe-multifonctionnel-du-parc-terre-des-jeunes",
+      "notes": "A natural ice ring beside the refrigerated rink, due to open later in the winter.",
+      "sources": [
+        {
+          "name": "Ville de Victoriaville — Complexe multifonctionnel du parc Terre-des-Jeunes",
+          "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/complexe-multifonctionnel-du-parc-terre-des-jeunes",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-westmount-jardins-queen-elizabeth",
+      "name": "Patinoire - Jardins Queen Elizabeth",
+      "kind": "unknown",
+      "lat": 45.48959,
+      "lon": -73.59053,
+      "city": "Westmount",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Closed 10 pm-8 am. Can open from mid-December, weather permitting.",
+      "maintainer": "city",
+      "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
+      "notes": "Shared ice that cannot be booked. Warming stations vary by park.",
+      "sources": [
+        {
+          "name": "Ville de Westmount — Patinoires et hockey",
+          "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-westmount-parc-devon",
+      "name": "Patinoire - Parc Devon",
+      "kind": "unknown",
+      "lat": 45.48836,
+      "lon": -73.61668,
+      "city": "Westmount",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Closed 10 pm-8 am. Can open from mid-December, weather permitting.",
+      "maintainer": "city",
+      "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
+      "notes": "Shared ice that cannot be booked. Warming stations vary by park.",
+      "sources": [
+        {
+          "name": "Ville de Westmount — Patinoires et hockey",
+          "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-westmount-parc-king-george",
+      "name": "Patinoire - Parc King George",
+      "kind": "unknown",
+      "lat": 45.48489,
+      "lon": -73.60466,
+      "city": "Westmount",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Closed 10 pm-8 am. Can open from mid-December, weather permitting.",
+      "maintainer": "city",
+      "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
+      "notes": "Shared ice that cannot be booked. Warming stations vary by park.",
+      "sources": [
+        {
+          "name": "Ville de Westmount — Patinoires et hockey",
+          "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-westmount-parc-prince-albert",
+      "name": "Patinoire - Parc Prince-Albert",
+      "kind": "unknown",
+      "lat": 45.47887,
+      "lon": -73.60682,
+      "city": "Westmount",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Closed 10 pm-8 am. Can open from mid-December, weather permitting.",
+      "maintainer": "city",
+      "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
+      "notes": "Shared ice that cannot be booked. Warming stations vary by park.",
+      "sources": [
+        {
+          "name": "Ville de Westmount — Patinoires et hockey",
+          "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-westmount-parc-westmount",
+      "name": "Patinoire - Parc Westmount",
+      "kind": "unknown",
+      "lat": 45.48069,
+      "lon": -73.59737,
+      "city": "Westmount",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Closed 10 pm-8 am. Can open from mid-December, weather permitting.",
+      "maintainer": "city",
+      "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
+      "notes": "Shared ice that cannot be booked. Warming stations vary by park.",
+      "sources": [
+        {
+          "name": "Ville de Westmount — Patinoires et hockey",
+          "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
           "retrieved": "2026-11-26"
         },
         {
