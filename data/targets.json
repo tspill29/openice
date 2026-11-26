@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 211,
-    "partial": 231,
+    "done": 212,
+    "partial": 232,
     "closed": 123,
-    "todo": 2,
-    "rinks": 1877
+    "todo": 0,
+    "rinks": 1899
   },
   "targets": [
     {
@@ -3628,17 +3628,17 @@
       "key": "QC/Pointe-Claire",
       "region": "QC",
       "place": "Pointe-Claire",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 12,
+      "status": "done",
       "note": null
     },
     {
       "key": "QC/Sept-Îles",
       "region": "QC",
       "place": "Sept-Îles",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 10,
+      "status": "partial",
+      "note": "Ten of the 13 rink sites on septiles.ca Patinoires et glissades are in (read 2026-11-26; the table was last updated Mar. 24, 2026, all closed for the season, so recheck it for this one). Parked in data/rinks/_pending.json: Parc Mathieu-Rousseau and the Gallix community centre (no address, not in OpenStreetMap by name) and Stade Holliday (OpenStreetMap has two Parc Holliday places a kilometre apart and the city does not say which). The page gives no addresses, hours, price or anything on ice-making. Slide-only sites are left out."
     },
     {
       "key": "BC/Vancouver",

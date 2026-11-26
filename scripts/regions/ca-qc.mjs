@@ -2015,6 +2015,113 @@ const wm = (park) =>
   });
 
 const WESTMOUNT = ['Parc Devon', 'Parc King George', 'Parc Prince-Albert', 'Jardins Queen Elizabeth', 'Parc Staynor', 'Parc Westmount'].map(wm);
+
+// ---------------------------------------------------------------------------
+// Pointe-Claire. The outdoor rinks page gives the 2026-27 hours and loads a
+// table of locations and surfaces (last updated Mar. 31, 2026, all closed for
+// the season): a refrigerated ice ring in the village, a large refrigerated rink
+// and a small rink at Parc Valois, one ice ring, and a large and a small rink at
+// eight other parks. Nothing on boards at the unrefrigerated rinks, how that ice
+// is made, or price.
+const PC = src2('Ville de Pointe-Claire — Patinoires extérieures', 'https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures');
+const PC_HOURS = 'Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.';
+const PC_TABLE = 'The city’s table last showed it closed for the season on Mar. 31, 2026.';
+const pc = ({ park, address, q, more, ...fields }) =>
+  rink({
+    city: 'Pointe-Claire',
+    name: `Patinoire - ${park}`,
+    slug: slugify(park),
+    ...(address ? { address } : {}),
+    q: q ?? `${address ?? park}, Pointe-Claire, Québec`,
+    url: PC.url,
+    sources: [PC],
+    hours_note: PC_HOURS,
+    notes: join(more, PC_TABLE),
+    ...fields,
+  });
+const pcPair = (park, address, opts = {}) => pc({ park, address, sheets: 2, more: 'A large rink and a small one.', ...opts });
+
+const POINTE_CLAIRE = [
+  pc({
+    park: 'Village de Pointe-Claire',
+    name: 'Anneau de glace réfrigéré du village de Pointe-Claire',
+    slug: 'anneau-du-village',
+    q: '263 Chemin du Bord-du-Lac-Lakeshore, Pointe-Claire, Québec',
+    kind: 'refrigerated',
+    boards: 'none',
+    more: 'A refrigerated ice ring on avenue Cartier in the village; the city’s map link points to 263, chemin du Bord-du-Lac.',
+  }),
+  pc({
+    park: 'Parc Valois',
+    name: 'Grande patinoire réfrigérée - Parc Valois',
+    slug: 'parc-valois-refrigeree',
+    q: 'Parc Valois, Pointe-Claire, Québec',
+    kind: 'refrigerated',
+    pickup: true,
+    more: 'The large refrigerated rink, on avenue Belmont. A pilot schedule for 2026-27 sets aside weekend mornings for family hockey (12 and under with an adult), free skating with no sticks or pucks, and family stick-and-puck or ringette practice; only city crews shovel this ice after a snowfall.',
+  }),
+  pc({
+    park: 'Parc Valois',
+    name: 'Petite patinoire - Parc Valois',
+    slug: 'parc-valois-petite',
+    q: 'Parc Valois, Pointe-Claire, Québec',
+    more: 'The small rink beside the refrigerated one, on avenue Belmont.',
+  }),
+  pcPair('Parc Seigniory', undefined, { more: 'A large rink and a small one, on avenue Whitley (the table spells it Seignory).' }),
+  pcPair('Parc Northview', '111, avenue Viking', { more: 'A large rink and a small one. An iced path can lead from the chalet to the rink.' }),
+  pcPair('Parc Ovide', '20, avenue Ovide'),
+  pcPair('Parc Hermitage', '400, avenue Hermitage'),
+  pc({ park: 'Parc Voyageur', address: '205, avenue du Voyageur', boards: 'none', more: 'An ice ring.' }),
+  pcPair('Parc Clearpoint', undefined, { more: 'A large rink and a small one, on avenue De Killarney Gardens.' }),
+  pcPair('Parc Cedar Park Heights', '22, avenue Robinsdale'),
+  pcPair('Parc Arthur-E.-Séguin', '365, avenue Saint-Louis'),
+  pcPair('Parc Alexandre-Bourgeau', '5, avenue Sainte-Anne', { more: 'A large rink and a small one. An iced path can lead from the chalet to the rink.' }),
+];
+
+// ---------------------------------------------------------------------------
+// Sept-Îles. The rinks-and-slides page is a table by sector, one column each for
+// a service chalet, a boarded rink (patinoire avec bandes), an ice ring or pond
+// (anneau ou étang glacé), a slide and ski trails. No addresses, so places are
+// geocoded by park or school name. Last updated Mar. 24, 2026 ("all our rinks
+// are closed for the season"). Nothing on ice-making, hours or price; the only
+// thing it calls free is the ski trail. Slide-only sites are left out.
+const SI = src2('Ville de Sept-Îles — Patinoires et glissades', 'https://www.septiles.ca/fr/patinoires-et-glissades_241/');
+const SI_SAY = { B: 'A boarded rink', R: 'An ice ring or pond', BR: 'A boarded rink and an ice ring or pond' };
+const si = (place, gear, sector, { chalet = false, slide = false, q, more } = {}) =>
+  rink({
+    city: 'Sept-Îles',
+    name: `Patinoire - ${place}`,
+    slug: slugify(place),
+    q: q ?? `${place}, Sept-Îles, Québec`,
+    sheets: gear === 'BR' ? 2 : 1,
+    boards: gear.startsWith('B') ? 'full' : 'none',
+    url: SI.url,
+    sources: [SI],
+    notes: join(
+      `${SI_SAY[gear]}.`,
+      chalet && 'A service chalet.',
+      slide && 'A sledding slide on the site.',
+      `In the ${sector} sector.`,
+      more,
+      'The city’s list last showed every rink closed for the season on Mar. 24, 2026.',
+    ),
+  });
+
+const SEPT_ILES = [
+  si('Parc Blanchette', 'R', 'Centre-ville'),
+  si('Parc Livingston', 'R', 'Centre-ville', { slide: true }),
+  si('Parc Mathieu-Rousseau', 'R', 'Centre-ville', { slide: true }),
+  si('Stade Holliday', 'BR', 'Centre-ville', { chalet: true, slide: true, more: 'An 8 km cross-country ski trail starts here.' }),
+  si('Parc Rochette', 'R', 'Centre-ville'),
+  si('Parc Steve-Duchesne', 'R', 'Centre-ville'),
+  si('École Camille-Marcoux', 'BR', 'l’Anse', { chalet: true, slide: true }),
+  si('Centre La Chapelle', 'R', 'Ferland and Canton Arnaud', { slide: true }),
+  si('École Bois-Joli', 'BR', 'Ferland and Canton Arnaud', { chalet: true, slide: true }),
+  si('Centre Roger-Smith', 'B', 'Clarke and Gallix', { chalet: true, slide: true, more: 'In Clarke.' }),
+  si('Centre communautaire de Gallix', 'B', 'Clarke and Gallix', { chalet: true, slide: true }),
+  si('Parc Ferguson', 'B', 'beaches and Moisie', { chalet: true }),
+  si('Parc Champagne', 'B', 'beaches and Moisie', { chalet: true, more: 'At place La Boule.' }),
+];
 // The house number is not in OpenStreetMap, or (the bare word "Québec" being the
 // province too) a street of the same name elsewhere answered. The park by name
 // is the right place, and each of these was checked against the borough the city lists.
@@ -2130,13 +2237,17 @@ const BLOCKED = {
   'ca-qc-val-dor-bleu-blanc-bouge': '"1350, 6e Rue" comes back as the whole street and the rink is not in OpenStreetMap by name.',
   'ca-qc-magog-ruisseau': 'The city links only a Google Maps short link; the rink is not in OpenStreetMap by name and no address is given.',
   'ca-qc-westmount-parc-staynor': 'The city gives no address and Parc Staynor is not in OpenStreetMap by name.',
+  'ca-qc-sept-iles-parc-mathieu-rousseau': 'The city gives no address and the park is not in OpenStreetMap by name.',
+  'ca-qc-sept-iles-stade-holliday':
+    'The city gives no address and Stade Holliday is not in OpenStreetMap; "Parc Holliday" answers with a wood and a park a kilometre apart, and the city does not say which holds the rinks.',
+  'ca-qc-sept-iles-centre-communautaire-de-gallix': 'The city gives no address and the centre is not in OpenStreetMap; only the Gallix village centre is.',
 };
 
 const ALL = [
   ...MONTREAL, ...QUEBEC, ...LAVAL_RINKS, ...GATINEAU, ...LONGUEUIL, ...SHERBROOKE,
   ...SAGUENAY, ...LEVIS, ...TROIS_RIVIERES, ...TERREBONNE, ...BROSSARD, ...REPENTIGNY,
   ...DRUMMONDVILLE, ...SAINT_JEROME, ...GRANBY, ...BLAINVILLE, ...SAINT_HYACINTHE, ...RIMOUSKI,
-  ...VICTORIAVILLE, ...ROUYN, ...VAL_DOR, ...MONT_TREMBLANT, ...MAGOG, ...WESTMOUNT,
+  ...VICTORIAVILLE, ...ROUYN, ...VAL_DOR, ...MONT_TREMBLANT, ...MAGOG, ...WESTMOUNT, ...POINTE_CLAIRE, ...SEPT_ILES,
 ];
 const PARKED = ALL.filter((r) => BLOCKED[r.id]).map(({ q, ...r }) => ({ ...r, region: 'QC', country: 'CA', blocked_on: BLOCKED[r.id] }));
 

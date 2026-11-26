@@ -6919,6 +6919,75 @@
       "blocked_on": "The city gives no address and the school is not in OpenStreetMap by name."
     },
     {
+      "id": "ca-qc-sept-iles-centre-communautaire-de-gallix",
+      "name": "Patinoire - Centre communautaire de Gallix",
+      "city": "Sept-Îles",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+      "sources": [
+        {
+          "name": "Ville de Sept-Îles — Patinoires et glissades",
+          "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "A boarded rink. A service chalet. A sledding slide on the site. In the Clarke and Gallix sector. The city’s list last showed every rink closed for the season on Mar. 24, 2026.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives no address and the centre is not in OpenStreetMap; only the Gallix village centre is."
+    },
+    {
+      "id": "ca-qc-sept-iles-parc-mathieu-rousseau",
+      "name": "Patinoire - Parc Mathieu-Rousseau",
+      "city": "Sept-Îles",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+      "sources": [
+        {
+          "name": "Ville de Sept-Îles — Patinoires et glissades",
+          "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "An ice ring or pond. A sledding slide on the site. In the Centre-ville sector. The city’s list last showed every rink closed for the season on Mar. 24, 2026.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives no address and the park is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-qc-sept-iles-stade-holliday",
+      "name": "Patinoire - Stade Holliday",
+      "city": "Sept-Îles",
+      "kind": "unknown",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+      "sources": [
+        {
+          "name": "Ville de Sept-Îles — Patinoires et glissades",
+          "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "A boarded rink and an ice ring or pond. A service chalet. A sledding slide on the site. In the Centre-ville sector. An 8 km cross-country ski trail starts here. The city’s list last showed every rink closed for the season on Mar. 24, 2026.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives no address and Stade Holliday is not in OpenStreetMap; \"Parc Holliday\" answers with a wood and a park a kilometre apart, and the city does not say which holds the rinks."
+    },
+    {
       "id": "ca-qc-terrebonne-patinoire-du-parc-gerome",
       "name": "Patinoire du parc Gérôme",
       "city": "Terrebonne",

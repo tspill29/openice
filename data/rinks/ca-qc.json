@@ -10145,6 +10145,386 @@
       "status": "seasonal"
     },
     {
+      "id": "ca-qc-pointe-claire-anneau-du-village",
+      "name": "Anneau de glace réfrigéré du village de Pointe-Claire",
+      "kind": "refrigerated",
+      "lat": 45.42954,
+      "lon": -73.82406,
+      "city": "Pointe-Claire",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "maintainer": "city",
+      "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+      "notes": "A refrigerated ice ring on avenue Cartier in the village; the city’s map link points to 263, chemin du Bord-du-Lac. The city’s table last showed it closed for the season on Mar. 31, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Pointe-Claire — Patinoires extérieures",
+          "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-pointe-claire-parc-alexandre-bourgeau",
+      "name": "Patinoire - Parc Alexandre-Bourgeau",
+      "kind": "unknown",
+      "lat": 45.42744,
+      "lon": -73.82408,
+      "address": "5, avenue Sainte-Anne",
+      "city": "Pointe-Claire",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "maintainer": "city",
+      "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+      "notes": "A large rink and a small one. An iced path can lead from the chalet to the rink. The city’s table last showed it closed for the season on Mar. 31, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Pointe-Claire — Patinoires extérieures",
+          "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-pointe-claire-parc-arthur-e-seguin",
+      "name": "Patinoire - Parc Arthur-E.-Séguin",
+      "kind": "unknown",
+      "lat": 45.45783,
+      "lon": -73.80492,
+      "address": "365, avenue Saint-Louis",
+      "city": "Pointe-Claire",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "maintainer": "city",
+      "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+      "notes": "A large rink and a small one. The city’s table last showed it closed for the season on Mar. 31, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Pointe-Claire — Patinoires extérieures",
+          "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-pointe-claire-parc-cedar-park-heights",
+      "name": "Patinoire - Parc Cedar Park Heights",
+      "kind": "unknown",
+      "lat": 45.44595,
+      "lon": -73.82184,
+      "address": "22, avenue Robinsdale",
+      "city": "Pointe-Claire",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "maintainer": "city",
+      "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+      "notes": "A large rink and a small one. The city’s table last showed it closed for the season on Mar. 31, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Pointe-Claire — Patinoires extérieures",
+          "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-pointe-claire-parc-clearpoint",
+      "name": "Patinoire - Parc Clearpoint",
+      "kind": "unknown",
+      "lat": 45.4359,
+      "lon": -73.81861,
+      "city": "Pointe-Claire",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "maintainer": "city",
+      "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+      "notes": "A large rink and a small one, on avenue De Killarney Gardens. The city’s table last showed it closed for the season on Mar. 31, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Pointe-Claire — Patinoires extérieures",
+          "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-pointe-claire-parc-hermitage",
+      "name": "Patinoire - Parc Hermitage",
+      "kind": "unknown",
+      "lat": 45.46477,
+      "lon": -73.8389,
+      "address": "400, avenue Hermitage",
+      "city": "Pointe-Claire",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "maintainer": "city",
+      "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+      "notes": "A large rink and a small one. The city’s table last showed it closed for the season on Mar. 31, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Pointe-Claire — Patinoires extérieures",
+          "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-pointe-claire-parc-northview",
+      "name": "Patinoire - Parc Northview",
+      "kind": "unknown",
+      "lat": 45.46308,
+      "lon": -73.81086,
+      "address": "111, avenue Viking",
+      "city": "Pointe-Claire",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "maintainer": "city",
+      "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+      "notes": "A large rink and a small one. An iced path can lead from the chalet to the rink. The city’s table last showed it closed for the season on Mar. 31, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Pointe-Claire — Patinoires extérieures",
+          "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-pointe-claire-parc-ovide",
+      "name": "Patinoire - Parc Ovide",
+      "kind": "unknown",
+      "lat": 45.44455,
+      "lon": -73.8033,
+      "address": "20, avenue Ovide",
+      "city": "Pointe-Claire",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "maintainer": "city",
+      "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+      "notes": "A large rink and a small one. The city’s table last showed it closed for the season on Mar. 31, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Pointe-Claire — Patinoires extérieures",
+          "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-pointe-claire-parc-seigniory",
+      "name": "Patinoire - Parc Seigniory",
+      "kind": "unknown",
+      "lat": 45.45133,
+      "lon": -73.82911,
+      "city": "Pointe-Claire",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "maintainer": "city",
+      "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+      "notes": "A large rink and a small one, on avenue Whitley (the table spells it Seignory). The city’s table last showed it closed for the season on Mar. 31, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Pointe-Claire — Patinoires extérieures",
+          "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-pointe-claire-parc-valois-petite",
+      "name": "Petite patinoire - Parc Valois",
+      "kind": "unknown",
+      "lat": 45.45217,
+      "lon": -73.7939,
+      "city": "Pointe-Claire",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "maintainer": "city",
+      "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+      "notes": "The small rink beside the refrigerated one, on avenue Belmont. The city’s table last showed it closed for the season on Mar. 31, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Pointe-Claire — Patinoires extérieures",
+          "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-pointe-claire-parc-valois-refrigeree",
+      "name": "Grande patinoire réfrigérée - Parc Valois",
+      "kind": "refrigerated",
+      "lat": 45.45217,
+      "lon": -73.7939,
+      "city": "Pointe-Claire",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "maintainer": "city",
+      "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+      "notes": "The large refrigerated rink, on avenue Belmont. A pilot schedule for 2026-27 sets aside weekend mornings for family hockey (12 and under with an adult), free skating with no sticks or pucks, and family stick-and-puck or ringette practice; only city crews shovel this ice after a snowfall. The city’s table last showed it closed for the season on Mar. 31, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Pointe-Claire — Patinoires extérieures",
+          "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-pointe-claire-parc-voyageur",
+      "name": "Patinoire - Parc Voyageur",
+      "kind": "unknown",
+      "lat": 45.46417,
+      "lon": -73.79016,
+      "address": "205, avenue du Voyageur",
+      "city": "Pointe-Claire",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "maintainer": "city",
+      "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+      "notes": "An ice ring. The city’s table last showed it closed for the season on Mar. 31, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Pointe-Claire — Patinoires extérieures",
+          "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-qc-quebec-bbb-parc-victoria",
       "name": "Patinoire Bleu Blanc Bouge du parc Victoria",
       "kind": "refrigerated",
@@ -17094,6 +17474,306 @@
         {
           "name": "Ville de Saint-Jérôme — Patinoires extérieures",
           "url": "https://www.vsj.ca/installations-sportives/patinoires-exterieures/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-sept-iles-centre-la-chapelle",
+      "name": "Patinoire - Centre La Chapelle",
+      "kind": "unknown",
+      "lat": 50.24019,
+      "lon": -66.51343,
+      "city": "Sept-Îles",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+      "notes": "An ice ring or pond. A sledding slide on the site. In the Ferland and Canton Arnaud sector. The city’s list last showed every rink closed for the season on Mar. 24, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Sept-Îles — Patinoires et glissades",
+          "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-sept-iles-centre-roger-smith",
+      "name": "Patinoire - Centre Roger-Smith",
+      "kind": "unknown",
+      "lat": 50.18898,
+      "lon": -66.63073,
+      "city": "Sept-Îles",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+      "notes": "A boarded rink. A service chalet. A sledding slide on the site. In the Clarke and Gallix sector. In Clarke. The city’s list last showed every rink closed for the season on Mar. 24, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Sept-Îles — Patinoires et glissades",
+          "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-sept-iles-ecole-bois-joli",
+      "name": "Patinoire - École Bois-Joli",
+      "kind": "unknown",
+      "lat": 50.27095,
+      "lon": -66.41786,
+      "city": "Sept-Îles",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+      "notes": "A boarded rink and an ice ring or pond. A service chalet. A sledding slide on the site. In the Ferland and Canton Arnaud sector. The city’s list last showed every rink closed for the season on Mar. 24, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Sept-Îles — Patinoires et glissades",
+          "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-sept-iles-ecole-camille-marcoux",
+      "name": "Patinoire - École Camille-Marcoux",
+      "kind": "unknown",
+      "lat": 50.23916,
+      "lon": -66.39039,
+      "city": "Sept-Îles",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+      "notes": "A boarded rink and an ice ring or pond. A service chalet. A sledding slide on the site. In the l’Anse sector. The city’s list last showed every rink closed for the season on Mar. 24, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Sept-Îles — Patinoires et glissades",
+          "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-sept-iles-parc-blanchette",
+      "name": "Patinoire - Parc Blanchette",
+      "kind": "unknown",
+      "lat": 50.22199,
+      "lon": -66.39341,
+      "city": "Sept-Îles",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+      "notes": "An ice ring or pond. In the Centre-ville sector. The city’s list last showed every rink closed for the season on Mar. 24, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Sept-Îles — Patinoires et glissades",
+          "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-sept-iles-parc-champagne",
+      "name": "Patinoire - Parc Champagne",
+      "kind": "unknown",
+      "lat": 50.20919,
+      "lon": -66.17259,
+      "city": "Sept-Îles",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+      "notes": "A boarded rink. A service chalet. In the beaches and Moisie sector. At place La Boule. The city’s list last showed every rink closed for the season on Mar. 24, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Sept-Îles — Patinoires et glissades",
+          "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-sept-iles-parc-ferguson",
+      "name": "Patinoire - Parc Ferguson",
+      "kind": "unknown",
+      "lat": 50.20774,
+      "lon": -66.28645,
+      "city": "Sept-Îles",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+      "notes": "A boarded rink. A service chalet. In the beaches and Moisie sector. The city’s list last showed every rink closed for the season on Mar. 24, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Sept-Îles — Patinoires et glissades",
+          "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-sept-iles-parc-livingston",
+      "name": "Patinoire - Parc Livingston",
+      "kind": "unknown",
+      "lat": 50.2171,
+      "lon": -66.39421,
+      "city": "Sept-Îles",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+      "notes": "An ice ring or pond. A sledding slide on the site. In the Centre-ville sector. The city’s list last showed every rink closed for the season on Mar. 24, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Sept-Îles — Patinoires et glissades",
+          "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-sept-iles-parc-rochette",
+      "name": "Patinoire - Parc Rochette",
+      "kind": "unknown",
+      "lat": 50.22678,
+      "lon": -66.35052,
+      "city": "Sept-Îles",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+      "notes": "An ice ring or pond. In the Centre-ville sector. The city’s list last showed every rink closed for the season on Mar. 24, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Sept-Îles — Patinoires et glissades",
+          "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-qc-sept-iles-parc-steve-duchesne",
+      "name": "Patinoire - Parc Steve-Duchesne",
+      "kind": "unknown",
+      "lat": 50.20544,
+      "lon": -66.37234,
+      "city": "Sept-Îles",
+      "region": "QC",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
+      "notes": "An ice ring or pond. In the Centre-ville sector. The city’s list last showed every rink closed for the season on Mar. 24, 2026.",
+      "sources": [
+        {
+          "name": "Ville de Sept-Îles — Patinoires et glissades",
+          "url": "https://www.septiles.ca/fr/patinoires-et-glissades_241/",
           "retrieved": "2026-11-26"
         },
         {

@@ -693,6 +693,8 @@ export const PARTIAL = {
     'The ice trail and all five city rinks on ville.magog.qc.ca Sentier glacé, patinoires et glissades are in (read 2026-11-26; conditions last updated Mar. 7, 2026). The neighbourhood Patinoire du Ruisseau is parked in data/rinks/_pending.json: the city links only a Google Maps short link and it is not in OpenStreetMap. Nothing on boards, ice-making or price at the rinks.',
   'QC/Westmount':
     'Five of the six park rinks on westmount.org Patinoires et hockey are in (read 2026-11-26, last season closed Mar. 20, 2026). Parc Staynor is parked in data/rinks/_pending.json: no address given and not in OpenStreetMap by name. The page says nothing on boards or how the ice is made.',
+  'QC/Sept-Îles':
+    'Ten of the 13 rink sites on septiles.ca Patinoires et glissades are in (read 2026-11-26; the table was last updated Mar. 24, 2026, all closed for the season, so recheck it for this one). Parked in data/rinks/_pending.json: Parc Mathieu-Rousseau and the Gallix community centre (no address, not in OpenStreetMap by name) and Stade Holliday (OpenStreetMap has two Parc Holliday places a kilometre apart and the city does not say which). The page gives no addresses, hours, price or anything on ice-making. Slide-only sites are left out.',
   'BC/Kelowna':
     'Stuart Park is in, from the city’s park page read in a browser (kelowna.ca answers 403 to a direct fetch); it still showed last season’s Feb. 27 closing on 2026-11-25. Missing: the neighbourhood rinks, which that page says may open later in the season but does not name, and which the city’s site search did not list. Checked 2026-11-25.',
   'BC/Prince George':
