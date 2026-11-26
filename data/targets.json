@@ -2,10 +2,10 @@
   "summary": {
     "places": 567,
     "done": 198,
-    "partial": 170,
-    "closed": 122,
-    "todo": 77,
-    "rinks": 1281
+    "partial": 175,
+    "closed": 123,
+    "todo": 71,
+    "rinks": 1289
   },
   "targets": [
     {
@@ -4021,48 +4021,48 @@
       "region": "MB",
       "place": "Morden",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. Every morden.ca page tried answered 403 on 2026-11-25 (/recreation, /sports-facilities, /public-skating), so no city page was read. Golden West news (Mar. 8 and July 21, 2025) describes a boarded outdoor rink by the courthouse, flooded by Morden Fire & Rescue and the police, whose boards were being replaced with donations; nothing read says it runs in 2026-27. Read the city pages in a browser, or ask Morden Fire & Rescue."
     },
     {
       "key": "MB/Thompson",
       "region": "MB",
       "place": "Thompson",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 3,
+      "status": "partial",
+      "note": "Eastwood, Juniper and Southwood parks are in. The city’s Arenas & Skating page says its outdoor rinks are flooded, always accessible and closed below -35°C but names none; the three names are from Travel Manitoba, and each is placed at its park. No price, boards or lit hours given. Checked 2026-11-25."
     },
     {
       "key": "MB/Dauphin",
       "region": "MB",
       "place": "Dauphin",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "The DCT outdoor rink on the DMCC Grounds is in, from Parkland Recreation Services’ DMCC Grounds page (lighted, heated dressing area), placed at Credit Union Place on the same grounds. Not given: kind, boards, price, hours. dauphin.ca has no outdoor rink page; search listings mention a season notice with light hours that is no longer on dauphinrec.com. Checked 2026-11-25."
     },
     {
       "key": "MB/Flin Flon",
       "region": "MB",
       "place": "Flin Flon",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 4,
+      "status": "partial",
+      "note": "Four of the seven rinks on the city’s Seasonal Facilities page are in; Birchview, South Hudson and Trailer Court are parked in data/rinks/_pending.json (the city gives only a name and a Street View link). Shinny is from the city’s Sports and Recreation page. No price, boards or lights given. Checked 2026-11-25."
     },
     {
       "key": "MB/The Pas",
       "region": "MB",
       "place": "The Pas",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The town’s Parks/Recreation and Roy H. Johnston Arena pages (townofthepas.ca) name no outdoor ice. Travel Manitoba’s Manitoba North skating page names outdoor rinks at Ralls Island Community Park and the Opasquia Agricultural Society Exhibition Grounds, with no address or detail; no operator page for either was found. Ask the town, 204-627-1134. Checked 2026-11-25."
     },
     {
       "key": "MB/Gimli",
       "region": "MB",
       "place": "Gimli",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "closed",
+      "note": "Checked 2026-11-25. The Rural Municipality of Gimli’s home, Winter Parks (gimli.ca/p/winter-paks), Parks, Weekly Activities, Recreation Centre and March 2026 recreation campus master plan pages name no outdoor rink; winter offerings are the Loni Beach toboggan hill and Camp Morton ski trails, and skating is indoors at the arena. Recheck if the municipality posts an outdoor rink."
     },
     {
       "key": "SK/Saskatoon",

@@ -2250,6 +2250,93 @@
       "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street, and the venue is not there by name."
     },
     {
+      "id": "ca-mb-flin-flon-birchview",
+      "name": "Birchview Rink",
+      "city": "Flin Flon",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://cityofflinflon.ca/seasonal-facilities",
+      "sources": [
+        {
+          "name": "City of Flin Flon — Seasonal Facilities",
+          "url": "https://cityofflinflon.ca/seasonal-facilities",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Flin Flon — Sports and Recreation",
+          "url": "https://www.cityofflinflon.ca/profile-recreation",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "notes": "Flooded every winter by the city; skaters usually clear the snow themselves after a snowfall. The city gives no address, only a Street View link.",
+      "region": "MB",
+      "country": "CA",
+      "blocked_on": "The city gives only a name and a Street View link; Birchview is not in OpenStreetMap as a park, street or neighbourhood."
+    },
+    {
+      "id": "ca-mb-flin-flon-south-hudson",
+      "name": "South Hudson Outdoor Rink",
+      "city": "Flin Flon",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://cityofflinflon.ca/seasonal-facilities",
+      "sources": [
+        {
+          "name": "City of Flin Flon — Seasonal Facilities",
+          "url": "https://cityofflinflon.ca/seasonal-facilities",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Flin Flon — Sports and Recreation",
+          "url": "https://www.cityofflinflon.ca/profile-recreation",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "notes": "Flooded every winter by the city; skaters usually clear the snow themselves after a snowfall. The city gives no address, only a Street View link.",
+      "region": "MB",
+      "country": "CA",
+      "blocked_on": "The city gives only a name and a Street View link; South Hudson does not geocode in Flin Flon."
+    },
+    {
+      "id": "ca-mb-flin-flon-trailer-court",
+      "name": "Trailer Court Outdoor Rink",
+      "city": "Flin Flon",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://cityofflinflon.ca/seasonal-facilities",
+      "sources": [
+        {
+          "name": "City of Flin Flon — Seasonal Facilities",
+          "url": "https://cityofflinflon.ca/seasonal-facilities",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Flin Flon — Sports and Recreation",
+          "url": "https://www.cityofflinflon.ca/profile-recreation",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "notes": "Flooded every winter by the city; skaters usually clear the snow themselves after a snowfall. The city gives no address, only a Street View link.",
+      "region": "MB",
+      "country": "CA",
+      "blocked_on": "The city gives only \"Trailer Court\" and a Street View link; no trailer court in Flin Flon is in OpenStreetMap by name."
+    },
+    {
       "id": "ca-mb-portage-la-prairie-mckay-playground",
       "name": "McKay Playground Outdoor Rink",
       "address": "15th St NW and McKay Ave",

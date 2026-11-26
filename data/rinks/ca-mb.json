@@ -171,6 +171,181 @@
       "status": "seasonal"
     },
     {
+      "id": "ca-mb-dauphin-dct-outdoor-rink",
+      "name": "DCT Outdoor Rink (DMCC Grounds)",
+      "kind": "unknown",
+      "lat": 51.14685,
+      "lon": -100.04772,
+      "city": "Dauphin",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "unknown",
+      "maintainer": "district",
+      "url": "https://dauphinrec.com/facilities/dmcc-grounds",
+      "notes": "On the DMCC Grounds (main entrance off 1st Ave SE), with a heated dressing area and a lighted ice surface. Placed at Credit Union Place on the same grounds.",
+      "sources": [
+        {
+          "name": "Parkland Recreation Services (Dauphin) — DMCC Grounds",
+          "url": "https://dauphinrec.com/facilities/dmcc-grounds",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-flin-flon-alder-ave",
+      "name": "Alder Ave Outdoor Rink",
+      "kind": "flooded",
+      "lat": 54.78777,
+      "lon": -101.85014,
+      "city": "Flin Flon",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://cityofflinflon.ca/seasonal-facilities",
+      "notes": "Flooded every winter by the city; skaters usually clear the snow themselves after a snowfall. The city gives no address, only a Street View link.",
+      "sources": [
+        {
+          "name": "City of Flin Flon — Seasonal Facilities",
+          "url": "https://cityofflinflon.ca/seasonal-facilities",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Flin Flon — Sports and Recreation",
+          "url": "https://www.cityofflinflon.ca/profile-recreation",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-flin-flon-channing",
+      "name": "Channing Outdoor Rink",
+      "kind": "flooded",
+      "lat": 54.75363,
+      "lon": -101.83052,
+      "city": "Flin Flon",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://cityofflinflon.ca/seasonal-facilities",
+      "notes": "Flooded every winter by the city; skaters usually clear the snow themselves after a snowfall. The city gives no address, only a Street View link.",
+      "sources": [
+        {
+          "name": "City of Flin Flon — Seasonal Facilities",
+          "url": "https://cityofflinflon.ca/seasonal-facilities",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Flin Flon — Sports and Recreation",
+          "url": "https://www.cityofflinflon.ca/profile-recreation",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-flin-flon-creekside",
+      "name": "Creekside Outdoor Rink",
+      "kind": "flooded",
+      "lat": 54.78427,
+      "lon": -101.85222,
+      "city": "Flin Flon",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://cityofflinflon.ca/seasonal-facilities",
+      "notes": "Flooded every winter by the city; skaters usually clear the snow themselves after a snowfall. The city gives no address, only a Street View link.",
+      "sources": [
+        {
+          "name": "City of Flin Flon — Seasonal Facilities",
+          "url": "https://cityofflinflon.ca/seasonal-facilities",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Flin Flon — Sports and Recreation",
+          "url": "https://www.cityofflinflon.ca/profile-recreation",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-flin-flon-prince-charles",
+      "name": "Prince Charles Outdoor Rink",
+      "kind": "flooded",
+      "lat": 54.77915,
+      "lon": -101.84172,
+      "city": "Flin Flon",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://cityofflinflon.ca/seasonal-facilities",
+      "notes": "Flooded every winter by the city; skaters usually clear the snow themselves after a snowfall. The city gives no address, only a Street View link.",
+      "sources": [
+        {
+          "name": "City of Flin Flon — Seasonal Facilities",
+          "url": "https://cityofflinflon.ca/seasonal-facilities",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Flin Flon — Sports and Recreation",
+          "url": "https://www.cityofflinflon.ca/profile-recreation",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-mb-portage-la-prairie-koko-platz",
       "name": "Koko Platz Recreation Club Outdoor Rink",
       "kind": "flooded",
@@ -355,6 +530,114 @@
         {
           "name": "City of Steinbach — Volleyball Courts, Dog Water Fountains, and Parks Washrooms Closing for the Season (Oct. 6, 2026)",
           "url": "https://www.steinbach.ca/news/posts/volleyball-courts-dog-water-fountains-and-parks-washrooms-closing-for-the-season/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-thompson-eastwood-park",
+      "name": "Eastwood Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 55.74473,
+      "lon": -97.83945,
+      "city": "Thompson",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Always accessible once flooded; lighting hours are limited. Closed when it is colder than -35°C.",
+      "maintainer": "city",
+      "url": "https://thompson.ca/p/arenas-skating",
+      "notes": "The rink is named by Travel Manitoba; the city page lists no rinks by name. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of Thompson — Arenas & Skating",
+          "url": "https://thompson.ca/p/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Travel Manitoba — Hockey & Indoor/Outdoor Rinks, Manitoba North",
+          "url": "https://www.travelmanitoba.com/manitoba-north/things-to-do/ice-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-thompson-juniper-park",
+      "name": "Juniper Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 55.73639,
+      "lon": -97.85319,
+      "city": "Thompson",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Always accessible once flooded; lighting hours are limited. Closed when it is colder than -35°C.",
+      "maintainer": "city",
+      "url": "https://thompson.ca/p/arenas-skating",
+      "notes": "The rink is named by Travel Manitoba; the city page lists no rinks by name. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of Thompson — Arenas & Skating",
+          "url": "https://thompson.ca/p/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Travel Manitoba — Hockey & Indoor/Outdoor Rinks, Manitoba North",
+          "url": "https://www.travelmanitoba.com/manitoba-north/things-to-do/ice-skating/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-mb-thompson-southwood-park",
+      "name": "Southwood Park Outdoor Rink",
+      "kind": "flooded",
+      "lat": 55.73442,
+      "lon": -97.86568,
+      "city": "Thompson",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Always accessible once flooded; lighting hours are limited. Closed when it is colder than -35°C.",
+      "maintainer": "city",
+      "url": "https://thompson.ca/p/arenas-skating",
+      "notes": "The rink is named by Travel Manitoba; the city page lists no rinks by name. The map pin is the middle of the park; the city does not say where in it the ice is.",
+      "sources": [
+        {
+          "name": "City of Thompson — Arenas & Skating",
+          "url": "https://thompson.ca/p/arenas-skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Travel Manitoba — Hockey & Indoor/Outdoor Rinks, Manitoba North",
+          "url": "https://www.travelmanitoba.com/manitoba-north/things-to-do/ice-skating/",
           "retrieved": "2026-11-25"
         },
         {

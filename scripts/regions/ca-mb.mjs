@@ -406,6 +406,70 @@ const SELKIRK_RINKS = [
   }),
 ];
 
+// ---------------------------------------------------------------------------
+// Thompson. The city page says the outdoor rinks are flooded and always open, but
+// names none; the three parks come from Travel Manitoba.
+const THOMPSON = src('City of Thompson — Arenas & Skating', 'https://thompson.ca/p/arenas-skating');
+const TRAVEL_MB_NORTH = src(
+  'Travel Manitoba — Hockey & Indoor/Outdoor Rinks, Manitoba North',
+  'https://www.travelmanitoba.com/manitoba-north/things-to-do/ice-skating/',
+);
+const thompson = (park) =>
+  rink({
+    city: 'Thompson',
+    slug: slugify(park),
+    name: `${park} Outdoor Rink`,
+    q: `${park}, Thompson, Manitoba`,
+    sources: [THOMPSON, TRAVEL_MB_NORTH],
+    kind: 'flooded',
+    hours_note: 'Always accessible once flooded; lighting hours are limited. Closed when it is colder than -35°C.',
+    notes: `The rink is named by Travel Manitoba; the city page lists no rinks by name. ${MIDDLE}`,
+  });
+const THOMPSON_RINKS = [thompson('Eastwood Park'), thompson('Juniper Park'), thompson('Southwood Park')];
+
+// ---------------------------------------------------------------------------
+// Flin Flon. The seasonal facilities page names seven rinks with Street View links
+// only; the community profile says they are for casual skating and shinny.
+const FLIN_FLON = src('City of Flin Flon — Seasonal Facilities', 'https://cityofflinflon.ca/seasonal-facilities');
+const FLIN_FLON_PROFILE = src('City of Flin Flon — Sports and Recreation', 'https://www.cityofflinflon.ca/profile-recreation');
+const flinFlon = (name, q) =>
+  rink({
+    city: 'Flin Flon',
+    slug: slugify(name.replace(/ Rink$/, '')),
+    name: / Rink$/.test(name) ? name : `${name} Outdoor Rink`,
+    q,
+    sources: [FLIN_FLON, FLIN_FLON_PROFILE],
+    kind: 'flooded',
+    pickup: true,
+    notes: 'Flooded every winter by the city; skaters usually clear the snow themselves after a snowfall. The city gives no address, only a Street View link.',
+  });
+const FLIN_FLON_RINKS = [
+  flinFlon('Birchview Rink', 'Birchview, Flin Flon, Manitoba'),
+  flinFlon('South Hudson', 'South Hudson, Flin Flon, Manitoba'),
+  flinFlon('Channing', 'Channing, Flin Flon, Manitoba'),
+  flinFlon('Creekside', 'Creekside Drive, Flin Flon, Manitoba'),
+  flinFlon('Alder Ave', 'Alder Avenue, Flin Flon, Manitoba'),
+  flinFlon('Trailer Court', 'Trailer Court, Flin Flon, Manitoba'),
+  flinFlon('Prince Charles', 'Prince Charles, Flin Flon, Manitoba'),
+];
+
+// ---------------------------------------------------------------------------
+// Dauphin. Dauphin Recreation Services (Parkland Recreation Services) runs the DMCC
+// Grounds, a 50-acre site; the page does not say where on it the rink is.
+const DAUPHIN = src('Parkland Recreation Services (Dauphin) — DMCC Grounds', 'https://dauphinrec.com/facilities/dmcc-grounds');
+const DAUPHIN_RINKS = [
+  rink({
+    city: 'Dauphin',
+    slug: 'dct-outdoor-rink',
+    name: 'DCT Outdoor Rink (DMCC Grounds)',
+    q: 'Credit Union Place, Dauphin, Manitoba',
+    sources: [DAUPHIN],
+    maintainer: 'district',
+    lights: true,
+    notes: 'On the DMCC Grounds (main entrance off 1st Ave SE), with a heated dressing area and a lighted ice surface. Placed at Credit Union Place on the same grounds.',
+  }),
+];
+
 // Known, sourced and not placed.
 const WHOLE_STREET = 'OpenStreetMap has no house numbers on this street, so the address comes back as the whole street, and the venue is not there by name.';
 const NOT_FOUND = 'Not in OpenStreetMap under the name, and the intersection the city gives does not geocode.';
@@ -423,9 +487,12 @@ const BLOCKED = {
   'ca-mb-portage-la-prairie-mckay-playground': NOT_FOUND,
   'ca-mb-winkler-snowdrop-drive': 'The city gives only the street, which comes back as the whole street.',
   'ca-mb-selkirk-water-tower-park': WHOLE_STREET,
+  'ca-mb-flin-flon-birchview': 'The city gives only a name and a Street View link; Birchview is not in OpenStreetMap as a park, street or neighbourhood.',
+  'ca-mb-flin-flon-south-hudson': 'The city gives only a name and a Street View link; South Hudson does not geocode in Flin Flon.',
+  'ca-mb-flin-flon-trailer-court': 'The city gives only "Trailer Court" and a Street View link; no trailer court in Flin Flon is in OpenStreetMap by name.',
 };
 
-const ALL = [...WINNIPEG_RINKS, ...BRANDON_RINKS, ...STEINBACH_RINKS, ...PORTAGE_RINKS, ...WINKLER_RINKS, ...SELKIRK_RINKS];
+const ALL = [...WINNIPEG_RINKS, ...BRANDON_RINKS, ...STEINBACH_RINKS, ...PORTAGE_RINKS, ...WINKLER_RINKS, ...SELKIRK_RINKS, ...THOMPSON_RINKS, ...FLIN_FLON_RINKS, ...DAUPHIN_RINKS];
 
 export const region = {
   file: 'ca-mb',

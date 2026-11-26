@@ -1705,6 +1705,66 @@
       "source": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/"
     },
     {
+      "id": "ca-mb-dauphin-dct-outdoor-rink",
+      "name": "DCT Outdoor Rink (DMCC Grounds)",
+      "region": "MB",
+      "city": "Dauphin",
+      "kind": "unknown",
+      "maintainer": "district",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://dauphinrec.com/facilities/dmcc-grounds"
+    },
+    {
+      "id": "ca-mb-flin-flon-alder-ave",
+      "name": "Alder Ave Outdoor Rink",
+      "region": "MB",
+      "city": "Flin Flon",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://cityofflinflon.ca/seasonal-facilities"
+    },
+    {
+      "id": "ca-mb-flin-flon-channing",
+      "name": "Channing Outdoor Rink",
+      "region": "MB",
+      "city": "Flin Flon",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://cityofflinflon.ca/seasonal-facilities"
+    },
+    {
+      "id": "ca-mb-flin-flon-creekside",
+      "name": "Creekside Outdoor Rink",
+      "region": "MB",
+      "city": "Flin Flon",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://cityofflinflon.ca/seasonal-facilities"
+    },
+    {
+      "id": "ca-mb-flin-flon-prince-charles",
+      "name": "Prince Charles Outdoor Rink",
+      "region": "MB",
+      "city": "Flin Flon",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://cityofflinflon.ca/seasonal-facilities"
+    },
+    {
       "id": "ca-mb-portage-la-prairie-koko-platz",
       "name": "Koko Platz Recreation Club Outdoor Rink",
       "region": "MB",
@@ -1763,6 +1823,42 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://storymaps.arcgis.com/stories/6f1f463582c946ddb5ce76e606fae0db"
+    },
+    {
+      "id": "ca-mb-thompson-eastwood-park",
+      "name": "Eastwood Park Outdoor Rink",
+      "region": "MB",
+      "city": "Thompson",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://thompson.ca/p/arenas-skating"
+    },
+    {
+      "id": "ca-mb-thompson-juniper-park",
+      "name": "Juniper Park Outdoor Rink",
+      "region": "MB",
+      "city": "Thompson",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://thompson.ca/p/arenas-skating"
+    },
+    {
+      "id": "ca-mb-thompson-southwood-park",
+      "name": "Southwood Park Outdoor Rink",
+      "region": "MB",
+      "city": "Thompson",
+      "kind": "flooded",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://thompson.ca/p/arenas-skating"
     },
     {
       "id": "ca-mb-winkler-emerado-park",

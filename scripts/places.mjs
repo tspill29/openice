@@ -125,6 +125,8 @@ export const PLACES = {
  * Format: 'REGION/Place': 'why, and what was checked'.
  */
 export const CLOSED = {
+  'MB/Gimli':
+    'Checked 2026-11-25. The Rural Municipality of Gimli’s home, Winter Parks (gimli.ca/p/winter-paks), Parks, Weekly Activities, Recreation Centre and March 2026 recreation campus master plan pages name no outdoor rink; winter offerings are the Loni Beach toboggan hill and Camp Morton ski trails, and skating is indoors at the arena. Recheck if the municipality posts an outdoor rink.',
   'CO/Buena Vista':
     'Checked 2026-11-23. The town recreation site (buenavistarec.com) returns no results for "skating" and nothing on ice or a rink for "ice"; its McPhelemy Park page mentions a pond only for summer paddling. No town rink found. A Chaffee County rink campaign (bluebird-lizard-9zxh.squarespace.com, undated) is a proposal, not a rink. Recheck if a county rink opens.',
   'CO/Salida':
@@ -649,6 +651,16 @@ export const PARTIAL = {
     'Koko Platz is in from the club’s own pages, and Red River College and North Memorial School are in as unverified: the only city page naming the four city rinks is a January 2024 notice. Prosvita Park and McKay Playground (the park was rebuilt in late 2025) are parked in data/rinks/_pending.json. Koko Platz’s site says the 2021 fire left the community with no outdoor skating, which does not fit four city rinks. Recheck city-plap.com news in December. Checked 2026-11-25.',
   'MB/Winkler':
     'Three of the four rinks on playwinkler.ca/outdoor-rinks are in; Snowdrop Drive is parked in data/rinks/_pending.json (street only). The city’s older page (cityofwinkler.ca/p/winkler-arena-outdoor-rinks), which a search listing says adds Lion Fred Rietze Memorial Park, answers 500. Checked 2026-11-25.',
+  'MB/Morden':
+    'No rink added. Every morden.ca page tried answered 403 on 2026-11-25 (/recreation, /sports-facilities, /public-skating), so no city page was read. Golden West news (Mar. 8 and July 21, 2025) describes a boarded outdoor rink by the courthouse, flooded by Morden Fire & Rescue and the police, whose boards were being replaced with donations; nothing read says it runs in 2026-27. Read the city pages in a browser, or ask Morden Fire & Rescue.',
+  'MB/The Pas':
+    'No rink added. The town’s Parks/Recreation and Roy H. Johnston Arena pages (townofthepas.ca) name no outdoor ice. Travel Manitoba’s Manitoba North skating page names outdoor rinks at Ralls Island Community Park and the Opasquia Agricultural Society Exhibition Grounds, with no address or detail; no operator page for either was found. Ask the town, 204-627-1134. Checked 2026-11-25.',
+  'MB/Thompson':
+    'Eastwood, Juniper and Southwood parks are in. The city’s Arenas & Skating page says its outdoor rinks are flooded, always accessible and closed below -35°C but names none; the three names are from Travel Manitoba, and each is placed at its park. No price, boards or lit hours given. Checked 2026-11-25.',
+  'MB/Flin Flon':
+    'Four of the seven rinks on the city’s Seasonal Facilities page are in; Birchview, South Hudson and Trailer Court are parked in data/rinks/_pending.json (the city gives only a name and a Street View link). Shinny is from the city’s Sports and Recreation page. No price, boards or lights given. Checked 2026-11-25.',
+  'MB/Dauphin':
+    'The DCT outdoor rink on the DMCC Grounds is in, from Parkland Recreation Services’ DMCC Grounds page (lighted, heated dressing area), placed at Credit Union Place on the same grounds. Not given: kind, boards, price, hours. dauphin.ca has no outdoor rink page; search listings mention a season notice with light hours that is no longer on dauphinrec.com. Checked 2026-11-25.',
   'MB/Selkirk':
     'No rink in the dataset yet. The city’s one rink (Water Tower Park, 368 Jemima St, free, mid-December through February) is sourced from its Outdoor Rink page and parked in data/rinks/_pending.json: OpenStreetMap has no house numbers on Jemima Street, and not the park, the arena or the curling club by name. Checked 2026-11-25.',
   'SK/Saskatoon':
