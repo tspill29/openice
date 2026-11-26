@@ -663,6 +663,16 @@ export const PARTIAL = {
     'No rink added. The municipality points to its parks map for rink locations, and every rink page sits on facilities.rmwb.ca, which no longer resolves in DNS (checked 2026-11-25). The only list-like source read was a Dec. 12, 2024 news post with no rink names. Needs the current rmwb.ca rink list.',
   'AB/Leduc':
     'Six of the ten surfaces on the city’s Outdoor Ice Surfaces page are in, placed with the city’s map. Telford Skating Oval, the golf club oval, Black Stone Rink and Southfork Rink are parked in data/rinks/_pending.json (not in OpenStreetMap by name, or only a lake or golf course too big to stand for it). The page does not say how the ice is made or what it costs. Checked 2026-11-25.',
+  'AB/Okotoks':
+    'Ten of the fourteen rinks on the town’s status map (the Outdoor Rinks layer behind its Outdoor Rinks & Toboggan Hills page) are in. Cedar Grove, Drake Landing Gardens, Hunters Glen and D’Arcy Ranch are parked in data/rinks/_pending.json: the address comes back as the whole street and the park is not in OpenStreetMap by name. The town does not say how the ice is made, which rinks have boards, or what it costs. Checked 2026-11-25.',
+  'AB/Cochrane':
+    'Mitford Pond is in. Tim Bannister Memorial Outdoor Rink (324 Ross Ave, the whole avenue comes back) and Fireside Rink (no address given) are parked in data/rinks/_pending.json. The town gives no price. Checked 2026-11-25.',
+  'AB/Canmore':
+    'Four of the seven surfaces on the town’s Rinks page are in (Rundle Crescent, Peaks Park, Larch, The Pond). Cougar Creek (only a bus stop named for it geocodes), Three Sisters Sports Complex and Spring Creek Pond (whole-street hits) are parked in data/rinks/_pending.json. No price is given, and the open or closed flags were still last season’s. Checked 2026-11-25.',
+  'AB/Lake Louise':
+    'The Chateau’s lake rink is in, from the hotel’s own pages. Missing: the outdoor rink at the Lake Louise Sport and Recreation Centre on Village Road. The Improvement District No. 9 recreation page read does not describe it and no centre page was found; only tourism guides do. No price was read for the lake rink. Checked 2026-11-25.',
+  'AB/Jasper':
+    'Pyramid Lake and Lac Mildred are in, from Parks Canada’s Jasper skating page. The municipality’s two outdoor rinks, Robson Park and Lions Park, are parked in data/rinks/_pending.json: it names them with no address or detail, and neither park is in OpenStreetMap by name. Checked 2026-11-25.',
   'MB/Winnipeg':
     'Every pond and pleasure rink on the city’s winter skating page (legacy.winnipeg.ca PleasureRinks.stm, dated March 24, 2026, all still marked closed) is in except Bridgwater Lakes, Shoreham Bay and Parc Trottier, parked in data/rinks/_pending.json with the CN Stage rink and the river trail at The Forks. Missing: the community centres’ rinks, which is where the hockey boards are; the city lists none and points to each centre. "Free" and "flooded" come from city stories of 2023 and 2025, not the list. Checked 2026-11-25.',
   'MB/Brandon':

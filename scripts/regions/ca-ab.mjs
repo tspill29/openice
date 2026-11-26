@@ -734,6 +734,299 @@ const LEDUC_RINKS = [
   ld('Southfork Rink', true, 'Southfork Park'),
 ];
 
+// ---------------------------------------------------------------------------
+// Okotoks. The page says the town maintains outdoor rinks at various locations
+// and points to its status map; the list and addresses are that map's own layer.
+// Open daily 5 am–11 pm; helmets are required with a stick in hand. Nothing says
+// how the ice is made, which rinks have boards, or what it costs.
+const OKOTOKS = src('Town of Okotoks — Outdoor Rinks & Toboggan Hills', 'https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills');
+const OKOTOKS_MAP = src(
+  'Town of Okotoks — Outdoor Rinks, Diamonds and Field Status map (Outdoor Rinks layer)',
+  'https://services3.arcgis.com/Fl5sQFvYY7w7mPQj/arcgis/rest/services/Open_and_Closed_Park_Surfaces_Public_View/FeatureServer/0',
+);
+const OKO_HOURS = 'Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.';
+const OKO_NOTE = 'Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.';
+function oko(name, address, { slug, notes, ...rest } = {}) {
+  return rink({
+    city: 'Okotoks',
+    slug: slug ?? slugify(name),
+    name,
+    address,
+    sources: [OKOTOKS, OKOTOKS_MAP],
+    url: OKOTOKS.url,
+    hours_note: OKO_HOURS,
+    notes: notes ?? OKO_NOTE,
+    ...rest,
+  });
+}
+const OKOTOKS_RINKS = [
+  oko('Kinsmen Rink at Okotoks Rec Centre', '99 Okotoks Drive', { slug: 'kinsmen-rink' }),
+  oko('Ardiel Park Rink', '20 Ardiel Drive', { slug: 'ardiel-park', q: 'Ardiel Park, Okotoks, Alberta' }),
+  oko('Cedar Grove Park Rink', '103 Lock Crescent', { slug: 'cedar-grove-park' }),
+  oko('Drake Landing Gardens Park Rink', '26 Drake Landing Gardens', { slug: 'drake-landing-gardens-park' }),
+  oko('Westridge Close Park Rink', '118 Westridge Close', { slug: 'westridge-close-park' }),
+  oko('Cimarron Park Rink', '175 Cimarron Drive', { slug: 'cimarron-park' }),
+  oko('Suntree Park Rink', '24 Suntree Lane', { slug: 'suntree-park', q: 'Suntree Park, Okotoks, Alberta' }),
+  oko('Hunters Glen Rink', '100 Hunters Place', { slug: 'hunters-glen' }),
+  oko('Skating Trail at Lion’s Campground', '99 Woodhaven Drive', {
+    slug: 'lions-campground-skating-trail',
+    boards: 'none',
+    notes: 'A skating trail, not a rink, at the Lions campground in Sheep River Park. Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand.',
+  }),
+  oko('Henderson Park Rink', '191 Cimarron Vista Way', { slug: 'henderson-park' }),
+  oko('Sheep River Cove Rink', '196 Sheep River Cove', { slug: 'sheep-river-cove' }),
+  oko('D’Arcy Ranch Rink', '161 Sandstone Drive', { slug: 'darcy-ranch' }),
+  oko('JP II Outdoor Rink', '53 Cimarron Drive', {
+    slug: 'jp-ii-outdoor-rink',
+    notes: `At St. John Paul II Collegiate. ${OKO_NOTE}`,
+  }),
+  oko('Thompson Park Rink', '27 Westmount Road', { slug: 'thompson-park' }),
+];
+
+// ---------------------------------------------------------------------------
+// Cochrane. Three skating places on the town's outdoor recreation page. "Parks
+// staff work to build and maintain ice", lights on nightly until 10 pm; status
+// on the 24-hour facility line. No price given.
+const COCHRANE = src('Town of Cochrane — Outdoor recreation (Outdoor Ice Skating)', 'https://www.cochrane.ca/outdoor-recreation');
+const COCHRANE_TB = src('Town of Cochrane — Tim Bannister Memorial Outdoor Rink', 'https://www.cochrane.ca/parks-recreation/parks/tim-bannister-memorial-outdoor-rink');
+const COCHRANE_MITFORD = src('Town of Cochrane — Mitford Park', 'https://www.cochrane.ca/parks-recreation/parks/mitford-park');
+const COCH_HOURS = 'Lights on nightly until 10 pm. Ice status on the town’s 24-hour facility status line, 403-851-2552.';
+const COCHRANE_RINKS = [
+  rink({
+    city: 'Cochrane',
+    slug: 'tim-bannister-memorial-rink',
+    name: 'Tim Bannister Memorial Outdoor Rink',
+    address: '324 Ross Ave',
+    q: 'Tim Bannister Memorial Outdoor Rink, Cochrane, Alberta',
+    sources: [COCHRANE_TB, COCHRANE],
+    kind: 'flooded',
+    lights: true,
+    phone: '403-851-2552',
+    hours_note: COCH_HOURS,
+    notes: 'Built and kept by town parks staff when the weather allows.',
+  }),
+  rink({
+    city: 'Cochrane',
+    slug: 'mitford-pond',
+    name: 'Mitford Pond',
+    address: '201 W Rock Rd',
+    q: 'Mitford Park, Cochrane, Alberta',
+    sources: [COCHRANE_MITFORD, COCHRANE],
+    kind: 'pond',
+    boards: 'none',
+    lights: true,
+    phone: '403-851-2552',
+    hours_note: COCH_HOURS,
+    notes: 'The trout pond in Mitford Park, on the Bow River. The town takes down its thin-ice signs once the pond is safe, and an ice-surfacing machine keeps it up once the ice will carry it. Often opens in pre-season condition.',
+  }),
+  rink({
+    city: 'Cochrane',
+    slug: 'fireside-rink',
+    name: 'Fireside Rink',
+    q: 'Fireside Rink, Cochrane, Alberta',
+    sources: [COCHRANE],
+    kind: 'flooded',
+    lights: true,
+    phone: '403-851-2552',
+    hours_note: COCH_HOURS,
+    notes: 'Named on the town’s skating list; the town gives no address or page for it.',
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Canmore. The town's Rinks page lists seven surfaces, with size and amenities.
+// Its open/closed flags were still last season's. Only the two ponds say how the
+// ice comes; no price is given. Sizes are the town's, in metres, converted.
+const CANMORE = src('Town of Canmore — Rinks', 'https://www.canmore.ca/your-community/recreation/outdoor-recreation/rinks');
+const m2ft = (l, w) => ({ length: Math.round(l * 3.281), width: Math.round(w * 3.281) });
+function can(name, place, sizeM, { slug, notes, ...rest } = {}) {
+  return rink({
+    city: 'Canmore',
+    slug: slug ?? slugify(name),
+    name,
+    q: `${place}, Canmore, Alberta`,
+    sources: [CANMORE],
+    size_ft: m2ft(...sizeM),
+    notes: `About ${sizeM[0]} × ${sizeM[1]} m.${notes ? ` ${notes}` : ''}`,
+    ...rest,
+  });
+}
+const CANMORE_RINKS = [
+  can('Cougar Creek Boarded Ice Rink', 'Elk Run Boulevard & Canyon Road', [33, 23], {
+    address: 'Elk Run Blvd at Canyon Rd',
+    boards: 'full',
+    stick_and_puck: true,
+    lights: true,
+    restrooms: true,
+    notes: 'Sticks and pucks allowed; players’ box, portable washroom and parking. Lights until 10 pm.',
+  }),
+  can('Rundle Crescent Ice Surface', 'Rundle Crescent Park', [40, 12], {
+    lights: false,
+    restrooms: false,
+    notes: 'In the open space off Rundle Crescent, beside a playground. The town says it suits toddlers and young children.',
+  }),
+  can('Peaks Park Ice Surface', 'Peaks Park', [20, 15], {
+    lights: false,
+    restrooms: false,
+    notes: 'Green space at the east end of Lawrence Grassi Ridge and Wilson Way, beside a playground. The town says it suits toddlers and young children.',
+  }),
+  can('Larch Boarded Ice Rink', 'Larch Ice Rink', [55, 25], {
+    address: '1200 17 Street',
+    boards: 'full',
+    stick_and_puck: true,
+    lights: true,
+    restrooms: true,
+    notes: 'Sticks and pucks allowed. Washrooms on site without running water. Lights until 10 pm.',
+  }),
+  can('The Pond Natural Ice Surface', 'pond, Mallard Alley', [100, 60], {
+    slug: 'the-pond',
+    address: '7 Ave at Mallard Alley',
+    kind: 'pond',
+    boards: 'none',
+    lights: true,
+    restrooms: true,
+    notes: 'Two blocks from Main Street; the town calls it ideal for families. Gazebo with benches and thermal heating, portable washroom, and washrooms at the Information Centre on 7 Ave. Lights until 10 pm.',
+  }),
+  can('Three Sisters Sports Complex Ice Surface', '3100A Stewart Creek Drive', [55, 25], {
+    address: '3100A Stewart Creek Drive',
+    stick_and_puck: false,
+    lights: false,
+    restrooms: true,
+    notes: 'No sticks or pucks. No lights. Portable washroom.',
+  }),
+  can('Spring Creek Pond Ice Surface', '1200 Spring Creek Drive', [26, 12], {
+    slug: 'spring-creek-pond',
+    address: '1200 Spring Creek Drive',
+    kind: 'pond',
+    notes: 'The town says it suits toddlers and young children. Benches and roadside parking.',
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Banff. Three town rinks on the Ice Skating page; they close in warm spells or
+// heavy snow. Unsupervised. Nothing says how the ice is made or what it costs.
+// The town says never to skate on the Bow River, so the river is not here.
+const BANFF = src('Town of Banff — Ice Skating', 'https://banff.ca/110/Outdoor-Ice-Skating');
+const BANFF_SUNDANCE = src('Town of Banff — Sundance Park', 'https://banff.ca/830/Sundance-Park');
+const BANFF_RINKS = [
+  rink({
+    city: 'Banff',
+    slug: 'fenlands-meadow',
+    name: 'Fenlands Meadow Outdoor Rink',
+    address: '100 Norquay Road',
+    q: 'The Fenlands Banff Recreation Centre, Banff, Alberta',
+    sources: [BANFF],
+    restrooms: true,
+    skate_rental: true,
+    hours_note: '8 am–8 pm. Washrooms and skate rentals inside The Fenlands during building hours.',
+    notes: 'At the northeast corner of The Fenlands Banff Recreation Centre. Unsupervised.',
+  }),
+  rink({
+    city: 'Banff',
+    slug: 'sundance-park',
+    name: 'Sundance Park Outdoor Rink',
+    address: 'Sundance Road',
+    q: 'Banff Recreation Grounds, Banff, Alberta',
+    sources: [BANFF, BANFF_SUNDANCE],
+    restrooms: true,
+    warming_house: true,
+    hours_note: '8 am–8:30 pm. The Okâch – Îyethkabi Oûgitûbi pavilion locks at 9 pm.',
+    notes: 'At Banff’s recreation grounds, renamed Sundance Park, reached by Sundance Road or the trails from the Nancy Pauw Bridge. Heated shelter and washrooms in the pavilion. Unsupervised.',
+  }),
+  rink({
+    city: 'Banff',
+    slug: 'rotary-park',
+    name: 'Rotary Park Outdoor Rink',
+    address: '527 Banff Avenue',
+    q: 'Rotary Park, Banff, Alberta',
+    sources: [BANFF],
+    restrooms: true,
+    hours_note: '8 am–8 pm. The public washroom closes at 8 pm.',
+    notes: 'Day shelter, picnic tables and playground. Unsupervised.',
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Lake Louise. The Chateau's own pages: the hotel's team clears the lake ice
+// daily, floods it frequently and lights it; pickup hockey is constant. No
+// price is read on either page. The Lake Louise Sport and Recreation Centre's
+// rink has no operator page that describes it, so it is not here.
+const CLL = src('Fairmont Chateau Lake Louise — Ice Skating on Lake Louise', 'https://www.chateau-lake-louise.com/activities/ice-skating-on-lake-louise/');
+const CLL_BLOG = src(
+  'Fairmont Chateau Lake Louise — Why Ice Skating is at its Best in Lake Louise (blog, updated Jan. 16, 2023)',
+  'https://www.chateau-lake-louise.com/blog/why-ice-skating-is-at-its-best-in-lake-louise/',
+);
+const LAKE_LOUISE_RINKS = [
+  rink({
+    city: 'Lake Louise',
+    slug: 'chateau-lake-louise-rink',
+    name: 'Lake Louise Rink at Fairmont Chateau Lake Louise',
+    q: 'Fairmont Chateau Lake Louise, Lake Louise, Alberta',
+    sources: [CLL, CLL_BLOG],
+    kind: 'lake',
+    maintainer: 'resort',
+    lights: true,
+    skate_rental: true,
+    pickup: true,
+    stick_and_puck: true,
+    hours_note: 'The lake usually freezes in mid-December. The hotel says peak times are 9 am–6 pm and the rink is lit for night skating.',
+    notes: 'On the lake in front of the hotel. Cleared of snow daily and flooded often by the hotel’s team, with an ice castle most years. Skate rentals at Chateau Ski & Snow, which was closed until the 2026-27 season when read.',
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Jasper. The municipality names two outdoor rinks and no more about them;
+// Parks Canada names the two groomed lakes. Parks Canada does not monitor the
+// lake ice.
+const JASPER = src('Municipality of Jasper — Free Spaces to Explore (Skating)', 'https://jasper-alberta.ca/p/free-spaces-to-explore');
+const PC_JASPER = src(
+  'Parks Canada — Jasper National Park, Skating on ponds, lakes, and rivers (modified 2025-12-09)',
+  'https://parks.canada.ca/pn-np/ab/jasper/activ/experience/hiver-winter/patin-skate',
+);
+const PC_ICE = 'Parks Canada does not monitor the ice: check the thickness yourself, never skate alone, and do not skate in the dark.';
+const JASPER_RINKS = [
+  rink({
+    city: 'Jasper',
+    slug: 'robson-park',
+    name: 'Robson Park Outdoor Rink',
+    q: 'Robson Park, Jasper, Alberta',
+    sources: [JASPER],
+    notes: 'One of the municipality’s two outdoor rinks; it says nothing more about it.',
+  }),
+  rink({
+    city: 'Jasper',
+    slug: 'lions-park',
+    name: 'Lions Park Outdoor Rink',
+    q: 'Lions Park, Jasper, Alberta',
+    sources: [JASPER],
+    notes: 'One of the municipality’s two outdoor rinks; it says nothing more about it.',
+  }),
+  rink({
+    city: 'Jasper',
+    slug: 'pyramid-lake',
+    name: 'Pyramid Lake Skating',
+    q: 'Pyramid Lake Resort, Jasper, Alberta',
+    sources: [PC_JASPER],
+    kind: 'lake',
+    maintainer: 'resort',
+    pickup: true,
+    stick_and_puck: true,
+    notes: `Groomed by Pyramid Lake Resort: a cleared skating oval and a rink for shinny. ${PC_ICE}`,
+  }),
+  rink({
+    city: 'Jasper',
+    slug: 'lac-mildred',
+    name: 'Lac Mildred Skating Oval',
+    q: 'Mildred Lake, Jasper, Alberta',
+    sources: [PC_JASPER],
+    kind: 'lake',
+    maintainer: 'resort',
+    pickup: true,
+    stick_and_puck: true,
+    notes: `Groomed by Jasper Park Lodge: a skating oval, and Parks Canada says the lake also has a rink for shinny. ${PC_ICE}`,
+  }),
+];
+
 // Known, sourced and not placed.
 const WHOLE_STREET = 'OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it.';
 const NOT_FOUND = 'Not in OpenStreetMap under the name, and the address or intersection the city gives does not geocode.';
@@ -788,10 +1081,22 @@ const BLOCKED = {
   'ca-ab-leduc-telford-skating-oval': 'The oval is not in OpenStreetMap by name, and Telford Lake is too large to stand for it.',
   'ca-ab-leduc-golf-club-skating-oval': 'The oval is not in OpenStreetMap by name, and the golf course is too large to stand for it.',
   'ca-ab-leduc-black-stone-rink': NOT_FOUND,
+  // Okotoks to Jasper, 2026-11-25.
+  'ca-ab-okotoks-cedar-grove-park': '"103 Lock Crescent" comes back as the whole street, and Cedar Grove Park is not in OpenStreetMap by name.',
+  'ca-ab-okotoks-drake-landing-gardens-park': '"26 Drake Landing Gardens" comes back as the whole street, and the park is not in OpenStreetMap by name.',
+  'ca-ab-okotoks-hunters-glen': '"100 Hunters Place" comes back as the whole street, and there is no Hunters Glen park by name.',
+  'ca-ab-okotoks-darcy-ranch': '"161 Sandstone Drive" comes back as the whole street, and there is no D’Arcy Ranch park by name.',
+  'ca-ab-cochrane-tim-bannister-memorial-rink': '"324 Ross Ave" comes back as the whole avenue, and the rink is not in OpenStreetMap by name.',
+  'ca-ab-cochrane-fireside-rink': 'The town gives no address, and the rink is not in OpenStreetMap by name.',
+  'ca-ab-canmore-cougar-creek-boarded-ice-rink': 'The intersection does not geocode; OpenStreetMap has only a bus stop named for the rink, not the rink.',
+  'ca-ab-canmore-three-sisters-sports-complex-ice-surface': '"3100A Stewart Creek Drive" comes back as the whole street, and the complex is not in OpenStreetMap by name.',
+  'ca-ab-canmore-spring-creek-pond': '"1200 Spring Creek Drive" comes back as the whole street, and the pond is not in OpenStreetMap by name.',
+  'ca-ab-jasper-robson-park': 'Robson Park is not in OpenStreetMap by name, and the municipality gives no address.',
+  'ca-ab-jasper-lions-park': 'Lions Park is not in OpenStreetMap by name, and the municipality gives no address.',
   'ca-ab-leduc-southfork-rink': 'Not in OpenStreetMap under the name; the query returns the Southfork Community Garden, a different place.',
 };
 
-const ALL = [...CALGARY_CITY, ...CALGARY_ADOPTED, ...EDMONTON_RINKS, ...RED_DEER_RINKS, ...LETHBRIDGE_ICE, ...ST_ALBERT_RINKS, ...MEDICINE_HAT_RINKS, ...GRANDE_PRAIRIE_RINKS, ...AIRDRIE_RINKS, ...SHERWOOD_PARK_RINKS, ...SPRUCE_GROVE_RINKS, ...LEDUC_RINKS];
+const ALL = [...CALGARY_CITY, ...CALGARY_ADOPTED, ...EDMONTON_RINKS, ...RED_DEER_RINKS, ...LETHBRIDGE_ICE, ...ST_ALBERT_RINKS, ...MEDICINE_HAT_RINKS, ...GRANDE_PRAIRIE_RINKS, ...AIRDRIE_RINKS, ...SHERWOOD_PARK_RINKS, ...SPRUCE_GROVE_RINKS, ...LEDUC_RINKS, ...OKOTOKS_RINKS, ...COCHRANE_RINKS, ...CANMORE_RINKS, ...BANFF_RINKS, ...LAKE_LOUISE_RINKS, ...JASPER_RINKS];
 const PARKED = ALL.filter((r) => BLOCKED[r.id]).map(({ q, ...r }) => ({ ...r, region: 'AB', country: 'CA', blocked_on: BLOCKED[r.id] }));
 
 export const region = {

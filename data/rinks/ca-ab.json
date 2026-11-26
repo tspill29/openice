@@ -132,6 +132,112 @@
       "status": "seasonal"
     },
     {
+      "id": "ca-ab-banff-fenlands-meadow",
+      "name": "Fenlands Meadow Outdoor Rink",
+      "kind": "unknown",
+      "lat": 51.18306,
+      "lon": -115.57867,
+      "address": "100 Norquay Road",
+      "city": "Banff",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "unknown",
+      "hours_note": "8 am–8 pm. Washrooms and skate rentals inside The Fenlands during building hours.",
+      "maintainer": "city",
+      "url": "https://banff.ca/110/Outdoor-Ice-Skating",
+      "notes": "At the northeast corner of The Fenlands Banff Recreation Centre. Unsupervised.",
+      "sources": [
+        {
+          "name": "Town of Banff — Ice Skating",
+          "url": "https://banff.ca/110/Outdoor-Ice-Skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-banff-rotary-park",
+      "name": "Rotary Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 51.18448,
+      "lon": -115.55934,
+      "address": "527 Banff Avenue",
+      "city": "Banff",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "8 am–8 pm. The public washroom closes at 8 pm.",
+      "maintainer": "city",
+      "url": "https://banff.ca/110/Outdoor-Ice-Skating",
+      "notes": "Day shelter, picnic tables and playground. Unsupervised.",
+      "sources": [
+        {
+          "name": "Town of Banff — Ice Skating",
+          "url": "https://banff.ca/110/Outdoor-Ice-Skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-banff-sundance-park",
+      "name": "Sundance Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 51.17311,
+      "lon": -115.57799,
+      "address": "Sundance Road",
+      "city": "Banff",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "warming_house": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "8 am–8:30 pm. The Okâch – Îyethkabi Oûgitûbi pavilion locks at 9 pm.",
+      "maintainer": "city",
+      "url": "https://banff.ca/110/Outdoor-Ice-Skating",
+      "notes": "At Banff’s recreation grounds, renamed Sundance Park, reached by Sundance Road or the trails from the Nancy Pauw Bridge. Heated shelter and washrooms in the pavilion. Unsupervised.",
+      "sources": [
+        {
+          "name": "Town of Banff — Ice Skating",
+          "url": "https://banff.ca/110/Outdoor-Ice-Skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Banff — Sundance Park",
+          "url": "https://banff.ca/830/Sundance-Park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-ab-calgary-adopt-meadowlark",
       "name": "Meadowlark Adopt-a-Rink",
       "kind": "flooded",
@@ -549,6 +655,192 @@
         {
           "name": "City of Calgary — Park features, West Confederation Park",
           "url": "https://www.calgary.ca/parks/west-confederation-park-features.html",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-canmore-larch-boarded-ice-rink",
+      "name": "Larch Boarded Ice Rink",
+      "kind": "unknown",
+      "lat": 51.09799,
+      "lon": -115.3735,
+      "address": "1200 17 Street",
+      "city": "Canmore",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "size_ft": {
+        "length": 180,
+        "width": 82
+      },
+      "boards": "full",
+      "lights": true,
+      "restrooms": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.canmore.ca/your-community/recreation/outdoor-recreation/rinks",
+      "notes": "About 55 × 25 m. Sticks and pucks allowed. Washrooms on site without running water. Lights until 10 pm.",
+      "sources": [
+        {
+          "name": "Town of Canmore — Rinks",
+          "url": "https://www.canmore.ca/your-community/recreation/outdoor-recreation/rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-canmore-peaks-park-ice-surface",
+      "name": "Peaks Park Ice Surface",
+      "kind": "unknown",
+      "lat": 51.06845,
+      "lon": -115.3629,
+      "city": "Canmore",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "size_ft": {
+        "length": 66,
+        "width": 49
+      },
+      "boards": "unknown",
+      "lights": false,
+      "restrooms": false,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.canmore.ca/your-community/recreation/outdoor-recreation/rinks",
+      "notes": "About 20 × 15 m. Green space at the east end of Lawrence Grassi Ridge and Wilson Way, beside a playground. The town says it suits toddlers and young children.",
+      "sources": [
+        {
+          "name": "Town of Canmore — Rinks",
+          "url": "https://www.canmore.ca/your-community/recreation/outdoor-recreation/rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-canmore-rundle-crescent-ice-surface",
+      "name": "Rundle Crescent Ice Surface",
+      "kind": "unknown",
+      "lat": 51.08618,
+      "lon": -115.36761,
+      "city": "Canmore",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "size_ft": {
+        "length": 131,
+        "width": 39
+      },
+      "boards": "unknown",
+      "lights": false,
+      "restrooms": false,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.canmore.ca/your-community/recreation/outdoor-recreation/rinks",
+      "notes": "About 40 × 12 m. In the open space off Rundle Crescent, beside a playground. The town says it suits toddlers and young children.",
+      "sources": [
+        {
+          "name": "Town of Canmore — Rinks",
+          "url": "https://www.canmore.ca/your-community/recreation/outdoor-recreation/rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-canmore-the-pond",
+      "name": "The Pond Natural Ice Surface",
+      "kind": "pond",
+      "lat": 51.09153,
+      "lon": -115.36155,
+      "address": "7 Ave at Mallard Alley",
+      "city": "Canmore",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "size_ft": {
+        "length": 328,
+        "width": 197
+      },
+      "boards": "none",
+      "lights": true,
+      "restrooms": true,
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.canmore.ca/your-community/recreation/outdoor-recreation/rinks",
+      "notes": "About 100 × 60 m. Two blocks from Main Street; the town calls it ideal for families. Gazebo with benches and thermal heating, portable washroom, and washrooms at the Information Centre on 7 Ave. Lights until 10 pm.",
+      "sources": [
+        {
+          "name": "Town of Canmore — Rinks",
+          "url": "https://www.canmore.ca/your-community/recreation/outdoor-recreation/rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-cochrane-mitford-pond",
+      "name": "Mitford Pond",
+      "kind": "pond",
+      "lat": 51.18868,
+      "lon": -114.48981,
+      "address": "201 W Rock Rd",
+      "city": "Cochrane",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "lights": true,
+      "cost": "unknown",
+      "hours_note": "Lights on nightly until 10 pm. Ice status on the town’s 24-hour facility status line, 403-851-2552.",
+      "maintainer": "city",
+      "phone": "403-851-2552",
+      "url": "https://www.cochrane.ca/parks-recreation/parks/mitford-park",
+      "notes": "The trout pond in Mitford Park, on the Bow River. The town takes down its thin-ice signs once the pond is safe, and an ice-surfacing machine keeps it up once the ice will carry it. Often opens in pre-season condition.",
+      "sources": [
+        {
+          "name": "Town of Cochrane — Mitford Park",
+          "url": "https://www.cochrane.ca/parks-recreation/parks/mitford-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Cochrane — Outdoor recreation (Outdoor Ice Skating)",
+          "url": "https://www.cochrane.ca/outdoor-recreation",
           "retrieved": "2026-11-25"
         },
         {
@@ -1010,6 +1302,110 @@
         {
           "name": "City of Grande Prairie — Outdoor Rinks",
           "url": "https://cityofgp.com/parks-recreation/gyms-ice-fields/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-jasper-lac-mildred",
+      "name": "Lac Mildred Skating Oval",
+      "kind": "lake",
+      "lat": 52.8899,
+      "lon": -118.05709,
+      "city": "Jasper",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "maintainer": "resort",
+      "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/experience/hiver-winter/patin-skate",
+      "notes": "Groomed by Jasper Park Lodge: a skating oval, and Parks Canada says the lake also has a rink for shinny. Parks Canada does not monitor the ice: check the thickness yourself, never skate alone, and do not skate in the dark.",
+      "sources": [
+        {
+          "name": "Parks Canada — Jasper National Park, Skating on ponds, lakes, and rivers (modified 2025-12-09)",
+          "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/experience/hiver-winter/patin-skate",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-jasper-pyramid-lake",
+      "name": "Pyramid Lake Skating",
+      "kind": "lake",
+      "lat": 52.91638,
+      "lon": -118.08883,
+      "city": "Jasper",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "maintainer": "resort",
+      "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/experience/hiver-winter/patin-skate",
+      "notes": "Groomed by Pyramid Lake Resort: a cleared skating oval and a rink for shinny. Parks Canada does not monitor the ice: check the thickness yourself, never skate alone, and do not skate in the dark.",
+      "sources": [
+        {
+          "name": "Parks Canada — Jasper National Park, Skating on ponds, lakes, and rivers (modified 2025-12-09)",
+          "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/experience/hiver-winter/patin-skate",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-lake-louise-chateau-lake-louise-rink",
+      "name": "Lake Louise Rink at Fairmont Chateau Lake Louise",
+      "kind": "lake",
+      "lat": 51.41768,
+      "lon": -116.21705,
+      "city": "Lake Louise",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "skate_rental": true,
+      "pickup": true,
+      "stick_and_puck": true,
+      "cost": "unknown",
+      "hours_note": "The lake usually freezes in mid-December. The hotel says peak times are 9 am–6 pm and the rink is lit for night skating.",
+      "maintainer": "resort",
+      "url": "https://www.chateau-lake-louise.com/activities/ice-skating-on-lake-louise/",
+      "notes": "On the lake in front of the hotel. Cleared of snow daily and flooded often by the hotel’s team, with an ice castle most years. Skate rentals at Chateau Ski & Snow, which was closed until the 2026-27 season when read.",
+      "sources": [
+        {
+          "name": "Fairmont Chateau Lake Louise — Ice Skating on Lake Louise",
+          "url": "https://www.chateau-lake-louise.com/activities/ice-skating-on-lake-louise/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Fairmont Chateau Lake Louise — Why Ice Skating is at its Best in Lake Louise (blog, updated Jan. 16, 2023)",
+          "url": "https://www.chateau-lake-louise.com/blog/why-ice-skating-is-at-its-best-in-lake-louise/",
           "retrieved": "2026-11-25"
         },
         {
@@ -1671,6 +2067,376 @@
         {
           "name": "City of Medicine Hat — Skating & Shinny (outdoor rinks and ponds)",
           "url": "https://www.medicinehat.ca/parks-recreation/programs-activities/skating-shinny/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-okotoks-ardiel-park",
+      "name": "Ardiel Park Rink",
+      "kind": "unknown",
+      "lat": 50.73002,
+      "lon": -113.97803,
+      "address": "20 Ardiel Drive",
+      "city": "Okotoks",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "maintainer": "city",
+      "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+      "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
+      "sources": [
+        {
+          "name": "Town of Okotoks — Outdoor Rinks & Toboggan Hills",
+          "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Okotoks — Outdoor Rinks, Diamonds and Field Status map (Outdoor Rinks layer)",
+          "url": "https://services3.arcgis.com/Fl5sQFvYY7w7mPQj/arcgis/rest/services/Open_and_Closed_Park_Surfaces_Public_View/FeatureServer/0",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-okotoks-cimarron-park",
+      "name": "Cimarron Park Rink",
+      "kind": "unknown",
+      "lat": 50.7099,
+      "lon": -113.9619,
+      "address": "175 Cimarron Drive",
+      "city": "Okotoks",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "maintainer": "city",
+      "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+      "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
+      "sources": [
+        {
+          "name": "Town of Okotoks — Outdoor Rinks & Toboggan Hills",
+          "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Okotoks — Outdoor Rinks, Diamonds and Field Status map (Outdoor Rinks layer)",
+          "url": "https://services3.arcgis.com/Fl5sQFvYY7w7mPQj/arcgis/rest/services/Open_and_Closed_Park_Surfaces_Public_View/FeatureServer/0",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-okotoks-henderson-park",
+      "name": "Henderson Park Rink",
+      "kind": "unknown",
+      "lat": 50.70407,
+      "lon": -113.95616,
+      "address": "191 Cimarron Vista Way",
+      "city": "Okotoks",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "maintainer": "city",
+      "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+      "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
+      "sources": [
+        {
+          "name": "Town of Okotoks — Outdoor Rinks & Toboggan Hills",
+          "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Okotoks — Outdoor Rinks, Diamonds and Field Status map (Outdoor Rinks layer)",
+          "url": "https://services3.arcgis.com/Fl5sQFvYY7w7mPQj/arcgis/rest/services/Open_and_Closed_Park_Surfaces_Public_View/FeatureServer/0",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-okotoks-jp-ii-outdoor-rink",
+      "name": "JP II Outdoor Rink",
+      "kind": "unknown",
+      "lat": 50.71078,
+      "lon": -113.96836,
+      "address": "53 Cimarron Drive",
+      "city": "Okotoks",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "maintainer": "city",
+      "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+      "notes": "At St. John Paul II Collegiate. Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
+      "sources": [
+        {
+          "name": "Town of Okotoks — Outdoor Rinks & Toboggan Hills",
+          "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Okotoks — Outdoor Rinks, Diamonds and Field Status map (Outdoor Rinks layer)",
+          "url": "https://services3.arcgis.com/Fl5sQFvYY7w7mPQj/arcgis/rest/services/Open_and_Closed_Park_Surfaces_Public_View/FeatureServer/0",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-okotoks-kinsmen-rink",
+      "name": "Kinsmen Rink at Okotoks Rec Centre",
+      "kind": "unknown",
+      "lat": 50.73111,
+      "lon": -113.96484,
+      "address": "99 Okotoks Drive",
+      "city": "Okotoks",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "maintainer": "city",
+      "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+      "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
+      "sources": [
+        {
+          "name": "Town of Okotoks — Outdoor Rinks & Toboggan Hills",
+          "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Okotoks — Outdoor Rinks, Diamonds and Field Status map (Outdoor Rinks layer)",
+          "url": "https://services3.arcgis.com/Fl5sQFvYY7w7mPQj/arcgis/rest/services/Open_and_Closed_Park_Surfaces_Public_View/FeatureServer/0",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-okotoks-lions-campground-skating-trail",
+      "name": "Skating Trail at Lion’s Campground",
+      "kind": "unknown",
+      "lat": 50.72105,
+      "lon": -113.97969,
+      "address": "99 Woodhaven Drive",
+      "city": "Okotoks",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "maintainer": "city",
+      "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+      "notes": "A skating trail, not a rink, at the Lions campground in Sheep River Park. Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand.",
+      "sources": [
+        {
+          "name": "Town of Okotoks — Outdoor Rinks & Toboggan Hills",
+          "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Okotoks — Outdoor Rinks, Diamonds and Field Status map (Outdoor Rinks layer)",
+          "url": "https://services3.arcgis.com/Fl5sQFvYY7w7mPQj/arcgis/rest/services/Open_and_Closed_Park_Surfaces_Public_View/FeatureServer/0",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-okotoks-sheep-river-cove",
+      "name": "Sheep River Cove Rink",
+      "kind": "unknown",
+      "lat": 50.7215,
+      "lon": -113.99927,
+      "address": "196 Sheep River Cove",
+      "city": "Okotoks",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "maintainer": "city",
+      "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+      "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
+      "sources": [
+        {
+          "name": "Town of Okotoks — Outdoor Rinks & Toboggan Hills",
+          "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Okotoks — Outdoor Rinks, Diamonds and Field Status map (Outdoor Rinks layer)",
+          "url": "https://services3.arcgis.com/Fl5sQFvYY7w7mPQj/arcgis/rest/services/Open_and_Closed_Park_Surfaces_Public_View/FeatureServer/0",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-okotoks-suntree-park",
+      "name": "Suntree Park Rink",
+      "kind": "unknown",
+      "lat": 50.73407,
+      "lon": -113.97197,
+      "address": "24 Suntree Lane",
+      "city": "Okotoks",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "maintainer": "city",
+      "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+      "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
+      "sources": [
+        {
+          "name": "Town of Okotoks — Outdoor Rinks & Toboggan Hills",
+          "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Okotoks — Outdoor Rinks, Diamonds and Field Status map (Outdoor Rinks layer)",
+          "url": "https://services3.arcgis.com/Fl5sQFvYY7w7mPQj/arcgis/rest/services/Open_and_Closed_Park_Surfaces_Public_View/FeatureServer/0",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-okotoks-thompson-park",
+      "name": "Thompson Park Rink",
+      "kind": "unknown",
+      "lat": 50.70937,
+      "lon": -113.97844,
+      "address": "27 Westmount Road",
+      "city": "Okotoks",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "maintainer": "city",
+      "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+      "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
+      "sources": [
+        {
+          "name": "Town of Okotoks — Outdoor Rinks & Toboggan Hills",
+          "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Okotoks — Outdoor Rinks, Diamonds and Field Status map (Outdoor Rinks layer)",
+          "url": "https://services3.arcgis.com/Fl5sQFvYY7w7mPQj/arcgis/rest/services/Open_and_Closed_Park_Surfaces_Public_View/FeatureServer/0",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-okotoks-westridge-close-park",
+      "name": "Westridge Close Park Rink",
+      "kind": "unknown",
+      "lat": 50.71379,
+      "lon": -113.98503,
+      "address": "118 Westridge Close",
+      "city": "Okotoks",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "maintainer": "city",
+      "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+      "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
+      "sources": [
+        {
+          "name": "Town of Okotoks — Outdoor Rinks & Toboggan Hills",
+          "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Okotoks — Outdoor Rinks, Diamonds and Field Status map (Outdoor Rinks layer)",
+          "url": "https://services3.arcgis.com/Fl5sQFvYY7w7mPQj/arcgis/rest/services/Open_and_Closed_Park_Surfaces_Public_View/FeatureServer/0",
           "retrieved": "2026-11-25"
         },
         {

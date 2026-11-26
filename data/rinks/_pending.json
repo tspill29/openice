@@ -1822,6 +1822,154 @@
       "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
     },
     {
+      "id": "ca-ab-canmore-cougar-creek-boarded-ice-rink",
+      "name": "Cougar Creek Boarded Ice Rink",
+      "address": "Elk Run Blvd at Canyon Rd",
+      "city": "Canmore",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.canmore.ca/your-community/recreation/outdoor-recreation/rinks",
+      "sources": [
+        {
+          "name": "Town of Canmore — Rinks",
+          "url": "https://www.canmore.ca/your-community/recreation/outdoor-recreation/rinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "size_ft": {
+        "length": 108,
+        "width": 75
+      },
+      "notes": "About 33 × 23 m. Sticks and pucks allowed; players’ box, portable washroom and parking. Lights until 10 pm.",
+      "stick_and_puck": true,
+      "lights": true,
+      "restrooms": true,
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "The intersection does not geocode; OpenStreetMap has only a bus stop named for the rink, not the rink."
+    },
+    {
+      "id": "ca-ab-canmore-spring-creek-pond",
+      "name": "Spring Creek Pond Ice Surface",
+      "address": "1200 Spring Creek Drive",
+      "city": "Canmore",
+      "kind": "pond",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.canmore.ca/your-community/recreation/outdoor-recreation/rinks",
+      "sources": [
+        {
+          "name": "Town of Canmore — Rinks",
+          "url": "https://www.canmore.ca/your-community/recreation/outdoor-recreation/rinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "size_ft": {
+        "length": 85,
+        "width": 39
+      },
+      "notes": "About 26 × 12 m. The town says it suits toddlers and young children. Benches and roadside parking.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "\"1200 Spring Creek Drive\" comes back as the whole street, and the pond is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-ab-canmore-three-sisters-sports-complex-ice-surface",
+      "name": "Three Sisters Sports Complex Ice Surface",
+      "address": "3100A Stewart Creek Drive",
+      "city": "Canmore",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.canmore.ca/your-community/recreation/outdoor-recreation/rinks",
+      "sources": [
+        {
+          "name": "Town of Canmore — Rinks",
+          "url": "https://www.canmore.ca/your-community/recreation/outdoor-recreation/rinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "size_ft": {
+        "length": 180,
+        "width": 82
+      },
+      "notes": "About 55 × 25 m. No sticks or pucks. No lights. Portable washroom.",
+      "stick_and_puck": false,
+      "lights": false,
+      "restrooms": true,
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "\"3100A Stewart Creek Drive\" comes back as the whole street, and the complex is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-ab-cochrane-fireside-rink",
+      "name": "Fireside Rink",
+      "city": "Cochrane",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.cochrane.ca/outdoor-recreation",
+      "sources": [
+        {
+          "name": "Town of Cochrane — Outdoor recreation (Outdoor Ice Skating)",
+          "url": "https://www.cochrane.ca/outdoor-recreation",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "lights": true,
+      "phone": "403-851-2552",
+      "hours_note": "Lights on nightly until 10 pm. Ice status on the town’s 24-hour facility status line, 403-851-2552.",
+      "notes": "Named on the town’s skating list; the town gives no address or page for it.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "The town gives no address, and the rink is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-ab-cochrane-tim-bannister-memorial-rink",
+      "name": "Tim Bannister Memorial Outdoor Rink",
+      "address": "324 Ross Ave",
+      "city": "Cochrane",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.cochrane.ca/parks-recreation/parks/tim-bannister-memorial-outdoor-rink",
+      "sources": [
+        {
+          "name": "Town of Cochrane — Tim Bannister Memorial Outdoor Rink",
+          "url": "https://www.cochrane.ca/parks-recreation/parks/tim-bannister-memorial-outdoor-rink",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Cochrane — Outdoor recreation (Outdoor Ice Skating)",
+          "url": "https://www.cochrane.ca/outdoor-recreation",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "lights": true,
+      "phone": "403-851-2552",
+      "hours_note": "Lights on nightly until 10 pm. Ice status on the town’s 24-hour facility status line, 403-851-2552.",
+      "notes": "Built and kept by town parks staff when the weather allows.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "\"324 Ross Ave\" comes back as the whole avenue, and the rink is not in OpenStreetMap by name."
+    },
+    {
       "id": "ca-ab-grande-prairie-alexander-forbes",
       "name": "Alexander Forbes Outdoor Rink",
       "address": "7240 Poplar Drive",
@@ -1959,6 +2107,52 @@
       "region": "AB",
       "country": "CA",
       "blocked_on": "Muskoseepi Park is a long river-valley park; its centre is not the pond, and the city gives no closer location."
+    },
+    {
+      "id": "ca-ab-jasper-lions-park",
+      "name": "Lions Park Outdoor Rink",
+      "city": "Jasper",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://jasper-alberta.ca/p/free-spaces-to-explore",
+      "sources": [
+        {
+          "name": "Municipality of Jasper — Free Spaces to Explore (Skating)",
+          "url": "https://jasper-alberta.ca/p/free-spaces-to-explore",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "One of the municipality’s two outdoor rinks; it says nothing more about it.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "Lions Park is not in OpenStreetMap by name, and the municipality gives no address."
+    },
+    {
+      "id": "ca-ab-jasper-robson-park",
+      "name": "Robson Park Outdoor Rink",
+      "city": "Jasper",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://jasper-alberta.ca/p/free-spaces-to-explore",
+      "sources": [
+        {
+          "name": "Municipality of Jasper — Free Spaces to Explore (Skating)",
+          "url": "https://jasper-alberta.ca/p/free-spaces-to-explore",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "notes": "One of the municipality’s two outdoor rinks; it says nothing more about it.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "Robson Park is not in OpenStreetMap by name, and the municipality gives no address."
     },
     {
       "id": "ca-ab-leduc-black-stone-rink",
@@ -2181,6 +2375,126 @@
       "region": "AB",
       "country": "CA",
       "blocked_on": "Not in OpenStreetMap under the name, and the city gives no address."
+    },
+    {
+      "id": "ca-ab-okotoks-cedar-grove-park",
+      "name": "Cedar Grove Park Rink",
+      "address": "103 Lock Crescent",
+      "city": "Okotoks",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+      "sources": [
+        {
+          "name": "Town of Okotoks — Outdoor Rinks & Toboggan Hills",
+          "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Okotoks — Outdoor Rinks, Diamonds and Field Status map (Outdoor Rinks layer)",
+          "url": "https://services3.arcgis.com/Fl5sQFvYY7w7mPQj/arcgis/rest/services/Open_and_Closed_Park_Surfaces_Public_View/FeatureServer/0",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "\"103 Lock Crescent\" comes back as the whole street, and Cedar Grove Park is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-ab-okotoks-darcy-ranch",
+      "name": "D’Arcy Ranch Rink",
+      "address": "161 Sandstone Drive",
+      "city": "Okotoks",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+      "sources": [
+        {
+          "name": "Town of Okotoks — Outdoor Rinks & Toboggan Hills",
+          "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Okotoks — Outdoor Rinks, Diamonds and Field Status map (Outdoor Rinks layer)",
+          "url": "https://services3.arcgis.com/Fl5sQFvYY7w7mPQj/arcgis/rest/services/Open_and_Closed_Park_Surfaces_Public_View/FeatureServer/0",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "\"161 Sandstone Drive\" comes back as the whole street, and there is no D’Arcy Ranch park by name."
+    },
+    {
+      "id": "ca-ab-okotoks-drake-landing-gardens-park",
+      "name": "Drake Landing Gardens Park Rink",
+      "address": "26 Drake Landing Gardens",
+      "city": "Okotoks",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+      "sources": [
+        {
+          "name": "Town of Okotoks — Outdoor Rinks & Toboggan Hills",
+          "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Okotoks — Outdoor Rinks, Diamonds and Field Status map (Outdoor Rinks layer)",
+          "url": "https://services3.arcgis.com/Fl5sQFvYY7w7mPQj/arcgis/rest/services/Open_and_Closed_Park_Surfaces_Public_View/FeatureServer/0",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "\"26 Drake Landing Gardens\" comes back as the whole street, and the park is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-ab-okotoks-hunters-glen",
+      "name": "Hunters Glen Rink",
+      "address": "100 Hunters Place",
+      "city": "Okotoks",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+      "sources": [
+        {
+          "name": "Town of Okotoks — Outdoor Rinks & Toboggan Hills",
+          "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "Town of Okotoks — Outdoor Rinks, Diamonds and Field Status map (Outdoor Rinks layer)",
+          "url": "https://services3.arcgis.com/Fl5sQFvYY7w7mPQj/arcgis/rest/services/Open_and_Closed_Park_Surfaces_Public_View/FeatureServer/0",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "\"100 Hunters Place\" comes back as the whole street, and there is no Hunters Glen park by name."
     },
     {
       "id": "ca-ab-red-deer-ironstone",

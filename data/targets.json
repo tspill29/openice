@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 203,
-    "partial": 188,
+    "done": 204,
+    "partial": 193,
     "closed": 123,
-    "todo": 53,
-    "rinks": 1421
+    "todo": 47,
+    "rinks": 1442
   },
   "targets": [
     {
@@ -3900,49 +3900,49 @@
       "key": "AB/Okotoks",
       "region": "AB",
       "place": "Okotoks",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 10,
+      "status": "partial",
+      "note": "Ten of the fourteen rinks on the town’s status map (the Outdoor Rinks layer behind its Outdoor Rinks & Toboggan Hills page) are in. Cedar Grove, Drake Landing Gardens, Hunters Glen and D’Arcy Ranch are parked in data/rinks/_pending.json: the address comes back as the whole street and the park is not in OpenStreetMap by name. The town does not say how the ice is made, which rinks have boards, or what it costs. Checked 2026-11-25."
     },
     {
       "key": "AB/Cochrane",
       "region": "AB",
       "place": "Cochrane",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "Mitford Pond is in. Tim Bannister Memorial Outdoor Rink (324 Ross Ave, the whole avenue comes back) and Fireside Rink (no address given) are parked in data/rinks/_pending.json. The town gives no price. Checked 2026-11-25."
     },
     {
       "key": "AB/Canmore",
       "region": "AB",
       "place": "Canmore",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 4,
+      "status": "partial",
+      "note": "Four of the seven surfaces on the town’s Rinks page are in (Rundle Crescent, Peaks Park, Larch, The Pond). Cougar Creek (only a bus stop named for it geocodes), Three Sisters Sports Complex and Spring Creek Pond (whole-street hits) are parked in data/rinks/_pending.json. No price is given, and the open or closed flags were still last season’s. Checked 2026-11-25."
     },
     {
       "key": "AB/Banff",
       "region": "AB",
       "place": "Banff",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 3,
+      "status": "done",
       "note": null
     },
     {
       "key": "AB/Lake Louise",
       "region": "AB",
       "place": "Lake Louise",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "The Chateau’s lake rink is in, from the hotel’s own pages. Missing: the outdoor rink at the Lake Louise Sport and Recreation Centre on Village Road. The Improvement District No. 9 recreation page read does not describe it and no centre page was found; only tourism guides do. No price was read for the lake rink. Checked 2026-11-25."
     },
     {
       "key": "AB/Jasper",
       "region": "AB",
       "place": "Jasper",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 2,
+      "status": "partial",
+      "note": "Pyramid Lake and Lac Mildred are in, from Parks Canada’s Jasper skating page. The municipality’s two outdoor rinks, Robson Park and Lions Park, are parked in data/rinks/_pending.json: it names them with no address or detail, and neither park is in OpenStreetMap by name. Checked 2026-11-25."
     },
     {
       "key": "AB/Camrose",
