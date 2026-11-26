@@ -2,10 +2,10 @@
   "summary": {
     "places": 567,
     "done": 204,
-    "partial": 193,
+    "partial": 196,
     "closed": 123,
-    "todo": 47,
-    "rinks": 1442
+    "todo": 44,
+    "rinks": 1455
   },
   "targets": [
     {
@@ -3948,25 +3948,25 @@
       "key": "AB/Camrose",
       "region": "AB",
       "place": "Camrose",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 9,
+      "status": "partial",
+      "note": "Nine of the eleven surfaces on the city’s Outdoor Rinks page are in, both Mirror Lake surfaces among them. Rotary Youth Centre (\"4517 54 Street\" comes back as the whole street) and Valleyview South (address not found, playground not in OpenStreetMap) are parked in data/rinks/_pending.json. The page says some rinks have nets but not which, and its status column still showed last February’s closures. Checked 2026-11-25."
     },
     {
       "key": "AB/Chestermere",
       "region": "AB",
       "place": "Chestermere",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city’s Winter Recreation page (chestermere.ca/1128), which a search listing says names its on-land and on-lake rinks, served an expired TLS certificate on 2026-11-25 and was not read. Needs that page read once the certificate is fixed."
     },
     {
       "key": "AB/Fort Saskatchewan",
       "region": "AB",
       "place": "Fort Saskatchewan",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 4,
+      "status": "partial",
+      "note": "Four of the thirteen outdoor surfaces on the city’s Indoor Arenas & Outdoor Rinks page are in (Mowat, Peter Ream, Pryce Alderson, Sienna). The WRE skating loop, RCMP and Lesley Macmillan boarded rinks and six snowbank rinks are parked in data/rinks/_pending.json: the parks are not in OpenStreetMap by name and the page gives intersections or whole streets. No price is given. Checked 2026-11-25."
     },
     {
       "key": "MB/Winnipeg",

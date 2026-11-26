@@ -1822,6 +1822,56 @@
       "blocked_on": "OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it."
     },
     {
+      "id": "ca-ab-camrose-rotary-youth-centre",
+      "name": "Rotary Youth Centre Rink",
+      "address": "4517 54 St",
+      "city": "Camrose",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+      "sources": [
+        {
+          "name": "City of Camrose — Outdoor Rinks",
+          "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "phone": "780-672-9195",
+      "notes": "Beside the Rotary Youth Centre. Unsupervised. Swept and flooded by the city as time permits; after snow the trails come first. Benches at every rink.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "\"4517 54 Street\" comes back as the whole street, and the Rotary Youth Centre is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-ab-camrose-valleyview-south",
+      "name": "Valleyview South Rink",
+      "address": "5607 23 Avenue",
+      "city": "Camrose",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+      "sources": [
+        {
+          "name": "City of Camrose — Outdoor Rinks",
+          "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "phone": "780-672-9195",
+      "notes": "At Valleyview South Playground. Unsupervised. Swept and flooded by the city as time permits; after snow the trails come first. Benches at every rink.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "\"5607 23 Avenue\" was not found, and Valleyview South Playground is not in OpenStreetMap by name; only the Valleyview neighbourhood is."
+    },
+    {
       "id": "ca-ab-canmore-cougar-creek-boarded-ice-rink",
       "name": "Cougar Creek Boarded Ice Rink",
       "address": "Elk Run Blvd at Canyon Rd",
@@ -1968,6 +2018,287 @@
       "region": "AB",
       "country": "CA",
       "blocked_on": "\"324 Ross Ave\" comes back as the whole avenue, and the rink is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-ab-fort-saskatchewan-allard-park",
+      "name": "Allard Park Snowbank Rink",
+      "address": "Bremner Crescent, off Allard Way",
+      "city": "Fort Saskatchewan",
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+      "sources": [
+        {
+          "name": "City of Fort Saskatchewan — Indoor Arenas & Outdoor Rinks",
+          "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort Saskatchewan — Ice Rink Locations map (pdf, rev. Jan 2024)",
+          "url": "https://www.fortsask.ca/media/fd2cyuop/outdoor-rink-locations-map.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "lights": false,
+      "notes": "A snowbank rink for unsupervised public skating. No lights, so daylight skating only.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "Ethel and Allen Allard Park is not in OpenStreetMap by name, and the city gives only Bremner Crescent."
+    },
+    {
+      "id": "ca-ab-fort-saskatchewan-elks-park",
+      "name": "Elks Park Snowbank Rink",
+      "address": "Near Lowe Ave & Langley Dr",
+      "city": "Fort Saskatchewan",
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+      "sources": [
+        {
+          "name": "City of Fort Saskatchewan — Indoor Arenas & Outdoor Rinks",
+          "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort Saskatchewan — Ice Rink Locations map (pdf, rev. Jan 2024)",
+          "url": "https://www.fortsask.ca/media/fd2cyuop/outdoor-rink-locations-map.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "lights": false,
+      "notes": "A snowbank rink for unsupervised public skating. No lights, so daylight skating only.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "Elks Park is not in OpenStreetMap by name, and the city gives only a nearby intersection."
+    },
+    {
+      "id": "ca-ab-fort-saskatchewan-evans-park",
+      "name": "Evans Park Snowbank Rink",
+      "address": "Greenspace south of Woodsmere Close",
+      "city": "Fort Saskatchewan",
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+      "sources": [
+        {
+          "name": "City of Fort Saskatchewan — Indoor Arenas & Outdoor Rinks",
+          "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort Saskatchewan — Ice Rink Locations map (pdf, rev. Jan 2024)",
+          "url": "https://www.fortsask.ca/media/fd2cyuop/outdoor-rink-locations-map.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "lights": false,
+      "notes": "A snowbank rink for unsupervised public skating. No lights, so daylight skating only.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "Evans Park is not in OpenStreetMap by name; the city places it only in the green space south of Woodsmere Close."
+    },
+    {
+      "id": "ca-ab-fort-saskatchewan-forest-ridge",
+      "name": "Forest Ridge Snowbank Rink",
+      "address": "Chokecherry Lane & Cypress Link",
+      "city": "Fort Saskatchewan",
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+      "sources": [
+        {
+          "name": "City of Fort Saskatchewan — Indoor Arenas & Outdoor Rinks",
+          "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort Saskatchewan — Ice Rink Locations map (pdf, rev. Jan 2024)",
+          "url": "https://www.fortsask.ca/media/fd2cyuop/outdoor-rink-locations-map.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "lights": false,
+      "notes": "A snowbank rink for unsupervised public skating. No lights, so daylight skating only.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "The intersection of Chokecherry Lane and Cypress Link does not geocode; only the streets do."
+    },
+    {
+      "id": "ca-ab-fort-saskatchewan-lesley-macmillan-park",
+      "name": "Lesley Macmillan Park Outdoor Rink",
+      "address": "70 Greenfield Link",
+      "city": "Fort Saskatchewan",
+      "kind": "natural",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+      "sources": [
+        {
+          "name": "City of Fort Saskatchewan — Indoor Arenas & Outdoor Rinks",
+          "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort Saskatchewan — Ice Rink Locations map (pdf, rev. Jan 2024)",
+          "url": "https://www.fortsask.ca/media/fd2cyuop/outdoor-rink-locations-map.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "lights": true,
+      "warming_house": true,
+      "notes": "A boarded rink and a leisure ice area. Casual use only: no organized team activities. Public change rooms. Warm-up building and rink lights: weekdays 4–9 pm, weekends and holidays 1–8 pm; closed Christmas Day.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "The park is not in OpenStreetMap by name, and \"70 Greenfield Link\" comes back as the whole street."
+    },
+    {
+      "id": "ca-ab-fort-saskatchewan-rcmp",
+      "name": "RCMP Outdoor Rink",
+      "address": "South of 97 Ave & 90 St",
+      "city": "Fort Saskatchewan",
+      "kind": "natural",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+      "sources": [
+        {
+          "name": "City of Fort Saskatchewan — Indoor Arenas & Outdoor Rinks",
+          "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort Saskatchewan — Ice Rink Locations map (pdf, rev. Jan 2024)",
+          "url": "https://www.fortsask.ca/media/fd2cyuop/outdoor-rink-locations-map.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "lights": true,
+      "warming_house": true,
+      "notes": "A boarded rink and a leisure ice area. Casual use only: no organized team activities. Public change rooms. Warm-up building and rink lights: weekdays 4–9 pm, weekends and holidays 1–8 pm; closed Christmas Day.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "The city gives only \"south of 97 Ave & 90 St\"; the intersection does not geocode and the rink is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-ab-fort-saskatchewan-south-ridge-park",
+      "name": "South Ridge Park Snowbank Rink",
+      "address": "Off Redding Way and Ridge Point Gate",
+      "city": "Fort Saskatchewan",
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+      "sources": [
+        {
+          "name": "City of Fort Saskatchewan — Indoor Arenas & Outdoor Rinks",
+          "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort Saskatchewan — Ice Rink Locations map (pdf, rev. Jan 2024)",
+          "url": "https://www.fortsask.ca/media/fd2cyuop/outdoor-rink-locations-map.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "lights": false,
+      "notes": "A snowbank rink for unsupervised public skating. No lights, so daylight skating only.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "South Ridge Park is not in OpenStreetMap by name, and the city gives only Redding Way."
+    },
+    {
+      "id": "ca-ab-fort-saskatchewan-west-rivers-edge-skating-loop",
+      "name": "West River’s Edge Skating Loop",
+      "address": "River Valley Dr",
+      "city": "Fort Saskatchewan",
+      "kind": "pond",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+      "sources": [
+        {
+          "name": "City of Fort Saskatchewan — Indoor Arenas & Outdoor Rinks",
+          "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort Saskatchewan — Ice Rink Locations map (pdf, rev. Jan 2024)",
+          "url": "https://www.fortsask.ca/media/fd2cyuop/outdoor-rink-locations-map.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "restrooms": true,
+      "notes": "A skating loop on the West River’s Edge fishing pond; the city measures the ice thickness regularly. Public washrooms open during operating hours.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "Neither West River’s Edge nor its fishing pond is in OpenStreetMap by name, and the city gives only River Valley Drive."
+    },
+    {
+      "id": "ca-ab-fort-saskatchewan-windsor-point",
+      "name": "Windsor Point Snowbank Rink",
+      "address": "71 Wingate Way",
+      "city": "Fort Saskatchewan",
+      "kind": "natural",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+      "sources": [
+        {
+          "name": "City of Fort Saskatchewan — Indoor Arenas & Outdoor Rinks",
+          "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort Saskatchewan — Ice Rink Locations map (pdf, rev. Jan 2024)",
+          "url": "https://www.fortsask.ca/media/fd2cyuop/outdoor-rink-locations-map.pdf",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "lights": false,
+      "notes": "A snowbank rink for unsupervised public skating. No lights, so daylight skating only. On the basketball court.",
+      "region": "AB",
+      "country": "CA",
+      "blocked_on": "\"71 Wingate Way\" comes back as the whole street, and the park’s basketball court is not in OpenStreetMap by name."
     },
     {
       "id": "ca-ab-grande-prairie-alexander-forbes",

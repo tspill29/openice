@@ -1029,6 +1029,153 @@ const JASPER_RINKS = [
 
 // Known, sourced and not placed.
 const WHOLE_STREET = 'OpenStreetMap has no house numbers on this street, so the address comes back as the whole street; no named park or rink there could be tied to it.';
+// ---------------------------------------------------------------------------
+// Camrose. Eleven surfaces on the city's Outdoor Rinks page; its status column
+// still showed every rink closed on Feb. 23, 2026, so nothing is taken from it.
+// "Rinks are free and unscheduled"; "swept and flooded as time permits". All have
+// benches, some have nets (the page does not say which). St. Pat's is the one
+// boarded rink. Mirror Lake is "cleared and flooded" lake ice in the city park.
+const CAMROSE = src('City of Camrose — Outdoor Rinks', 'https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/');
+const MIRROR_LAKE = src('City of Camrose — Mirror Lake Park', 'https://www.camrose.ca/recreation-culture/parks/mirror-lake-park/');
+const CAM_NOTE = 'Unsupervised. Swept and flooded by the city as time permits; after snow the trails come first. Benches at every rink.';
+function cam(name, location, { slug, notes, sources, ...rest } = {}) {
+  return rink({
+    city: 'Camrose',
+    slug: slug ?? slugify(name),
+    name,
+    address: location,
+    q: `${name}, Camrose, Alberta`,
+    sources: sources ?? [CAMROSE],
+    url: CAMROSE.url,
+    kind: 'flooded',
+    cost: 'free',
+    phone: '780-672-9195',
+    notes: notes ?? CAM_NOTE,
+    ...rest,
+  });
+}
+const CAMROSE_RINKS = [
+  cam('Castle Park Rink', '41 Avenue, between 59 Street and 60 Street', { slug: 'castle-park', q: 'Castle Park, Camrose, Alberta' }),
+  cam('Century Meadows Park Rink', '6300 block and Enevold Drive', {
+    slug: 'century-meadows-park',
+    q: 'Century Meadows Park, Camrose, Alberta',
+    lights: true,
+    notes: `${CAM_NOTE} One sensor light, not on a timer.`,
+  }),
+  cam('Duggan Park Rink', 'By the Duggan Park ball diamonds', { slug: 'duggan-park', q: 'Duggan Park, Camrose, Alberta' }),
+  cam('Elizabeth Heights Park Rink', '67 Street, between 42 Avenue and 43 Avenue', { slug: 'elizabeth-heights-park', q: 'Elizabeth Heights Park, Camrose, Alberta' }),
+  cam('Mirror Lake Oval', '48 Avenue and 55 Street', {
+    slug: 'mirror-lake-oval',
+    q: 'Mirror Lake, Camrose, Alberta',
+    kind: 'lake',
+    sources: [CAMROSE, MIRROR_LAKE],
+    notes: 'A skating oval on Mirror Lake in the middle of the city, which the city clears and floods each winter. Washrooms in the park. Unsupervised; benches.',
+  }),
+  cam('Mirror Lake Rink', '48 Avenue and 55 Street', {
+    slug: 'mirror-lake-rink',
+    q: 'Mirror Lake, Camrose, Alberta',
+    kind: 'lake',
+    sources: [CAMROSE, MIRROR_LAKE],
+    notes: 'A rink on Mirror Lake beside the oval, cleared and flooded by the city. Washrooms in the park. Unsupervised; benches.',
+  }),
+  cam('Rotary Youth Centre Rink', '4517 54 St', { slug: 'rotary-youth-centre', q: '4517 54 Street, Camrose, Alberta', notes: `Beside the Rotary Youth Centre. ${CAM_NOTE}` }),
+  cam('Shuman Park Rink', 'South of 47 Avenue, between 47 Street and 48 Street', { slug: 'shuman-park', q: 'Shuman Park, Camrose, Alberta' }),
+  cam('St. Pat’s Rink', '50 Street, between 53 Avenue and 54 Avenue', {
+    slug: 'st-pats',
+    q: 'St. Patrick School, Camrose, Alberta',
+    boards: 'full',
+    lights: true,
+    hours_note: 'Lights on 4:30–10:30 pm every night.',
+    notes: `The city’s one boarded rink. ${CAM_NOTE}`,
+  }),
+  cam('Valleyview South Rink', '5607 23 Avenue', {
+    slug: 'valleyview-south',
+    q: '5607 23 Avenue, Camrose, Alberta',
+    notes: `At Valleyview South Playground. ${CAM_NOTE}`,
+  }),
+  cam('Victoria Park Rink', '54 Avenue and the 6200 block', { slug: 'victoria-park', q: 'Victoria Park, Camrose, Alberta' }),
+];
+
+// ---------------------------------------------------------------------------
+// Fort Saskatchewan. The city's Indoor Arenas & Outdoor Rinks page: the WRE
+// skating loop, three boarded rinks (each a boarded rink and a leisure ice area,
+// so two sheets) and nine snowbank rinks. It calls them "natural outdoor ice
+// rinks" and says only that the ice is maintained in the mornings, so `kind` is
+// 'natural'. Open 6 am–11 pm; closed when too warm or below -23°C. No price.
+// Locations come from the city's rink map (rev. Jan 2024) where the page is vague.
+const FORT_SASK = src('City of Fort Saskatchewan — Indoor Arenas & Outdoor Rinks', 'https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx');
+const FORT_MAP = src('City of Fort Saskatchewan — Ice Rink Locations map (pdf, rev. Jan 2024)', 'https://www.fortsask.ca/media/fd2cyuop/outdoor-rink-locations-map.pdf');
+const FS_HOURS = 'Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.';
+const FS_SHACK = 'Warm-up building and rink lights: weekdays 4–9 pm, weekends and holidays 1–8 pm; closed Christmas Day.';
+function fsk(name, address, { slug, ...rest } = {}) {
+  return rink({
+    city: 'Fort Saskatchewan',
+    slug: slug ?? slugify(name),
+    name,
+    address,
+    sources: [FORT_SASK, FORT_MAP],
+    url: FORT_SASK.url,
+    kind: 'natural',
+    hours_note: FS_HOURS,
+    ...rest,
+  });
+}
+const FS_BOARDED = 'A boarded rink and a leisure ice area. Casual use only: no organized team activities. Public change rooms.';
+const FS_SNOWBANK = 'A snowbank rink for unsupervised public skating. No lights, so daylight skating only.';
+const snowbank = (name, address, q, extra = {}) => fsk(name, address, { q, boards: 'none', lights: false, notes: FS_SNOWBANK, ...extra });
+const FORT_SASK_RINKS = [
+  fsk('West River’s Edge Skating Loop', 'River Valley Dr', {
+    slug: 'west-rivers-edge-skating-loop',
+    q: 'West River’s Edge, Fort Saskatchewan, Alberta',
+    kind: 'pond',
+    restrooms: true,
+    notes: 'A skating loop on the West River’s Edge fishing pond; the city measures the ice thickness regularly. Public washrooms open during operating hours.',
+  }),
+  fsk('Mowat Outdoor Rink', '8244 96 Ave', {
+    slug: 'mowat',
+    q: '8244 96 Avenue, Fort Saskatchewan, Alberta',
+    sheets: 2,
+    boards: 'full',
+    notes: `${FS_BOARDED} The rink building is closed for repairs and its lights do not work; no reopening date. A portable toilet is on site.`,
+  }),
+  fsk('RCMP Outdoor Rink', 'South of 97 Ave & 90 St', {
+    slug: 'rcmp',
+    q: '97 Avenue & 90 Street, Fort Saskatchewan, Alberta',
+    sheets: 2,
+    boards: 'full',
+    lights: true,
+    warming_house: true,
+    notes: `${FS_BOARDED} ${FS_SHACK}`,
+  }),
+  fsk('Lesley Macmillan Park Outdoor Rink', '70 Greenfield Link', {
+    slug: 'lesley-macmillan-park',
+    q: 'Lesley Macmillan Park, Fort Saskatchewan, Alberta',
+    sheets: 2,
+    boards: 'full',
+    lights: true,
+    warming_house: true,
+    notes: `${FS_BOARDED} ${FS_SHACK}`,
+  }),
+  snowbank('Allard Park Snowbank Rink', 'Bremner Crescent, off Allard Way', 'Allard Park, Fort Saskatchewan, Alberta', { slug: 'allard-park' }),
+  snowbank('Elks Park Snowbank Rink', 'Near Lowe Ave & Langley Dr', 'Elks Park, Fort Saskatchewan, Alberta', { slug: 'elks-park' }),
+  snowbank('Evans Park Snowbank Rink', 'Greenspace south of Woodsmere Close', 'Evans Park, Fort Saskatchewan, Alberta', { slug: 'evans-park' }),
+  snowbank('Forest Ridge Snowbank Rink', 'Chokecherry Lane & Cypress Link', 'Chokecherry Lane & Cypress Link, Fort Saskatchewan, Alberta', { slug: 'forest-ridge' }),
+  snowbank('Peter Ream Park Snowbank Rink', 'Behind Fort Heritage Precinct, near 101 St & 100 Ave', 'Peter Ream Park, Fort Saskatchewan, Alberta', {
+    slug: 'peter-ream-park',
+    notes: `${FS_SNOWBANK} In the historic precinct corral behind Fort Heritage Precinct, by the city’s winter ice slide.`,
+  }),
+  snowbank('Pryce Alderson Snowbank Rink', 'Westpark Dr & 95A Ave', 'Pryce Alderson Park, Fort Saskatchewan, Alberta', { slug: 'pryce-alderson-park' }),
+  snowbank('Sienna Park Snowbank Rink', 'Sienna Blvd & Canyon Road', 'Sienna Park, Fort Saskatchewan, Alberta', {
+    slug: 'sienna-park',
+    notes: `${FS_SNOWBANK} The city’s 2024 map puts it at Sienna Gate and Senora Crescent.`,
+  }),
+  snowbank('South Ridge Park Snowbank Rink', 'Off Redding Way and Ridge Point Gate', 'South Ridge Park, Fort Saskatchewan, Alberta', { slug: 'south-ridge-park' }),
+  snowbank('Windsor Point Snowbank Rink', '71 Wingate Way', 'Windsor Pointe Park, Fort Saskatchewan, Alberta', {
+    slug: 'windsor-point',
+    notes: `${FS_SNOWBANK} On the basketball court.`,
+  }),
+];
+
 const NOT_FOUND = 'Not in OpenStreetMap under the name, and the address or intersection the city gives does not geocode.';
 const CALGARY_PLACED = new Set(['meadowlark', 'richmond-knob-hill', 'sunnyside'].map((s) => `ca-ab-calgary-adopt-${s}`));
 const CALGARY_NO_HIT = {
@@ -1094,9 +1241,21 @@ const BLOCKED = {
   'ca-ab-jasper-robson-park': 'Robson Park is not in OpenStreetMap by name, and the municipality gives no address.',
   'ca-ab-jasper-lions-park': 'Lions Park is not in OpenStreetMap by name, and the municipality gives no address.',
   'ca-ab-leduc-southfork-rink': 'Not in OpenStreetMap under the name; the query returns the Southfork Community Garden, a different place.',
+  // Camrose and Fort Saskatchewan, 2026-11-25.
+  'ca-ab-camrose-rotary-youth-centre': '"4517 54 Street" comes back as the whole street, and the Rotary Youth Centre is not in OpenStreetMap by name.',
+  'ca-ab-camrose-valleyview-south': '"5607 23 Avenue" was not found, and Valleyview South Playground is not in OpenStreetMap by name; only the Valleyview neighbourhood is.',
+  'ca-ab-fort-saskatchewan-west-rivers-edge-skating-loop': 'Neither West River’s Edge nor its fishing pond is in OpenStreetMap by name, and the city gives only River Valley Drive.',
+  'ca-ab-fort-saskatchewan-rcmp': 'The city gives only "south of 97 Ave & 90 St"; the intersection does not geocode and the rink is not in OpenStreetMap by name.',
+  'ca-ab-fort-saskatchewan-lesley-macmillan-park': 'The park is not in OpenStreetMap by name, and "70 Greenfield Link" comes back as the whole street.',
+  'ca-ab-fort-saskatchewan-allard-park': 'Ethel and Allen Allard Park is not in OpenStreetMap by name, and the city gives only Bremner Crescent.',
+  'ca-ab-fort-saskatchewan-elks-park': 'Elks Park is not in OpenStreetMap by name, and the city gives only a nearby intersection.',
+  'ca-ab-fort-saskatchewan-evans-park': 'Evans Park is not in OpenStreetMap by name; the city places it only in the green space south of Woodsmere Close.',
+  'ca-ab-fort-saskatchewan-forest-ridge': 'The intersection of Chokecherry Lane and Cypress Link does not geocode; only the streets do.',
+  'ca-ab-fort-saskatchewan-south-ridge-park': 'South Ridge Park is not in OpenStreetMap by name, and the city gives only Redding Way.',
+  'ca-ab-fort-saskatchewan-windsor-point': '"71 Wingate Way" comes back as the whole street, and the park’s basketball court is not in OpenStreetMap by name.',
 };
 
-const ALL = [...CALGARY_CITY, ...CALGARY_ADOPTED, ...EDMONTON_RINKS, ...RED_DEER_RINKS, ...LETHBRIDGE_ICE, ...ST_ALBERT_RINKS, ...MEDICINE_HAT_RINKS, ...GRANDE_PRAIRIE_RINKS, ...AIRDRIE_RINKS, ...SHERWOOD_PARK_RINKS, ...SPRUCE_GROVE_RINKS, ...LEDUC_RINKS, ...OKOTOKS_RINKS, ...COCHRANE_RINKS, ...CANMORE_RINKS, ...BANFF_RINKS, ...LAKE_LOUISE_RINKS, ...JASPER_RINKS];
+const ALL = [...CALGARY_CITY, ...CALGARY_ADOPTED, ...EDMONTON_RINKS, ...RED_DEER_RINKS, ...LETHBRIDGE_ICE, ...ST_ALBERT_RINKS, ...MEDICINE_HAT_RINKS, ...GRANDE_PRAIRIE_RINKS, ...AIRDRIE_RINKS, ...SHERWOOD_PARK_RINKS, ...SPRUCE_GROVE_RINKS, ...LEDUC_RINKS, ...OKOTOKS_RINKS, ...COCHRANE_RINKS, ...CANMORE_RINKS, ...BANFF_RINKS, ...LAKE_LOUISE_RINKS, ...JASPER_RINKS, ...CAMROSE_RINKS, ...FORT_SASK_RINKS];
 const PARKED = ALL.filter((r) => BLOCKED[r.id]).map(({ q, ...r }) => ({ ...r, region: 'AB', country: 'CA', blocked_on: BLOCKED[r.id] }));
 
 export const region = {

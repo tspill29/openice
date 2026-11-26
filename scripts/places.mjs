@@ -673,6 +673,12 @@ export const PARTIAL = {
     'The Chateau’s lake rink is in, from the hotel’s own pages. Missing: the outdoor rink at the Lake Louise Sport and Recreation Centre on Village Road. The Improvement District No. 9 recreation page read does not describe it and no centre page was found; only tourism guides do. No price was read for the lake rink. Checked 2026-11-25.',
   'AB/Jasper':
     'Pyramid Lake and Lac Mildred are in, from Parks Canada’s Jasper skating page. The municipality’s two outdoor rinks, Robson Park and Lions Park, are parked in data/rinks/_pending.json: it names them with no address or detail, and neither park is in OpenStreetMap by name. Checked 2026-11-25.',
+  'AB/Camrose':
+    'Nine of the eleven surfaces on the city’s Outdoor Rinks page are in, both Mirror Lake surfaces among them. Rotary Youth Centre ("4517 54 Street" comes back as the whole street) and Valleyview South (address not found, playground not in OpenStreetMap) are parked in data/rinks/_pending.json. The page says some rinks have nets but not which, and its status column still showed last February’s closures. Checked 2026-11-25.',
+  'AB/Chestermere':
+    'No rink added. The city’s Winter Recreation page (chestermere.ca/1128), which a search listing says names its on-land and on-lake rinks, served an expired TLS certificate on 2026-11-25 and was not read. Needs that page read once the certificate is fixed.',
+  'AB/Fort Saskatchewan':
+    'Four of the thirteen outdoor surfaces on the city’s Indoor Arenas & Outdoor Rinks page are in (Mowat, Peter Ream, Pryce Alderson, Sienna). The WRE skating loop, RCMP and Lesley Macmillan boarded rinks and six snowbank rinks are parked in data/rinks/_pending.json: the parks are not in OpenStreetMap by name and the page gives intersections or whole streets. No price is given. Checked 2026-11-25.',
   'MB/Winnipeg':
     'Every pond and pleasure rink on the city’s winter skating page (legacy.winnipeg.ca PleasureRinks.stm, dated March 24, 2026, all still marked closed) is in except Bridgwater Lakes, Shoreham Bay and Parc Trottier, parked in data/rinks/_pending.json with the CN Stage rink and the river trail at The Forks. Missing: the community centres’ rinks, which is where the hockey boards are; the city lists none and points to each centre. "Free" and "flooded" come from city stories of 2023 and 2025, not the list. Checked 2026-11-25.',
   'MB/Brandon':

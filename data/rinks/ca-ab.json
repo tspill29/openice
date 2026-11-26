@@ -666,6 +666,307 @@
       "status": "seasonal"
     },
     {
+      "id": "ca-ab-camrose-castle-park",
+      "name": "Castle Park Rink",
+      "kind": "flooded",
+      "lat": 53.00711,
+      "lon": -112.84259,
+      "address": "41 Avenue, between 59 Street and 60 Street",
+      "city": "Camrose",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "phone": "780-672-9195",
+      "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+      "notes": "Unsupervised. Swept and flooded by the city as time permits; after snow the trails come first. Benches at every rink.",
+      "sources": [
+        {
+          "name": "City of Camrose — Outdoor Rinks",
+          "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-camrose-century-meadows-park",
+      "name": "Century Meadows Park Rink",
+      "kind": "flooded",
+      "lat": 53.00154,
+      "lon": -112.85048,
+      "address": "6300 block and Enevold Drive",
+      "city": "Camrose",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "free",
+      "maintainer": "city",
+      "phone": "780-672-9195",
+      "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+      "notes": "Unsupervised. Swept and flooded by the city as time permits; after snow the trails come first. Benches at every rink. One sensor light, not on a timer.",
+      "sources": [
+        {
+          "name": "City of Camrose — Outdoor Rinks",
+          "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-camrose-duggan-park",
+      "name": "Duggan Park Rink",
+      "kind": "flooded",
+      "lat": 53.0062,
+      "lon": -112.86571,
+      "address": "By the Duggan Park ball diamonds",
+      "city": "Camrose",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "phone": "780-672-9195",
+      "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+      "notes": "Unsupervised. Swept and flooded by the city as time permits; after snow the trails come first. Benches at every rink.",
+      "sources": [
+        {
+          "name": "City of Camrose — Outdoor Rinks",
+          "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-camrose-elizabeth-heights-park",
+      "name": "Elizabeth Heights Park Rink",
+      "kind": "flooded",
+      "lat": 53.00932,
+      "lon": -112.85692,
+      "address": "67 Street, between 42 Avenue and 43 Avenue",
+      "city": "Camrose",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "phone": "780-672-9195",
+      "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+      "notes": "Unsupervised. Swept and flooded by the city as time permits; after snow the trails come first. Benches at every rink.",
+      "sources": [
+        {
+          "name": "City of Camrose — Outdoor Rinks",
+          "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-camrose-mirror-lake-oval",
+      "name": "Mirror Lake Oval",
+      "kind": "lake",
+      "lat": 53.01927,
+      "lon": -112.83477,
+      "address": "48 Avenue and 55 Street",
+      "city": "Camrose",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "phone": "780-672-9195",
+      "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+      "notes": "A skating oval on Mirror Lake in the middle of the city, which the city clears and floods each winter. Washrooms in the park. Unsupervised; benches.",
+      "sources": [
+        {
+          "name": "City of Camrose — Outdoor Rinks",
+          "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Camrose — Mirror Lake Park",
+          "url": "https://www.camrose.ca/recreation-culture/parks/mirror-lake-park/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-camrose-mirror-lake-rink",
+      "name": "Mirror Lake Rink",
+      "kind": "lake",
+      "lat": 53.01927,
+      "lon": -112.83477,
+      "address": "48 Avenue and 55 Street",
+      "city": "Camrose",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "phone": "780-672-9195",
+      "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+      "notes": "A rink on Mirror Lake beside the oval, cleared and flooded by the city. Washrooms in the park. Unsupervised; benches.",
+      "sources": [
+        {
+          "name": "City of Camrose — Outdoor Rinks",
+          "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Camrose — Mirror Lake Park",
+          "url": "https://www.camrose.ca/recreation-culture/parks/mirror-lake-park/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-camrose-shuman-park",
+      "name": "Shuman Park Rink",
+      "kind": "flooded",
+      "lat": 53.01524,
+      "lon": -112.82162,
+      "address": "South of 47 Avenue, between 47 Street and 48 Street",
+      "city": "Camrose",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "phone": "780-672-9195",
+      "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+      "notes": "Unsupervised. Swept and flooded by the city as time permits; after snow the trails come first. Benches at every rink.",
+      "sources": [
+        {
+          "name": "City of Camrose — Outdoor Rinks",
+          "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-camrose-st-pats",
+      "name": "St. Pat’s Rink",
+      "kind": "flooded",
+      "lat": 53.0277,
+      "lon": -112.82345,
+      "address": "50 Street, between 53 Avenue and 54 Avenue",
+      "city": "Camrose",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "full",
+      "lights": true,
+      "cost": "free",
+      "hours_note": "Lights on 4:30–10:30 pm every night.",
+      "maintainer": "city",
+      "phone": "780-672-9195",
+      "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+      "notes": "The city’s one boarded rink. Unsupervised. Swept and flooded by the city as time permits; after snow the trails come first. Benches at every rink.",
+      "sources": [
+        {
+          "name": "City of Camrose — Outdoor Rinks",
+          "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-camrose-victoria-park",
+      "name": "Victoria Park Rink",
+      "kind": "flooded",
+      "lat": 53.03168,
+      "lon": -112.84768,
+      "address": "54 Avenue and the 6200 block",
+      "city": "Camrose",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "phone": "780-672-9195",
+      "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+      "notes": "Unsupervised. Swept and flooded by the city as time permits; after snow the trails come first. Benches at every rink.",
+      "sources": [
+        {
+          "name": "City of Camrose — Outdoor Rinks",
+          "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-ab-canmore-larch-boarded-ice-rink",
       "name": "Larch Boarded Ice Rink",
       "kind": "unknown",
@@ -1089,6 +1390,157 @@
         {
           "name": "City of Edmonton — Victoria Park",
           "url": "https://www.edmonton.ca/activities_parks_recreation/parks_rivervalley/victoria-park",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-fort-saskatchewan-mowat",
+      "name": "Mowat Outdoor Rink",
+      "kind": "natural",
+      "lat": 53.69214,
+      "lon": -113.24075,
+      "address": "8244 96 Ave",
+      "city": "Fort Saskatchewan",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "maintainer": "city",
+      "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+      "notes": "A boarded rink and a leisure ice area. Casual use only: no organized team activities. Public change rooms. The rink building is closed for repairs and its lights do not work; no reopening date. A portable toilet is on site.",
+      "sources": [
+        {
+          "name": "City of Fort Saskatchewan — Indoor Arenas & Outdoor Rinks",
+          "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort Saskatchewan — Ice Rink Locations map (pdf, rev. Jan 2024)",
+          "url": "https://www.fortsask.ca/media/fd2cyuop/outdoor-rink-locations-map.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-fort-saskatchewan-peter-ream-park",
+      "name": "Peter Ream Park Snowbank Rink",
+      "kind": "natural",
+      "lat": 53.71112,
+      "lon": -113.21896,
+      "address": "Behind Fort Heritage Precinct, near 101 St & 100 Ave",
+      "city": "Fort Saskatchewan",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "lights": false,
+      "cost": "unknown",
+      "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "maintainer": "city",
+      "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+      "notes": "A snowbank rink for unsupervised public skating. No lights, so daylight skating only. In the historic precinct corral behind Fort Heritage Precinct, by the city’s winter ice slide.",
+      "sources": [
+        {
+          "name": "City of Fort Saskatchewan — Indoor Arenas & Outdoor Rinks",
+          "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort Saskatchewan — Ice Rink Locations map (pdf, rev. Jan 2024)",
+          "url": "https://www.fortsask.ca/media/fd2cyuop/outdoor-rink-locations-map.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-fort-saskatchewan-pryce-alderson-park",
+      "name": "Pryce Alderson Snowbank Rink",
+      "kind": "natural",
+      "lat": 53.68476,
+      "lon": -113.2557,
+      "address": "Westpark Dr & 95A Ave",
+      "city": "Fort Saskatchewan",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "lights": false,
+      "cost": "unknown",
+      "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "maintainer": "city",
+      "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+      "notes": "A snowbank rink for unsupervised public skating. No lights, so daylight skating only.",
+      "sources": [
+        {
+          "name": "City of Fort Saskatchewan — Indoor Arenas & Outdoor Rinks",
+          "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort Saskatchewan — Ice Rink Locations map (pdf, rev. Jan 2024)",
+          "url": "https://www.fortsask.ca/media/fd2cyuop/outdoor-rink-locations-map.pdf",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-ab-fort-saskatchewan-sienna-park",
+      "name": "Sienna Park Snowbank Rink",
+      "kind": "natural",
+      "lat": 53.68228,
+      "lon": -113.20285,
+      "address": "Sienna Blvd & Canyon Road",
+      "city": "Fort Saskatchewan",
+      "region": "AB",
+      "country": "CA",
+      "timezone": "America/Edmonton",
+      "sheets": 1,
+      "boards": "none",
+      "lights": false,
+      "cost": "unknown",
+      "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "maintainer": "city",
+      "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+      "notes": "A snowbank rink for unsupervised public skating. No lights, so daylight skating only. The city’s 2024 map puts it at Sienna Gate and Senora Crescent.",
+      "sources": [
+        {
+          "name": "City of Fort Saskatchewan — Indoor Arenas & Outdoor Rinks",
+          "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "City of Fort Saskatchewan — Ice Rink Locations map (pdf, rev. Jan 2024)",
+          "url": "https://www.fortsask.ca/media/fd2cyuop/outdoor-rink-locations-map.pdf",
           "retrieved": "2026-11-25"
         },
         {
