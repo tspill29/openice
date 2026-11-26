@@ -4592,6 +4592,42 @@
       ]
     },
     {
+      "id": "ca-on-brantford-devon-down-park",
+      "name": "Devon Down Park Rink",
+      "address": "70 Abigail Ave.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The park is not in OpenStreetMap by name, and 70 Abigail Ave. comes back as the whole street.",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-brantford-lincoln-square",
+      "name": "Lincoln Square Rink",
+      "address": "47 Lincoln Ave.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "Lincoln Square is not in OpenStreetMap by name, and 47 Lincoln Ave. comes back as the whole street.",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
       "id": "ca-on-greater-sudbury-algonquin",
       "name": "Algonquin Outdoor Rink",
       "city": "Greater Sudbury",
@@ -5116,6 +5152,24 @@
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
       "blocked_on": "Geocoder returned nothing for \"Max Becker Commons, Kitchener, Ontario\"."
+    },
+    {
+      "id": "ca-on-niagara-falls-robert-f-keighan-park-rink",
+      "name": "Robert F. Keighan Park Rink",
+      "address": "8030 Beaverton Blvd.",
+      "city": "Niagara Falls",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The park is not in OpenStreetMap by name, and 8030 Beaverton Blvd. comes back as the whole street.",
+      "notes": "A natural rink flooded and shovelled by neighbourhood volunteers with city-supplied water and hoses. Unsupervised; the city does not maintain the ice.",
+      "sources": [
+        {
+          "name": "City of Niagara Falls — Outdoor Rinks",
+          "url": "https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
     },
     {
       "id": "ca-on-north-bay-birchaven-sage-park",

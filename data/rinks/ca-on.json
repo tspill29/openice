@@ -1,6 +1,41 @@
 {
   "rinks": [
     {
+      "id": "ca-on-ajax-pat-bayly-square",
+      "name": "Pat Bayly Square Outdoor Rink",
+      "kind": "unknown",
+      "lat": 43.84321,
+      "lon": -79.01891,
+      "address": "55 Bayly St. W.",
+      "city": "Ajax",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "pickup": false,
+      "cost": "unknown",
+      "hours_note": "9 am to 9 pm during the season; skating only in scheduled hours. Weather may cancel or delay sessions. The page read on 2026-11-26 still said the rink was closed for the 2025-26 season.",
+      "maintainer": "city",
+      "phone": "365-885-3848",
+      "url": "https://ajax.ca/explore/parks-recreation/sports-recreation/skating/",
+      "notes": "Next to the Ajax Community Centre; the town asks skaters to park in its north lot (75 Centennial Rd.). Indoor washrooms and change rooms. No hockey or ringette; children 10 and under need an adult (16+) with them.",
+      "sources": [
+        {
+          "name": "Town of Ajax — Public Skating & Ice Schedules",
+          "url": "https://ajax.ca/explore/parks-recreation/sports-recreation/skating/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-on-barrie-bayshore-park",
       "name": "Bayshore Park Rink",
       "kind": "unknown",
@@ -1159,6 +1194,739 @@
           "name": "City of Brampton — Outdoor Skating",
           "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
           "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-andrew-pate-park",
+      "name": "Andrew Pate Park Rink",
+      "kind": "flooded",
+      "lat": 43.19053,
+      "lon": -80.24659,
+      "address": "85 Viscount Rd.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-anne-good-park",
+      "name": "Anne Good Park Rink",
+      "kind": "flooded",
+      "lat": 43.17565,
+      "lon": -80.29952,
+      "address": "50 Allensgate Dr.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-brier-park",
+      "name": "Brier Park Rink",
+      "kind": "flooded",
+      "lat": 43.17325,
+      "lon": -80.2529,
+      "address": "45 Winding Way",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays. Closed during school hours.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-cedarland-park",
+      "name": "Cedarland Park Rink",
+      "kind": "flooded",
+      "lat": 43.18455,
+      "lon": -80.26054,
+      "address": "160 Ashgrove Ave.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays. Closed during school hours.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-centennial-park",
+      "name": "Centennial Park Rink",
+      "kind": "flooded",
+      "lat": 43.17542,
+      "lon": -80.26488,
+      "address": "39 Ellenson Dr.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-charlie-ward-park",
+      "name": "Charlie Ward Park Rink",
+      "kind": "flooded",
+      "lat": 43.14127,
+      "lon": -80.25443,
+      "address": "220 Darling St.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-cityview-park",
+      "name": "Cityview Park Rink",
+      "kind": "flooded",
+      "lat": 43.15107,
+      "lon": -80.27348,
+      "address": "184 Terrace Hill St.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-donegal-park",
+      "name": "Donegal Park Rink",
+      "kind": "flooded",
+      "lat": 43.12778,
+      "lon": -80.29612,
+      "address": "70 Donegal Dr.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-grandwoodlands-park",
+      "name": "Grandwoodlands Park Rink",
+      "kind": "flooded",
+      "lat": 43.16884,
+      "lon": -80.25342,
+      "address": "20 Baxter St.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-greenbrier-park",
+      "name": "Greenbrier Park Rink",
+      "kind": "flooded",
+      "lat": 43.18022,
+      "lon": -80.27432,
+      "address": "3 Scotia Ave.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays. Closed during school hours.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-harmony-square",
+      "name": "Harmony Square Outdoor Ice Rink",
+      "kind": "unknown",
+      "lat": 43.13892,
+      "lon": -80.26469,
+      "address": "89 Dalhousie St.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": false,
+      "stick_and_puck": false,
+      "cost": "unknown",
+      "hours_note": "Winter months, weather permitting.",
+      "maintainer": "city",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/parks-and-facilities/details/?facilityId=TNT-COB-0000069-F1C799A6-7ECD-44EA-AA6A-FBDA9ADFB771",
+      "notes": "Downtown square rink. Skating only: no hockey, sticks, pucks, figure skating or skating backwards. Bleachers on site.",
+      "sources": [
+        {
+          "name": "City of Brantford — Harmony Square Downtown, Outdoor Ice Rink (facility page)",
+          "url": "https://www.brantford.ca/parks-and-facilities/details/?facilityId=TNT-COB-0000069-F1C799A6-7ECD-44EA-AA6A-FBDA9ADFB771",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-iroquois-park",
+      "name": "Iroquois Park Rink",
+      "kind": "flooded",
+      "lat": 43.13739,
+      "lon": -80.24583,
+      "address": "19 Iroquois St.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-james-hillier-hillier-heights",
+      "name": "James Hillier/Hillier Heights Rink",
+      "kind": "flooded",
+      "lat": 43.16138,
+      "lon": -80.28266,
+      "address": "62 Queensway Dr.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays. Closed during school hours.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-lynden-hills-park",
+      "name": "Lynden Hills Park Rink",
+      "kind": "flooded",
+      "lat": 43.17996,
+      "lon": -80.22527,
+      "address": "363 Brantwood Park Rd.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-mohawk-park",
+      "name": "Mohawk Park Rink",
+      "kind": "flooded",
+      "lat": 43.13638,
+      "lon": -80.23296,
+      "address": "51 Lynnwood Dr.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-moose-park",
+      "name": "Moose Park Rink",
+      "kind": "flooded",
+      "lat": 43.12762,
+      "lon": -80.25015,
+      "address": "40 Webling St.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-pleasant-ridge-park",
+      "name": "Pleasant Ridge Park Rink",
+      "kind": "flooded",
+      "lat": 43.13195,
+      "lon": -80.30231,
+      "address": "20 Elderwood Ave.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-prince-charles-park",
+      "name": "Prince Charles Park Rink",
+      "kind": "flooded",
+      "lat": 43.162,
+      "lon": -80.26019,
+      "address": "77 Herbert St.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-seneca-park",
+      "name": "Seneca Park Rink",
+      "kind": "flooded",
+      "lat": 43.16846,
+      "lon": -80.29459,
+      "address": "2A Seneca Cres.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-spring-gardens-park",
+      "name": "Spring Gardens Park Rink",
+      "kind": "flooded",
+      "lat": 43.16494,
+      "lon": -80.28597,
+      "address": "17 Dogwood Dr.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-tutela-park",
+      "name": "Tutela Park Rink",
+      "kind": "flooded",
+      "lat": 43.12915,
+      "lon": -80.25662,
+      "address": "160 Erie Ave.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-brantford-westdale-park",
+      "name": "Westdale Park Rink",
+      "kind": "flooded",
+      "lat": 43.14153,
+      "lon": -80.29344,
+      "address": "24 Alexander Dr.",
+      "city": "Brantford",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.",
+      "maintainer": "volunteer",
+      "phone": "519-759-4150",
+      "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+      "notes": "A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.",
+      "sources": [
+        {
+          "name": "City of Brantford — Neighbourhood Ice Rinks",
+          "url": "https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/",
+          "retrieved": "2026-11-26"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",
@@ -5545,6 +6313,210 @@
           "name": "City of Mississauga — Outdoor ice rinks",
           "url": "https://www.mississauga.ca/events-and-attractions/parks/outdoor-ice-rinks/",
           "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-niagara-falls-chippawa-west-park-rink",
+      "name": "Chippawa West Park Rink",
+      "kind": "flooded",
+      "lat": 43.04431,
+      "lon": -79.06407,
+      "address": "9327 Emerald Ave.",
+      "city": "Niagara Falls",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Dawn to dusk daily in winter, once several days of -10°C (14°F) or colder have frozen it. Closes in bad weather or when the ice is poor.",
+      "maintainer": "volunteer",
+      "phone": "905-356-7521 ext. 3341",
+      "url": "https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/outdoor-rinks/",
+      "notes": "A natural rink flooded and shovelled by neighbourhood volunteers with city-supplied water and hoses. Unsupervised; the city does not maintain the ice.",
+      "sources": [
+        {
+          "name": "City of Niagara Falls — Outdoor Rinks",
+          "url": "https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-niagara-falls-fernwood-park-rink",
+      "name": "Fernwood Park Rink",
+      "kind": "flooded",
+      "lat": 43.08888,
+      "lon": -79.15417,
+      "address": "9260 Hendershot Blvd.",
+      "city": "Niagara Falls",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Dawn to dusk daily in winter, once several days of -10°C (14°F) or colder have frozen it. Closes in bad weather or when the ice is poor.",
+      "maintainer": "volunteer",
+      "phone": "905-356-7521 ext. 3341",
+      "url": "https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/outdoor-rinks/",
+      "notes": "A natural rink flooded and shovelled by neighbourhood volunteers with city-supplied water and hoses. Unsupervised; the city does not maintain the ice.",
+      "sources": [
+        {
+          "name": "City of Niagara Falls — Outdoor Rinks",
+          "url": "https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-niagara-falls-john-n-allan-park-rink",
+      "name": "John N Allan Park Rink",
+      "kind": "flooded",
+      "lat": 43.07356,
+      "lon": -79.13534,
+      "address": "6980 Kalar Rd.",
+      "city": "Niagara Falls",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Dawn to dusk daily in winter, once several days of -10°C (14°F) or colder have frozen it. Closes in bad weather or when the ice is poor.",
+      "maintainer": "volunteer",
+      "phone": "905-356-7521 ext. 3341",
+      "url": "https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/outdoor-rinks/",
+      "notes": "A natural rink flooded and shovelled by neighbourhood volunteers with city-supplied water and hoses. Unsupervised; the city does not maintain the ice.",
+      "sources": [
+        {
+          "name": "City of Niagara Falls — Outdoor Rinks",
+          "url": "https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-niagara-falls-maple-street-park-rink",
+      "name": "Maple Street Park Rink",
+      "kind": "flooded",
+      "lat": 43.10697,
+      "lon": -79.07933,
+      "address": "5100 Maple St.",
+      "city": "Niagara Falls",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Dawn to dusk daily in winter, once several days of -10°C (14°F) or colder have frozen it. Closes in bad weather or when the ice is poor.",
+      "maintainer": "volunteer",
+      "phone": "905-356-7521 ext. 3341",
+      "url": "https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/outdoor-rinks/",
+      "notes": "A natural rink flooded and shovelled by neighbourhood volunteers with city-supplied water and hoses. Unsupervised; the city does not maintain the ice.",
+      "sources": [
+        {
+          "name": "City of Niagara Falls — Outdoor Rinks",
+          "url": "https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-niagara-falls-mount-carmel-park-rink",
+      "name": "Mount Carmel Park Rink",
+      "kind": "flooded",
+      "lat": 43.11851,
+      "lon": -79.12905,
+      "address": "7806 Mount Carmel Blvd.",
+      "city": "Niagara Falls",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Dawn to dusk daily in winter, once several days of -10°C (14°F) or colder have frozen it. Closes in bad weather or when the ice is poor.",
+      "maintainer": "volunteer",
+      "phone": "905-356-7521 ext. 3341",
+      "url": "https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/outdoor-rinks/",
+      "notes": "A natural rink flooded and shovelled by neighbourhood volunteers with city-supplied water and hoses. Unsupervised; the city does not maintain the ice.",
+      "sources": [
+        {
+          "name": "City of Niagara Falls — Outdoor Rinks",
+          "url": "https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-niagara-falls-preakness-park-rink",
+      "name": "Preakness Park Rink",
+      "kind": "flooded",
+      "lat": 43.1006,
+      "lon": -79.12922,
+      "address": "7857 Preakness St.",
+      "city": "Niagara Falls",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "Dawn to dusk daily in winter, once several days of -10°C (14°F) or colder have frozen it. Closes in bad weather or when the ice is poor.",
+      "maintainer": "volunteer",
+      "phone": "905-356-7521 ext. 3341",
+      "url": "https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/outdoor-rinks/",
+      "notes": "A natural rink flooded and shovelled by neighbourhood volunteers with city-supplied water and hoses. Unsupervised; the city does not maintain the ice.",
+      "sources": [
+        {
+          "name": "City of Niagara Falls — Outdoor Rinks",
+          "url": "https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/outdoor-rinks/",
+          "retrieved": "2026-11-26"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",

@@ -2,10 +2,10 @@
   "summary": {
     "places": 567,
     "done": 206,
-    "partial": 212,
+    "partial": 218,
     "closed": 123,
-    "todo": 26,
-    "rinks": 1733
+    "todo": 20,
+    "rinks": 1762
   },
   "targets": [
     {
@@ -3341,48 +3341,48 @@
       "region": "ON",
       "place": "Oshawa",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. The city has run natural outdoor rinks at Delpark Homes Centre (1661 Harmony Rd. N.) and Stone Street Park by the South Oshawa Community Centre (1455 Cedar St.), but every city page that described them (oshawa.ca Outdoor Skating, Recreation Facility Status, /OutdoorRinks) returned 404 on 2026-11-26 after a site relaunch, and the new Hockey and Skating and Leisure Skating pages cover only indoor arenas. Those two rinks are known only from news stories, which are not a source. Add them once the city republishes an outdoor rinks page; Service Oshawa 905-436-3311."
     },
     {
       "key": "ON/Whitby",
       "region": "ON",
       "place": "Whitby",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. whitby.ca Skating Schedules and Arenas (read 2026-11-26) covers only the indoor arenas, and no current town page lists an outdoor rink. Natural rinks at Brooklin Memorial Park (tennis courts) and Peel Park (lacrosse box) appear only in 2021-22 news stories and a Durham Region tourism list; a Nov. 2024 council item plans a refrigerated outdoor rink or trail at Cullen Park, Brooklin Memorial Park or the waterfront. Recheck when the town posts an outdoor skating page."
     },
     {
       "key": "ON/Ajax",
       "region": "ON",
       "place": "Ajax",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "Pat Bayly Square (55 Bayly St. W.) is in, from ajax.ca Public Skating & Ice Schedules (read 2026-11-26, still showing the 2025-26 season closed). It is the only outdoor rink that page names. The page does not say how the ice is made or what it costs; an older town release about the rink answered 403 and was not read."
     },
     {
       "key": "ON/St. Catharines",
       "region": "ON",
       "place": "St. Catharines",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. stcatharines.ca Community Outdoor Ice Rinks (read 2026-11-26) describes the volunteer program (up to six boarded rinks, one per ward, Dec. 1, 2026 to Mar. 31, 2027) but names no 2026-27 locations; applications closed Nov. 6 and groups are told two weeks later. Past sites (Partridge, Bogart Street, St. Patrick’s, Walker’s Creek and Port Dalhousie Lions parks) appear only in city news releases that now return 404 and on a tourism site. Add the rinks when the city posts this season’s list."
     },
     {
       "key": "ON/Niagara Falls",
       "region": "ON",
       "place": "Niagara Falls",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 6,
+      "status": "partial",
+      "note": "Six of the seven parks on niagarafalls.ca Outdoor Rinks (read 2026-11-26) are in. Robert F. Keighan Park (8030 Beaverton Blvd.) is parked in data/rinks/_pending.json: not in OpenStreetMap by name and the address comes back as the whole street. The page does not say which rinks have boards."
     },
     {
       "key": "ON/Brantford",
       "region": "ON",
       "place": "Brantford",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 22,
+      "status": "partial",
+      "note": "Harmony Square and 21 of the 23 neighbourhood rinks on brantford.ca Neighbourhood Ice Rinks (read 2026-11-26) are in. Devon Down Park (70 Abigail Ave.) and Lincoln Square (47 Lincoln Ave.) are parked in data/rinks/_pending.json: not in OpenStreetMap by name and the addresses come back as whole streets. The city says some parks have a second, hockey sheet but not which, and gives no price or boards for any rink; Harmony Square’s page does not say how its ice is made."
     },
     {
       "key": "ON/Cornwall",

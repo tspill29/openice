@@ -1648,6 +1648,141 @@ const PETERBOROUGH_RINKS = [
   ptbo('Wedgewood Park', '1535 Fairmount Blvd.'),
 ];
 
+// ---------------------------------------------------------------------------
+// Ajax, Niagara Falls and Brantford (read 2026-11-26). Oshawa, Whitby and
+// St. Catharines have no current rink list on the operator's site; see PARTIAL
+// in scripts/places.mjs.
+//
+// Ajax's skating page names one outdoor rink, Pat Bayly Square, and never says
+// how the ice is made or what it costs: 'unknown' for both. (An older town news
+// release calling it refrigerated answered 403 and was not read.)
+const AJAX = {
+  name: 'Town of Ajax — Public Skating & Ice Schedules',
+  url: 'https://ajax.ca/explore/parks-recreation/sports-recreation/skating/',
+  retrieved: '2026-11-26',
+};
+const AJAX_RINKS = [
+  rink({
+    city: 'Ajax',
+    slug: 'pat-bayly-square',
+    name: 'Pat Bayly Square Outdoor Rink',
+    address: '55 Bayly St. W.',
+    q: 'Pat Bayly Square, Ajax, Ontario',
+    source: AJAX,
+    pickup: false,
+    restrooms: true,
+    phone: '365-885-3848',
+    hours_note: '9 am to 9 pm during the season; skating only in scheduled hours. Weather may cancel or delay sessions. The page read on 2026-11-26 still said the rink was closed for the 2025-26 season.',
+    notes: 'Next to the Ajax Community Centre; the town asks skaters to park in its north lot (75 Centennial Rd.). Indoor washrooms and change rooms. No hockey or ringette; children 10 and under need an adult (16+) with them.',
+  }),
+];
+
+// Niagara Falls. The Outdoor Rinks page lists seven "natural outdoor rinks",
+// free, dawn to dusk, unsupervised and kept by volunteers who flood them with
+// city water: 'flooded'. It offers "skate or play pick-up hockey" at every one.
+const NIAGARA_FALLS = {
+  name: 'City of Niagara Falls — Outdoor Rinks',
+  url: 'https://niagarafalls.ca/recreation-culture-and-community/recreation-programs-and-facilities/arenas-and-skating/outdoor-rinks/',
+  retrieved: '2026-11-26',
+};
+const nf = (park, address, q) =>
+  rink({
+    city: 'Niagara Falls',
+    name: `${park} Rink`,
+    address,
+    q: q ?? `${address}, Niagara Falls, Ontario`,
+    source: NIAGARA_FALLS,
+    kind: 'flooded',
+    cost: 'free',
+    maintainer: 'volunteer',
+    pickup: true,
+    phone: '905-356-7521 ext. 3341',
+    hours_note: 'Dawn to dusk daily in winter, once several days of -10°C (14°F) or colder have frozen it. Closes in bad weather or when the ice is poor.',
+    notes: 'A natural rink flooded and shovelled by neighbourhood volunteers with city-supplied water and hoses. Unsupervised; the city does not maintain the ice.',
+  });
+const NIAGARA_FALLS_RINKS = [
+  nf('John N Allan Park', '6980 Kalar Rd.'),
+  nf('Maple Street Park', '5100 Maple St.'),
+  nf('Mount Carmel Park', '7806 Mount Carmel Blvd.'),
+  nf('Preakness Park', '7857 Preakness St.'),
+  nf('Fernwood Park', '9260 Hendershot Blvd.'),
+  { ...nf('Robert F. Keighan Park', '8030 Beaverton Blvd.'), _park: 'The park is not in OpenStreetMap by name, and 8030 Beaverton Blvd. comes back as the whole street.' },
+  nf('Chippawa West Park', '9327 Emerald Ave.', 'Chippawa West Park, Niagara Falls, Ontario'),
+];
+
+// Brantford. The Neighbourhood Ice Rinks page lists 23 natural rinks kept by
+// volunteer "Flood Heroes" (flooding is one of their jobs): 'flooded'. Some
+// parks have a second sheet for hockey, but the page does not say which, so each
+// is one sheet with a note. No price is given. Harmony Square downtown has its
+// own facility page; it does not say how that ice is made or what it costs.
+const BRANTFORD = {
+  name: 'City of Brantford — Neighbourhood Ice Rinks',
+  url: 'https://www.brantford.ca/things-to-do/recreation/neighbourhood-associations/neighbourhood-ice-rinks/',
+  retrieved: '2026-11-26',
+};
+const BRANTFORD_HARMONY = {
+  name: 'City of Brantford — Harmony Square Downtown, Outdoor Ice Rink (facility page)',
+  url: 'https://www.brantford.ca/parks-and-facilities/details/?facilityId=TNT-COB-0000069-F1C799A6-7ECD-44EA-AA6A-FBDA9ADFB771',
+  retrieved: '2026-11-26',
+};
+const SCHOOL_HOURS = new Set(['Brier Park', 'Cedarland Park', 'Greenbrier Park', 'James Hillier/Hillier Heights']);
+const brant = (park, address, q) =>
+  rink({
+    city: 'Brantford',
+    slug: slugify(park.replace('/', ' ')),
+    name: `${park} Rink`,
+    address,
+    q: q ?? `${park.split('/')[0]}, Brantford, Ontario`,
+    source: BRANTFORD,
+    kind: 'flooded',
+    maintainer: 'volunteer',
+    phone: '519-759-4150',
+    hours_note:
+      'Dawn to 11 pm daily, weather permitting; may close without notice on rainy or warm days. The city posts open/closed status on weekdays.' +
+      (SCHOOL_HOURS.has(park) ? ' Closed during school hours.' : ''),
+    notes:
+      'A natural neighbourhood rink flooded and kept by volunteer Flood Heroes, inspected by city staff. Some Brantford sites have a second sheet for hockey, but the city does not say which. Hockey only on designated rinks; no sticks or pucks on pleasure rinks.',
+  });
+const BRANTFORD_RINKS = [
+  rink({
+    city: 'Brantford',
+    slug: 'harmony-square',
+    name: 'Harmony Square Outdoor Ice Rink',
+    address: '89 Dalhousie St.',
+    q: 'Harmony Square, Brantford, Ontario',
+    source: BRANTFORD_HARMONY,
+    sources: [BRANTFORD_HARMONY, BRANTFORD],
+    pickup: false,
+    stick_and_puck: false,
+    phone: '519-759-4150',
+    hours_note: 'Winter months, weather permitting.',
+    notes: 'Downtown square rink. Skating only: no hockey, sticks, pucks, figure skating or skating backwards. Bleachers on site.',
+  }),
+  brant('Anne Good Park', '50 Allensgate Dr.', '50 Allensgate Dr, Brantford, Ontario'),
+  brant('Charlie Ward Park', '220 Darling St.'),
+  { ...brant('Devon Down Park', '70 Abigail Ave.', '70 Abigail Ave, Brantford, Ontario'), _park: 'The park is not in OpenStreetMap by name, and 70 Abigail Ave. comes back as the whole street.' },
+  brant('Donegal Park', '70 Donegal Dr.', '70 Donegal Dr, Brantford, Ontario'),
+  brant('Grandwoodlands Park', '20 Baxter St.'),
+  brant('Brier Park', '45 Winding Way'),
+  { ...brant('Lincoln Square', '47 Lincoln Ave.', '47 Lincoln Ave, Brantford, Ontario'), _park: 'Lincoln Square is not in OpenStreetMap by name, and 47 Lincoln Ave. comes back as the whole street.' },
+  brant('Lynden Hills Park', '363 Brantwood Park Rd.'),
+  brant('Mohawk Park', '51 Lynnwood Dr.'),
+  brant('Moose Park', '40 Webling St.'),
+  brant('Pleasant Ridge Park', '20 Elderwood Ave.'),
+  brant('Prince Charles Park', '77 Herbert St.', '77 Herbert St, Brantford, Ontario'),
+  brant('Seneca Park', '2A Seneca Cres.', '2A Seneca Cres, Brantford, Ontario'),
+  brant('Spring Gardens Park', '17 Dogwood Dr.'),
+  brant('Tutela Park', '160 Erie Ave.'),
+  brant('Westdale Park', '24 Alexander Dr.', '24 Alexander Dr, Brantford, Ontario'),
+  brant('Iroquois Park', '19 Iroquois St.'),
+  brant('Cedarland Park', '160 Ashgrove Ave.'),
+  brant('James Hillier/Hillier Heights', '62 Queensway Dr.', '62 Queensway Dr, Brantford, Ontario'),
+  brant('Greenbrier Park', '3 Scotia Ave.'),
+  brant('Centennial Park', '39 Ellenson Dr.', '39 Ellenson Dr, Brantford, Ontario'),
+  brant('Cityview Park', '184 Terrace Hill St.'),
+  brant('Andrew Pate Park', '85 Viscount Rd.'),
+];
+
 // Known, sourced and not placed.
 const PARKED = [
   {
@@ -1675,6 +1810,7 @@ const PARKED = [
   },
 ];
 
+const SOUTH = [...AJAX_RINKS, ...NIAGARA_FALLS_RINKS, ...BRANTFORD_RINKS];
 const NORTH = [...SUDBURY_RINKS, ...THUNDER_BAY_RINKS, ...SAULT_RINKS, ...NORTH_BAY_RINKS, ...TIMMINS_RINKS, ...PETERBOROUGH_RINKS];
 const toPending = ({ _park, id, name, address, city, kind, notes, sources }) => ({
   id, name, ...(address ? { address } : {}), city, region: 'ON', country: 'CA', kind, blocked_on: _park, notes, sources,
@@ -1688,6 +1824,6 @@ export const region = {
   records: [...TORONTO_RINKS, ...OTTAWA_RINKS, ...MISSISSAUGA_RINKS, ...BRAMPTON_RINKS, ...HAMILTON_RINKS, ...LONDON_RINKS,
     ...MARKHAM_RINKS, ...VAUGHAN_RINKS, ...KITCHENER_RINKS, ...WATERLOO_RINKS, ...CAMBRIDGE_RINKS, ...GUELPH_RINKS,
     ...WINDSOR_RINKS, ...OAKVILLE_RINKS, ...BURLINGTON_RINKS, ...RICHMOND_HILL_RINKS, ...BARRIE_RINKS, ...KINGSTON_RINKS,
-    ...NORTH.filter((r) => !r._park)],
-  pending: [...PARKED, ...NORTH.filter((r) => r._park).map(toPending)],
+    ...NORTH.filter((r) => !r._park), ...SOUTH.filter((r) => !r._park)],
+  pending: [...PARKED, ...[...NORTH, ...SOUTH].filter((r) => r._park).map(toPending)],
 };
