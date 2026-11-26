@@ -3937,6 +3937,18 @@
       "source": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/will-dwyer-park-community-ice-rink"
     },
     {
+      "id": "ca-on-belleville-victoria-park",
+      "name": "Victoria Park Skating Area",
+      "region": "ON",
+      "city": "Belleville",
+      "kind": "natural",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"ice conditions\".",
+      "source": "https://www.belleville.ca/learn-and-play/outdoor-winter-activities/"
+    },
+    {
       "id": "ca-on-brampton-boreham-park",
       "name": "Boreham Park Rink",
       "region": "ON",
@@ -4451,6 +4463,102 @@
       "verdict": "unknown",
       "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
       "source": "https://www.cambridge.ca/recreation-culture-sport/sports/facilities-and-sports-fields/"
+    },
+    {
+      "id": "ca-on-collingwood-central-park",
+      "name": "Central Park Outdoor Rink",
+      "region": "ON",
+      "city": "Collingwood",
+      "kind": "unknown",
+      "maintainer": "city",
+      "weather_dependent": true,
+      "verdict": "yes",
+      "why": "Operator page says \"Closed for the season\".",
+      "source": "https://www.collingwood.ca/recreation/skating"
+    },
+    {
+      "id": "ca-on-cornwall-bell-centennial-park",
+      "name": "Bell Centennial Park Rink",
+      "region": "ON",
+      "city": "Cornwall",
+      "kind": "unknown",
+      "maintainer": "volunteer",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/"
+    },
+    {
+      "id": "ca-on-cornwall-grant-park",
+      "name": "Grant Park Rink",
+      "region": "ON",
+      "city": "Cornwall",
+      "kind": "unknown",
+      "maintainer": "volunteer",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/"
+    },
+    {
+      "id": "ca-on-cornwall-king-george-park",
+      "name": "King George Park Rink",
+      "region": "ON",
+      "city": "Cornwall",
+      "kind": "unknown",
+      "maintainer": "volunteer",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/"
+    },
+    {
+      "id": "ca-on-cornwall-mattice-park",
+      "name": "Mattice Park Rink",
+      "region": "ON",
+      "city": "Cornwall",
+      "kind": "unknown",
+      "maintainer": "volunteer",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/"
+    },
+    {
+      "id": "ca-on-cornwall-menard-park",
+      "name": "Menard Park Rink",
+      "region": "ON",
+      "city": "Cornwall",
+      "kind": "unknown",
+      "maintainer": "volunteer",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/"
+    },
+    {
+      "id": "ca-on-cornwall-optimist-park",
+      "name": "Optimist Park Rink",
+      "region": "ON",
+      "city": "Cornwall",
+      "kind": "unknown",
+      "maintainer": "volunteer",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/"
+    },
+    {
+      "id": "ca-on-cornwall-reg-campbell-park",
+      "name": "Reg Campbell Park Rink",
+      "region": "ON",
+      "city": "Cornwall",
+      "kind": "unknown",
+      "maintainer": "volunteer",
+      "weather_dependent": true,
+      "verdict": "unknown",
+      "why": "Operator page loaded but showed no live status wording. It may render status in JavaScript, so this is unknown rather than no.",
+      "source": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/"
     },
     {
       "id": "ca-on-greater-sudbury-antwerp",

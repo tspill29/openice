@@ -4574,6 +4574,23 @@
       "blocked_on": "Geocoder returned nothing for \"Veterans Woods Park, Barrie, Ontario\"."
     },
     {
+      "id": "ca-on-belleville-west-zwicks-park",
+      "name": "West Zwick's Park Skating Area",
+      "city": "Belleville",
+      "region": "ON",
+      "country": "CA",
+      "kind": "natural",
+      "blocked_on": "Not in OpenStreetMap as West Zwick’s Park; OSM has only Zwick’s Island Park, and the city page does not say which side that is. No address given.",
+      "notes": "A city-maintained outdoor skating area. Unsupervised; skate at your own risk.",
+      "sources": [
+        {
+          "name": "City of Belleville — Outdoor Winter Activities",
+          "url": "https://www.belleville.ca/learn-and-play/outdoor-winter-activities/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
       "id": "ca-on-brampton-amore-italian-park",
       "name": "Amore Italian Park Rink",
       "address": "70 Halliford Pl.",
@@ -5072,6 +5089,24 @@
           "name": "City of Hamilton — Hamilton kicks off winter with outdoor rinks (Nov. 19, 2025)",
           "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/hamilton-kicks-winter-outdoor-rinks-and-recreation",
           "retrieved": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-kenora-central-park",
+      "name": "Central Park Outdoor Rink",
+      "address": "Eighth Ave. S. and Park St.",
+      "city": "Kenora",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Central Park is not in OpenStreetMap by name, and neither 746 First St. S. (the community club) nor Eighth Ave. S. and Park St. geocodes.",
+      "notes": "An outdoor ice rink in Central Park, by the Central Community Club (746 First St. S.). The park has pathway lighting; the city does not say whether the rink is lit.",
+      "sources": [
+        {
+          "name": "City of Kenora — Parks",
+          "url": "https://www.kenora.ca/visit-and-play/beaches-trails-and-parks/parks/",
+          "retrieved": "2026-11-26"
         }
       ]
     },

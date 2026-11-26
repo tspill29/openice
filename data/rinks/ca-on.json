@@ -694,6 +694,38 @@
       "status": "seasonal"
     },
     {
+      "id": "ca-on-belleville-victoria-park",
+      "name": "Victoria Park Skating Area",
+      "kind": "natural",
+      "lat": 44.15756,
+      "lon": -77.38193,
+      "city": "Belleville",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Seasonal, when ice conditions allow. The ice must reach about 10 inches (25 cm) before city equipment can prepare it.",
+      "maintainer": "city",
+      "phone": "613-967-3275",
+      "url": "https://www.belleville.ca/learn-and-play/outdoor-winter-activities/",
+      "notes": "A city-maintained outdoor skating area. Unsupervised; skate at your own risk.",
+      "sources": [
+        {
+          "name": "City of Belleville — Outdoor Winter Activities",
+          "url": "https://www.belleville.ca/learn-and-play/outdoor-winter-activities/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-on-brampton-boreham-park",
       "name": "Boreham Park Rink",
       "kind": "unknown",
@@ -2127,6 +2159,277 @@
           "name": "City of Cambridge — Facilities and Sports Fields (Outdoor Rinks)",
           "url": "https://www.cambridge.ca/recreation-culture-sport/sports/facilities-and-sports-fields/",
           "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-collingwood-central-park",
+      "name": "Central Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 44.49529,
+      "lon": -80.20938,
+      "city": "Collingwood",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "Weather permitting, usually late December or early January to the end of February. Free drop-in skating; rentable time is booked and paid online.",
+      "maintainer": "city",
+      "phone": "705-445-1030",
+      "url": "https://www.collingwood.ca/recreation/skating",
+      "notes": "A town rink on the Central Park concrete pad (summer pickleball courts), capacity 175 on the ice. The town says construction of a roof over the rink is scheduled to begin in 2026 and the rink will be unavailable while it is built.",
+      "sources": [
+        {
+          "name": "Town of Collingwood — Skating",
+          "url": "https://www.collingwood.ca/recreation/skating",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Town of Collingwood — Parks & Facility Booking (Central Park Outdoor Rink)",
+          "url": "https://www.collingwood.ca/health-well-being/parks-facility-booking",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-cornwall-bell-centennial-park",
+      "name": "Bell Centennial Park Rink",
+      "kind": "unknown",
+      "lat": 45.03023,
+      "lon": -74.70588,
+      "address": "Dundas Cres.",
+      "city": "Cornwall",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "7 am to 10 pm during the season, weather permitting.",
+      "maintainer": "volunteer",
+      "phone": "613-930-2787",
+      "url": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/",
+      "notes": "A free neighbourhood rink kept by community volunteers. The city gives its location as Dundas Cres..",
+      "sources": [
+        {
+          "name": "City of Cornwall — Outdoor Rinks",
+          "url": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-cornwall-grant-park",
+      "name": "Grant Park Rink",
+      "kind": "unknown",
+      "lat": 45.01739,
+      "lon": -74.77553,
+      "address": "Kennedy and Grant",
+      "city": "Cornwall",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "7 am to 10 pm during the season, weather permitting.",
+      "maintainer": "volunteer",
+      "phone": "613-930-2787",
+      "url": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/",
+      "notes": "A free neighbourhood rink kept by community volunteers. The city gives its location as Kennedy and Grant.",
+      "sources": [
+        {
+          "name": "City of Cornwall — Outdoor Rinks",
+          "url": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-cornwall-king-george-park",
+      "name": "King George Park Rink",
+      "kind": "unknown",
+      "lat": 45.02543,
+      "lon": -74.73643,
+      "address": "Seventh and York",
+      "city": "Cornwall",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "cost": "free",
+      "hours_note": "7 am to 10 pm during the season, weather permitting. Lights on 5 to 10 pm.",
+      "maintainer": "volunteer",
+      "phone": "613-930-2787",
+      "url": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/",
+      "notes": "A free neighbourhood rink kept by community volunteers. The city gives its location as Seventh and York.",
+      "sources": [
+        {
+          "name": "City of Cornwall — Outdoor Rinks",
+          "url": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-cornwall-mattice-park",
+      "name": "Mattice Park Rink",
+      "kind": "unknown",
+      "lat": 45.01706,
+      "lon": -74.71136,
+      "address": "Edward St.",
+      "city": "Cornwall",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "7 am to 10 pm during the season, weather permitting.",
+      "maintainer": "volunteer",
+      "phone": "613-930-2787",
+      "url": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/",
+      "notes": "A free neighbourhood rink kept by community volunteers. The city gives its location as Edward St..",
+      "sources": [
+        {
+          "name": "City of Cornwall — Outdoor Rinks",
+          "url": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-cornwall-menard-park",
+      "name": "Menard Park Rink",
+      "kind": "unknown",
+      "lat": 45.03051,
+      "lon": -74.68768,
+      "address": "Concorde Ave.",
+      "city": "Cornwall",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "7 am to 10 pm during the season, weather permitting.",
+      "maintainer": "volunteer",
+      "phone": "613-930-2787",
+      "url": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/",
+      "notes": "A free neighbourhood rink kept by community volunteers. The city gives its location as Concorde Ave..",
+      "sources": [
+        {
+          "name": "City of Cornwall — Outdoor Rinks",
+          "url": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-cornwall-optimist-park",
+      "name": "Optimist Park Rink",
+      "kind": "unknown",
+      "lat": 45.03824,
+      "lon": -74.73378,
+      "address": "Sunnyside and St. Michel",
+      "city": "Cornwall",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "lights": true,
+      "restrooms": true,
+      "cost": "free",
+      "hours_note": "7 am to 10 pm during the season, weather permitting. Lights on 5 to 10 pm. Washrooms open 7 am to 11 pm.",
+      "maintainer": "volunteer",
+      "phone": "613-930-2787",
+      "url": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/",
+      "notes": "A free neighbourhood rink kept by community volunteers. The city gives its location as Sunnyside and St. Michel.",
+      "sources": [
+        {
+          "name": "City of Cornwall — Outdoor Rinks",
+          "url": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-cornwall-reg-campbell-park",
+      "name": "Reg Campbell Park Rink",
+      "kind": "unknown",
+      "lat": 45.03797,
+      "lon": -74.69446,
+      "address": "Leitch and Fraser",
+      "city": "Cornwall",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "hours_note": "7 am to 10 pm during the season, weather permitting.",
+      "maintainer": "volunteer",
+      "phone": "613-930-2787",
+      "url": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/",
+      "notes": "A free neighbourhood rink kept by community volunteers. The city gives its location as Leitch and Fraser.",
+      "sources": [
+        {
+          "name": "City of Cornwall — Outdoor Rinks",
+          "url": "https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/",
+          "retrieved": "2026-11-26"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",

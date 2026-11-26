@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 206,
-    "partial": 218,
+    "done": 208,
+    "partial": 222,
     "closed": 123,
-    "todo": 20,
-    "rinks": 1762
+    "todo": 14,
+    "rinks": 1771
   },
   "targets": [
     {
@@ -3388,32 +3388,32 @@
       "key": "ON/Cornwall",
       "region": "ON",
       "place": "Cornwall",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 7,
+      "status": "done",
       "note": null
     },
     {
       "key": "ON/Belleville",
       "region": "ON",
       "place": "Belleville",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 1,
+      "status": "partial",
+      "note": "Victoria Park is in, one of the two city-maintained skating areas on belleville.ca Outdoor Winter Activities (read 2026-11-26). West Zwick’s Park is parked in data/rinks/_pending.json: OpenStreetMap has only Zwick’s Island Park, the page does not say which side that is, and it gives no address. Missing: the volunteer rinks of the Parkland Natural Ice Rink Program; the program page names no locations, and the winter page says only that community rinks \"may operate\" at parks such as Brimley Park. No page says which sheets have boards or what they cost."
     },
     {
       "key": "ON/Huntsville",
       "region": "ON",
       "place": "Huntsville",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. huntsville.ca Skating and Shinny (read 2026-11-26) covers only indoor skating at the Canada Summit Centre. The town’s Lions Lookout rink (Forbes Hill Dr.) is known from its 2023 budget (\"Lion’s Lookout skating rink pilot\") and a town facility listing at facilities.huntsville.ca, which did not load on 2026-11-26 (connection refused in the browser and to curl). The Kinsmen Park and River Mill Park rinks appear only in news and tourism copy. Read the facility page and add Lions Lookout when it loads."
     },
     {
       "key": "ON/Collingwood",
       "region": "ON",
       "place": "Collingwood",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 1,
+      "status": "done",
       "note": null
     },
     {
@@ -3421,16 +3421,16 @@
       "region": "ON",
       "place": "Kenora",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "The city says there are \"many outdoor skating rinks\" (Ice and Skating Programs, read 2026-11-26) but names one: the Central Park rink on the Parks page, which is parked in data/rinks/_pending.json because the park is not in OpenStreetMap by name and neither its corner (Eighth Ave. S. and Park St.) nor the community club address geocodes. Missing: the Rideout and Evergreen community club rinks, named only in a planning background report; the Community Clubs page lists the clubs but not their rinks."
     },
     {
       "key": "ON/Milton",
       "region": "ON",
       "place": "Milton",
       "rinks": 0,
-      "status": "todo",
-      "note": null
+      "status": "partial",
+      "note": "No rink added. milton.ca/NeighbourhoodRinks (read 2026-11-26) says 2026-27 applications are closed but names no locations, and the 2025-26 notice that listed three rinks (Campbellville Old Ball Park, 105 Campbell Ave. E., and two more) returns 404 after a site relaunch. Add this season’s rinks when the town posts them; Recreation 905-864-4132."
     },
     {
       "key": "QC/Montréal",

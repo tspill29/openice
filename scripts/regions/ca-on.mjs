@@ -1783,6 +1783,122 @@ const BRANTFORD_RINKS = [
   brant('Andrew Pate Park', '85 Viscount Rd.'),
 ];
 
+// Cornwall. The Outdoor Rinks page lists seven park rinks, made possible by
+// "community volunteers", and calls them free. It gives cross streets, not
+// addresses, so each is placed by park name. It does not say how the ice is
+// made or which rinks have boards.
+const CORNWALL = {
+  name: 'City of Cornwall — Outdoor Rinks',
+  url: 'https://www.cornwall.ca/en/recreation-community-supports/recreation-and-sports/arenas-and-skating/outdoor-rinks/',
+  retrieved: '2026-11-26',
+};
+const LIT = new Set(['Optimist Park', 'King George Park']);
+const cw = (park, at) =>
+  rink({
+    city: 'Cornwall',
+    slug: slugify(park),
+    name: `${park} Rink`,
+    address: at,
+    q: `${park}, Cornwall, Ontario`,
+    source: CORNWALL,
+    cost: 'free',
+    maintainer: 'volunteer',
+    phone: '613-930-2787',
+    ...(LIT.has(park) ? { lights: true } : {}),
+    ...(park === 'Optimist Park' ? { restrooms: true } : {}),
+    hours_note:
+      '7 am to 10 pm during the season, weather permitting.' +
+      (LIT.has(park) ? ' Lights on 5 to 10 pm.' : '') +
+      (park === 'Optimist Park' ? ' Washrooms open 7 am to 11 pm.' : ''),
+    notes: `A free neighbourhood rink kept by community volunteers. The city gives its location as ${at}.`,
+  });
+const CORNWALL_RINKS = [
+  cw('Bell Centennial Park', 'Dundas Cres.'),
+  cw('Grant Park', 'Kennedy and Grant'),
+  cw('King George Park', 'Seventh and York'),
+  cw('Mattice Park', 'Edward St.'),
+  cw('Menard Park', 'Concorde Ave.'),
+  cw('Optimist Park', 'Sunnyside and St. Michel'),
+  cw('Reg Campbell Park', 'Leitch and Fraser'),
+];
+
+// Belleville. Outdoor Winter Activities names two city-maintained skating areas,
+// available "when ice conditions allow", once the ice is about 10 inches thick:
+// weather-dependent, so 'natural' (docs/BUILDING.md). Community-run natural rinks
+// "may operate" at parks such as Brimley Park; none is confirmed, so none is added.
+const BELLEVILLE = {
+  name: 'City of Belleville — Outdoor Winter Activities',
+  url: 'https://www.belleville.ca/learn-and-play/outdoor-winter-activities/',
+  retrieved: '2026-11-26',
+};
+const bv = (park) =>
+  rink({
+    city: 'Belleville',
+    slug: slugify(park),
+    name: `${park} Skating Area`,
+    q: `${park}, Belleville, Ontario`,
+    source: BELLEVILLE,
+    kind: 'natural',
+    phone: '613-967-3275',
+    hours_note: 'Seasonal, when ice conditions allow. The ice must reach about 10 inches (25 cm) before city equipment can prepare it.',
+    notes: 'A city-maintained outdoor skating area. Unsupervised; skate at your own risk.',
+  });
+const BELLEVILLE_RINKS = [
+  bv('Victoria Park'),
+  { ...bv("West Zwick's Park"), _park: 'Not in OpenStreetMap as West Zwick’s Park; OSM has only Zwick’s Island Park, and the city page does not say which side that is. No address given.' },
+];
+
+// Collingwood. One town rink, on the concrete pad at Central Park that is
+// pickleball courts in summer. The Skating page says skating is free; the
+// facility booking page warns that a roof over the rink is to be built starting
+// in 2026, closing it for the duration. Neither page says how the ice is made.
+const COLLINGWOOD = {
+  name: 'Town of Collingwood — Skating',
+  url: 'https://www.collingwood.ca/recreation/skating',
+  retrieved: '2026-11-26',
+};
+const COLLINGWOOD_BOOKING = {
+  name: 'Town of Collingwood — Parks & Facility Booking (Central Park Outdoor Rink)',
+  url: 'https://www.collingwood.ca/health-well-being/parks-facility-booking',
+  retrieved: '2026-11-26',
+};
+const COLLINGWOOD_RINKS = [
+  rink({
+    city: 'Collingwood',
+    slug: 'central-park',
+    name: 'Central Park Outdoor Rink',
+    q: 'Central Park, Collingwood, Ontario',
+    source: COLLINGWOOD,
+    sources: [COLLINGWOOD, COLLINGWOOD_BOOKING],
+    cost: 'free',
+    phone: '705-445-1030',
+    hours_note: 'Weather permitting, usually late December or early January to the end of February. Free drop-in skating; rentable time is booked and paid online.',
+    notes: 'A town rink on the Central Park concrete pad (summer pickleball courts), capacity 175 on the ice. The town says construction of a roof over the rink is scheduled to begin in 2026 and the rink will be unavailable while it is built.',
+  }),
+];
+
+// Kenora (Central time). The city says there are "many outdoor skating rinks"
+// but its Parks page names only one: Central Park, with an outdoor ice rink in
+// winter, beside the Central Community Club.
+const KENORA_PARKS = {
+  name: 'City of Kenora — Parks',
+  url: 'https://www.kenora.ca/visit-and-play/beaches-trails-and-parks/parks/',
+  retrieved: '2026-11-26',
+};
+const KENORA_RINKS = [
+  { ...rink({
+    city: 'Kenora',
+    slug: 'central-park',
+    name: 'Central Park Outdoor Rink',
+    address: 'Eighth Ave. S. and Park St.',
+    q: 'Central Park, Kenora, Ontario',
+    source: KENORA_PARKS,
+    timezone: 'America/Winnipeg',
+    phone: '807-467-2000',
+    notes: 'An outdoor ice rink in Central Park, by the Central Community Club (746 First St. S.). The park has pathway lighting; the city does not say whether the rink is lit.',
+  }), _park: 'Central Park is not in OpenStreetMap by name, and neither 746 First St. S. (the community club) nor Eighth Ave. S. and Park St. geocodes.' },
+];
+
 // Known, sourced and not placed.
 const PARKED = [
   {
@@ -1810,8 +1926,8 @@ const PARKED = [
   },
 ];
 
-const SOUTH = [...AJAX_RINKS, ...NIAGARA_FALLS_RINKS, ...BRANTFORD_RINKS];
-const NORTH = [...SUDBURY_RINKS, ...THUNDER_BAY_RINKS, ...SAULT_RINKS, ...NORTH_BAY_RINKS, ...TIMMINS_RINKS, ...PETERBOROUGH_RINKS];
+const SOUTH = [...AJAX_RINKS, ...NIAGARA_FALLS_RINKS, ...BRANTFORD_RINKS, ...CORNWALL_RINKS, ...BELLEVILLE_RINKS, ...COLLINGWOOD_RINKS];
+const NORTH = [...SUDBURY_RINKS, ...THUNDER_BAY_RINKS, ...SAULT_RINKS, ...NORTH_BAY_RINKS, ...TIMMINS_RINKS, ...PETERBOROUGH_RINKS, ...KENORA_RINKS];
 const toPending = ({ _park, id, name, address, city, kind, notes, sources }) => ({
   id, name, ...(address ? { address } : {}), city, region: 'ON', country: 'CA', kind, blocked_on: _park, notes, sources,
 });
