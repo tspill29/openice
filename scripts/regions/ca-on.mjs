@@ -1189,6 +1189,465 @@ const KINGSTON_RINKS = [
   kg('John Brewer Community Outdoor Rink', '3513 Brewers Mills Rd', { community: true, park: '3513 Brewers Mills Road' }),
 ];
 
+// ---------------------------------------------------------------------------
+// Greater Sudbury. The Neighbourhood Rinks page lists every volunteer rink by
+// community with its fieldhouse hours, and says the city's outdoor rinks are
+// natural surfaces with no refrigeration, flooded by volunteers from mid to
+// late December: 'flooded'. Most entries give a street, not a house number, so
+// the queries ask for the park by name. The page gives no price and does not
+// say which rinks have boards. Plus the city's skating oval and the Ramsey Lake
+// path, each with a page of its own. Every page read 2026-11-26 still showed
+// last season closed.
+const SUDBURY_READ = '2026-11-26';
+const SUDBURY_HOODS = {
+  name: 'City of Greater Sudbury — Neighbourhood Rinks',
+  url: 'https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/',
+  retrieved: SUDBURY_READ,
+};
+const SUDBURY_OVAL = {
+  name: 'City of Greater Sudbury — Queen’s Athletic Skating Oval',
+  url: 'https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/queens-athletic-skating-oval/',
+  retrieved: SUDBURY_READ,
+};
+const SUDBURY_PATH = {
+  name: 'City of Greater Sudbury — Ramsey Lake Skating Path',
+  url: 'https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/ramsey-lake-skating-path/',
+  retrieved: SUDBURY_READ,
+};
+const MWF = 'Ice open any time once ready. Fieldhouse or warming trailer Mon, Wed, Fri 5–9 pm and Sat–Sun noon–6 pm.';
+const TTF = 'Ice open any time once ready. Fieldhouse or warming trailer Tue, Thu, Fri 5–9 pm and Sat–Sun noon–6 pm.';
+
+/** One neighbourhood rink. `where` is what the city wrote, for the notes. */
+const sud = (name, community, q, hours, { where, slug, address, rawQ, park } = {}) =>
+  rink({
+    city: 'Greater Sudbury',
+    slug: slug ?? slugify(name),
+    name: `${name} Outdoor Rink`,
+    ...(address ? { address } : {}),
+    q: rawQ ?? `${q}, Greater Sudbury, Ontario`,
+    source: SUDBURY_HOODS,
+    kind: 'flooded',
+    maintainer: 'volunteer',
+    hours_note: hours,
+    ...(park ? { _park: park } : {}),
+    notes: `A neighbourhood rink in ${community}${where ? `, ${where}` : ''}, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.`,
+  });
+
+const SUDBURY_RINKS = [
+  rink({
+    city: 'Greater Sudbury',
+    slug: 'queens-athletic-skating-oval',
+    name: 'Queen’s Athletic Skating Oval',
+    address: '30 Cypress Street',
+    q: "Queen's Athletic Field, Greater Sudbury, Ontario",
+    source: SUDBURY_OVAL,
+    kind: 'flooded',
+    pickup: false,
+    stick_and_puck: false,
+    hours_note: 'Mon–Fri 4–10 pm, Sat–Sun noon–10 pm; hours change with the temperature.',
+    season: { opens: '12-15', closes: '03-15' },
+    notes: 'A skating oval built on the granular track with a Zamboni once it stays below −5 °C; historically opens mid-December to early January and closes in March. No hockey, ringette or shinny. Parking is limited; GOVA routes 25 and 104 stop nearby.',
+  }),
+  rink({
+    city: 'Greater Sudbury',
+    slug: 'ramsey-lake-skating-path',
+    name: 'Ramsey Lake Skating Path',
+    address: 'Elizabeth Street and McNaughton Terrace',
+    q: 'Ramsey Lake Skating Path, Sudbury',
+    source: SUDBURY_PATH,
+    kind: 'lake',
+    boards: 'none',
+    pickup: false,
+    stick_and_puck: false,
+    hours_note: 'Mon–Fri 4–8 pm, Sat noon–8 pm, Sun noon–6 pm, with the Ramsey Lake Skate Patrol on duty.',
+    notes: 'About 1.5 km (4,900 ft) of plowed and flooded lake ice from the Sudbury Canoe Club to Science North, with an extension to the Northern Water Sports Centre. Opens only once the ice is 18–24 in thick, historically mid-January to early February. Skating only: no hockey, ringette or shinny.',
+  }),
+  sud('Lionel E. Lalonde Centre', 'Azilda', 'Lionel E. Lalonde Centre, Azilda', MWF, { park: 'The Lionel E. Lalonde Centre is not in OpenStreetMap by name, and the city gives no address.' }),
+  sud('Club Road', 'Beaver Lake', 'Club Road, Beaver Lake', MWF, { park: 'The city gives only Club Road; no park by that name is in OpenStreetMap, and a road midpoint is not a rink.', where: 'on Club Road' }),
+  sud('Valley East Kin Park', 'Blezard Valley', 'Valley East Kin Park, Blezard Valley', MWF, { park: 'Valley East Kin Park is not in OpenStreetMap by name; the city gives only Langdon Street.', where: 'on Langdon Street' }),
+  sud('Capreol', 'Capreol', 'Capreol Arena, Capreol', MWF, { park: 'The rink is by the ball field off Meehan Street, which is not in OpenStreetMap by name; the Capreol Arena is a different spot on Coulson Street.', where: 'by the ball field off Meehan Street' }),
+  sud('Coté Park', 'Chelmsford', '215 Edward Street, Chelmsford', TTF, { rawQ: 'Coté Park, Chelmsford', slug: 'cote-park', address: '215 Edward St.', where: 'behind the arena' }),
+  sud('Coniston', 'Coniston', 'Coniston Arena, Coniston', MWF, { rawQ: 'Coniston Arena', where: 'by the arena on Government Road' }),
+  sud('Diorite', 'Copper Cliff', 'Diorite Street, Copper Cliff', TTF, { rawQ: 'Diorite Playground, Copper Cliff', where: 'on Diorite Street' }),
+  sud('Antwerp', 'Donovan', 'Antwerp Street, Sudbury', MWF, { rawQ: 'Antwerp Playground, Sudbury', where: 'on Antwerp Street' }),
+  sud('Elm West', 'Donovan', 'Elm West Playground, Sudbury', TTF, { rawQ: 'Elm West Park, Sudbury', where: 'on White Avenue' }),
+  sud('Dowling Leisure Centre', 'Dowling', 'Dowling Leisure Centre, Dowling', MWF),
+  sud('Falconbridge', 'Falconbridge', 'Falconbridge Community Centre, Falconbridge', MWF, { park: 'The Falconbridge community centre is not in OpenStreetMap by name, and the city gives only Edison Street.', where: 'behind the community centre off Edison Street' }),
+  rink({
+    city: 'Greater Sudbury',
+    slug: 'oconnor',
+    name: 'O’Connor Outdoor Rink',
+    q: "O'Connor Park, Sudbury, Greater Sudbury, Ontario",
+    source: SUDBURY_HOODS,
+    kind: 'flooded',
+    maintainer: 'volunteer',
+    notes: 'A neighbourhood rink in the Flour Mill, on Dell Street, flooded and kept by volunteers on a natural (unrefrigerated) base. The city lists no hours; ask parks.recreation@greatersudbury.ca.',
+  }),
+  sud('Claude Charbonneau', 'the Flour Mill', '600 Percy Street, Sudbury', MWF, { park: '600 Percy Street does not geocode, and the playground is not in OpenStreetMap by name.', address: '600 Percy St.' }),
+  sud('Ryan Heights', 'the Flour Mill', 'Ryan Heights, Sudbury', 'Ice open any time once ready. Fieldhouse or warming trailer Tue, Thu, Fri 6–9 pm and Sat–Sun noon–6 pm.', { park: 'The city gives only the street Ryan Heights; no park is mapped there, and a street midpoint is not a rink.', where: 'on Ryan Heights' }),
+  sud('Central Lane', 'Garson', 'Central Lane, Garson', MWF, { park: 'The city gives only Central Lane; no park by that name is in OpenStreetMap, and a street midpoint is not a rink.', where: 'on Central Lane' }),
+  sud('Old Skead Road Community Centre', 'Garson', 'Gordon Street, Garson', TTF, { park: 'The Old Skead Road community centre is not in OpenStreetMap by name and the city gives only Gordon Street. A Gordon Street Playground is mapped in Garson, but nothing ties it to this rink.', slug: 'old-skead-road-cc', where: 'on Gordon Street' }),
+  sud('Matson', 'Garson', 'Matson Road, Garson', TTF, { rawQ: 'Matson Playground, Garson', where: 'on Matson Road' }),
+  sud('Penman', 'Garson', 'Penman Avenue, Garson', TTF, { rawQ: 'Penman Park, Garson', where: 'on Penman Avenue' }),
+  sud('Delki Dozzi', 'Gatchell', 'Delki Dozzi Playground, Sudbury', MWF, { rawQ: 'Delki Dozzi Park, Sudbury', where: 'at the end of Mary Street' }),
+  sud('Elmview', 'Hanmer', 'Elmview Playground, Hanmer', MWF),
+  sud('Farmdale', 'Hanmer', 'Farmdale Playground, Hanmer', MWF),
+  sud('Theresa', 'Hanmer', 'Theresa Playground, Hanmer', TTF, { park: 'No Theresa playground or park is in OpenStreetMap, and the city gives no street.' }),
+  sud('Valley Acres', 'Hanmer', 'Valley Acres Playground, Hanmer', TTF, { rawQ: 'Valley Acres Playground, Ontario' }),
+  sud('Levack', 'Levack', 'First Avenue South, Levack', MWF, { park: 'The city gives only First Avenue S.; no Levack rink or playground is in OpenStreetMap, and a street midpoint is not a rink.', where: 'on First Avenue S.' }),
+  sud('Black Lake Playground', 'Lively', 'Black Lake Playground, Lively', MWF, { park: 'Black Lake Playground is not in OpenStreetMap by name; the city gives only Glen Avenue.', where: 'on Glen Avenue' }),
+  sud('Sixth Avenue', 'Lively', 'Sixth Avenue, Lively', TTF, { park: 'The city gives only Sixth Avenue; no rink or playground there is in OpenStreetMap, and a street midpoint is not a rink.' }),
+  sud('Kinsmen Sports Complex', 'Lively', 'Kinsmen Sports Complex, Lively', MWF, { park: 'The Kinsmen Sports Complex is not in OpenStreetMap by name; the only hit is the whole of Mikkola Road.', where: 'on Mikkola Road' }),
+  sud('Carmichael', 'Minnow Lake', 'Carmichael Arena, Sudbury', MWF, { rawQ: 'Carmichael Community Centre, Sudbury', where: 'on Bellevue Avenue' }),
+  sud('East End', 'Minnow Lake', 'Rheal Street, Sudbury', MWF, { rawQ: 'East End Playground, Sudbury', where: 'on Rheal Street' }),
+  sud('Eyre', 'Minnow Lake', 'Eyre Playground, Sudbury', TTF, { where: 'on Ferndale Avenue' }),
+  sud('Lonsdale', 'Minnow Lake', 'Lonsdale Avenue, Sudbury', MWF, { rawQ: 'Lonsdale Playground, Sudbury', where: 'on Lonsdale Avenue' }),
+  sud('Morel Playground', 'Minnow Lake', 'Morel Playground, Sudbury', TTF, { rawQ: 'Adamsdale Playground, Sudbury', where: 'on Second Avenue (formerly Adamsdale)' }),
+  sud('Cedar Park', 'New Sudbury', 'Cedar Park, Sudbury', MWF, { where: 'on Normandy Court' }),
+  sud('Don Lita', 'New Sudbury', 'Don Lita Playground, Sudbury', MWF, { where: 'on Brookfield Avenue' }),
+  sud('Downe', 'New Sudbury', 'Leon XIII, Gemmell Street, Sudbury', TTF, { rawQ: 'Downe Playground, Sudbury', where: 'at Leon XIII School on Gemmell Street' }),
+  sud('Lebel Tot Lot', 'New Sudbury', 'San Francisco Street, Sudbury', TTF, { rawQ: 'Lebel Playground, Sudbury', where: 'on San Francisco Street' }),
+  sud('McLean', 'New Sudbury', 'McLean Playground, Sudbury', TTF, { where: 'on McLean Street' }),
+  sud('Ridgecrest', 'New Sudbury', 'Ridgecrest Playground, Sudbury', TTF, { where: 'on Roy Avenue' }),
+  sud('Rosemarie', 'New Sudbury', 'Rosemarie Playground, Sudbury', MWF, { where: 'on Montfort Street' }),
+  sud('Westmount', 'New Sudbury', 'Kipling Court, Sudbury', TTF, { rawQ: 'Westmount Park, Sudbury', where: 'off Kipling Court' }),
+  sud('Oja Sports Complex', 'Naughton', 'Phil Street, Naughton', MWF, { park: 'The Oja Sports Complex is not in OpenStreetMap by name; the city gives only Phil Street.', where: 'on Phil Street' }),
+  sud('V.L.A. Playground', 'Naughton', "O'Neil Street, Naughton", TTF, { park: 'The V.L.A. Playground is not in OpenStreetMap by name, and O’Neil Street does not geocode.', slug: 'vla-playground', where: 'on O’Neil Street' }),
+  sud('Russel Beaudry', 'Onaping', 'Juniper Avenue, Onaping', TTF, { park: 'The Russel Beaudry park is not in OpenStreetMap by name, and Juniper Avenue does not geocode.', where: 'on Juniper Avenue' }),
+  sud('Poupore East', 'Skead and area', 'Poupore Road, Greater Sudbury', MWF, { park: 'The city gives no street. Poupore East is not in OpenStreetMap; the nearest name match is Old Poupore Mine Road, which is not the rink.' }),
+  sud('Algonquin', 'the South End', 'Algonquin Road, Sudbury', MWF, { park: 'The city gives only Algonquin Road, a long road; no Algonquin playground is in OpenStreetMap.', where: 'on Algonquin Road' }),
+  sud('Lo-Ellen', 'the South End', 'Lo-Ellen Park Secondary School, Sudbury', MWF, { where: 'at Lo-Ellen Park Secondary School on Loach’s Road' }),
+  sud('Long Lake', 'the South End', 'Long Lake Public School, Sudbury', TTF, { park: 'No Long Lake playground or school is in OpenStreetMap by name; the city gives only Long Lake Road.', where: 'on Long Lake Road' }),
+  sud('McFarlane Lake', 'the South End', 'McFarlane Lake Playground, Sudbury', TTF, { park: 'The McFarlane Lake playground is not in OpenStreetMap by name; the city gives only Pioneer Road, a long road.', where: 'on Pioneer Road' }),
+  sud('Riverdale', 'the South End', 'Riverdale Playground, Sudbury', TTF, { park: 'The Riverdale playground is not in OpenStreetMap by name; the city gives only York Street.', where: 'on York Street' }),
+  sud('Robinson', 'the South End', 'Cranbrook Crescent, Sudbury', MWF, { rawQ: 'Robinson Playground, Sudbury', where: 'on Cranbrook Crescent' }),
+  sud('Carol Richard', 'Val Caron', 'Carol Richard Park, Val Caron', TTF, { where: 'on George Street' }),
+  sud('Sunnyside', 'Val Caron', 'Sunnyside Playground, Val Caron', TTF, { where: 'on Maple Street' }),
+  sud('Wahnapitae Community Centre', 'Wahnapitae', 'Wahnapitae Community Centre, Wahnapitae', TTF),
+  sud('Den-Lou Playground', 'Whitefish', 'Den-Lou Road, Whitefish', MWF, { park: 'Den-Lou Playground is not in OpenStreetMap by name, and Den-Lou Road does not geocode.', where: 'on Den-Lou Road' }),
+  sud('Penage Road Community Centre', 'Whitefish', 'Penage Road Community Centre, Whitefish', TTF, { park: 'The Penage Road community centre is not in OpenStreetMap by name, and the city gives no address.' }),
+  sud('Whitefish Playground', 'Whitefish', 'Paul Street, Whitefish', TTF, { park: 'Whitefish Playground is not in OpenStreetMap by name; the city gives only Paul Street.', where: 'on Paul Street' }),
+];
+
+// ---------------------------------------------------------------------------
+// Thunder Bay. The Arenas and Outdoor Skating page lists every site in four
+// panels: boarded and parks-supervised, boarded and community-supervised,
+// boarded and unsupervised, unboarded. It counts each site's "boarded" rinks
+// and "pond", the unboarded sheet beside them; a site with both is two records.
+// The page never says how the ice is made, so kind is 'unknown'. Rinks are
+// "typically open from mid-December through mid-March".
+const THUNDER_BAY = {
+  name: 'City of Thunder Bay — Arenas and Outdoor Skating',
+  url: 'https://www.thunderbay.ca/recreation/arenas-and-outdoor-skating/',
+  retrieved: '2026-11-26',
+};
+const TB_SEASON = 'Weather dependent; typically mid-December to mid-March, and rinks may close without notice.';
+const TB_SUPERVISION = {
+  parks: 'Supervised by city parks staff.',
+  community: 'Supervised by the community centre.',
+  none: 'Unsupervised.',
+};
+
+/** A site's boarded sheets, and its unboarded "pond" if it has one. */
+function tb(name, address, boarded, { pond, supervision = 'none', q, park } = {}) {
+  const base = {
+    city: 'Thunder Bay',
+    address,
+    q: q ?? `${address}, Thunder Bay, Ontario`,
+    source: THUNDER_BAY,
+    hours_note: TB_SEASON,
+    ...(park ? { _park: park } : {}),
+  };
+  const out = [];
+  if (boarded) {
+    out.push(
+      rink({
+        ...base,
+        slug: slugify(name),
+        name: `${name} Rink`,
+        sheets: boarded,
+        boards: 'full',
+        notes: `${boarded === 1 ? 'A boarded rink' : `${boarded} boarded rinks`}. ${TB_SUPERVISION[supervision]}${pond ? ' There is also an unboarded skating pond on the site.' : ''}`,
+      }),
+    );
+  }
+  if (pond) {
+    out.push(
+      rink({
+        ...base,
+        slug: `${slugify(name)}-pond`,
+        name: `${name} Skating Pond`,
+        boards: 'none',
+        notes: `The unboarded sheet the city calls a pond${boarded ? ', beside the boarded rink' : ''}. ${TB_SUPERVISION[supervision]}`,
+      }),
+    );
+  }
+  return out;
+}
+
+const THUNDER_BAY_RINKS = [
+  rink({
+    city: 'Thunder Bay',
+    slug: 'prince-arthurs-landing',
+    name: 'Prince Arthur’s Landing Ice Rink',
+    address: '2201 Sleeping Giant Parkway',
+    q: 'Marina Park, Thunder Bay',
+    source: THUNDER_BAY,
+    boards: 'none',
+    pickup: false,
+    stick_and_puck: false,
+    skate_rental: false,
+    phone: '807-684-2080',
+    season: { opens: '12-01', closes: '03-31' },
+    hours_note: 'Daily noon–9 pm, Dec. 1 to Mar. 31 pending seasonal temperatures.',
+    notes: 'Waterfront rink next to the Water Garden Pavilion. Free skating aids for beginners, first come first served; no skate rental or sharpening. No hockey sticks, pucks, toboggans or strollers on the ice; sledges welcome.',
+  }),
+  rink({
+    city: 'Thunder Bay',
+    slug: 'vickers-park-skating-trail',
+    name: 'Vickers Park Skating Trail',
+    q: 'Vickers Park, Thunder Bay, Ontario',
+    source: THUNDER_BAY,
+    boards: 'none',
+    _park: 'Vickers Park is not in OpenStreetMap by name, and the city gives no address.',
+    hours_note: TB_SEASON,
+    notes: 'An unsupervised 500 m (1,640 ft) skating loop near the front of the park.',
+  }),
+  ...tb('Brent Park', '173 Balsam St', 1, { pond: true, supervision: 'parks' }),
+  ...tb('Carrick Park', '88 Marlborough Rd', 2, { park: 'Carrick Park is not in OpenStreetMap by name, and 88 Marlborough Rd does not geocode.', supervision: 'parks' }),
+  ...tb('James Street Playfield', '609 James St', 2, { park: 'Not in OpenStreetMap by name, and 609 James St comes back as the whole street.', pond: true, supervision: 'parks' }),
+  ...tb('North End Community Centre', '954 Huron Ave', 2, { park: 'Not in OpenStreetMap by name, and 954 Huron Ave comes back as the whole street.', pond: true, supervision: 'parks' }),
+  ...tb('Tarbutt Park', '1115 Tarbutt St', 1, { park: 'Not in OpenStreetMap by name, and 1115 Tarbutt St comes back as the whole street.', pond: true, supervision: 'parks' }),
+  ...tb('Wayland Park', '117 Euclid Ave', 1, { park: 'Not in OpenStreetMap by name, and 117 Euclid Ave comes back as the whole street.', pond: true, supervision: 'parks' }),
+  ...tb('West End Park', '120 Clarkson Ave', 2, { park: 'West End Park is not in OpenStreetMap by name, and 120 Clarkson Ave does not geocode.', supervision: 'parks' }),
+  ...tb('West Thunder Community Centre', '915 Edward St', 2, { pond: true, supervision: 'parks' }),
+  ...tb('Castlegreen Community Centre', '213 Castlegreen Dr', 1, { park: 'Not in OpenStreetMap by name, and 213 Castlegreen Dr comes back as the whole street.', supervision: 'community' }),
+  ...tb('Oliver Road Community Centre', '563 Oliver Rd', 1, { supervision: 'community' }),
+  ...tb('North McIntyre Community Centre', '2051 Government Rd', 1, { pond: true, supervision: 'community' }),
+  ...tb('South Neebing Community Centre', '1841 Mountain Rd', 1, { supervision: 'community' }),
+  ...tb('Vickers Heights Community Centre', '1695 Broadway Ave', 1, { pond: true, supervision: 'community' }),
+  ...tb('West Arthur Community Centre', '1941 Arthur St W', 1, { supervision: 'community' }),
+  ...tb('County Park', '198 County Boulevard', 1),
+  ...tb('Dease Park', 'Vickers St N and Dease St', 1, { park: 'Dease Park is not in OpenStreetMap by name; the city gives only a corner.', q: 'Dease Park, Thunder Bay, Ontario' }),
+  ...tb('Frank Charry Park', '901 Pacific Ave', 1, { pond: true }),
+  ...tb('John Jumbo Community Centre', '330 Toivo St', 1, { park: 'Not in OpenStreetMap by name, and 330 Toivo St comes back as the whole street.' }),
+  ...tb('John Kusznier Park', '225 Fitzgerald Street', 1),
+  ...tb('Minnesota Park', '320 Minnesota Street', 1, { q: 'Minnesota Park, Thunder Bay', pond: true }),
+  ...tb('North Neebing Park', '2145 Rosslyn Rd', 1),
+  ...tb('Parkdale Park', 'Porcupine Blvd east of Caribou Cres', 1, { park: 'Parkdale Park is not in OpenStreetMap by name; the city gives only a stretch of Porcupine Blvd.', q: 'Parkdale Park, Thunder Bay, Ontario' }),
+  ...tb('River Terrace Park', '374 Riviera Dr', 1, { q: 'River Terrace Park, Thunder Bay' }),
+  ...tb('Stanley Park', '3255 Wilroy Ave', 1),
+  ...tb('Volunteer Pool', '180 Martha St', 1),
+  ...tb('Waddington Park', '425 Grenville Ave', 1, { q: 'Waddington Park, Thunder Bay', pond: true }),
+  ...tb('Friendship Gardens West Pond', 'Legion Track Drive', 0, { pond: true, q: 'Friendship Gardens, Thunder Bay, Ontario' }),
+  ...tb('Green Acres Park', '415 Leland Ave', 0, { pond: true }),
+  ...tb('Thornloe Park', 'Thornloe Drive at Laurentian Drive', 0, { pond: true, q: 'Thornloe Park, Thunder Bay, Ontario' }),
+];
+
+// ---------------------------------------------------------------------------
+// Sault Ste. Marie. The Outdoor Skating Rinks page (read 2026-11-26, still
+// "closed for the season") lists six city sites; the city's January 2025
+// opening notice adds the speed-skating club's times. Neither says how the
+// ice is made, what it costs, or which of the sites are the "boarded" ones.
+const SAULT = {
+  name: 'City of Sault Ste. Marie — Outdoor Skating Rinks',
+  url: 'https://saultstemarie.ca/play/arenas-rinks/outdoor-skating-rinks/',
+  retrieved: '2026-11-26',
+};
+const SAULT_NEWS = {
+  name: 'City of Sault Ste. Marie — City-operated rinks, skating oval, and trail are open for the season (Jan. 10, 2025)',
+  url: 'https://saultstemarie.ca/city-operated-rinks-skating-oval-and-trail-are-open-for-the-season/',
+  retrieved: '2026-11-26',
+};
+const SSM_COMMUNITY = 'Mon–Fri 3–10 pm, Sat–Sun 10 am–10 pm, weather permitting.';
+const ssm = (name, address) =>
+  rink({
+    city: 'Sault Ste. Marie',
+    name,
+    address,
+    source: SAULT,
+    sources: [SAULT, SAULT_NEWS],
+    hours_note: SSM_COMMUNITY,
+    notes: 'One of the city’s three community outdoor rinks.',
+  });
+
+const SAULT_RINKS = [
+  rink({
+    city: 'Sault Ste. Marie',
+    slug: 'downtown-plaza',
+    name: 'Downtown Plaza Rink',
+    address: '526 Bay Street',
+    source: SAULT,
+    sources: [SAULT, SAULT_NEWS],
+    restrooms: true,
+    hours_note: 'Mon–Fri noon–9 pm, Sat–Sun 10 am–9 pm.',
+    notes: 'Public washrooms open during skating hours. A cantina runs Saturday mornings and during Hounds viewing parties.',
+  }),
+  rink({
+    city: 'Sault Ste. Marie',
+    slug: 'art-jennings-oval',
+    name: 'Art Jennings Speed Skating Oval',
+    address: '260 Elizabeth Street',
+    source: SAULT,
+    _park: 'The oval is not in OpenStreetMap by name, and 260 Elizabeth Street comes back as the whole street.',
+    sources: [SAULT, SAULT_NEWS],
+    hours_note: 'Mon–Fri noon–10 pm, Sat–Sun 10 am–10 pm. In 2025 it was closed Tue and Thu 6–7 pm for the speed skating club.',
+    notes: 'An outdoor speed skating oval open to the public.',
+  }),
+  rink({
+    city: 'Sault Ste. Marie',
+    slug: 'clergue-park-skating-trail',
+    name: 'Clergue Park Skating Trail',
+    address: '10 East Street',
+    q: 'Clergue Park, Sault Ste. Marie',
+    source: SAULT,
+    sources: [SAULT, SAULT_NEWS],
+    hours_note: 'Mon–Fri noon–10 pm, Sat–Sun 10 am–10 pm.',
+    notes: 'A skating trail in Clergue Park on the waterfront.',
+  }),
+  ssm('Esposito Rink', '36 Queen Street West'),
+  ssm('Merrifield Rink', '331 Patrick Street'),
+  ssm('Anna McCrea Rink', '250 Mark Street'),
+];
+
+// ---------------------------------------------------------------------------
+// North Bay. The Outdoor Rinks page lists 11 rinks and the Lee Park trail with
+// a lights column for each. Staff begin flooding once there is a snow base and
+// about −10 °C, with volunteers helping: 'flooded'. Skating is free; the rinks
+// are unsupervised and have no change rooms or washrooms. No addresses, so the
+// queries ask for the park.
+const NORTH_BAY = {
+  name: 'City of North Bay — Outdoor Rinks',
+  url: 'https://northbay.ca/our-community/sports-recreation-facilities/outdoor-rinks/',
+  retrieved: '2026-11-26',
+};
+const nb = (name, park, extra = {}, why) =>
+  rink({
+    city: 'North Bay',
+    name,
+    q: `${park}, North Bay, Ontario`,
+    source: NORTH_BAY,
+    kind: 'flooded',
+    cost: 'free',
+    lights: true,
+    restrooms: false,
+    hours_note: 'Weather permitting; lights turn off automatically at 11 pm.',
+    notes: 'Unsupervised. Flooded by city staff with neighbourhood volunteers; skaters are asked to help shovel. No change rooms or washrooms.',
+    ...extra,
+    ...(why ? { _park: why } : {}),
+  });
+
+const NORTH_BAY_RINKS = [
+  nb('Circle Lake Playground Rink', 'Circle Lake Playground'),
+  nb('Graniteville Playground Rink', 'Graniteville Park'),
+  nb('Greenhill Playground Rink', 'Greenhill Park', {}, 'The park is not in OpenStreetMap by name, and the city page gives no address.'),
+  nb('Kinette Playground Rink', 'Kinette Playground', {}, 'The park is not in OpenStreetMap by name, and the city page gives no address.'),
+  nb('Caldwell-Ellam Park Rink', 'Caldwell-Ellam Park', {
+    slug: 'caldwell-ellam-park',
+    notes: 'Unsupervised. Flooded by city staff with neighbourhood volunteers. Teams can book ice here for CA$28.83 an hour plus HST through a facility permit request. No change rooms or washrooms.',
+  }, 'The park is not in OpenStreetMap by name, and the city page gives no address.'),
+  nb('West Ferris Lions Park Massey Rink', 'West Ferris Lions Park', { slug: 'west-ferris-lions-park-massey' }, 'The park is not in OpenStreetMap by name, and the city page gives no address.'),
+  nb('Police Playground Rink', 'Police Playground', {}, 'The park is not in OpenStreetMap by name, and the city page gives no address.'),
+  nb('Riverbend Kerr Park Rink', 'Kerr Park', {
+    slug: 'riverbend-kerr-park',
+    notes: 'Unsupervised. Flooded by city staff with neighbourhood volunteers. Teams can book ice here for CA$28.83 an hour plus HST through a facility permit request. No change rooms or washrooms.',
+  }, 'The park is not in OpenStreetMap by name, and the city page gives no address.'),
+  nb('Birchaven (Sage) Park Rink', 'Sage Park', { slug: 'birchaven-sage-park' }, 'The park is not in OpenStreetMap by name, and the city page gives no address.'),
+  nb('Veronica Park Rink', 'Veronica Park', {}, 'The park is not in OpenStreetMap by name, and the city page gives no address.'),
+  nb('Lee Park Pond Area', 'Lee Park', { slug: 'lee-park-pond-area', kind: 'unknown', notes: 'An unsupervised skating area at Lee Park, beside the skating trail. No change rooms or washrooms.' }),
+  nb('Lee Park Skating Trail', 'Lee Park', { slug: 'lee-park-skating-trail', kind: 'unknown', boards: 'none', notes: 'An unsupervised skating trail in Lee Park. No change rooms or washrooms.' }),
+];
+
+// ---------------------------------------------------------------------------
+// Timmins. The Outdoor Ice Rinks page names four rinks and the Hollinger Skate
+// Path and says little else: unsupervised unless marked, open dates set by the
+// weather. Nothing on how the ice is made, boards or price.
+const TIMMINS = {
+  name: 'City of Timmins — Outdoor Ice Rinks',
+  url: 'https://www.timmins.ca/our_services/recreation_services/outdoor_facilities/outdoor_ice_rinks',
+  retrieved: '2026-11-26',
+};
+const tim = (name, q, extra = {}) =>
+  rink({
+    city: 'Timmins',
+    name,
+    q: `${q}, Timmins, Ontario`,
+    source: TIMMINS,
+    hours_note: 'Open dates are set by the weather.',
+    notes: 'An unsupervised city outdoor rink.',
+    ...extra,
+  });
+
+const TIMMINS_RINKS = [
+  tim('Leo DelVillano Park Rink', 'DelVillano Park'),
+  tim('Mountjoy Arena Outdoor Rink', 'Mountjoy Arena'),
+  tim('Roy Nicholson Park Rink', 'Roy Nicholson Park', { _park: 'Roy Nicholson Park is not in OpenStreetMap by name, and the city gives no address.' }),
+  tim('Whitney Arena Outdoor Rink', 'Whitney Arena'),
+  tim('Hollinger Skate Path', 'Hollinger Park', {
+    boards: 'none',
+    lights: true,
+    notes: 'A lit, maintained skating loop through Hollinger Park.',
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Peterborough. The Outdoor Skating page (read 2026-11-26, still last season)
+// covers the Quaker Foods City Square rink and the 2025-26 neighbourhood rinks,
+// which volunteers "prepare, flood and maintain": 'flooded'. The City Square
+// rink is free per the city's Dec. 10, 2025 release; the page says nothing of
+// how its ice is made. The city does not maintain ice on the Lift Lock Canal.
+const PETERBOROUGH = {
+  name: 'City of Peterborough — Outdoor Skating',
+  url: 'https://www.peterborough.ca/recreation-culture-social-services/arenas-and-skating/outdoor-skating/',
+  retrieved: '2026-11-26',
+};
+const PETERBOROUGH_NEWS = {
+  name: 'City of Peterborough — Free Public Skating Returns to Quaker Foods City Square (Dec. 10, 2025)',
+  url: 'https://www.peterborough.ca/news/posts/free-public-skating-returns-to-quaker-foods-city-square/',
+  retrieved: '2026-11-26',
+};
+const ptbo = (park, address, q) =>
+  rink({
+    city: 'Peterborough',
+    name: `${park} Rink`,
+    address,
+    q: q ?? `${address.replace(/\.$/, '')}, Peterborough, Ontario`,
+    source: PETERBOROUGH,
+    kind: 'flooded',
+    maintainer: 'volunteer',
+    hours_note: '7 am to dusk (10 pm where lighting is approved), weather and ice permitting; start dates vary by volunteer.',
+    notes: 'A neighbourhood rink prepared, flooded and kept by volunteers under the city’s program, which has run since 1965. On the 2025-26 list.',
+  });
+
+const PETERBOROUGH_RINKS = [
+  rink({
+    city: 'Peterborough',
+    slug: 'quaker-foods-city-square',
+    name: 'Quaker Foods City Square Rink',
+    address: '215 Charlotte St.',
+    q: 'Quaker Foods City Square, Peterborough, Ontario',
+    source: PETERBOROUGH,
+    sources: [PETERBOROUGH, PETERBOROUGH_NEWS],
+    cost: 'free',
+    restrooms: true,
+    pickup: false,
+    stick_and_puck: false,
+    hours_note: 'Posted skating hours 10 am–10 pm daily on the rink rules; the Dec. 2025 release gave Mon–Fri 10 am–10 pm, Sat–Sun 10 am–7 pm. Weather dependent.',
+    notes: 'Downtown rink east of Aylmer Street between King and Charlotte. Portable washroom on site; heated washrooms at the Peterborough Public Library. No organized hockey, sticks or pucks. Opened Dec. 13, 2025 and closed Mar. 7, 2026 last season.',
+  }),
+  ptbo('Centennial Park', '14 Cartier Ct.'),
+  ptbo('Dixon Park', '120 Benson Ave.', 'Dixon Park, Peterborough, Ontario'),
+  ptbo('Fairbairn and Poplar Park', '890 Fairbairn St.'),
+  ptbo('Farmcrest Park', '2669 Farmcrest Ave.'),
+  ptbo('Golfview Heights Park', '921 Whitefield Dr.'),
+  ptbo('Mapleridge Park', '1929 Mapleridge Dr.'),
+  { ...ptbo('Nicholls Place', '799 Nicholls St.'), _park: 'Nicholls Place is not in OpenStreetMap as a park, and 799 Nicholls St. comes back as the whole street.' },
+  ptbo('Northland Park (Bathurst)', '1255 Bathurst St.'),
+  ptbo('Heritage Park', '560 Settlers Ridge'),
+  ptbo('Turner Park', '673 Chamberlain St.', 'Turner Park, Peterborough, Ontario'),
+  ptbo('Wedgewood Park', '1535 Fairmount Blvd.'),
+];
+
 // Known, sourced and not placed.
 const PARKED = [
   {
@@ -1216,6 +1675,11 @@ const PARKED = [
   },
 ];
 
+const NORTH = [...SUDBURY_RINKS, ...THUNDER_BAY_RINKS, ...SAULT_RINKS, ...NORTH_BAY_RINKS, ...TIMMINS_RINKS, ...PETERBOROUGH_RINKS];
+const toPending = ({ _park, id, name, address, city, kind, notes, sources }) => ({
+  id, name, ...(address ? { address } : {}), city, region: 'ON', country: 'CA', kind, blocked_on: _park, notes, sources,
+});
+
 export const region = {
   file: 'ca-on',
   region: 'ON',
@@ -1223,6 +1687,7 @@ export const region = {
   timezone: 'America/Toronto',
   records: [...TORONTO_RINKS, ...OTTAWA_RINKS, ...MISSISSAUGA_RINKS, ...BRAMPTON_RINKS, ...HAMILTON_RINKS, ...LONDON_RINKS,
     ...MARKHAM_RINKS, ...VAUGHAN_RINKS, ...KITCHENER_RINKS, ...WATERLOO_RINKS, ...CAMBRIDGE_RINKS, ...GUELPH_RINKS,
-    ...WINDSOR_RINKS, ...OAKVILLE_RINKS, ...BURLINGTON_RINKS, ...RICHMOND_HILL_RINKS, ...BARRIE_RINKS, ...KINGSTON_RINKS],
-  pending: PARKED,
+    ...WINDSOR_RINKS, ...OAKVILLE_RINKS, ...BURLINGTON_RINKS, ...RICHMOND_HILL_RINKS, ...BARRIE_RINKS, ...KINGSTON_RINKS,
+    ...NORTH.filter((r) => !r._park)],
+  pending: [...PARKED, ...NORTH.filter((r) => r._park).map(toPending)],
 };

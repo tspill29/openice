@@ -4592,6 +4592,432 @@
       ]
     },
     {
+      "id": "ca-on-greater-sudbury-algonquin",
+      "name": "Algonquin Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The city gives only Algonquin Road, a long road; no Algonquin playground is in OpenStreetMap.",
+      "notes": "A neighbourhood rink in the South End, on Algonquin Road, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-black-lake-playground",
+      "name": "Black Lake Playground Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "Black Lake Playground is not in OpenStreetMap by name; the city gives only Glen Avenue.",
+      "notes": "A neighbourhood rink in Lively, on Glen Avenue, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-capreol",
+      "name": "Capreol Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The rink is by the ball field off Meehan Street, which is not in OpenStreetMap by name; the Capreol Arena is a different spot on Coulson Street.",
+      "notes": "A neighbourhood rink in Capreol, by the ball field off Meehan Street, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-central-lane",
+      "name": "Central Lane Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The city gives only Central Lane; no park by that name is in OpenStreetMap, and a street midpoint is not a rink.",
+      "notes": "A neighbourhood rink in Garson, on Central Lane, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-claude-charbonneau",
+      "name": "Claude Charbonneau Outdoor Rink",
+      "address": "600 Percy St.",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "600 Percy Street does not geocode, and the playground is not in OpenStreetMap by name.",
+      "notes": "A neighbourhood rink in the Flour Mill, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-club-road",
+      "name": "Club Road Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The city gives only Club Road; no park by that name is in OpenStreetMap, and a road midpoint is not a rink.",
+      "notes": "A neighbourhood rink in Beaver Lake, on Club Road, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-den-lou-playground",
+      "name": "Den-Lou Playground Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "Den-Lou Playground is not in OpenStreetMap by name, and Den-Lou Road does not geocode.",
+      "notes": "A neighbourhood rink in Whitefish, on Den-Lou Road, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-falconbridge",
+      "name": "Falconbridge Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The Falconbridge community centre is not in OpenStreetMap by name, and the city gives only Edison Street.",
+      "notes": "A neighbourhood rink in Falconbridge, behind the community centre off Edison Street, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-kinsmen-sports-complex",
+      "name": "Kinsmen Sports Complex Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The Kinsmen Sports Complex is not in OpenStreetMap by name; the only hit is the whole of Mikkola Road.",
+      "notes": "A neighbourhood rink in Lively, on Mikkola Road, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-levack",
+      "name": "Levack Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The city gives only First Avenue S.; no Levack rink or playground is in OpenStreetMap, and a street midpoint is not a rink.",
+      "notes": "A neighbourhood rink in Levack, on First Avenue S., flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-lionel-e-lalonde-centre",
+      "name": "Lionel E. Lalonde Centre Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The Lionel E. Lalonde Centre is not in OpenStreetMap by name, and the city gives no address.",
+      "notes": "A neighbourhood rink in Azilda, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-long-lake",
+      "name": "Long Lake Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "No Long Lake playground or school is in OpenStreetMap by name; the city gives only Long Lake Road.",
+      "notes": "A neighbourhood rink in the South End, on Long Lake Road, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-mcfarlane-lake",
+      "name": "McFarlane Lake Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The McFarlane Lake playground is not in OpenStreetMap by name; the city gives only Pioneer Road, a long road.",
+      "notes": "A neighbourhood rink in the South End, on Pioneer Road, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-oja-sports-complex",
+      "name": "Oja Sports Complex Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The Oja Sports Complex is not in OpenStreetMap by name; the city gives only Phil Street.",
+      "notes": "A neighbourhood rink in Naughton, on Phil Street, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-old-skead-road-cc",
+      "name": "Old Skead Road Community Centre Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The Old Skead Road community centre is not in OpenStreetMap by name and the city gives only Gordon Street. A Gordon Street Playground is mapped in Garson, but nothing ties it to this rink.",
+      "notes": "A neighbourhood rink in Garson, on Gordon Street, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-penage-road-community-centre",
+      "name": "Penage Road Community Centre Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The Penage Road community centre is not in OpenStreetMap by name, and the city gives no address.",
+      "notes": "A neighbourhood rink in Whitefish, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-poupore-east",
+      "name": "Poupore East Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The city gives no street. Poupore East is not in OpenStreetMap; the nearest name match is Old Poupore Mine Road, which is not the rink.",
+      "notes": "A neighbourhood rink in Skead and area, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-riverdale",
+      "name": "Riverdale Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The Riverdale playground is not in OpenStreetMap by name; the city gives only York Street.",
+      "notes": "A neighbourhood rink in the South End, on York Street, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-russel-beaudry",
+      "name": "Russel Beaudry Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The Russel Beaudry park is not in OpenStreetMap by name, and Juniper Avenue does not geocode.",
+      "notes": "A neighbourhood rink in Onaping, on Juniper Avenue, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-ryan-heights",
+      "name": "Ryan Heights Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The city gives only the street Ryan Heights; no park is mapped there, and a street midpoint is not a rink.",
+      "notes": "A neighbourhood rink in the Flour Mill, on Ryan Heights, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-sixth-avenue",
+      "name": "Sixth Avenue Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The city gives only Sixth Avenue; no rink or playground there is in OpenStreetMap, and a street midpoint is not a rink.",
+      "notes": "A neighbourhood rink in Lively, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-theresa",
+      "name": "Theresa Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "No Theresa playground or park is in OpenStreetMap, and the city gives no street.",
+      "notes": "A neighbourhood rink in Hanmer, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-valley-east-kin-park",
+      "name": "Valley East Kin Park Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "Valley East Kin Park is not in OpenStreetMap by name; the city gives only Langdon Street.",
+      "notes": "A neighbourhood rink in Blezard Valley, on Langdon Street, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-vla-playground",
+      "name": "V.L.A. Playground Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The V.L.A. Playground is not in OpenStreetMap by name, and O’Neil Street does not geocode.",
+      "notes": "A neighbourhood rink in Naughton, on O’Neil Street, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-greater-sudbury-whitefish-playground",
+      "name": "Whitefish Playground Outdoor Rink",
+      "city": "Greater Sudbury",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "Whitefish Playground is not in OpenStreetMap by name; the city gives only Paul Street.",
+      "notes": "A neighbourhood rink in Whitefish, on Paul Street, flooded and kept by volunteers on a natural (unrefrigerated) base. Opens once there is about 2 in (5 cm) of ice, usually late December, and lasts to early or mid March.",
+      "sources": [
+        {
+          "name": "City of Greater Sudbury — Neighbourhood Rinks",
+          "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/neighbourhood-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
       "id": "ca-on-hamilton-freelton",
       "name": "Freelton Community Park Rink",
       "city": "Hamilton",
@@ -4692,6 +5118,142 @@
       "blocked_on": "Geocoder returned nothing for \"Max Becker Commons, Kitchener, Ontario\"."
     },
     {
+      "id": "ca-on-north-bay-birchaven-sage-park",
+      "name": "Birchaven (Sage) Park Rink",
+      "city": "North Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The park is not in OpenStreetMap by name, and the city page gives no address.",
+      "notes": "Unsupervised. Flooded by city staff with neighbourhood volunteers; skaters are asked to help shovel. No change rooms or washrooms.",
+      "sources": [
+        {
+          "name": "City of North Bay — Outdoor Rinks",
+          "url": "https://northbay.ca/our-community/sports-recreation-facilities/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-north-bay-caldwell-ellam-park",
+      "name": "Caldwell-Ellam Park Rink",
+      "city": "North Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The park is not in OpenStreetMap by name, and the city page gives no address.",
+      "notes": "Unsupervised. Flooded by city staff with neighbourhood volunteers. Teams can book ice here for CA$28.83 an hour plus HST through a facility permit request. No change rooms or washrooms.",
+      "sources": [
+        {
+          "name": "City of North Bay — Outdoor Rinks",
+          "url": "https://northbay.ca/our-community/sports-recreation-facilities/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-north-bay-greenhill-playground-rink",
+      "name": "Greenhill Playground Rink",
+      "city": "North Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The park is not in OpenStreetMap by name, and the city page gives no address.",
+      "notes": "Unsupervised. Flooded by city staff with neighbourhood volunteers; skaters are asked to help shovel. No change rooms or washrooms.",
+      "sources": [
+        {
+          "name": "City of North Bay — Outdoor Rinks",
+          "url": "https://northbay.ca/our-community/sports-recreation-facilities/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-north-bay-kinette-playground-rink",
+      "name": "Kinette Playground Rink",
+      "city": "North Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The park is not in OpenStreetMap by name, and the city page gives no address.",
+      "notes": "Unsupervised. Flooded by city staff with neighbourhood volunteers; skaters are asked to help shovel. No change rooms or washrooms.",
+      "sources": [
+        {
+          "name": "City of North Bay — Outdoor Rinks",
+          "url": "https://northbay.ca/our-community/sports-recreation-facilities/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-north-bay-police-playground-rink",
+      "name": "Police Playground Rink",
+      "city": "North Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The park is not in OpenStreetMap by name, and the city page gives no address.",
+      "notes": "Unsupervised. Flooded by city staff with neighbourhood volunteers; skaters are asked to help shovel. No change rooms or washrooms.",
+      "sources": [
+        {
+          "name": "City of North Bay — Outdoor Rinks",
+          "url": "https://northbay.ca/our-community/sports-recreation-facilities/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-north-bay-riverbend-kerr-park",
+      "name": "Riverbend Kerr Park Rink",
+      "city": "North Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The park is not in OpenStreetMap by name, and the city page gives no address.",
+      "notes": "Unsupervised. Flooded by city staff with neighbourhood volunteers. Teams can book ice here for CA$28.83 an hour plus HST through a facility permit request. No change rooms or washrooms.",
+      "sources": [
+        {
+          "name": "City of North Bay — Outdoor Rinks",
+          "url": "https://northbay.ca/our-community/sports-recreation-facilities/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-north-bay-veronica-park-rink",
+      "name": "Veronica Park Rink",
+      "city": "North Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The park is not in OpenStreetMap by name, and the city page gives no address.",
+      "notes": "Unsupervised. Flooded by city staff with neighbourhood volunteers; skaters are asked to help shovel. No change rooms or washrooms.",
+      "sources": [
+        {
+          "name": "City of North Bay — Outdoor Rinks",
+          "url": "https://northbay.ca/our-community/sports-recreation-facilities/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-north-bay-west-ferris-lions-park-massey",
+      "name": "West Ferris Lions Park Massey Rink",
+      "city": "North Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "The park is not in OpenStreetMap by name, and the city page gives no address.",
+      "notes": "Unsupervised. Flooded by city staff with neighbourhood volunteers; skaters are asked to help shovel. No change rooms or washrooms.",
+      "sources": [
+        {
+          "name": "City of North Bay — Outdoor Rinks",
+          "url": "https://northbay.ca/our-community/sports-recreation-facilities/outdoor-rinks/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
       "id": "ca-on-oakville-george-savage-park",
       "name": "George Savage Park Rink",
       "address": "3200 George Savage Avenue",
@@ -4738,6 +5300,333 @@
       "hours_note": "Mid-December to March, weather permitting. Snow clearing starts within 24 hours after a snowfall; stay off on mild days.",
       "notes": "Unrefrigerated neighbourhood rink maintained by the town. CSA hockey helmets strongly recommended.",
       "blocked_on": "Geocoder returned nothing for \"Old Abbey Lane Park, Oakville, Ontario\"."
+    },
+    {
+      "id": "ca-on-peterborough-nicholls-place-rink",
+      "name": "Nicholls Place Rink",
+      "address": "799 Nicholls St.",
+      "city": "Peterborough",
+      "region": "ON",
+      "country": "CA",
+      "kind": "flooded",
+      "blocked_on": "Nicholls Place is not in OpenStreetMap as a park, and 799 Nicholls St. comes back as the whole street.",
+      "notes": "A neighbourhood rink prepared, flooded and kept by volunteers under the city’s program, which has run since 1965. On the 2025-26 list.",
+      "sources": [
+        {
+          "name": "City of Peterborough — Outdoor Skating",
+          "url": "https://www.peterborough.ca/recreation-culture-social-services/arenas-and-skating/outdoor-skating/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-sault-ste-marie-art-jennings-oval",
+      "name": "Art Jennings Speed Skating Oval",
+      "address": "260 Elizabeth Street",
+      "city": "Sault Ste. Marie",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "The oval is not in OpenStreetMap by name, and 260 Elizabeth Street comes back as the whole street.",
+      "notes": "An outdoor speed skating oval open to the public.",
+      "sources": [
+        {
+          "name": "City of Sault Ste. Marie — Outdoor Skating Rinks",
+          "url": "https://saultstemarie.ca/play/arenas-rinks/outdoor-skating-rinks/",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "City of Sault Ste. Marie — City-operated rinks, skating oval, and trail are open for the season (Jan. 10, 2025)",
+          "url": "https://saultstemarie.ca/city-operated-rinks-skating-oval-and-trail-are-open-for-the-season/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-thunder-bay-carrick-park",
+      "name": "Carrick Park Rink",
+      "address": "88 Marlborough Rd",
+      "city": "Thunder Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Carrick Park is not in OpenStreetMap by name, and 88 Marlborough Rd does not geocode.",
+      "notes": "2 boarded rinks. Supervised by city parks staff.",
+      "sources": [
+        {
+          "name": "City of Thunder Bay — Arenas and Outdoor Skating",
+          "url": "https://www.thunderbay.ca/recreation/arenas-and-outdoor-skating/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-thunder-bay-castlegreen-community-centre",
+      "name": "Castlegreen Community Centre Rink",
+      "address": "213 Castlegreen Dr",
+      "city": "Thunder Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Not in OpenStreetMap by name, and 213 Castlegreen Dr comes back as the whole street.",
+      "notes": "A boarded rink. Supervised by the community centre.",
+      "sources": [
+        {
+          "name": "City of Thunder Bay — Arenas and Outdoor Skating",
+          "url": "https://www.thunderbay.ca/recreation/arenas-and-outdoor-skating/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-thunder-bay-dease-park",
+      "name": "Dease Park Rink",
+      "address": "Vickers St N and Dease St",
+      "city": "Thunder Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Dease Park is not in OpenStreetMap by name; the city gives only a corner.",
+      "notes": "A boarded rink. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of Thunder Bay — Arenas and Outdoor Skating",
+          "url": "https://www.thunderbay.ca/recreation/arenas-and-outdoor-skating/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-thunder-bay-james-street-playfield",
+      "name": "James Street Playfield Rink",
+      "address": "609 James St",
+      "city": "Thunder Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Not in OpenStreetMap by name, and 609 James St comes back as the whole street.",
+      "notes": "2 boarded rinks. Supervised by city parks staff. There is also an unboarded skating pond on the site.",
+      "sources": [
+        {
+          "name": "City of Thunder Bay — Arenas and Outdoor Skating",
+          "url": "https://www.thunderbay.ca/recreation/arenas-and-outdoor-skating/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-thunder-bay-james-street-playfield-pond",
+      "name": "James Street Playfield Skating Pond",
+      "address": "609 James St",
+      "city": "Thunder Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Not in OpenStreetMap by name, and 609 James St comes back as the whole street.",
+      "notes": "The unboarded sheet the city calls a pond, beside the boarded rink. Supervised by city parks staff.",
+      "sources": [
+        {
+          "name": "City of Thunder Bay — Arenas and Outdoor Skating",
+          "url": "https://www.thunderbay.ca/recreation/arenas-and-outdoor-skating/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-thunder-bay-john-jumbo-community-centre",
+      "name": "John Jumbo Community Centre Rink",
+      "address": "330 Toivo St",
+      "city": "Thunder Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Not in OpenStreetMap by name, and 330 Toivo St comes back as the whole street.",
+      "notes": "A boarded rink. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of Thunder Bay — Arenas and Outdoor Skating",
+          "url": "https://www.thunderbay.ca/recreation/arenas-and-outdoor-skating/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-thunder-bay-north-end-community-centre",
+      "name": "North End Community Centre Rink",
+      "address": "954 Huron Ave",
+      "city": "Thunder Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Not in OpenStreetMap by name, and 954 Huron Ave comes back as the whole street.",
+      "notes": "2 boarded rinks. Supervised by city parks staff. There is also an unboarded skating pond on the site.",
+      "sources": [
+        {
+          "name": "City of Thunder Bay — Arenas and Outdoor Skating",
+          "url": "https://www.thunderbay.ca/recreation/arenas-and-outdoor-skating/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-thunder-bay-north-end-community-centre-pond",
+      "name": "North End Community Centre Skating Pond",
+      "address": "954 Huron Ave",
+      "city": "Thunder Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Not in OpenStreetMap by name, and 954 Huron Ave comes back as the whole street.",
+      "notes": "The unboarded sheet the city calls a pond, beside the boarded rink. Supervised by city parks staff.",
+      "sources": [
+        {
+          "name": "City of Thunder Bay — Arenas and Outdoor Skating",
+          "url": "https://www.thunderbay.ca/recreation/arenas-and-outdoor-skating/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-thunder-bay-parkdale-park",
+      "name": "Parkdale Park Rink",
+      "address": "Porcupine Blvd east of Caribou Cres",
+      "city": "Thunder Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Parkdale Park is not in OpenStreetMap by name; the city gives only a stretch of Porcupine Blvd.",
+      "notes": "A boarded rink. Unsupervised.",
+      "sources": [
+        {
+          "name": "City of Thunder Bay — Arenas and Outdoor Skating",
+          "url": "https://www.thunderbay.ca/recreation/arenas-and-outdoor-skating/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-thunder-bay-tarbutt-park",
+      "name": "Tarbutt Park Rink",
+      "address": "1115 Tarbutt St",
+      "city": "Thunder Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Not in OpenStreetMap by name, and 1115 Tarbutt St comes back as the whole street.",
+      "notes": "A boarded rink. Supervised by city parks staff. There is also an unboarded skating pond on the site.",
+      "sources": [
+        {
+          "name": "City of Thunder Bay — Arenas and Outdoor Skating",
+          "url": "https://www.thunderbay.ca/recreation/arenas-and-outdoor-skating/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-thunder-bay-tarbutt-park-pond",
+      "name": "Tarbutt Park Skating Pond",
+      "address": "1115 Tarbutt St",
+      "city": "Thunder Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Not in OpenStreetMap by name, and 1115 Tarbutt St comes back as the whole street.",
+      "notes": "The unboarded sheet the city calls a pond, beside the boarded rink. Supervised by city parks staff.",
+      "sources": [
+        {
+          "name": "City of Thunder Bay — Arenas and Outdoor Skating",
+          "url": "https://www.thunderbay.ca/recreation/arenas-and-outdoor-skating/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-thunder-bay-vickers-park-skating-trail",
+      "name": "Vickers Park Skating Trail",
+      "city": "Thunder Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Vickers Park is not in OpenStreetMap by name, and the city gives no address.",
+      "notes": "An unsupervised 500 m (1,640 ft) skating loop near the front of the park.",
+      "sources": [
+        {
+          "name": "City of Thunder Bay — Arenas and Outdoor Skating",
+          "url": "https://www.thunderbay.ca/recreation/arenas-and-outdoor-skating/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-thunder-bay-wayland-park",
+      "name": "Wayland Park Rink",
+      "address": "117 Euclid Ave",
+      "city": "Thunder Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Not in OpenStreetMap by name, and 117 Euclid Ave comes back as the whole street.",
+      "notes": "A boarded rink. Supervised by city parks staff. There is also an unboarded skating pond on the site.",
+      "sources": [
+        {
+          "name": "City of Thunder Bay — Arenas and Outdoor Skating",
+          "url": "https://www.thunderbay.ca/recreation/arenas-and-outdoor-skating/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-thunder-bay-wayland-park-pond",
+      "name": "Wayland Park Skating Pond",
+      "address": "117 Euclid Ave",
+      "city": "Thunder Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Not in OpenStreetMap by name, and 117 Euclid Ave comes back as the whole street.",
+      "notes": "The unboarded sheet the city calls a pond, beside the boarded rink. Supervised by city parks staff.",
+      "sources": [
+        {
+          "name": "City of Thunder Bay — Arenas and Outdoor Skating",
+          "url": "https://www.thunderbay.ca/recreation/arenas-and-outdoor-skating/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-thunder-bay-west-end-park",
+      "name": "West End Park Rink",
+      "address": "120 Clarkson Ave",
+      "city": "Thunder Bay",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "West End Park is not in OpenStreetMap by name, and 120 Clarkson Ave does not geocode.",
+      "notes": "2 boarded rinks. Supervised by city parks staff.",
+      "sources": [
+        {
+          "name": "City of Thunder Bay — Arenas and Outdoor Skating",
+          "url": "https://www.thunderbay.ca/recreation/arenas-and-outdoor-skating/",
+          "retrieved": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "ca-on-timmins-roy-nicholson-park-rink",
+      "name": "Roy Nicholson Park Rink",
+      "city": "Timmins",
+      "region": "ON",
+      "country": "CA",
+      "kind": "unknown",
+      "blocked_on": "Roy Nicholson Park is not in OpenStreetMap by name, and the city gives no address.",
+      "notes": "An unsupervised city outdoor rink.",
+      "sources": [
+        {
+          "name": "City of Timmins — Outdoor Ice Rinks",
+          "url": "https://www.timmins.ca/our_services/recreation_services/outdoor_facilities/outdoor_ice_rinks",
+          "retrieved": "2026-11-26"
+        }
+      ]
     },
     {
       "id": "ca-on-vaughan-cortellucci-square-skating-trail",

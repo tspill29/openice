@@ -2,10 +2,10 @@
   "summary": {
     "places": 567,
     "done": 204,
-    "partial": 202,
+    "partial": 208,
     "closed": 123,
-    "todo": 38,
-    "rinks": 1509
+    "todo": 32,
+    "rinks": 1593
   },
   "targets": [
     {
@@ -3292,49 +3292,49 @@
       "key": "ON/Greater Sudbury",
       "region": "ON",
       "place": "Greater Sudbury",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 33,
+      "status": "partial",
+      "note": "The Queen’s Athletic Skating Oval, the Ramsey Lake Skating Path and 31 of the 56 neighbourhood rinks on greatersudbury.ca Neighbourhood Rinks are in (read 2026-11-26, still showing last season closed). The other 25 are parked in data/rinks/_pending.json: the city gives most of them only a street name, and their parks are not in OpenStreetMap by name. A street midpoint is not a rink, so each needs a park name OSM knows or a civic address. The page gives no price and does not say which rinks have boards."
     },
     {
       "key": "ON/Thunder Bay",
       "region": "ON",
       "place": "Thunder Bay",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 27,
+      "status": "partial",
+      "note": "Prince Arthur’s Landing and 19 of the 30 other sites on thunderbay.ca Arenas and Outdoor Skating are in (read 2026-11-26), as 27 records: a site with boarded rinks and an unboarded \"pond\" is two. Parked in data/rinks/_pending.json, 15 records: Vickers Park trail, Carrick, James St Playfield, North End CC, Tarbutt, Wayland, West End, Castlegreen CC, John Jumbo CC, Dease and Parkdale. Their parks are not in OpenStreetMap by name and the addresses come back as whole streets or not at all. The page never says how the ice is made or what it costs."
     },
     {
       "key": "ON/Sault Ste. Marie",
       "region": "ON",
       "place": "Sault Ste. Marie",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 5,
+      "status": "partial",
+      "note": "Five of the six sites on saultstemarie.ca Outdoor Skating Rinks are in (read 2026-11-26, still last season closed). The Art Jennings Speed Skating Oval (260 Elizabeth St.) is parked in data/rinks/_pending.json: not in OpenStreetMap by name, and the address comes back as the whole street. The city calls some of its sites \"boarded\" but does not say which; no page gives a price or how the ice is made."
     },
     {
       "key": "ON/North Bay",
       "region": "ON",
       "place": "North Bay",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 4,
+      "status": "partial",
+      "note": "Four of the 12 sites on northbay.ca Outdoor Rinks are in (Circle Lake, Graniteville, and the Lee Park pond area and trail; read 2026-11-26). The other eight rinks (Greenhill, Kinette, Caldwell-Ellam, West Ferris Lions/Massey, Police, Riverbend/Kerr, Birchaven/Sage, Veronica) are parked in data/rinks/_pending.json: the page gives no addresses and none of the parks is in OpenStreetMap by name. A civic address for each would finish the city."
     },
     {
       "key": "ON/Timmins",
       "region": "ON",
       "place": "Timmins",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 4,
+      "status": "partial",
+      "note": "Four of the five sites on timmins.ca Outdoor Ice Rinks are in (read 2026-11-26). Roy Nicholson Park is parked in data/rinks/_pending.json: not in OpenStreetMap by name and no address given. The page says nothing about how the ice is made, boards, price or hours beyond \"open dates are determined by weather\"."
     },
     {
       "key": "ON/Peterborough",
       "region": "ON",
       "place": "Peterborough",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 11,
+      "status": "partial",
+      "note": "Quaker Foods City Square and 10 of the 11 neighbourhood rinks on peterborough.ca Outdoor Skating are in (read 2026-11-26). The neighbourhood list is the 2025-26 one; refresh it when the 2026-27 list is posted. Nicholls Place (799 Nicholls St.) is parked in data/rinks/_pending.json: the address comes back as the whole street. The city does not maintain ice on the Lift Lock Canal. No page says which rinks have boards."
     },
     {
       "key": "ON/Oshawa",
