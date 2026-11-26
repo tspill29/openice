@@ -498,6 +498,307 @@ const LONDON_RINKS = [
   hood('Westmount Lions Park', '784 Viscount Rd', 'Westmount Lions Park, London, Ontario'),
 ];
 
+// ---------------------------------------------------------------------------
+// Markham, Vaughan, Kitchener, Waterloo, Cambridge, Guelph — read 2026-11-25.
+// Only Markham's Civic Centre rink says it is refrigerated. Cambridge and
+// Waterloo say their park rinks are natural ice flooded by volunteers. The
+// others never say how the ice is made, so `kind` is 'unknown'. No page here
+// says which rinks have boards.
+const READ_2 = '2026-11-25';
+
+const MARKHAM = {
+  name: 'City of Markham — Public Skating, Lessons & Hockey',
+  url: 'https://www.markham.ca/sports-recreation-fitness/sports-recreation-programs/public-skating-lessons-hockey',
+  retrieved: READ_2,
+};
+const VAUGHAN = {
+  name: 'City of Vaughan — Outdoor Rinks',
+  url: 'https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks',
+  retrieved: READ_2,
+};
+const KITCHENER = {
+  name: 'City of Kitchener — Outdoor skating rinks',
+  url: 'https://www.kitchener.ca/outdoorrinks',
+  retrieved: READ_2,
+};
+const KITCHENER_SKATING = {
+  name: 'City of Kitchener — Skating',
+  url: 'https://www.kitchener.ca/skating',
+  retrieved: READ_2,
+};
+const WATERLOO = {
+  name: 'City of Waterloo — Find an outdoor skating rink',
+  url: 'https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/',
+  retrieved: READ_2,
+};
+const CAMBRIDGE = {
+  name: 'City of Cambridge — Facilities and Sports Fields (Outdoor Rinks)',
+  url: 'https://www.cambridge.ca/recreation-culture-sport/sports/facilities-and-sports-fields/',
+  retrieved: READ_2,
+};
+const GUELPH = {
+  name: 'City of Guelph — Outdoor Community Ice Rinks',
+  url: 'https://guelph.ca/living/recreation/outdoor-community-ice-rinks/',
+  retrieved: READ_2,
+};
+
+const parkQ = (park, city) => `${park}, ${city}, Ontario`;
+
+// Markham. The Civic Centre rink is staffed and chilled; the five park rinks
+// post alternating pick-up hockey and recreational skating hours.
+const mkPark = (park, { dusk } = {}) =>
+  rink({
+    city: 'Markham',
+    name: `${park} Outdoor Rink`,
+    slug: slugify(park),
+    q: parkQ(park, 'Markham'),
+    source: MARKHAM,
+    pickup: true,
+    hours_note: dusk
+      ? 'Pick-up hockey sunrise–10 am and noon–2 pm; recreational skating 10 am–noon and 2 pm to dusk, when the rink closes.'
+      : 'Pick-up hockey sunrise–10 am, 1–3 pm and 7–10 pm; recreational skating 10 am–1 pm and 3–7 pm.',
+    notes: 'One of five city outdoor rinks in parks.',
+  });
+
+const MARKHAM_RINKS = [
+  rink({
+    city: 'Markham',
+    slug: 'civic-centre',
+    name: 'Markham Civic Centre Outdoor Ice Rink',
+    address: '101 Town Centre Boulevard',
+    q: 'Markham Civic Centre, Markham, Ontario',
+    source: MARKHAM,
+    kind: 'refrigerated',
+    cost: 'free',
+    restrooms: true,
+    skate_rental: true,
+    pickup: false,
+    hours_note: '2026-27 season Nov 30, 2026 to Mar 14, 2027, weather permitting. Daily 10 am–10 pm, Wednesdays from noon. Skate rental Thu–Fri 5–10 pm, weekends 10 am–10 pm, from Dec 4.',
+    notes: 'Artificial refrigeration under a concrete pad, resurfaced through the day. No hockey sticks, pucks or figure skating. Enter round the north-east side of the building, not through it. Changerooms and washrooms.',
+  }),
+  mkPark('Victoria Square Park'),
+  mkPark('Markham Museum', { dusk: true }),
+  mkPark('Milne Dam', { dusk: true }),
+  mkPark('Milliken Mills Park'),
+  mkPark('Huntington Park'),
+];
+
+// Vaughan. Free; unsupervised ice allows sticks and pucks (no raised pucks, no
+// slap shots); supervised hours do not.
+const VA_HOURS = 'December to March, weather permitting. Open daily until 11 pm, with a weekly two-hour maintenance closure.';
+const va = (name, { q, address, trail, hours, notes, ...rest }) =>
+  rink({
+    city: 'Vaughan',
+    name,
+    address,
+    q: q ?? parkQ(name.replace(/ (Outdoor Rink|Skating Trail)$/, ''), 'Vaughan'),
+    source: VAUGHAN,
+    cost: 'free',
+    ...(trail ? { boards: 'none' } : { pickup: true }),
+    hours_note: hours ?? VA_HOURS,
+    notes: [
+      trail
+        ? 'A skating trail rather than a rink.'
+        : 'Shinny allowed on unsupervised ice; no sticks, pucks or nets during supervised skating or lessons. Staff check the ice through the day and close it when unsafe.',
+      notes,
+    ].filter(Boolean).join(' '),
+    ...rest,
+  });
+
+const VAUGHAN_RINKS = [
+  va('Carrville Community Centre Skating Trail', { address: '655 Thomas Cook Ave.', q: 'Carrville Community Centre, Vaughan, Ontario', trail: true }),
+  va('Chancellor Community Centre Outdoor Rink', {}),
+  va('Dufferin Clark Community Centre Outdoor Rink', {}),
+  va('Father E. Bulfon Community Centre Outdoor Rink', { hours: 'December to March, weather permitting. Open daily until 10:30 pm, with a weekly two-hour maintenance closure.' }),
+  va('Garnet A. Williams Community Centre Outdoor Rink', {}),
+  va('Vellore Village Community Centre Outdoor Rink', {}),
+  va('The Sports Village Skating Trail', { q: 'The Sports Village, Vaughan, Ontario', trail: true }),
+  va('Cortellucci Square Skating Trail', { address: '300 Maplecrete Rd.', q: 'Cortellucci Vaughan City Square, Vaughan, Ontario', trail: true }),
+  va('Secord Park Outdoor Rink', { address: '65 Secord Ave.', q: 'Secord Park, Vaughan, Ontario', notes: 'Near Highway 27 and Major Mackenzie Drive. The city lists it with its rinks and trails without saying which it is.' }),
+];
+
+// Kitchener. Neighbourhood rinks are run by volunteers with city staff,
+// open 9 am–10 pm from December to March as weather allows. Three new
+// locations for 2026-27 (Eden Oak, Greengable, Tremaine) were still looking
+// for volunteers and are not added.
+const ki = (name, address, q) =>
+  rink({
+    city: 'Kitchener',
+    name: `${name} Rink`,
+    slug: slugify(name),
+    address,
+    q: q ?? parkQ(name.replace(/ \(.*\)$/, ''), 'Kitchener'),
+    source: KITCHENER,
+    maintainer: 'volunteer',
+    hours_note: '9 am–10 pm, December to March, weather permitting.',
+    notes: 'A neighbourhood rink built and run by volunteers with city staff.',
+  });
+
+const KITCHENER_RINKS = [
+  rink({
+    city: 'Kitchener',
+    slug: 'city-hall',
+    name: 'Kitchener City Hall Skating Rink',
+    address: '200 King Street West',
+    q: 'Carl Zehr Square, Kitchener, Ontario',
+    source: KITCHENER_SKATING,
+    hours_note: 'Daily 9 am–10 pm, weather dependent.',
+    notes: 'In Carl Zehr Square, which has changerooms 9 am–10 pm. Kitchener Public Library lends hockey skates from Central Library, 85 Queen St N.',
+  }),
+  rink({
+    city: 'Kitchener',
+    slug: 'victoria-park',
+    name: 'Victoria Park Skating Rink',
+    q: 'Victoria Park, Kitchener, Ontario',
+    source: KITCHENER_SKATING,
+    restrooms: true,
+    hours_note: 'Daily 8 am–11 pm, weather dependent.',
+    notes: 'Public washroom next to the rink at 40 Jubilee Drive.',
+  }),
+  ki('Admiral Park', '93 Roxborough Avenue'),
+  ki('Alpine Park', '175 Kingswood Drive'),
+  ki('Belmont Park', '285 Belmont Avenue West'),
+  ki('Bridgeport Community Centre', '20 Tyson Drive'),
+  ki('Centreville Chicopee Community Centre', '141 Morgan Ave.'),
+  ki('Chandler Mowat Community Centre', '222 Chandler Drive'),
+  ki('Cherry Park', 'Strange Street and Waverly Road'),
+  ki('Conway Park', 'Conway Drive between Wayne Drive and Gay Crescent'),
+  ki('Country Hills Community Centre', '100 Rittenhouse Road'),
+  ki('Country Clair Park', '34 Country Clair St.', '34 Country Clair Street, Kitchener, Ontario'),
+  ki('Crosby Park (Stanley Park Public School)', '191 Hickson Drive'),
+  ki('Forest Heights Community Centre', '1700 Queens Boulevard'),
+  ki('George Lippert Park', 'Weber and Louisa streets'),
+  ki('Glendale Park', 'Rex Drive and Glen Road'),
+  ki('Guelph Park', 'Guelph Street and Clifton Road'),
+  ki('Gzowski Park (Victoria Hills Community Centre)', '10 Chopin Dr.'),
+  ki('Kiwanis Park', '1000 Kiwanis Park Drive'),
+  ki('Lakeside Park', 'Lakeside Drive and Gatewood Road'),
+  ki('Ludolph Park', 'Ludolph St and Seabrook Drive'),
+  ki('Morrison Park', 'Morrison Road'),
+  ki('Max Becker Commons', 'Commonwealth St. and Max Becker Dr.'),
+  ki('Pioneer Park West', '40 Green Valley Drive'),
+  ki('Southridge Public School', '1425 Queens Boulevard'),
+  ki('Stanley Park Community Centre (Midland)', '505 Franklin Street North'),
+  ki('Timberlane Park', 'Timberlane Crescent'),
+  ki('Weber Park', 'Weber and Edna'),
+  ki('Westmount Public School', '329 Glasgow Street'),
+];
+
+// Waterloo. Each park rink is run by at least six volunteers who flood it and
+// clear snow; the page posts a schedule that alternates skating and hockey.
+// Hockey only in posted hours, no slap shots; parks close at 11 pm.
+const wa = (park, { sheets, note } = {}) =>
+  rink({
+    city: 'Waterloo',
+    name: `${park} Rink`,
+    slug: slugify(park),
+    q: parkQ(park, 'Waterloo'),
+    source: WATERLOO,
+    kind: 'flooded',
+    maintainer: 'volunteer',
+    pickup: true,
+    ...(sheets ? { sheets } : {}),
+    hours_note: 'Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.',
+    notes: ['Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.', note].filter(Boolean).join(' '),
+  });
+
+const WATERLOO_RINKS = [
+  rink({
+    city: 'Waterloo',
+    slug: 'public-square',
+    name: 'Waterloo Public Square Rink',
+    address: '75 King Street South',
+    q: 'Waterloo Public Square, Waterloo, Ontario',
+    source: WATERLOO,
+    pickup: false,
+    skate_rental: false,
+    phone: '519-886-1177',
+    hours_note: 'Daily 9 am–10 pm in winter, weather permitting. The phone line says whether it is open.',
+    notes: 'Uptown rink, not designed for hockey: no sticks or pucks. Skates can be borrowed from the Waterloo Public Library Eastside Branch at RIM Park.',
+  }),
+  ...[
+    'Bluestream Park', 'Bolingbrooke Park', 'Carriage Way Park', 'Clair Lake Park', 'Conservation Meadows Park',
+    'Cornerbrook Park', 'Culpepper Park', 'Eastbridge Green Park', 'Forwell Park', 'Haida Park',
+    'Laurelwood Park', 'Mary Allen Park', 'McCrae Park', 'Regency Park', 'Roselea Park', 'St. Moritz Park',
+    'Stillmeadow Park', 'Sundew Park', 'Thorndale Park', 'University Downs Park', 'Vermont Park', 'Westwind Park',
+  ].map((p) => wa(p)),
+  wa('Dunvegan Park', { sheets: 2, note: 'The city posts two rink schedules here, so two sheets.' }),
+  wa('Joseph J Voisin Park', { note: 'Some weekday hours are for school use only.' }),
+];
+
+// Cambridge. Volunteer-run natural ice, no refrigeration; the rules mention
+// flooding. Off the ice by 10 pm. A few sites have a stick-and-puck sheet and a
+// skating sheet, but the page does not say which.
+const cam = (park, address, q) =>
+  rink({
+    city: 'Cambridge',
+    name: `${park} Rink`,
+    slug: slugify(park.replace(/[()]/g, '')),
+    address,
+    q: q ?? parkQ(park, 'Cambridge'),
+    source: CAMBRIDGE,
+    kind: 'flooded',
+    maintainer: 'volunteer',
+    hours_note: 'Opens each winter as weather and volunteers allow. Off the ice by 10 pm.',
+    notes: 'Volunteer-run natural ice rink, no refrigeration. Some city rinks have separate stick-and-puck and skating sheets; the page does not say which.',
+  });
+
+const CAMBRIDGE_RINKS = [
+  cam('Angewood Park', '120 Angela Cr.', '120 Angela Crescent, Cambridge, Ontario'),
+  cam('Domm Park', '55 Princess St.'),
+  cam('Lincoln Park', '65 Center St.'),
+  cam('Lions Can Amera Park', '355 Saginaw Pkwy.', '355 Saginaw Parkway, Cambridge, Ontario'),
+  cam('Victoria Park (Hespeler)', '66 Fisher Mills Rd.', 'Victoria Park, Hespeler, Cambridge, Ontario'),
+];
+
+// Guelph. Community rinks built and kept by neighbourhood volunteers. The
+// status list read on 2026-11-25 was last updated Mar 6, 2026 (all closed),
+// and not every rink runs each winter. Only city-issued low pond-hockey nets
+// are allowed.
+const gu = (park, address, { trail, q } = {}) =>
+  rink({
+    city: 'Guelph',
+    name: trail ? park : `${park} Rink`,
+    slug: slugify(park),
+    address,
+    q: q ?? parkQ(park.replace(/ skate trail$/, ''), 'Guelph'),
+    source: GUELPH,
+    maintainer: 'volunteer',
+    ...(trail ? { boards: 'none' } : { pickup: true }),
+    hours_note: 'Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.',
+    notes: trail
+      ? 'A skating trail kept by neighbourhood volunteers.'
+      : 'Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.',
+  });
+
+const GUELPH_RINKS = [
+  gu('Burns Drive Park', '19 Burns Drive'),
+  gu('Carter Park', '1 Fletcher Court'),
+  gu('Dovercliffe Park', '38 Dovercliffe Road'),
+  gu('Exhibition Park', '81 London Road'),
+  gu('Goldie Park', 'Memorial Crescent'),
+  gu('Gosling Gardens Park', '75 Gosling Gardens', { q: '75 Gosling Gardens, Guelph, Ontario' }),
+  gu('Grange Road Park', '598 Grange Road'),
+  gu('Herb Markle Park', '175 Cardigan Street'),
+  gu('Jubilee Park', '11 Sweeney Drive'),
+  gu('Kortright Hills Park', '165 Milson Crescent'),
+  gu('Lyon Park', 'York Road'),
+  gu('MacAlister Park', '35 Hands Drive'),
+  gu('Mollison Park', '85 Downey Road'),
+  gu('Northview Park', 'Mullin Drive'),
+  gu('Oak Street Park', '35 Oak Street'),
+  gu('Peter Misersky Park', 'Hadati Road'),
+  gu('Riverside Park East', '55 Riverview Drive', { q: '55 Riverview Drive, Guelph, Ontario' }),
+  gu('Riverside Park skate trail', 'Marilyn Drive', { trail: true }),
+  gu('Stephanie Drive Park', '275 Stephanie Drive', { q: '275 Stephanie Drive, Guelph, Ontario' }),
+  gu('St. George’s Park', '40 Metcalfe Street'),
+  gu('Sunny Acres Park', '45 Edinburgh Road North', { q: '45 Edinburgh Road North, Guelph, Ontario' }),
+  gu('Waverley Drive Park', '70 Balmoral Drive'),
+  gu('Westwood Public School', '495 Willow Road'),
+  gu('Wilson Farm Park', '80 Simmonds Drive'),
+  gu('Wolfond Park', '230 Arthur Street North'),
+];
+
 // Known, sourced and not placed.
 const PARKED = [
   {
@@ -530,6 +831,7 @@ export const region = {
   region: 'ON',
   country: 'CA',
   timezone: 'America/Toronto',
-  records: [...TORONTO_RINKS, ...OTTAWA_RINKS, ...MISSISSAUGA_RINKS, ...BRAMPTON_RINKS, ...HAMILTON_RINKS, ...LONDON_RINKS],
+  records: [...TORONTO_RINKS, ...OTTAWA_RINKS, ...MISSISSAUGA_RINKS, ...BRAMPTON_RINKS, ...HAMILTON_RINKS, ...LONDON_RINKS,
+    ...MARKHAM_RINKS, ...VAUGHAN_RINKS, ...KITCHENER_RINKS, ...WATERLOO_RINKS, ...CAMBRIDGE_RINKS, ...GUELPH_RINKS],
   pending: PARKED,
 };

@@ -511,6 +511,990 @@
       "status": "seasonal"
     },
     {
+      "id": "ca-on-cambridge-angewood-park",
+      "name": "Angewood Park Rink",
+      "kind": "flooded",
+      "lat": 43.34168,
+      "lon": -80.33971,
+      "address": "120 Angela Cr.",
+      "city": "Cambridge",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Opens each winter as weather and volunteers allow. Off the ice by 10 pm.",
+      "maintainer": "volunteer",
+      "url": "https://www.cambridge.ca/recreation-culture-sport/sports/facilities-and-sports-fields/",
+      "notes": "Volunteer-run natural ice rink, no refrigeration. Some city rinks have separate stick-and-puck and skating sheets; the page does not say which.",
+      "sources": [
+        {
+          "name": "City of Cambridge — Facilities and Sports Fields (Outdoor Rinks)",
+          "url": "https://www.cambridge.ca/recreation-culture-sport/sports/facilities-and-sports-fields/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-cambridge-domm-park",
+      "name": "Domm Park Rink",
+      "kind": "flooded",
+      "lat": 43.37046,
+      "lon": -80.34221,
+      "address": "55 Princess St.",
+      "city": "Cambridge",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Opens each winter as weather and volunteers allow. Off the ice by 10 pm.",
+      "maintainer": "volunteer",
+      "url": "https://www.cambridge.ca/recreation-culture-sport/sports/facilities-and-sports-fields/",
+      "notes": "Volunteer-run natural ice rink, no refrigeration. Some city rinks have separate stick-and-puck and skating sheets; the page does not say which.",
+      "sources": [
+        {
+          "name": "City of Cambridge — Facilities and Sports Fields (Outdoor Rinks)",
+          "url": "https://www.cambridge.ca/recreation-culture-sport/sports/facilities-and-sports-fields/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-cambridge-lincoln-park",
+      "name": "Lincoln Park Rink",
+      "kind": "flooded",
+      "lat": 43.35212,
+      "lon": -80.30629,
+      "address": "65 Center St.",
+      "city": "Cambridge",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Opens each winter as weather and volunteers allow. Off the ice by 10 pm.",
+      "maintainer": "volunteer",
+      "url": "https://www.cambridge.ca/recreation-culture-sport/sports/facilities-and-sports-fields/",
+      "notes": "Volunteer-run natural ice rink, no refrigeration. Some city rinks have separate stick-and-puck and skating sheets; the page does not say which.",
+      "sources": [
+        {
+          "name": "City of Cambridge — Facilities and Sports Fields (Outdoor Rinks)",
+          "url": "https://www.cambridge.ca/recreation-culture-sport/sports/facilities-and-sports-fields/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-cambridge-lions-can-amera-park",
+      "name": "Lions Can Amera Park Rink",
+      "kind": "flooded",
+      "lat": 43.39026,
+      "lon": -80.29129,
+      "address": "355 Saginaw Pkwy.",
+      "city": "Cambridge",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Opens each winter as weather and volunteers allow. Off the ice by 10 pm.",
+      "maintainer": "volunteer",
+      "url": "https://www.cambridge.ca/recreation-culture-sport/sports/facilities-and-sports-fields/",
+      "notes": "Volunteer-run natural ice rink, no refrigeration. Some city rinks have separate stick-and-puck and skating sheets; the page does not say which.",
+      "sources": [
+        {
+          "name": "City of Cambridge — Facilities and Sports Fields (Outdoor Rinks)",
+          "url": "https://www.cambridge.ca/recreation-culture-sport/sports/facilities-and-sports-fields/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-cambridge-victoria-park-hespeler",
+      "name": "Victoria Park (Hespeler) Rink",
+      "kind": "flooded",
+      "lat": 43.43537,
+      "lon": -80.3153,
+      "address": "66 Fisher Mills Rd.",
+      "city": "Cambridge",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Opens each winter as weather and volunteers allow. Off the ice by 10 pm.",
+      "maintainer": "volunteer",
+      "url": "https://www.cambridge.ca/recreation-culture-sport/sports/facilities-and-sports-fields/",
+      "notes": "Volunteer-run natural ice rink, no refrigeration. Some city rinks have separate stick-and-puck and skating sheets; the page does not say which.",
+      "sources": [
+        {
+          "name": "City of Cambridge — Facilities and Sports Fields (Outdoor Rinks)",
+          "url": "https://www.cambridge.ca/recreation-culture-sport/sports/facilities-and-sports-fields/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-burns-drive-park",
+      "name": "Burns Drive Park Rink",
+      "kind": "unknown",
+      "lat": 43.55759,
+      "lon": -80.28172,
+      "address": "19 Burns Drive",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-carter-park",
+      "name": "Carter Park Rink",
+      "kind": "unknown",
+      "lat": 43.56983,
+      "lon": -80.24193,
+      "address": "1 Fletcher Court",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-dovercliffe-park",
+      "name": "Dovercliffe Park Rink",
+      "kind": "unknown",
+      "lat": 43.51236,
+      "lon": -80.252,
+      "address": "38 Dovercliffe Road",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-exhibition-park",
+      "name": "Exhibition Park Rink",
+      "kind": "unknown",
+      "lat": 43.54941,
+      "lon": -80.26322,
+      "address": "81 London Road",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-goldie-park",
+      "name": "Goldie Park Rink",
+      "kind": "unknown",
+      "lat": 43.53567,
+      "lon": -80.26594,
+      "address": "Memorial Crescent",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-gosling-gardens-park",
+      "name": "Gosling Gardens Park Rink",
+      "kind": "unknown",
+      "lat": 43.50166,
+      "lon": -80.19388,
+      "address": "75 Gosling Gardens",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-grange-road-park",
+      "name": "Grange Road Park Rink",
+      "kind": "unknown",
+      "lat": 43.57319,
+      "lon": -80.21968,
+      "address": "598 Grange Road",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-herb-markle-park",
+      "name": "Herb Markle Park Rink",
+      "kind": "unknown",
+      "lat": 43.55285,
+      "lon": -80.25604,
+      "address": "175 Cardigan Street",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-jubilee-park",
+      "name": "Jubilee Park Rink",
+      "kind": "unknown",
+      "lat": 43.52949,
+      "lon": -80.20467,
+      "address": "11 Sweeney Drive",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-kortright-hills-park",
+      "name": "Kortright Hills Park Rink",
+      "kind": "unknown",
+      "lat": 43.4991,
+      "lon": -80.23025,
+      "address": "165 Milson Crescent",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-lyon-park",
+      "name": "Lyon Park Rink",
+      "kind": "unknown",
+      "lat": 43.54606,
+      "lon": -80.22922,
+      "address": "York Road",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-macalister-park",
+      "name": "MacAlister Park Rink",
+      "kind": "unknown",
+      "lat": 43.52542,
+      "lon": -80.2121,
+      "address": "35 Hands Drive",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-mollison-park",
+      "name": "Mollison Park Rink",
+      "kind": "unknown",
+      "lat": 43.50162,
+      "lon": -80.24146,
+      "address": "85 Downey Road",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-northview-park",
+      "name": "Northview Park Rink",
+      "kind": "unknown",
+      "lat": 43.58287,
+      "lon": -80.26268,
+      "address": "Mullin Drive",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-oak-street-park",
+      "name": "Oak Street Park Rink",
+      "kind": "unknown",
+      "lat": 43.5223,
+      "lon": -80.22129,
+      "address": "35 Oak Street",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-peter-misersky-park",
+      "name": "Peter Misersky Park Rink",
+      "kind": "unknown",
+      "lat": 43.56478,
+      "lon": -80.23098,
+      "address": "Hadati Road",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-riverside-park-east",
+      "name": "Riverside Park East Rink",
+      "kind": "unknown",
+      "lat": 43.56208,
+      "lon": -80.26658,
+      "address": "55 Riverview Drive",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-riverside-park-skate-trail",
+      "name": "Riverside Park skate trail",
+      "kind": "unknown",
+      "lat": 43.56505,
+      "lon": -80.27037,
+      "address": "Marilyn Drive",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "A skating trail kept by neighbourhood volunteers.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-st-georges-park",
+      "name": "St. George’s Park Rink",
+      "kind": "unknown",
+      "lat": 43.55199,
+      "lon": -80.24338,
+      "address": "40 Metcalfe Street",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-stephanie-drive-park",
+      "name": "Stephanie Drive Park Rink",
+      "kind": "unknown",
+      "lat": 43.52234,
+      "lon": -80.27849,
+      "address": "275 Stephanie Drive",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-sunny-acres-park",
+      "name": "Sunny Acres Park Rink",
+      "kind": "unknown",
+      "lat": 43.53894,
+      "lon": -80.25956,
+      "address": "45 Edinburgh Road North",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-waverley-drive-park",
+      "name": "Waverley Drive Park Rink",
+      "kind": "unknown",
+      "lat": 43.57426,
+      "lon": -80.25836,
+      "address": "70 Balmoral Drive",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-westwood-public-school",
+      "name": "Westwood Public School Rink",
+      "kind": "unknown",
+      "lat": 43.53485,
+      "lon": -80.28729,
+      "address": "495 Willow Road",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-wilson-farm-park",
+      "name": "Wilson Farm Park Rink",
+      "kind": "unknown",
+      "lat": 43.58008,
+      "lon": -80.26814,
+      "address": "80 Simmonds Drive",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-guelph-wolfond-park",
+      "name": "Wolfond Park Rink",
+      "kind": "unknown",
+      "lat": 43.55182,
+      "lon": -80.25378,
+      "address": "230 Arthur Street North",
+      "city": "Guelph",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Depends on weather and volunteers. The city updates rink status on Fridays by 4 pm.",
+      "maintainer": "volunteer",
+      "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+      "notes": "Unsupervised community rink kept by neighbourhood volunteers. Hockey with city-issued low pond-style nets only.",
+      "sources": [
+        {
+          "name": "City of Guelph — Outdoor Community Ice Rinks",
+          "url": "https://guelph.ca/living/recreation/outdoor-community-ice-rinks/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
       "id": "ca-on-hamilton-bernie-morelli",
       "name": "Serafini Family Outdoor Ice Pad (Bernie Morelli)",
       "kind": "unknown",
@@ -619,6 +1603,870 @@
           "name": "City of Hamilton — Hamilton kicks off winter with outdoor rinks (Nov. 19, 2025)",
           "url": "https://www.hamilton.ca/city-council/news-notices/news-releases/hamilton-kicks-winter-outdoor-rinks-and-recreation",
           "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-admiral-park",
+      "name": "Admiral Park Rink",
+      "kind": "unknown",
+      "lat": 43.43719,
+      "lon": -80.50766,
+      "address": "93 Roxborough Avenue",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-alpine-park",
+      "name": "Alpine Park Rink",
+      "kind": "unknown",
+      "lat": 43.42156,
+      "lon": -80.47948,
+      "address": "175 Kingswood Drive",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-belmont-park",
+      "name": "Belmont Park Rink",
+      "kind": "unknown",
+      "lat": 43.442,
+      "lon": -80.51238,
+      "address": "285 Belmont Avenue West",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-bridgeport-community-centre",
+      "name": "Bridgeport Community Centre Rink",
+      "kind": "unknown",
+      "lat": 43.48266,
+      "lon": -80.47783,
+      "address": "20 Tyson Drive",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-centreville-chicopee-community-centre",
+      "name": "Centreville Chicopee Community Centre Rink",
+      "kind": "unknown",
+      "lat": 43.42858,
+      "lon": -80.42981,
+      "address": "141 Morgan Ave.",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-chandler-mowat-community-centre",
+      "name": "Chandler Mowat Community Centre Rink",
+      "kind": "unknown",
+      "lat": 43.42259,
+      "lon": -80.50008,
+      "address": "222 Chandler Drive",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-cherry-park",
+      "name": "Cherry Park Rink",
+      "kind": "unknown",
+      "lat": 43.44971,
+      "lon": -80.50697,
+      "address": "Strange Street and Waverly Road",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-city-hall",
+      "name": "Kitchener City Hall Skating Rink",
+      "kind": "unknown",
+      "lat": 43.45136,
+      "lon": -80.49271,
+      "address": "200 King Street West",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "Daily 9 am–10 pm, weather dependent.",
+      "maintainer": "city",
+      "url": "https://www.kitchener.ca/skating",
+      "notes": "In Carl Zehr Square, which has changerooms 9 am–10 pm. Kitchener Public Library lends hockey skates from Central Library, 85 Queen St N.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Skating",
+          "url": "https://www.kitchener.ca/skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-conway-park",
+      "name": "Conway Park Rink",
+      "kind": "unknown",
+      "lat": 43.44837,
+      "lon": -80.44017,
+      "address": "Conway Drive between Wayne Drive and Gay Crescent",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-country-clair-park",
+      "name": "Country Clair Park Rink",
+      "kind": "unknown",
+      "lat": 43.44795,
+      "lon": -80.41228,
+      "address": "34 Country Clair St.",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-country-hills-community-centre",
+      "name": "Country Hills Community Centre Rink",
+      "kind": "unknown",
+      "lat": 43.41142,
+      "lon": -80.48311,
+      "address": "100 Rittenhouse Road",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-crosby-park-stanley-park-public-school",
+      "name": "Crosby Park (Stanley Park Public School) Rink",
+      "kind": "unknown",
+      "lat": 43.45257,
+      "lon": -80.44906,
+      "address": "191 Hickson Drive",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-forest-heights-community-centre",
+      "name": "Forest Heights Community Centre Rink",
+      "kind": "unknown",
+      "lat": 43.42784,
+      "lon": -80.52799,
+      "address": "1700 Queens Boulevard",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-george-lippert-park",
+      "name": "George Lippert Park Rink",
+      "kind": "unknown",
+      "lat": 43.4587,
+      "lon": -80.49552,
+      "address": "Weber and Louisa streets",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-glendale-park",
+      "name": "Glendale Park Rink",
+      "kind": "unknown",
+      "lat": 43.43746,
+      "lon": -80.49746,
+      "address": "Rex Drive and Glen Road",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-guelph-park",
+      "name": "Guelph Park Rink",
+      "kind": "unknown",
+      "lat": 43.46683,
+      "lon": -80.4832,
+      "address": "Guelph Street and Clifton Road",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-gzowski-park-victoria-hills-community-centre",
+      "name": "Gzowski Park (Victoria Hills Community Centre) Rink",
+      "kind": "unknown",
+      "lat": 43.4439,
+      "lon": -80.52469,
+      "address": "10 Chopin Dr.",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-kiwanis-park",
+      "name": "Kiwanis Park Rink",
+      "kind": "unknown",
+      "lat": 43.50248,
+      "lon": -80.47322,
+      "address": "1000 Kiwanis Park Drive",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-lakeside-park",
+      "name": "Lakeside Park Rink",
+      "kind": "unknown",
+      "lat": 43.43219,
+      "lon": -80.49878,
+      "address": "Lakeside Drive and Gatewood Road",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-morrison-park",
+      "name": "Morrison Park Rink",
+      "kind": "unknown",
+      "lat": 43.43096,
+      "lon": -80.41427,
+      "address": "Morrison Road",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-pioneer-park-west",
+      "name": "Pioneer Park West Rink",
+      "kind": "unknown",
+      "lat": 43.40012,
+      "lon": -80.41628,
+      "address": "40 Green Valley Drive",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-southridge-public-school",
+      "name": "Southridge Public School Rink",
+      "kind": "unknown",
+      "lat": 43.42915,
+      "lon": -80.51851,
+      "address": "1425 Queens Boulevard",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-stanley-park-community-centre-midland",
+      "name": "Stanley Park Community Centre (Midland) Rink",
+      "kind": "unknown",
+      "lat": 43.44824,
+      "lon": -80.44903,
+      "address": "505 Franklin Street North",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-timberlane-park",
+      "name": "Timberlane Park Rink",
+      "kind": "unknown",
+      "lat": 43.41893,
+      "lon": -80.5432,
+      "address": "Timberlane Crescent",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-victoria-park",
+      "name": "Victoria Park Skating Rink",
+      "kind": "unknown",
+      "lat": 43.44642,
+      "lon": -80.49827,
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "cost": "unknown",
+      "hours_note": "Daily 8 am–11 pm, weather dependent.",
+      "maintainer": "city",
+      "url": "https://www.kitchener.ca/skating",
+      "notes": "Public washroom next to the rink at 40 Jubilee Drive.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Skating",
+          "url": "https://www.kitchener.ca/skating",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-weber-park",
+      "name": "Weber Park Rink",
+      "kind": "unknown",
+      "lat": 43.45812,
+      "lon": -80.4745,
+      "address": "Weber and Edna",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-kitchener-westmount-public-school",
+      "name": "Westmount Public School Rink",
+      "kind": "unknown",
+      "lat": 43.44933,
+      "lon": -80.52156,
+      "address": "329 Glasgow Street",
+      "city": "Kitchener",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",
@@ -1019,6 +2867,201 @@
           "name": "City of London — Neighbourhood-Managed Ice Rinks, 2026/2027",
           "url": "https://london.ca/living-london/community-services/neighbourgood-london/neighbourhood-managed-ice-rinks",
           "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-markham-civic-centre",
+      "name": "Markham Civic Centre Outdoor Ice Rink",
+      "kind": "refrigerated",
+      "lat": 43.85635,
+      "lon": -79.33723,
+      "address": "101 Town Centre Boulevard",
+      "city": "Markham",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "restrooms": true,
+      "skate_rental": true,
+      "pickup": false,
+      "cost": "free",
+      "hours_note": "2026-27 season Nov 30, 2026 to Mar 14, 2027, weather permitting. Daily 10 am–10 pm, Wednesdays from noon. Skate rental Thu–Fri 5–10 pm, weekends 10 am–10 pm, from Dec 4.",
+      "maintainer": "city",
+      "url": "https://www.markham.ca/sports-recreation-fitness/sports-recreation-programs/public-skating-lessons-hockey",
+      "notes": "Artificial refrigeration under a concrete pad, resurfaced through the day. No hockey sticks, pucks or figure skating. Enter round the north-east side of the building, not through it. Changerooms and washrooms.",
+      "sources": [
+        {
+          "name": "City of Markham — Public Skating, Lessons & Hockey",
+          "url": "https://www.markham.ca/sports-recreation-fitness/sports-recreation-programs/public-skating-lessons-hockey",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-markham-huntington-park",
+      "name": "Huntington Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 43.83293,
+      "lon": -79.38763,
+      "city": "Markham",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Pick-up hockey sunrise–10 am, 1–3 pm and 7–10 pm; recreational skating 10 am–1 pm and 3–7 pm.",
+      "maintainer": "city",
+      "url": "https://www.markham.ca/sports-recreation-fitness/sports-recreation-programs/public-skating-lessons-hockey",
+      "notes": "One of five city outdoor rinks in parks.",
+      "sources": [
+        {
+          "name": "City of Markham — Public Skating, Lessons & Hockey",
+          "url": "https://www.markham.ca/sports-recreation-fitness/sports-recreation-programs/public-skating-lessons-hockey",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-markham-markham-museum",
+      "name": "Markham Museum Outdoor Rink",
+      "kind": "unknown",
+      "lat": 43.89339,
+      "lon": -79.26636,
+      "city": "Markham",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Pick-up hockey sunrise–10 am and noon–2 pm; recreational skating 10 am–noon and 2 pm to dusk, when the rink closes.",
+      "maintainer": "city",
+      "url": "https://www.markham.ca/sports-recreation-fitness/sports-recreation-programs/public-skating-lessons-hockey",
+      "notes": "One of five city outdoor rinks in parks.",
+      "sources": [
+        {
+          "name": "City of Markham — Public Skating, Lessons & Hockey",
+          "url": "https://www.markham.ca/sports-recreation-fitness/sports-recreation-programs/public-skating-lessons-hockey",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-markham-milliken-mills-park",
+      "name": "Milliken Mills Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 43.83938,
+      "lon": -79.30924,
+      "city": "Markham",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Pick-up hockey sunrise–10 am, 1–3 pm and 7–10 pm; recreational skating 10 am–1 pm and 3–7 pm.",
+      "maintainer": "city",
+      "url": "https://www.markham.ca/sports-recreation-fitness/sports-recreation-programs/public-skating-lessons-hockey",
+      "notes": "One of five city outdoor rinks in parks.",
+      "sources": [
+        {
+          "name": "City of Markham — Public Skating, Lessons & Hockey",
+          "url": "https://www.markham.ca/sports-recreation-fitness/sports-recreation-programs/public-skating-lessons-hockey",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-markham-milne-dam",
+      "name": "Milne Dam Outdoor Rink",
+      "kind": "unknown",
+      "lat": 43.86869,
+      "lon": -79.26209,
+      "city": "Markham",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Pick-up hockey sunrise–10 am and noon–2 pm; recreational skating 10 am–noon and 2 pm to dusk, when the rink closes.",
+      "maintainer": "city",
+      "url": "https://www.markham.ca/sports-recreation-fitness/sports-recreation-programs/public-skating-lessons-hockey",
+      "notes": "One of five city outdoor rinks in parks.",
+      "sources": [
+        {
+          "name": "City of Markham — Public Skating, Lessons & Hockey",
+          "url": "https://www.markham.ca/sports-recreation-fitness/sports-recreation-programs/public-skating-lessons-hockey",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-markham-victoria-square-park",
+      "name": "Victoria Square Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 43.90252,
+      "lon": -79.3736,
+      "city": "Markham",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Pick-up hockey sunrise–10 am, 1–3 pm and 7–10 pm; recreational skating 10 am–1 pm and 3–7 pm.",
+      "maintainer": "city",
+      "url": "https://www.markham.ca/sports-recreation-fitness/sports-recreation-programs/public-skating-lessons-hockey",
+      "notes": "One of five city outdoor rinks in parks.",
+      "sources": [
+        {
+          "name": "City of Markham — Public Skating, Lessons & Hockey",
+          "url": "https://www.markham.ca/sports-recreation-fitness/sports-recreation-programs/public-skating-lessons-hockey",
+          "retrieved": "2026-11-25"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",
@@ -3431,6 +5474,873 @@
           "name": "City of Toronto — Withrow Park Rink (location page)",
           "url": "https://www.toronto.ca/explore-enjoy/parks-recreation/places-spaces/parks-and-recreation-facilities/location/?id=306",
           "retrieved": "2026-11-24"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-vaughan-carrville-community-centre-skating-trail",
+      "name": "Carrville Community Centre Skating Trail",
+      "kind": "unknown",
+      "lat": 43.8617,
+      "lon": -79.4731,
+      "address": "655 Thomas Cook Ave.",
+      "city": "Vaughan",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "hours_note": "December to March, weather permitting. Open daily until 11 pm, with a weekly two-hour maintenance closure.",
+      "maintainer": "city",
+      "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+      "notes": "A skating trail rather than a rink.",
+      "sources": [
+        {
+          "name": "City of Vaughan — Outdoor Rinks",
+          "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-vaughan-chancellor-community-centre-outdoor-rink",
+      "name": "Chancellor Community Centre Outdoor Rink",
+      "kind": "unknown",
+      "lat": 43.79621,
+      "lon": -79.56405,
+      "city": "Vaughan",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "December to March, weather permitting. Open daily until 11 pm, with a weekly two-hour maintenance closure.",
+      "maintainer": "city",
+      "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+      "notes": "Shinny allowed on unsupervised ice; no sticks, pucks or nets during supervised skating or lessons. Staff check the ice through the day and close it when unsafe.",
+      "sources": [
+        {
+          "name": "City of Vaughan — Outdoor Rinks",
+          "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-vaughan-dufferin-clark-community-centre-outdoor-rink",
+      "name": "Dufferin Clark Community Centre Outdoor Rink",
+      "kind": "unknown",
+      "lat": 43.79639,
+      "lon": -79.4714,
+      "city": "Vaughan",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "December to March, weather permitting. Open daily until 11 pm, with a weekly two-hour maintenance closure.",
+      "maintainer": "city",
+      "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+      "notes": "Shinny allowed on unsupervised ice; no sticks, pucks or nets during supervised skating or lessons. Staff check the ice through the day and close it when unsafe.",
+      "sources": [
+        {
+          "name": "City of Vaughan — Outdoor Rinks",
+          "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-vaughan-garnet-a-williams-community-centre-outdoor-rink",
+      "name": "Garnet A. Williams Community Centre Outdoor Rink",
+      "kind": "unknown",
+      "lat": 43.80393,
+      "lon": -79.43996,
+      "city": "Vaughan",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "December to March, weather permitting. Open daily until 11 pm, with a weekly two-hour maintenance closure.",
+      "maintainer": "city",
+      "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+      "notes": "Shinny allowed on unsupervised ice; no sticks, pucks or nets during supervised skating or lessons. Staff check the ice through the day and close it when unsafe.",
+      "sources": [
+        {
+          "name": "City of Vaughan — Outdoor Rinks",
+          "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-vaughan-secord-park-outdoor-rink",
+      "name": "Secord Park Outdoor Rink",
+      "kind": "unknown",
+      "lat": 43.82886,
+      "lon": -79.65677,
+      "address": "65 Secord Ave.",
+      "city": "Vaughan",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "free",
+      "hours_note": "December to March, weather permitting. Open daily until 11 pm, with a weekly two-hour maintenance closure.",
+      "maintainer": "city",
+      "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+      "notes": "Shinny allowed on unsupervised ice; no sticks, pucks or nets during supervised skating or lessons. Staff check the ice through the day and close it when unsafe. Near Highway 27 and Major Mackenzie Drive. The city lists it with its rinks and trails without saying which it is.",
+      "sources": [
+        {
+          "name": "City of Vaughan — Outdoor Rinks",
+          "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-vaughan-the-sports-village-skating-trail",
+      "name": "The Sports Village Skating Trail",
+      "kind": "unknown",
+      "lat": 43.83622,
+      "lon": -79.51874,
+      "city": "Vaughan",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "hours_note": "December to March, weather permitting. Open daily until 11 pm, with a weekly two-hour maintenance closure.",
+      "maintainer": "city",
+      "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+      "notes": "A skating trail rather than a rink.",
+      "sources": [
+        {
+          "name": "City of Vaughan — Outdoor Rinks",
+          "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-bluestream-park",
+      "name": "Bluestream Park Rink",
+      "kind": "flooded",
+      "lat": 43.49513,
+      "lon": -80.51691,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-bolingbrooke-park",
+      "name": "Bolingbrooke Park Rink",
+      "kind": "flooded",
+      "lat": 43.44271,
+      "lon": -80.55108,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-carriage-way-park",
+      "name": "Carriage Way Park Rink",
+      "kind": "flooded",
+      "lat": 43.49323,
+      "lon": -80.48283,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-clair-lake-park",
+      "name": "Clair Lake Park Rink",
+      "kind": "flooded",
+      "lat": 43.46434,
+      "lon": -80.55413,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-conservation-meadows-park",
+      "name": "Conservation Meadows Park Rink",
+      "kind": "flooded",
+      "lat": 43.49389,
+      "lon": -80.57656,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-cornerbrook-park",
+      "name": "Cornerbrook Park Rink",
+      "kind": "flooded",
+      "lat": 43.49257,
+      "lon": -80.56725,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-culpepper-park",
+      "name": "Culpepper Park Rink",
+      "kind": "flooded",
+      "lat": 43.45517,
+      "lon": -80.54173,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-dunvegan-park",
+      "name": "Dunvegan Park Rink",
+      "kind": "flooded",
+      "lat": 43.49354,
+      "lon": -80.50223,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 2,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots. The city posts two rink schedules here, so two sheets.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-eastbridge-green-park",
+      "name": "Eastbridge Green Park Rink",
+      "kind": "flooded",
+      "lat": 43.5054,
+      "lon": -80.50559,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-forwell-park",
+      "name": "Forwell Park Rink",
+      "kind": "flooded",
+      "lat": 43.48702,
+      "lon": -80.52067,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-haida-park",
+      "name": "Haida Park Rink",
+      "kind": "flooded",
+      "lat": 43.51271,
+      "lon": -80.51515,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-laurelwood-park",
+      "name": "Laurelwood Park Rink",
+      "kind": "flooded",
+      "lat": 43.47116,
+      "lon": -80.57362,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-mary-allen-park",
+      "name": "Mary Allen Park Rink",
+      "kind": "flooded",
+      "lat": 43.46331,
+      "lon": -80.51504,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-mccrae-park",
+      "name": "McCrae Park Rink",
+      "kind": "flooded",
+      "lat": 43.45357,
+      "lon": -80.56634,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-public-square",
+      "name": "Waterloo Public Square Rink",
+      "kind": "unknown",
+      "lat": 43.46419,
+      "lon": -80.5228,
+      "address": "75 King Street South",
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "skate_rental": false,
+      "pickup": false,
+      "cost": "unknown",
+      "hours_note": "Daily 9 am–10 pm in winter, weather permitting. The phone line says whether it is open.",
+      "maintainer": "city",
+      "phone": "519-886-1177",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Uptown rink, not designed for hockey: no sticks or pucks. Skates can be borrowed from the Waterloo Public Library Eastside Branch at RIM Park.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-regency-park",
+      "name": "Regency Park Rink",
+      "kind": "flooded",
+      "lat": 43.45983,
+      "lon": -80.56128,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-roselea-park",
+      "name": "Roselea Park Rink",
+      "kind": "flooded",
+      "lat": 43.4772,
+      "lon": -80.50346,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-sundew-park",
+      "name": "Sundew Park Rink",
+      "kind": "flooded",
+      "lat": 43.45773,
+      "lon": -80.59578,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-thorndale-park",
+      "name": "Thorndale Park Rink",
+      "kind": "flooded",
+      "lat": 43.44974,
+      "lon": -80.55037,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-university-downs-park",
+      "name": "University Downs Park Rink",
+      "kind": "flooded",
+      "lat": 43.48987,
+      "lon": -80.48942,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-11-20"
+        }
+      ],
+      "status": "seasonal"
+    },
+    {
+      "id": "ca-on-waterloo-vermont-park",
+      "name": "Vermont Park Rink",
+      "kind": "flooded",
+      "lat": 43.47464,
+      "lon": -80.50616,
+      "city": "Waterloo",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "unknown",
+      "pickup": true,
+      "cost": "unknown",
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
         },
         {
           "name": "OpenStreetMap Nominatim (geocode)",

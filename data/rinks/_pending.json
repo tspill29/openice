@@ -3945,6 +3945,222 @@
       ]
     },
     {
+      "id": "ca-on-kitchener-ludolph-park",
+      "name": "Ludolph Park Rink",
+      "address": "Ludolph St and Seabrook Drive",
+      "city": "Kitchener",
+      "q": "Ludolph Park, Kitchener, Ontario",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "blocked_on": "Geocoder returned nothing for \"Ludolph Park, Kitchener, Ontario\"."
+    },
+    {
+      "id": "ca-on-kitchener-max-becker-commons",
+      "name": "Max Becker Commons Rink",
+      "address": "Commonwealth St. and Max Becker Dr.",
+      "city": "Kitchener",
+      "q": "Max Becker Commons, Kitchener, Ontario",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.kitchener.ca/outdoorrinks",
+      "sources": [
+        {
+          "name": "City of Kitchener — Outdoor skating rinks",
+          "url": "https://www.kitchener.ca/outdoorrinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "notes": "A neighbourhood rink built and run by volunteers with city staff.",
+      "blocked_on": "Geocoder returned nothing for \"Max Becker Commons, Kitchener, Ontario\"."
+    },
+    {
+      "id": "ca-on-vaughan-cortellucci-square-skating-trail",
+      "name": "Cortellucci Square Skating Trail",
+      "address": "300 Maplecrete Rd.",
+      "city": "Vaughan",
+      "q": "Cortellucci Vaughan City Square, Vaughan, Ontario",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+      "sources": [
+        {
+          "name": "City of Vaughan — Outdoor Rinks",
+          "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "December to March, weather permitting. Open daily until 11 pm, with a weekly two-hour maintenance closure.",
+      "notes": "A skating trail rather than a rink.",
+      "blocked_on": "Geocoder returned nothing for \"Cortellucci Vaughan City Square, Vaughan, Ontario\"."
+    },
+    {
+      "id": "ca-on-vaughan-father-e-bulfon-community-centre-outdoor-rink",
+      "name": "Father E. Bulfon Community Centre Outdoor Rink",
+      "city": "Vaughan",
+      "q": "Father E. Bulfon Community Centre, Vaughan, Ontario",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+      "sources": [
+        {
+          "name": "City of Vaughan — Outdoor Rinks",
+          "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "December to March, weather permitting. Open daily until 10:30 pm, with a weekly two-hour maintenance closure.",
+      "notes": "Shinny allowed on unsupervised ice; no sticks, pucks or nets during supervised skating or lessons. Staff check the ice through the day and close it when unsafe.",
+      "blocked_on": "Geocoder returned nothing for \"Father E. Bulfon Community Centre, Vaughan, Ontario\"."
+    },
+    {
+      "id": "ca-on-vaughan-vellore-village-community-centre-outdoor-rink",
+      "name": "Vellore Village Community Centre Outdoor Rink",
+      "city": "Vaughan",
+      "q": "Vellore Village Community Centre, Vaughan, Ontario",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "free",
+      "maintainer": "city",
+      "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+      "sources": [
+        {
+          "name": "City of Vaughan — Outdoor Rinks",
+          "url": "https://www.vaughan.ca/about-city-vaughan/departments/recreation-services/outdoor-rinks",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "December to March, weather permitting. Open daily until 11 pm, with a weekly two-hour maintenance closure.",
+      "notes": "Shinny allowed on unsupervised ice; no sticks, pucks or nets during supervised skating or lessons. Staff check the ice through the day and close it when unsafe.",
+      "blocked_on": "Geocoder returned nothing for \"Vellore Village Community Centre, Vaughan, Ontario\"."
+    },
+    {
+      "id": "ca-on-waterloo-joseph-j-voisin-park",
+      "name": "Joseph J Voisin Park Rink",
+      "city": "Waterloo",
+      "q": "Joseph J Voisin Park, Waterloo, Ontario",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots. Some weekday hours are for school use only.",
+      "blocked_on": "Geocoder returned nothing for \"Joseph J Voisin Park, Waterloo, Ontario\"."
+    },
+    {
+      "id": "ca-on-waterloo-st-moritz-park",
+      "name": "St. Moritz Park Rink",
+      "city": "Waterloo",
+      "q": "St. Moritz Park, Waterloo, Ontario",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "blocked_on": "Geocoder returned nothing for \"St. Moritz Park, Waterloo, Ontario\"."
+    },
+    {
+      "id": "ca-on-waterloo-stillmeadow-park",
+      "name": "Stillmeadow Park Rink",
+      "city": "Waterloo",
+      "q": "Stillmeadow Park, Waterloo, Ontario",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "blocked_on": "Geocoder returned nothing for \"Stillmeadow Park, Waterloo, Ontario\"."
+    },
+    {
+      "id": "ca-on-waterloo-westwind-park",
+      "name": "Westwind Park Rink",
+      "city": "Waterloo",
+      "q": "Westwind Park, Waterloo, Ontario",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "volunteer",
+      "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+      "sources": [
+        {
+          "name": "City of Waterloo — Find an outdoor skating rink",
+          "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
+          "retrieved": "2026-11-25"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "Posted schedule alternates skating and hockey times; closed 10 pm–8 am for maintenance. Weather dependent.",
+      "notes": "Flooded and cleared by volunteers. Hockey only in posted hours; no slap shots.",
+      "blocked_on": "Geocoder returned nothing for \"Westwind Park, Waterloo, Ontario\"."
+    },
+    {
       "kind": "natural",
       "sheets": 1,
       "boards": "unknown",
