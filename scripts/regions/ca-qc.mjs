@@ -937,6 +937,412 @@ const SHERBROOKE = [
   sher('Parc Valère-Patoine', 'MS'),
 ];
 
+// ===========================================================================
+// The second six, added 2026-11-26: Saguenay, Lévis, Trois-Rivières,
+// Terrebonne, Brossard, Repentigny. Every list is the city's own, read in French
+// that day. Every city was between seasons: the lists are the ones the city has
+// up now, and most still show last winter's "closed".
+const READ2 = '2026-11-26';
+const src2 = (name, url) => ({ name, url, retrieved: READ2 });
+
+// ---------------------------------------------------------------------------
+// Saguenay. One page lists every rink and ice ring by borough sector, with an
+// address and a phone number. It says nothing about boards, how the ice is made
+// or price. The loisirs page gives the hours, still the 2025-26 ones.
+const SAG = src2('Ville de Saguenay — Patinoires extérieures', 'https://ville.saguenay.ca/activites-et-loisirs/sports-en-plein-air/installations-sportives/patinoires/exterieures');
+const SAG_HOURS_PAGE = src2('Ville de Saguenay — Patinage libre extérieur', 'https://loisirs.saguenay.ca/cours-et-activites/activites-sportives-et-de-plein-air/sports-individuels/patinage-libre-exterieur');
+const SAG_RINK_HOURS = 'Tue-Fri 5-9 pm (ice upkeep comes first 5-6 pm), Sat 10 am-4 pm and 6-9 pm, Sun 10 am-4 pm, closed Mon; school holidays 1-4 pm and 6-9 pm (2025-26).';
+const SAG_RING_HOURS = 'Mon 11 am-4 pm and 6-9 pm, Tue-Fri 5-9 pm, Sat 10 am-4 pm and 6-9 pm, Sun 10 am-4 pm; school holidays 10 am-4 pm and 6-9 pm (2025-26).';
+const SAG_HOCKEY = 'The city names it as a place for pickup hockey (hockey libre).';
+function sag(sector, label, address, phone, { ring, both, hockey, name, more, ...rest } = {}) {
+  return rink({
+    city: 'Saguenay',
+    name: name ?? (ring ? `Anneau de glace ${label}` : `Patinoire ${label}`),
+    address,
+    q: `${address}, Saguenay, Québec`,
+    sheets: both ? 2 : 1,
+    ...(ring ? { boards: 'none' } : {}),
+    phone,
+    hours_note: ring ? SAG_RING_HOURS : SAG_RINK_HOURS,
+    ...(hockey ? { pickup: true } : {}),
+    url: SAG.url,
+    sources: [SAG, SAG_HOURS_PAGE],
+    notes: join(`In the ${sector} sector.`, ring && 'An ice ring (anneau de glace), for skating.', both && 'An ice ring and a rink.', hockey && SAG_HOCKEY, more),
+    ...rest,
+  });
+}
+
+const SAGUENAY = [
+  sag('Chicoutimi nord', 'Bon-Air', '246, rue Colbert', '418 698-3241'),
+  sag('Chicoutimi nord', 'Maurice-Gauthier', '122, rue Saint-Émile', '418 698-3246'),
+  sag('Chicoutimi nord', 'De la Colline', '701, rue Cabot', '581 234-3976'),
+  sag('Chicoutimi nord', 'Élie', '100, rue Élie', '581 234-1417'),
+  sag('Chicoutimi nord', 'Sainte-Anne', '46, rue Frontenac', '418 818-4266'),
+  sag('Chicoutimi nord', 'Sainte-Claire', '420, rue Courcelette', '418 590-1768'),
+  sag('Chicoutimi sud', 'Des Oiseaux et Desjardins', '1577, rue des Roitelets', '418 698-3235', {
+    name: 'Anneau de glace et patinoire Des Oiseaux et Desjardins',
+    both: true,
+    q: 'Parc de la Rivière-du-Moulin, Saguenay, Québec',
+    more: 'In the Parc de la Rivière-du-Moulin.',
+  }),
+  sag('Chicoutimi sud', 'Saint-Exupéry', 'voisine du 2117, rue Élisabeth-Riverin', '581 234-5466', { q: '2117, rue Élisabeth-Riverin, Saguenay, Québec', more: 'Next to 2117, rue Élisabeth-Riverin.' }),
+  sag('Chicoutimi sud', 'Hamel, Fradette et Gobeil', '395, rue Jeanne-Leber', '418 698-3244'),
+  sag('Chicoutimi sud', 'Jean-Béliveau', '535, rue Morin', '418 698-3245'),
+  sag('Chicoutimi sud', 'Murdock', '815, rue Murdock', '418 818-3418'),
+  sag('Chicoutimi sud', 'Place des Copains', '53-A, place des Copains', '418 698-3248', { q: '53, place des Copains, Saguenay, Québec' }),
+  sag('Chicoutimi sud', 'André-Gagnon', '128, rue Louis-Francoeur', '581 234-1307'),
+  sag('Chicoutimi sud', 'Rosaire-Gauthier', '700, rue Bégin', '581 306-1125', { ring: true }),
+  sag('Chicoutimi sud', 'Saint-Antoine', '401, rue du Stade', '418 698-3216'),
+  sag('Chicoutimi sud', 'Saint-Joachim', '180, rue Boily', '418 698-3225'),
+  sag('Chicoutimi sud', 'Saint-Nom-de-Jésus', '850, rue Léonidas-Bélanger', '418 698-3251'),
+  sag('Chicoutimi sud', 'Saint-Paul-Apôtre', '505, rue Saint-Augustin', '418 698-3224'),
+  sag('Chicoutimi sud', 'Saint-Pierre', '2294, rang Saint-Pierre', '418 698-3223'),
+  sag('Chicoutimi sud', 'Trois-Paliers', '250, rue Bois-de-Boulogne', '418 718-3295'),
+  sag('Chicoutimi sud', 'Victor-Guimond', '1601, rue Victor-Guimond', '418 698-3239'),
+  sag('Laterrière', 'De la batture Saint-Paul', '2682, chemin de la Batture-Saint-Paul', '581 234-4912'),
+  sag('Laterrière', 'Du Belvédère', '5672, boulevard Talbot', '418 678-9471'),
+  sag('Arvida', 'Dubose', '2430, rue Dubose', '418 290-3304'),
+  sag('Arvida', 'Foyer des loisirs et de la culture', '1910, rue du Centre', '418 812-7498', { ring: true, name: 'Anneau de glace du Foyer des loisirs et de la culture' }),
+  sag('Arvida', 'Jetté', '2555, rue Laferté', '418 818-6305'),
+  sag('Arvida', 'Ghislain-Martineau', '2182, rue Bonneau', '418 540-1296'),
+  sag('Arvida', 'Powell', '2896, rue Berthier', '418 699-6137'),
+  sag('Arvida', 'Saint-Jacques', '2100, rue Gilbert', '581 574-0443', { ring: true }),
+  sag('Arvida', 'Saint-Mathias', '2320, rue Poitras', '418 699-6064'),
+  sag('Arvida', 'Saint-Philippe', '2157, rue Saint-Régis', '581 234-5863'),
+  sag('Jonquière', 'Bleu Blanc Bouge', '2565, rue Saint-Dominique', '418 542-7536', {
+    name: 'Patinoire Bleu Blanc Bouge du Patro de Jonquière',
+    hockey: true,
+    more: 'A Bleu Blanc Bouge rink at the Patro de Jonquière; the page does not say how the ice is made.',
+  }),
+  sag('Jonquière', 'Charente', '2533, rue de la Charente', '418 546-2376'),
+  sag('Jonquière', 'Plateau Deschênes', '3163, rue du Roi-Georges', '418 818-6879'),
+  sag('Jonquière', 'Hirondelles', '2520, rue Pelletier', '581 234-1574'),
+  sag('Jonquière', 'Mousseau', '4135, rue de la Loire', '418 546-2379', { hockey: true }),
+  sag('Jonquière', 'Peintres', '1840, rue Pellan', '418 546-2380', { hockey: true }),
+  sag('Jonquière', 'Pie X', '3709, rue Saint-Michel', '418 546-2220', { hockey: true }),
+  sag('Jonquière', 'Saint-Laurent', '2126, rue du Père-Lalemant', '581 234-2932', {
+    hockey: true,
+    more: 'Kept for free skating only during Saguenay en neige in February.',
+  }),
+  sag('Jonquière', 'Trefflé-Gauthier', '4155, rue des Saules', '581 234-5636', { hockey: true }),
+  sag('Jonquière', 'Violette', '1936, rue des Tulipes', '418 818-1670'),
+  sag('Kénogami', 'Saint-Alfred', '1789, rue Saint-François-Xavier', '418 546-2381'),
+  sag('Lac-Kénogami', 'Paul-Roger-Cantin', "4239, chemin de l'Église", '418 319-3620'),
+  sag('Shipshaw', 'du Centre communautaire de Shipshaw', '1983, rue de la Montagne', '418 818-0713'),
+  sag('Shipshaw', 'du Centre multiservice de Shipshaw', '4100, rue des Ormes', '418 290-8846'),
+  sag('La Baie', 'de l’École secondaire des Grandes-Marées', '1802, avenue John-Kane', '418 546-2377'),
+  sag('La Baie', 'Érables', '942, rue des Érables', '581 234-4782'),
+  sag('La Baie', 'du Parc du 150e', '3300, rue du Prince-Albert', '418 818-3504', { ring: true }),
+  sag('La Baie', 'Gaston-Gagnon', '1535, rue Alexis-Simard', '418 697-5917'),
+];
+
+// ---------------------------------------------------------------------------
+// Lévis. The place finder lists 40 sites under "patinoires extérieures", each
+// with an address and a line saying what is there: "patinoire avec bandes"
+// (full), "avec petites bandes" (low), "rond de glace" and "sentier glacé"
+// (unboarded). The pages were updated in October 2026 and give hours; the city
+// never says how its ice is made or what it costs.
+const LEVIS_PAGE = src2('Ville de Lévis — Patinoires et arénas', 'https://levis.ca/fr/loisirs-et-communaute/sports-et-plein-air/patinoires-et-arenas');
+const LEVIS_LIST = src2('Ville de Lévis — Trouver un lieu : patinoires extérieures', 'https://levis.ca/fr/trouver-un-lieu?types=patinoires-exterieures');
+const LEVIS_LIEU = (name, slug) => src2(`Ville de Lévis — ${name}`, `https://levis.ca/fr/trouver-un-lieu/${slug}`);
+const LV_HOURS = {
+  A: 'Mon-Thu 6-9 pm, Fri 6-10 pm, Sat 10 am-10 pm, Sun 10 am-9 pm; also 1-6 pm on weekdays in the holidays, school days off and spring break.',
+  B: 'Weekdays 3:30-10 pm, weekends 9 am-10 pm, split into set hours for free skating and for hockey; also from 1 pm on weekdays in the holidays and school days off. No attendant.',
+  C: 'Evenings alternate free skating and pickup hockey in 90-minute blocks (6-10 pm), Saturday from 10 am; weekday afternoons in the holidays and school days off.',
+  P: 'Weekdays 3:30-10 pm, weekends 9 am-10 pm. No attendant.',
+};
+const LV_GEAR = {
+  B: { sheets: 1, boards: 'full', say: 'A rink with boards' },
+  BR: { sheets: 2, boards: 'full', say: 'A rink with boards and an ice ring' },
+  BS: { sheets: 2, boards: 'full', say: 'A rink with boards and an ice trail' },
+  BLR: { sheets: 3, boards: 'full', say: 'A rink with boards, one with low boards, and an ice ring' },
+  BLS: { sheets: 3, boards: 'full', say: 'A rink with boards, one with low boards, and an ice trail' },
+  L: { sheets: 1, boards: 'low', say: 'A rink with low boards' },
+  LL: { sheets: 2, boards: 'low', say: 'Two rinks with low boards' },
+  LR: { sheets: 2, boards: 'low', say: 'A rink with low boards and an ice ring' },
+  R: { sheets: 1, boards: 'none', say: 'An ice ring (rond de glace) for skating' },
+  S: { sheets: 1, boards: 'none', say: 'An ice trail (sentier glacé) for skating' },
+};
+const LV_HUT = { C: 'A service chalet and an attendant part of the time.', T: 'A trailer and an attendant part of the time.', N: '' };
+function levis(park, slug, address, gear, hut, hours, { priority, sector, hockey = !/^[RS]$/.test(gear), q, more, ...rest } = {}) {
+  const g = LV_GEAR[gear];
+  const name = `Patinoire extérieure - ${park}`;
+  return rink({
+    city: 'Lévis',
+    name,
+    slug: slugify(park),
+    address,
+    q: q ?? `${address}, Lévis, Québec`,
+    sheets: g.sheets,
+    boards: g.boards,
+    ...(hockey ? { pickup: true } : {}),
+    hours_note: LV_HOURS[hours],
+    url: `https://levis.ca/fr/trouver-un-lieu/${slug}`,
+    sources: [LEVIS_LIEU(name, slug), LEVIS_LIST, LEVIS_PAGE],
+    notes: join(
+      `${g.say}.`,
+      LV_HUT[hut],
+      sector && `In ${sector}.`,
+      priority && 'A priority site: among the first opened at the start of the season and after a storm.',
+      more,
+    ),
+    ...rest,
+  });
+}
+
+const LEVIS = [
+  levis('Parc André-Guay (des Peintres-Québécois)', 'patinoire-exterieure-parc-andre-guay', '7060, rue Ozias-Leduc', 'LR', 'T', 'A', { sector: 'Lévis' }),
+  levis('Parc Bellevue', 'patinoire-exterieure-parc-bellevue', '2, rue Samuel-Bennett', 'BR', 'C', 'A', { sector: 'Lévis' }),
+  levis('Parc Benoît-Letarte (des Plateaux)', 'patinoire-exterieure-parc-benoit-letarte-des-plateaux', '550, rue de la Sorbonne', 'BR', 'C', 'A', { sector: 'Saint-Nicolas' }),
+  levis('Parc Champigny', 'patinoire-exterieure-parc-champigny', '871, avenue de Taniata', 'BS', 'C', 'A', { sector: 'Saint-Jean-Chrysostome', priority: true }),
+  levis("Parc de l'Anse-Tibbits", 'patinoire-exterieure-parc-de-lanse-tibbits', '5197, rue Saint-Laurent', 'BLS', 'C', 'A', { sector: 'Lévis', priority: true }),
+  levis("Parc de l'Envol", 'patinoire-exterieure-parc-de-lenvol', '1101, route des Rivières', 'BLR', 'C', 'A', { priority: true }),
+  levis("Parc de l'Érablière", 'patinoire-exterieure-parc-de-lerabliere', "1415, rue de l'Érablière", 'B', 'C', 'C', { sector: 'Saint-Nicolas' }),
+  levis("Parc de l'OTJ (de la Rivière)", 'patinoire-exterieure-parc-de-lotj', '3030, rue Louis-Philippe-Robitaille', 'BR', 'C', 'A', { sector: 'Charny', priority: true }),
+  levis('Parc de la Paix', 'patinoire-exterieure-parc-de-la-paix', '34, rue du Mémorial', 'S', 'C', 'A', { sector: 'Lévis', priority: true }),
+  levis('Parc de la Prairie (du Centre-ville)', 'patinoire-exterieure-parc-de-la-prairie-du-centre-ville', 'rue Arlette-Fortin', 'L', 'N', 'B', {
+    sector: 'Saint-Jean-Chrysostome',
+    q: 'Parc de la Prairie, Lévis, Québec',
+  }),
+  levis('Parc de la Pruchière', 'patinoire-exterieure-parc-de-la-pruchiere', '270, rue du Château', 'L', 'N', 'B', { sector: 'Saint-Nicolas' }),
+  levis('Parc des Capucines (des Marguerites)', 'patinoire-exterieure-parc-des-capucines', '119, rue des Capucines', 'L', 'T', 'C', { sector: 'Lévis' }),
+  levis('Parc des Compositeurs', 'patinoire-exterieure-parc-des-compositeurs', '1580, rue Mozart', 'L', 'N', 'B', { sector: 'Lévis' }),
+  levis('Parc des Opales', 'patinoire-exterieure-parc-des-opales', '3658, rue des Opales', 'L', 'N', 'B', { sector: 'Lévis' }),
+  levis('Parc des Outardes (Saint-Louis)', 'patinoire-exterieure-parc-des-outardes', '1060, rue des Outardes', 'L', 'N', 'B', { sector: 'Saint-Jean-Chrysostome' }),
+  levis('Parc des Quatre-Saisons', 'patinoire-exterieure-parc-des-quatre-saisons', '1017, rue Alphonse-Ferland', 'BR', 'C', 'A', { sector: 'Saint-Jean-Chrysostome', priority: true }),
+  levis('Parc du Capitaine-Tanguay', 'patinoire-exterieure-parc-du-capitaine-tanguay', '640, rue de Langelier', 'BR', 'C', 'A', { sector: 'Lévis' }),
+  levis('Parc du Carrefour (Carrefour des Ponts)', 'patinoire-exterieure-parc-du-carrefour-2', 'accessible par la rue de la Mission', 'R', 'N', 'P', {
+    q: 'Parc du Carrefour, Lévis, Québec',
+    more: 'Reached from rue de la Mission.',
+  }),
+  levis('Parc du Christ-Roi', 'patinoire-exterieure-parc-du-christ-roi', '471, rue du Christ-Roi', 'BR', 'C', 'A', { sector: 'Lévis' }),
+  levis("Parc du Domaine-de-l'Auberivière", 'patinoire-exterieure-parc-du-domaine-de-lauberiviere', '609, rue Nérée-Beauchemin', 'BR', 'C', 'A', { sector: 'Lévis' }),
+  levis('Parc du Domaine-des-Bois (des Lierres)', 'patinoire-exterieure-parc-du-domaine-des-bois', '3970, rue des Lierres', 'L', 'N', 'B', { sector: 'Pintendre' }),
+  levis("Parc du Lac-Baie-d'Or", 'patinoire-exterieure-parc-du-lac-baie-dor', '647, rue Pierre-Bédard', 'BR', 'C', 'A', { sector: 'Pintendre' }),
+  levis('Parc du Paysan', 'patinoire-exterieure-parc-du-paysan', 'rue Leduc', 'LL', 'N', 'P', { sector: 'Saint-Romuald', q: 'Parc du Paysan, Lévis, Québec' }),
+  levis('Parc école Saint-Dominique (Bienville)', 'patinoire-exterieure-parc-ecole-saint-dominique-bienville', '105, rue Jean-XXIII', 'B', 'C', 'C'),
+  levis('Parc Ian-Breakey', 'patinoire-exterieure-parc-ian-breakey', '10, avenue Brassard Nord', 'BR', 'C', 'A', { sector: 'Sainte-Hélène-de-Breakeyville', priority: true }),
+  levis('Parc Jean-Dumets', 'patinoire-exterieure-parc-jean-dumets', '1452, rue des Pionniers', 'BLR', 'T', 'A', { sector: 'Saint-Nicolas' }),
+  levis('Parc Lamartine', 'patinoire-exterieure-parc-lamartine', '31, rue Lamartine', 'BLR', 'C', 'A', { sector: 'Lévis', priority: true }),
+  levis('Parc Laverdure (Mercier)', 'patinoire-exterieure-parc-laverdure', '4, rue Mercier', 'BLR', 'C', 'A', { sector: 'Lévis', priority: true }),
+  levis('Parc Lavoisier', 'patinoire-exterieure-parc-lavoisier', '1683, rue Lavoisier', 'BR', 'C', 'A', { sector: 'Saint-Romuald', priority: true }),
+  levis('Parc Ludger-Bastien', 'patinoire-exterieure-parc-ludger-bastien', '9, route du Pont', 'BR', 'T', 'A', { sector: 'Saint-Étienne-de-Lauzon', priority: true }),
+  levis('Parc Maréchal-Joffre', 'patinoire-exterieure-parc-marechal-joffre', '6273, rue des Airelles', 'B', 'C', 'C', { sector: 'Charny' }),
+  levis('Parc Olympique', 'patinoire-exterieure-parc-olympique', '807, rue Olympique', 'BLR', 'C', 'A', { sector: 'Pintendre', priority: true }),
+  levis('Parc Philippe Laberge (des Grandes-Pointes)', 'patinoire-exterieure-parc-philippe-laberge-des-grandes-pointes', '44, rue du Bon-Accueil', 'BLR', 'C', 'A', { sector: 'Saint-Étienne-de-Lauzon', priority: true }),
+  levis('Parc Renaud-Maillette', 'patinoire-exterieure-parc-renaud-maillette', '1325, rue de Saint-Denis', 'BR', 'C', 'A', { sector: 'Saint-Rédempteur', priority: true }),
+  levis('Parc Saint-Télesphore', 'patinoire-exterieure-parc-saint-telesphore', '290, rue Ernest-Bégin', 'B', 'C', 'C', { sector: 'Saint-Romuald' }),
+  levis('Parc Soleil', 'patinoire-exterieure-parc-soleil', '897, rue du Rocher', 'BR', 'C', 'A', { sector: 'Saint-Nicolas' }),
+  levis('Parc Turcotte', 'patinoire-exterieure-parc-turcotte', '85, rue du Grand-Tronc', 'BLR', 'C', 'A', { sector: 'Saint-Rédempteur', priority: true }),
+  levis('Parc-école Sainte-Marie', 'patinoire-exterieure-parc-ecole-sainte-marie', '15, rue Létourneau', 'B', 'C', 'C'),
+  levis('Patro de Lévis', 'patinoire-exterieure-patro-de-levis', '6150, rue Saint-Georges', 'L', 'N', 'B', { phone: '418 833-4477' }),
+  rink({
+    city: 'Lévis',
+    name: 'Sentier glacé réfrigéré - Parc Champigny',
+    slug: 'sentier-refrigere-parc-champigny',
+    address: '871, avenue Taniata',
+    q: '871, avenue de Taniata, Lévis, Québec',
+    kind: 'refrigerated',
+    boards: 'none',
+    warming_house: true,
+    restrooms: true,
+    hours_note: 'Daily 10 am-12:30 pm, 2-5 pm and 6:30-9 pm; closed for resurfacing in between. Open from late November in 2026.',
+    url: 'https://levis.ca/fr/trouver-un-lieu/sentier-glace-refrigere-parc-champigny',
+    sources: [LEVIS_LIEU('Sentier glacé réfrigéré - Parc Champigny', 'sentier-glace-refrigere-parc-champigny'), LEVIS_LIST],
+    notes: 'A refrigerated skating trail of about 600 m (1,970 ft), with a short and a long loop. Heated trailer, toilets, free loan of skating aids, strollers allowed, wood-fire rest areas. In Saint-Jean-Chrysostome.',
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Trois-Rivières. The outdoor rinks page (updated 2026-11-17) names 23 city
+// sites and the Bleu Blanc Bouge rink, but gives no addresses: placed by park
+// name. It describes flooding (arrosage) the ice. It does not say which rinks
+// have boards, nor any price.
+const TR = src2('Ville de Trois-Rivières — Patinoires extérieures', 'https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures');
+const TR_HOURS = 'Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.';
+const tr = (name, park, { kind = 'flooded', more, hours_note = TR_HOURS, ...rest } = {}) =>
+  rink({ city: 'Trois-Rivières', name, q: `${park}, Trois-Rivières, Québec`, kind, hours_note, url: TR.url, sources: [TR], notes: more, ...rest });
+
+const TROIS_RIVIERES = [
+  tr('Patinoire du parc Claude Champoux', 'Parc Claude-Champoux'),
+  tr('Patinoire du parc Corbeil', 'Parc Corbeil'),
+  tr('Patinoire du parc des Ormeaux', 'Parc des Ormeaux'),
+  tr('Patinoire du parc Frontenac', 'Parc Frontenac', { more: 'At école Notre-Dame-du-Rosaire.' }),
+  tr('Patinoire du parc Jean-Béliveau', 'Parc Jean-Béliveau'),
+  tr('Étang du parc Jean-Guy Talbot', 'Parc Jean-Guy-Talbot', {
+    kind: 'unknown',
+    boards: 'none',
+    hours_note: 'Daily 4-9 pm.',
+    more: 'A skating pond (étang) the city keeps; it does not say how the ice is made.',
+  }),
+  tr('Patinoire du parc Jean-Marie-Beaudoin', 'Parc Jean-Marie-Beaudoin'),
+  tr('Patinoire du parc Jean-Perron', 'Parc Jean-Perron'),
+  tr('Patinoire du parc Lambert', 'Parc Lambert'),
+  tr('Sentier glacé du parc Laviolette', 'Parc Laviolette', { boards: 'none', more: 'An ice trail (sentier glacé), for skating; no hockey.' }),
+  tr('Patinoire du parc Lemire', 'Parc Lemire'),
+  tr('Patinoire du parc Marion', 'Parc Marion'),
+  tr('Patinoire du parc Norbert', 'Parc Norbert'),
+  tr('Patinoire du parc Rochefort', 'Parc Rochefort'),
+  tr('Patinoire du parc Roger-Guilbault', 'Parc Roger-Guilbault'),
+  tr('Patinoire du parc Sainte-Marguerite', 'Parc Sainte-Marguerite'),
+  tr('Patinoire du parc d’Anjou', "Parc d'Anjou"),
+  tr('Patinoire du parc de l’école les Terrasses', 'École Les Terrasses'),
+  tr('Patinoire du parc de l’école le P’tit bonheur', "École Le P'tit Bonheur"),
+  tr('Patinoire du parc de l’école Saint-Michel', 'École Saint-Michel'),
+  tr('Patinoire du parc de la Terre-des-Loisirs', 'Parc de la Terre-des-Loisirs'),
+  tr('Patinoire du parc des Sarcelles', 'Parc des Sarcelles'),
+  tr('Patinoire du parc des Seigneurs', 'Parc des Seigneurs'),
+  tr('Patinoire réfrigérée BLEU BLANC BOUGE', 'Parc du Cardinal-Roy', {
+    slug: 'bleu-blanc-bouge',
+    kind: 'refrigerated',
+    boards: 'full',
+    pickup: true,
+    size_ft: { length: 200, width: 85 },
+    hours_note: 'Daily 9 am-9 pm in set blocks: free skating, family hockey (13 and under), youth hockey and open hockey; schools have the ice some weekday mornings. No booking needed.',
+    more: 'A refrigerated rink built to NHL dimensions by the Canadiens’ children’s foundation, in Parc du Cardinal-Roy.',
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Terrebonne. The per-rink list lives on an ArcGIS map that is switched off
+// between seasons ("Hors saison"), so only the parks the city's own page names
+// are here: the ten in its 2025-26 table of surfaces kept and dropped, less
+// Des Mésanges (nothing kept), and the three asphalt roller-hockey pads it floods.
+// The page describes the flooding. It does not say which rinks have boards.
+const TB = src2('Ville de Terrebonne — Patinoires extérieures', 'https://terrebonne.ca/patinoires-exterieures');
+const TB_HOURS = 'Lights 4:30-10:30 pm daily. Chalets and toilets, where there are any: Mon-Thu 4:30-9 pm, Fri 4:30-9:30 pm, Sat 10 am-9:30 pm, Sun 10 am-9 pm; Dec. 24-Jan. 2 10 am-6 pm.';
+const tb = (park, more) =>
+  rink({
+    city: 'Terrebonne',
+    name: `Patinoire du parc ${park}`,
+    q: `Parc ${park}, Terrebonne, Québec`,
+    kind: 'flooded',
+    lights: true,
+    hours_note: TB_HOURS,
+    url: TB.url,
+    sources: [TB],
+    notes: more,
+  });
+
+const TERREBONNE = [
+  tb('de l’Île-des-Lys', 'The city dropped the ice trail here for 2025-26 and kept the rink.'),
+  tb('Daunais', 'The city dropped the ice ring here for 2025-26 and kept the rink.'),
+  tb('Charles-Bruneau', 'The city dropped the ice trail here for 2025-26 and kept the rink.'),
+  tb('de l’Arc-en-Ciel', 'The city dropped the ice trail here for 2025-26 and kept the rink.'),
+  tb('Louis-Laberge', 'The city dropped the ice trail here for 2025-26 and kept the rink.'),
+  tb('du Castelet', 'The city dropped the ice ring here for 2025-26 and kept the rink.'),
+  tb('des Vignes', 'The city dropped the ice ring here for 2025-26 and kept the rink.'),
+  tb('Gérôme', 'The city dropped the ice trail here for 2025-26 and kept the rink.'),
+  tb('du Gouffre', 'The rink is kept; the city’s table lists the ice trail as changed, without saying how.'),
+  tb('de l’Engoulevent', 'Ice made on an asphalt roller-hockey pad, which cracks more readily than ice on grass.'),
+  tb('des Vignobles', 'Ice made on an asphalt roller-hockey pad, which cracks more readily than ice on grass.'),
+  tb('Marcel-De La Sablonnière', 'Ice made on an asphalt roller-hockey pad, which cracks more readily than ice on grass.'),
+];
+
+// ---------------------------------------------------------------------------
+// Brossard. Ten "patinoires avec bandes" (the activity page says all ten have
+// boards and pickup hockey is allowed on them only), with ice ponds (étangs
+// glacés) and rings beside most; each rink's own page gives the address. No
+// price, nothing on how the ice is made.
+const BR_STATE = src2('Ville de Brossard — Arénas et patinoires extérieures', 'https://brossard.ca/etat-des-installations-arenas-et-patinoires/');
+const BR_LIBRE = src2('Ville de Brossard — Patinage libre extérieur', 'https://brossard.ca/activites-sportives/patinage-libre-exterieur/');
+const BR_LIEU = (name, path) => src2(`Ville de Brossard — ${name}`, `https://brossard.ca/lieux/${path}/`);
+const BR_EXTRA = { E: 'an ice pond (étang glacé)', A: 'a frozen ring (anneau gelé)', AE: 'a ring and ice pond' };
+const br = (park, path, address, extra, { title = `Patinoire avec bandes – ${park}`, more } = {}) =>
+  rink({
+    city: 'Brossard',
+    name: title,
+    slug: slugify(park),
+    address,
+    q: `${address}, Brossard, Québec`,
+    sheets: extra ? 2 : 1,
+    boards: 'full',
+    pickup: true,
+    url: `https://brossard.ca/lieux/${path}/`,
+    sources: [BR_LIEU(title, path), BR_STATE, BR_LIBRE],
+    notes: join(`A boarded rink, open to pickup hockey${extra ? `, and ${BR_EXTRA[extra]} for skating` : ''}.`, more),
+  });
+
+const BROSSARD = [
+  br('Parc Saint-Alphonse', 'parc-saint-alphonse/patinoire-avec-bandes-parc-saint-alphonse', '2500, avenue Athènes', 'E'),
+  br('Parc Briand', 'parc-briand/patinoire-avec-bandes-parc-briand', '5595, rue Briand', 'E'),
+  br('Parc Vanier', 'parc-vanier/patinoire-parc-vanier', '3500, rue Bréard', 'A'),
+  br('Parc Poly-aréna', 'patinoire-avec-bandes-poly-arena', '3085, boulevard de Rome', 'E', { more: 'A service chalet on site.' }),
+  br('Parc Olympia', 'parc-olympia/patinoire-avec-bandes-parc-olympia', '3755, rue Olympia', 'E'),
+  br('Parc Victorin', 'parc-victorin/patinoire-avec-bandes-parc-victorin', '1025, avenue Pothier', 'E'),
+  br('Parc Roger', 'parc-roger/patinoire-avec-bandes-parc-roger', '850, rue Robert', 'E'),
+  br('Parc Sorbonne', 'parc-sorbonne/patinoire-exterieure-parc-sorbonne', '8405, avenue Sorbonne', 'AE', { title: 'Patinoire extérieure – Parc Sorbonne' }),
+  br('Parc Champlain', 'parc-champlain/patinoire-avec-bandes-parc-champlain', '1745, rue Therrien'),
+  br('Parc Trahan', 'parc-trahan/patinoire-exterieure-parc-trahan', '7575, avenue Trahan', 'AE', { title: 'Patinoire extérieure – Parc Trahan' }),
+  rink({
+    city: 'Brossard',
+    name: 'Anneau gelé – Parc Bioparc (Centre de plein air)',
+    slug: 'bioparc',
+    address: '6195, chemin des Prairies',
+    boards: 'none',
+    url: 'https://brossard.ca/lieux/anneau-gele-bioparc-centre-de-plein-air/',
+    sources: [BR_LIEU('Anneau gelé – Parc Bioparc (Centre de plein air)', 'anneau-gele-bioparc-centre-de-plein-air'), BR_STATE],
+    notes: 'A frozen ring for skating at the outdoor centre, which has a service chalet and sledding hills.',
+  }),
+];
+
+// ---------------------------------------------------------------------------
+// Repentigny. The arenas-and-rinks page says access is free and the surfaces
+// are flooded day and night; its rink-state table (fed by the city's ArcGIS
+// layer) gives each park's surfaces: "Bandes" (boarded), "Rond", "Anneau",
+// "Sentier". A "Butte" is a sledding hill and is left out. Chalet hours are the
+// supervised hours the page gives.
+const REP = src2('Ville de Repentigny — Arénas et patinoires', 'https://repentigny.ca/culture-loisirs/sports/arenas-patinoires');
+const REP_FEED = src2('Ville de Repentigny — État des patinoires (couche de la page)', 'https://services1.arcgis.com/8Pk4EchG5TkSh4AO/ArcGIS/rest/services/patinoires_ext_point_vue/FeatureServer/1');
+const REP_STD = 'Chalet supervised Mon-Thu 3:30-9 pm, Fri 3:30-10 pm, Sat 10 am-10 pm, Sun 10 am-9 pm.';
+const REP_LATE = 'Chalet supervised Mon-Thu 3:30-9 pm, Fri 3:30-10 pm, Sat 1-10 pm, Sun 1-9 pm.';
+const REP_SAY = { B: 'a boarded rink', R: 'an ice ring', A: 'a skating loop (anneau)', S: 'a skating trail' };
+function rep(park, gear, { hours = REP_STD, dark, music, q, more, ...rest } = {}) {
+  const parts = gear.split('');
+  const said = parts.map((p) => REP_SAY[p]);
+  const list = said.length > 1 ? `${said.slice(0, -1).join(', ')} and ${said.at(-1)}` : said[0];
+  return rink({
+    city: 'Repentigny',
+    name: `Parc ${park}`,
+    q: q ?? `Parc ${park}, Repentigny, Québec`,
+    sheets: parts.length,
+    boards: parts.includes('B') ? 'full' : 'none',
+    kind: 'flooded',
+    cost: 'free',
+    ...(dark ? { lights: false } : {}),
+    hours_note: hours ?? undefined,
+    url: REP.url,
+    sources: [REP, REP_FEED],
+    notes: join(`${list[0].toUpperCase()}${list.slice(1)}.`, dark && 'Not lit.', music && 'Music on the ice.', more),
+    ...rest,
+  });
+}
+
+const REPENTIGNY = [
+  rep('Claudel', 'A', { dark: true, hours: null, more: 'No chalet.' }),
+  rep('Desrosiers', 'BA', { hours: REP_LATE }),
+  rep('Entramis', 'RA', { dark: true, hours: null, more: 'No chalet.' }),
+  rep('Frédéric-Coiteux', 'B', { music: true }),
+  rep('de l’Île-Lebel', 'S', {
+    kind: 'unknown',
+    hours: null,
+    music: true,
+    q: "Parc de l'Île-Lebel, Repentigny, Québec",
+    more: 'The city sends skaters to parcilelebel.qc.ca or 450 841-3264 for hours.',
+  }),
+  rep('Jean-Claude-Crevier', 'BA', { music: true }),
+  rep('Laforest', 'BR'),
+  rep('Larochelle', 'BA'),
+  rep('de la Tourterelle', 'A', { dark: true, hours: 'Chalet supervised Mon-Thu 6:15-9 pm, Fri 6:15-10 pm, Sat 1-10 pm, Sun 1-9 pm.' }),
+  rep('Marie-Soleil-Tougas', 'BA', { music: true }),
+  rep('Maurice-Richard', 'BA', { music: true }),
+  rep('des Moissons', 'BA', { more: 'A heated portable toilet.' }),
+  rep('du Moulin', 'BA'),
+  rep('de la Paix', 'R', { dark: true, hours: null, more: 'No chalet.' }),
+  rep('Rivest', 'BR', { more: 'The changing room is in the new chalet by the pool.' }),
+  rep('de la Seigneurie', 'BR', { hours: REP_LATE }),
+];
+
 // The house number is not in OpenStreetMap, or (the bare word "Québec" being the
 // province too) a street of the same name elsewhere answered. The park by name
 // is the right place, and each of these was checked against the borough the city lists.
@@ -971,6 +1377,29 @@ const BY_NAME = {
   'ca-qc-gatineau-parc-des-ormes': 'Parc des Ormes, Gatineau',
   'ca-qc-gatineau-parc-robert-stewart': 'Parc Robert-Stewart, Gatineau',
   'ca-qc-gatineau-parc-valpin': 'Parc Valpin, Gatineau',
+  // 2026-11-26: house numbers that came back as whole streets, or names spelt
+  // differently in OpenStreetMap. Each answer was checked against the city's address.
+  'ca-qc-saguenay-patinoire-jean-beliveau': 'Parc Jean-Béliveau, Saguenay',
+  'ca-qc-saguenay-patinoire-hamel-fradette-et-gobeil': 'Parc Hamel, Saguenay',
+  'ca-qc-saguenay-patinoire-plateau-deschenes': 'Parc Deschênes, Saguenay',
+  'ca-qc-saguenay-patinoire-saint-laurent': 'Parc Saint-Laurent, Saguenay',
+  'ca-qc-saguenay-patinoire-erables': 'Parc des Érables, Saguenay',
+  'ca-qc-saguenay-patinoire-gaston-gagnon': 'Parc Gaston-Gagnon, Saguenay',
+  'ca-qc-levis-parc-bellevue': 'Parc Bellevue, Lévis',
+  'ca-qc-levis-parc-champigny': 'Parc Champigny, Lévis',
+  'ca-qc-levis-sentier-refrigere-parc-champigny': 'Parc Champigny, Lévis',
+  'ca-qc-levis-parc-des-compositeurs': 'Parc des Compositeurs, Lévis',
+  'ca-qc-levis-parc-des-opales': 'Parc des Opales, Lévis',
+  'ca-qc-levis-parc-du-domaine-des-bois-des-lierres': 'Parc du Domaine-des-Bois, Lévis',
+  'ca-qc-levis-parc-laverdure-mercier': 'Parc Laverdure, Lévis',
+  'ca-qc-levis-parc-ludger-bastien': 'Parc Ludger-Bastien, Lévis',
+  'ca-qc-levis-parc-saint-telesphore': 'Parc Saint-Télesphore, Lévis',
+  'ca-qc-brossard-parc-victorin': 'Parc Victorin, Brossard',
+  'ca-qc-trois-rivieres-patinoire-du-parc-frontenac': 'École Notre-Dame-du-Rosaire, Trois-Rivières',
+  'ca-qc-terrebonne-patinoire-du-parc-de-lile-des-lys': 'Parc Île-des-Lys, Terrebonne',
+  'ca-qc-terrebonne-patinoire-du-parc-de-larc-en-ciel': 'Parc Arc-en-Ciel, Terrebonne',
+  'ca-qc-terrebonne-patinoire-du-parc-du-castelet': 'Parc Castelet, Terrebonne',
+  'ca-qc-repentigny-parc-de-la-tourterelle': 'Parc Tourterelle, Repentigny',
 };
 
 // Known, sourced and not placed. Built above like the rest, then held back.
@@ -982,9 +1411,26 @@ const BLOCKED = {
   'ca-qc-longueuil-parc-catherine-primot': 'Not in OpenStreetMap; the city’s list gives no address.',
   'ca-qc-longueuil-parc-laviolette': 'Not in OpenStreetMap; the city’s list gives no address.',
   'ca-qc-longueuil-parc-de-normandie': 'The only Parc de Normandie in OpenStreetMap nearby is in Boucherville, another city; Longueuil’s list gives no address.',
+  'ca-qc-saguenay-patinoire-sainte-anne': '"46, rue Frontenac" comes back as the whole street; the only Sainte-Anne park nearby in OpenStreetMap is the Croix Sainte-Anne lookout, a different place.',
+  'ca-qc-saguenay-patinoire-trois-paliers': '"250, rue Bois-de-Boulogne" comes back as the whole street and the park is not in OpenStreetMap by name.',
+  'ca-qc-saguenay-patinoire-pie-x': '"3709, rue Saint-Michel" comes back as the whole street and the park is not in OpenStreetMap by name.',
+  'ca-qc-saguenay-patinoire-du-centre-multiservice-de-shipshaw':
+    '"4100, rue des Ormes" answers with a rue des Ormes in Chicoutimi, not Shipshaw; the centre is not in OpenStreetMap by name.',
+  'ca-qc-saguenay-anneau-de-glace-du-parc-du-150e': '"3300, rue du Prince-Albert" is not in OpenStreetMap and neither is the park by name.',
+  'ca-qc-levis-parc-des-outardes-saint-louis': '"1060, rue des Outardes" comes back as the whole street and the park is not in OpenStreetMap by name.',
+  'ca-qc-levis-parc-de-la-prairie-du-centre-ville': 'The city gives only "rue Arlette-Fortin", and the park is not in OpenStreetMap by name.',
+  'ca-qc-levis-parc-du-capitaine-tanguay': '"640, rue de Langelier" is not in OpenStreetMap and neither is the park by name.',
+  'ca-qc-trois-rivieres-patinoire-du-parc-corbeil':
+    'The city gives no address, the park is not in OpenStreetMap by name, and "Parc Corbeil" answers with a care home on rue Corbeil.',
+  'ca-qc-trois-rivieres-etang-du-parc-jean-guy-talbot': 'The city gives no address and the park is not in OpenStreetMap by name.',
+  'ca-qc-trois-rivieres-patinoire-du-parc-de-lecole-le-ptit-bonheur': 'The city gives no address and the school is not in OpenStreetMap by name.',
+  'ca-qc-terrebonne-patinoire-du-parc-gerome': 'The city gives no address and the park is not in OpenStreetMap by name.',
 };
 
-const ALL = [...MONTREAL, ...QUEBEC, ...LAVAL_RINKS, ...GATINEAU, ...LONGUEUIL, ...SHERBROOKE];
+const ALL = [
+  ...MONTREAL, ...QUEBEC, ...LAVAL_RINKS, ...GATINEAU, ...LONGUEUIL, ...SHERBROOKE,
+  ...SAGUENAY, ...LEVIS, ...TROIS_RIVIERES, ...TERREBONNE, ...BROSSARD, ...REPENTIGNY,
+];
 const PARKED = ALL.filter((r) => BLOCKED[r.id]).map(({ q, ...r }) => ({ ...r, region: 'QC', country: 'CA', blocked_on: BLOCKED[r.id] }));
 
 export const region = {

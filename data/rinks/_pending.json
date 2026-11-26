@@ -5833,6 +5833,114 @@
       "blocked_on": "The town hall’s current address, 15 Mercedes Drive, comes back as a whole street, and OpenStreetMap still has the town hall at 39 Lowther Drive, its earlier address. The town says only \"Town Hall\" for the rink."
     },
     {
+      "id": "ca-qc-levis-parc-de-la-prairie-du-centre-ville",
+      "name": "Patinoire extérieure - Parc de la Prairie (du Centre-ville)",
+      "address": "rue Arlette-Fortin",
+      "city": "Lévis",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "low",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://levis.ca/fr/trouver-un-lieu/patinoire-exterieure-parc-de-la-prairie-du-centre-ville",
+      "sources": [
+        {
+          "name": "Ville de Lévis — Patinoire extérieure - Parc de la Prairie (du Centre-ville)",
+          "url": "https://levis.ca/fr/trouver-un-lieu/patinoire-exterieure-parc-de-la-prairie-du-centre-ville",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Lévis — Trouver un lieu : patinoires extérieures",
+          "url": "https://levis.ca/fr/trouver-un-lieu?types=patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Lévis — Patinoires et arénas",
+          "url": "https://levis.ca/fr/loisirs-et-communaute/sports-et-plein-air/patinoires-et-arenas",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "Weekdays 3:30-10 pm, weekends 9 am-10 pm, split into set hours for free skating and for hockey; also from 1 pm on weekdays in the holidays and school days off. No attendant.",
+      "notes": "A rink with low boards. In Saint-Jean-Chrysostome.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives only \"rue Arlette-Fortin\", and the park is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-qc-levis-parc-des-outardes-saint-louis",
+      "name": "Patinoire extérieure - Parc des Outardes (Saint-Louis)",
+      "address": "1060, rue des Outardes",
+      "city": "Lévis",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "low",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://levis.ca/fr/trouver-un-lieu/patinoire-exterieure-parc-des-outardes",
+      "sources": [
+        {
+          "name": "Ville de Lévis — Patinoire extérieure - Parc des Outardes (Saint-Louis)",
+          "url": "https://levis.ca/fr/trouver-un-lieu/patinoire-exterieure-parc-des-outardes",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Lévis — Trouver un lieu : patinoires extérieures",
+          "url": "https://levis.ca/fr/trouver-un-lieu?types=patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Lévis — Patinoires et arénas",
+          "url": "https://levis.ca/fr/loisirs-et-communaute/sports-et-plein-air/patinoires-et-arenas",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "Weekdays 3:30-10 pm, weekends 9 am-10 pm, split into set hours for free skating and for hockey; also from 1 pm on weekdays in the holidays and school days off. No attendant.",
+      "notes": "A rink with low boards. In Saint-Jean-Chrysostome.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "\"1060, rue des Outardes\" comes back as the whole street and the park is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-qc-levis-parc-du-capitaine-tanguay",
+      "name": "Patinoire extérieure - Parc du Capitaine-Tanguay",
+      "address": "640, rue de Langelier",
+      "city": "Lévis",
+      "kind": "unknown",
+      "sheets": 2,
+      "boards": "full",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://levis.ca/fr/trouver-un-lieu/patinoire-exterieure-parc-du-capitaine-tanguay",
+      "sources": [
+        {
+          "name": "Ville de Lévis — Patinoire extérieure - Parc du Capitaine-Tanguay",
+          "url": "https://levis.ca/fr/trouver-un-lieu/patinoire-exterieure-parc-du-capitaine-tanguay",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Lévis — Trouver un lieu : patinoires extérieures",
+          "url": "https://levis.ca/fr/trouver-un-lieu?types=patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Lévis — Patinoires et arénas",
+          "url": "https://levis.ca/fr/loisirs-et-communaute/sports-et-plein-air/patinoires-et-arenas",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "pickup": true,
+      "hours_note": "Mon-Thu 6-9 pm, Fri 6-10 pm, Sat 10 am-10 pm, Sun 10 am-9 pm; also 1-6 pm on weekdays in the holidays, school days off and spring break.",
+      "notes": "A rink with boards and an ice ring. A service chalet and an attendant part of the time. In Lévis.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "\"640, rue de Langelier\" is not in OpenStreetMap and neither is the park by name."
+    },
+    {
       "id": "ca-qc-longueuil-parc-catherine-primot",
       "name": "Parc Catherine-Primot",
       "city": "Longueuil",
@@ -5980,6 +6088,257 @@
       "region": "QC",
       "country": "CA",
       "blocked_on": "The ring is not in OpenStreetMap and the city gives no street address; \"Plaines d’Abraham\" is a point for the whole plateau."
+    },
+    {
+      "id": "ca-qc-saguenay-anneau-de-glace-du-parc-du-150e",
+      "name": "Anneau de glace du Parc du 150e",
+      "address": "3300, rue du Prince-Albert",
+      "city": "Saguenay",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://ville.saguenay.ca/activites-et-loisirs/sports-en-plein-air/installations-sportives/patinoires/exterieures",
+      "sources": [
+        {
+          "name": "Ville de Saguenay — Patinoires extérieures",
+          "url": "https://ville.saguenay.ca/activites-et-loisirs/sports-en-plein-air/installations-sportives/patinoires/exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Saguenay — Patinage libre extérieur",
+          "url": "https://loisirs.saguenay.ca/cours-et-activites/activites-sportives-et-de-plein-air/sports-individuels/patinage-libre-exterieur",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "phone": "418 818-3504",
+      "hours_note": "Mon 11 am-4 pm and 6-9 pm, Tue-Fri 5-9 pm, Sat 10 am-4 pm and 6-9 pm, Sun 10 am-4 pm; school holidays 10 am-4 pm and 6-9 pm (2025-26).",
+      "notes": "In the La Baie sector. An ice ring (anneau de glace), for skating.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "\"3300, rue du Prince-Albert\" is not in OpenStreetMap and neither is the park by name."
+    },
+    {
+      "id": "ca-qc-saguenay-patinoire-du-centre-multiservice-de-shipshaw",
+      "name": "Patinoire du Centre multiservice de Shipshaw",
+      "address": "4100, rue des Ormes",
+      "city": "Saguenay",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://ville.saguenay.ca/activites-et-loisirs/sports-en-plein-air/installations-sportives/patinoires/exterieures",
+      "sources": [
+        {
+          "name": "Ville de Saguenay — Patinoires extérieures",
+          "url": "https://ville.saguenay.ca/activites-et-loisirs/sports-en-plein-air/installations-sportives/patinoires/exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Saguenay — Patinage libre extérieur",
+          "url": "https://loisirs.saguenay.ca/cours-et-activites/activites-sportives-et-de-plein-air/sports-individuels/patinage-libre-exterieur",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "phone": "418 290-8846",
+      "hours_note": "Tue-Fri 5-9 pm (ice upkeep comes first 5-6 pm), Sat 10 am-4 pm and 6-9 pm, Sun 10 am-4 pm, closed Mon; school holidays 1-4 pm and 6-9 pm (2025-26).",
+      "notes": "In the Shipshaw sector.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "\"4100, rue des Ormes\" answers with a rue des Ormes in Chicoutimi, not Shipshaw; the centre is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-qc-saguenay-patinoire-pie-x",
+      "name": "Patinoire Pie X",
+      "address": "3709, rue Saint-Michel",
+      "city": "Saguenay",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://ville.saguenay.ca/activites-et-loisirs/sports-en-plein-air/installations-sportives/patinoires/exterieures",
+      "sources": [
+        {
+          "name": "Ville de Saguenay — Patinoires extérieures",
+          "url": "https://ville.saguenay.ca/activites-et-loisirs/sports-en-plein-air/installations-sportives/patinoires/exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Saguenay — Patinage libre extérieur",
+          "url": "https://loisirs.saguenay.ca/cours-et-activites/activites-sportives-et-de-plein-air/sports-individuels/patinage-libre-exterieur",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "phone": "418 546-2220",
+      "hours_note": "Tue-Fri 5-9 pm (ice upkeep comes first 5-6 pm), Sat 10 am-4 pm and 6-9 pm, Sun 10 am-4 pm, closed Mon; school holidays 1-4 pm and 6-9 pm (2025-26).",
+      "pickup": true,
+      "notes": "In the Jonquière sector. The city names it as a place for pickup hockey (hockey libre).",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "\"3709, rue Saint-Michel\" comes back as the whole street and the park is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-qc-saguenay-patinoire-sainte-anne",
+      "name": "Patinoire Sainte-Anne",
+      "address": "46, rue Frontenac",
+      "city": "Saguenay",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://ville.saguenay.ca/activites-et-loisirs/sports-en-plein-air/installations-sportives/patinoires/exterieures",
+      "sources": [
+        {
+          "name": "Ville de Saguenay — Patinoires extérieures",
+          "url": "https://ville.saguenay.ca/activites-et-loisirs/sports-en-plein-air/installations-sportives/patinoires/exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Saguenay — Patinage libre extérieur",
+          "url": "https://loisirs.saguenay.ca/cours-et-activites/activites-sportives-et-de-plein-air/sports-individuels/patinage-libre-exterieur",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "phone": "418 818-4266",
+      "hours_note": "Tue-Fri 5-9 pm (ice upkeep comes first 5-6 pm), Sat 10 am-4 pm and 6-9 pm, Sun 10 am-4 pm, closed Mon; school holidays 1-4 pm and 6-9 pm (2025-26).",
+      "notes": "In the Chicoutimi nord sector.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "\"46, rue Frontenac\" comes back as the whole street; the only Sainte-Anne park nearby in OpenStreetMap is the Croix Sainte-Anne lookout, a different place."
+    },
+    {
+      "id": "ca-qc-saguenay-patinoire-trois-paliers",
+      "name": "Patinoire Trois-Paliers",
+      "address": "250, rue Bois-de-Boulogne",
+      "city": "Saguenay",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://ville.saguenay.ca/activites-et-loisirs/sports-en-plein-air/installations-sportives/patinoires/exterieures",
+      "sources": [
+        {
+          "name": "Ville de Saguenay — Patinoires extérieures",
+          "url": "https://ville.saguenay.ca/activites-et-loisirs/sports-en-plein-air/installations-sportives/patinoires/exterieures",
+          "retrieved": "2026-11-26"
+        },
+        {
+          "name": "Ville de Saguenay — Patinage libre extérieur",
+          "url": "https://loisirs.saguenay.ca/cours-et-activites/activites-sportives-et-de-plein-air/sports-individuels/patinage-libre-exterieur",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "phone": "418 718-3295",
+      "hours_note": "Tue-Fri 5-9 pm (ice upkeep comes first 5-6 pm), Sat 10 am-4 pm and 6-9 pm, Sun 10 am-4 pm, closed Mon; school holidays 1-4 pm and 6-9 pm (2025-26).",
+      "notes": "In the Chicoutimi sud sector.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "\"250, rue Bois-de-Boulogne\" comes back as the whole street and the park is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-qc-terrebonne-patinoire-du-parc-gerome",
+      "name": "Patinoire du parc Gérôme",
+      "city": "Terrebonne",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://terrebonne.ca/patinoires-exterieures",
+      "sources": [
+        {
+          "name": "Ville de Terrebonne — Patinoires extérieures",
+          "url": "https://terrebonne.ca/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "lights": true,
+      "hours_note": "Lights 4:30-10:30 pm daily. Chalets and toilets, where there are any: Mon-Thu 4:30-9 pm, Fri 4:30-9:30 pm, Sat 10 am-9:30 pm, Sun 10 am-9 pm; Dec. 24-Jan. 2 10 am-6 pm.",
+      "notes": "The city dropped the ice trail here for 2025-26 and kept the rink.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives no address and the park is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-qc-trois-rivieres-etang-du-parc-jean-guy-talbot",
+      "name": "Étang du parc Jean-Guy Talbot",
+      "city": "Trois-Rivières",
+      "kind": "unknown",
+      "sheets": 1,
+      "boards": "none",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
+      "sources": [
+        {
+          "name": "Ville de Trois-Rivières — Patinoires extérieures",
+          "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Daily 4-9 pm.",
+      "notes": "A skating pond (étang) the city keeps; it does not say how the ice is made.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives no address and the park is not in OpenStreetMap by name."
+    },
+    {
+      "id": "ca-qc-trois-rivieres-patinoire-du-parc-corbeil",
+      "name": "Patinoire du parc Corbeil",
+      "city": "Trois-Rivières",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
+      "sources": [
+        {
+          "name": "Ville de Trois-Rivières — Patinoires extérieures",
+          "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives no address, the park is not in OpenStreetMap by name, and \"Parc Corbeil\" answers with a care home on rue Corbeil."
+    },
+    {
+      "id": "ca-qc-trois-rivieres-patinoire-du-parc-de-lecole-le-ptit-bonheur",
+      "name": "Patinoire du parc de l’école le P’tit bonheur",
+      "city": "Trois-Rivières",
+      "kind": "flooded",
+      "sheets": 1,
+      "boards": "unknown",
+      "cost": "unknown",
+      "maintainer": "city",
+      "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
+      "sources": [
+        {
+          "name": "Ville de Trois-Rivières — Patinoires extérieures",
+          "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
+          "retrieved": "2026-11-26"
+        }
+      ],
+      "status": "seasonal",
+      "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "region": "QC",
+      "country": "CA",
+      "blocked_on": "The city gives no address and the school is not in OpenStreetMap by name."
     },
     {
       "id": "ca-sk-estevan-westview",

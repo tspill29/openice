@@ -1,11 +1,11 @@
 {
   "summary": {
     "places": 567,
-    "done": 204,
-    "partial": 208,
+    "done": 206,
+    "partial": 212,
     "closed": 123,
-    "todo": 32,
-    "rinks": 1593
+    "todo": 26,
+    "rinks": 1733
   },
   "targets": [
     {
@@ -3484,48 +3484,48 @@
       "key": "QC/Saguenay",
       "region": "QC",
       "place": "Saguenay",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 44,
+      "status": "partial",
+      "note": "Forty-four of the 49 sites on ville.saguenay.ca Patinoires extérieures are in (read 2026-11-26), with the 2025-26 hours from loisirs.saguenay.ca. Parked in data/rinks/_pending.json: Sainte-Anne, Trois-Paliers, Pie X, the Shipshaw centre multiservice and the Parc du 150e ring; the addresses come back as whole streets or not at all and the parks are not in OpenStreetMap by name. The city does not say which rinks have boards, how the ice is made or what it costs; the Bleu Blanc Bouge rink at the Patro de Jonquière is not called refrigerated on the page, so it is unknown."
     },
     {
       "key": "QC/Lévis",
       "region": "QC",
       "place": "Lévis",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 37,
+      "status": "partial",
+      "note": "Thirty-seven of the 40 sites in the city’s place finder (patinoires extérieures, pages updated October 2026) are in, the refrigerated Champigny trail among them. Parked in data/rinks/_pending.json: Parc des Outardes, Parc de la Prairie (only \"rue Arlette-Fortin\" given) and Parc du Capitaine-Tanguay; not in OpenStreetMap by name and the addresses do not place. The city never says how the ice is made or what it costs. Checked 2026-11-26."
     },
     {
       "key": "QC/Trois-Rivières",
       "region": "QC",
       "place": "Trois-Rivières",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 21,
+      "status": "partial",
+      "note": "Twenty of the 24 entries on v3r.net Patinoires extérieures (updated 2026-11-17) are in, placed by park name because the page gives no addresses. Parked in data/rinks/_pending.json: Corbeil, the Jean-Guy Talbot pond and the école Le P’tit Bonheur rink. Missing: the rink and ice trail at Parc de l’île Saint-Quentin, which the city leaves to the park’s own site (not read). The page does not say which rinks have boards, nor any price. Checked 2026-11-26."
     },
     {
       "key": "QC/Terrebonne",
       "region": "QC",
       "place": "Terrebonne",
-      "rinks": 0,
-      "status": "todo",
-      "note": null
+      "rinks": 11,
+      "status": "partial",
+      "note": "Eleven parks are in: the ones the city’s outdoor rinks page names in its 2025-26 table of surfaces kept and dropped, and the three asphalt pads it floods. Parc Gérôme is parked (not in OpenStreetMap). Missing: the rest of the 43 surfaces (28 boarded rinks, 3 rings, 12 trails), which are listed only on cartographie.ville.terrebonne.qc.ca/patin-exterieur, an ArcGIS map switched off between seasons (\"Hors saison\", checked 2026-11-26). Recheck once it opens in late December. The Île-des-Moulins pond and skating trail belong to La nouvelle société, not the city, and were not read."
     },
     {
       "key": "QC/Brossard",
       "region": "QC",
       "place": "Brossard",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 11,
+      "status": "done",
       "note": null
     },
     {
       "key": "QC/Repentigny",
       "region": "QC",
       "place": "Repentigny",
-      "rinks": 0,
-      "status": "todo",
+      "rinks": 16,
+      "status": "done",
       "note": null
     },
     {
