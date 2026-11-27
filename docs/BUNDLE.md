@@ -1,13 +1,18 @@
 # The bundled dataset
 
 Written 2026-11-25, after a pass over everything else that could be optimised.
-This is the one cost left that cannot be fixed by making code faster, because it
-is not a speed problem — it is a question about what the app promises.
+The binary size cannot be fixed by making code faster, because it is not a speed
+problem — it is a question about what the app promises.
+
+It said "the one cost left" until 2026-11-27, when measuring the same dataset on
+the heap found a copy that code could simply stop making. So: the *size* is a
+promise question, and the section on the heap below is not. If you are here
+looking for what is left to win, start there and not with the tables.
 
 Open Ice ships the whole directory inside the binary. That is what makes the
 app work in a parking lot with no signal on the day it is installed, which is
 the second of the five promises in [SPEC.md](SPEC.md) §6. The directory is
-growing by design: the builder is aimed at 20,000 rinks and is at 1,223.
+growing by design: the builder is aimed at 20,000 rinks and is at 1,899.
 
 Nothing here needs doing today. 621 KB is not a problem. It is written down now
 because the decision gets harder the later it is taken, and because four
@@ -81,6 +86,40 @@ worth re-opening with storage as the metric.
 A comment in `app/src/data/rinks.ts` said 13.6 MB raw and 2.9 MB gzipped. That
 predates the packing work and the name-ordered snapshot; the numbers above
 replace it.
+
+## And a third cost: the heap
+
+Added 2026-11-27. Everything above is storage and transfer. A phone also has to
+find room for the dataset *as objects*, and iOS ends an app over memory without
+asking, so this is a ceiling of its own and this document did not have it.
+
+Measured in node with `--expose-gc`, the real dataset grown by jittering
+coordinates, with the browse list up and a location known:
+
+| rinks | the dataset on the heap |
+|---|---|
+| 1,899 (today) | 2.2 MB |
+| 5,000 | 4.0 MB |
+| 20,000 | 19.6 MB |
+
+That is three things at once: the packed bundle as Metro inlines it, the
+rehydrated `Rink` objects, and the `Searchable` copies the browse list holds.
+Splitting the total between them is not well defined, because they share their
+strings — but the *marginal* cost of one more full copy is, and it is 8.8 MB at
+20,000 rinks.
+
+Which paid for itself immediately: `prepare` was building two of those copies to
+return one, because it called `byDistance` to tag distances and then spread
+every result again to add `search`. It now does both in one pass, so a location
+change allocates 8.8 MB less at 20,000 rinks and runs about a quarter faster.
+The reasoning is in `app/src/lib/browse.ts`; `rinks.ts` had recorded the idea
+and rejected it on the clock, which was the right call on the clock.
+
+Two caveats on the table above. These are V8's numbers, and Hermes keeps
+constant strings in the bytecode's own string table, so the bundle's share of it
+is probably smaller on a device — the structure still has to be built, the
+characters may not be. And as with everything else here, **none of it has run on
+real hardware**; the memory profile from a real build is the number that counts.
 
 ## Where the weight is
 

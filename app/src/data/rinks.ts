@@ -88,6 +88,10 @@ export const bundledSnapshot = snapshot as unknown as Snapshot;
  *  - Folding `byDistance`'s map into `prepare`'s, saving one full object copy
  *    per rink. Real, and 23% of that step at 20,000 rinks — but 0.1 ms at 521,
  *    and it couples `geo` to `browse` to get it.
+ *    Taken on 2026-11-27, on the heap rather than the clock: the copy it
+ *    removes is 8.8 MB at 20,000 rinks. The 23% held, and the coupling turned
+ *    out to go the other way — `browse` imports `distanceMiles` and nothing
+ *    moved. See `prepare` in ../lib/browse.ts.
  *
  * The thing that will actually matter is the size of this bundle. Metro inlines
  * this JSON as an object literal and Hermes compiles it ahead of time, so what

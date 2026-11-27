@@ -8,7 +8,7 @@
 // Measured on the bundled dataset grown to the size the builder is heading for:
 // 18 ms a keystroke at 20,000 rinks became 1.7 ms. That was desktop V8, so a
 // phone saves more.
-import { byDistance, type Coords } from './geo';
+import { distanceMiles, type Coords } from './geo';
 import { playable } from './format';
 import type { Rink } from '@/data/types';
 
@@ -29,10 +29,64 @@ export function fold(text: string): string {
  * Sort once, lower the case once. Call this when the location changes, not
  * when the query does — neither the distances nor the names depend on what
  * somebody typed.
+ *
+ * One copy of each rink, not two. This used to call `byDistance`, which spreads
+ * every rink into a new object to tag it with `distance_mi`, and then spread
+ * every one of those again to add `search`. Both fields are known in the same
+ * pass, so there is no reason for the middle set to exist: the distance is
+ * measured here and the sort moves after the copy rather than before it, which
+ * gives the same array because it sorts on the field that was just assigned.
+ *
+ * `rinks.ts` recorded this as measured and rejected — "real, and 23% of that
+ * step at 20,000 rinks, but 0.1 ms at 521, and it couples `geo` to `browse` to
+ * get it". Both halves of that still hold, and the 23% was right: the real
+ * dataset grown to 20,000, node --expose-gc, median of 15, is 37 ms against 28,
+ * about a quarter — while at today's size the difference is inside the noise.
+ *
+ * It is taken now for a reason that note did not weigh, because the question
+ * then was time. The middle set is one array of `rinks.length` objects of about
+ * 36 fields each. Measured as what a SECOND prepared set costs when one is
+ * already alive — which is exactly what `byDistance`'s output was, and which
+ * avoids having to decide which copy owns the strings they share — that is
+ * 0.8 MB at 1,899 rinks, 2.2 MB at 5,000 and 8.8 MB at 20,000, identical again
+ * for a third set. So the old version allocated and threw away a whole extra
+ * copy of the directory on every location change, and iOS ends an app over
+ * memory without asking, which makes it a ceiling and not just waste.
+ *
+ * docs/BUNDLE.md weighs this dataset on disk and over the wire. The heap is a
+ * third cost it does not cover; the section there now points back here.
+ *
+ * And the coupling went the other way than the note expected. Importing
+ * `distanceMiles` rather than `byDistance` is the looser of the two — this file
+ * needs the measurement, not the ordering — so `byDistance` stays where it is
+ * for the callers that want a tagged, sorted copy and nothing moved between
+ * modules.
  */
 export function prepare(rinks: Rink[], here: Coords | null): Searchable[] {
-  const ordered: (Rink & { distance_mi?: number })[] = here ? byDistance(rinks, here) : rinks;
-  return ordered.map((rink) => ({ ...rink, search: fold(`${rink.name} ${rink.city}`) }));
+  const prepared: Searchable[] = new Array(rinks.length);
+
+  // Two loops rather than one with a conditional spread inside it. A
+  // `...(here ? {distance_mi} : null)` would allocate a throwaway object per
+  // rink, which is the thing this function is trying to stop doing, and it
+  // would give the two cases different shapes anyway.
+  if (here) {
+    for (let i = 0; i < rinks.length; i += 1) {
+      const rink = rinks[i];
+      prepared[i] = {
+        ...rink,
+        distance_mi: distanceMiles(here, { lat: rink.lat, lon: rink.lon }),
+        search: fold(`${rink.name} ${rink.city}`),
+      };
+    }
+    prepared.sort((a, b) => (a.distance_mi as number) - (b.distance_mi as number));
+  } else {
+    for (let i = 0; i < rinks.length; i += 1) {
+      const rink = rinks[i];
+      prepared[i] = { ...rink, search: fold(`${rink.name} ${rink.city}`) };
+    }
+  }
+
+  return prepared;
 }
 
 export function matchesFilter(rink: Rink, filter: Filter): boolean {

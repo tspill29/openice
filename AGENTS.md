@@ -123,7 +123,7 @@ cd api; npm run typecheck; if ($?) { npm test }
 | `scripts/snapshot.mjs`      | merge regions into the app bundle and the Worker |
 | `api/src/index.ts`          | the whole Worker |
 | `app/src/data/dataset.ts`   | which copy of the dataset is on screen, and when it changes |
-| `docs/BUNDLE.md`            | the one cost left that code cannot fix: the directory in the binary, what it projects to, and the four fixes that measured out as dead ends |
+| `docs/BUNDLE.md`            | what the directory costs three ways — in the binary, over the wire, and on the heap — what each projects to at 20,000 rinks, and the four fixes that measured out as dead ends |
 | `app/src/lib/outlook.ts`    | the ice model (pure, tested) |
 | `app/src/lib/geo.ts`        | distance, distance order, `anyWithin` and `nearest` — the map's two hot paths live here so they can be tested; both answer a bounded question without measuring or sorting the whole dataset, and `nearest` must agree with a stable sort down to ties |
 | `app/src/lib/browse.ts`     | search and filter; the per-keystroke path is deliberately one pass |

@@ -1,4 +1,5 @@
 import { matchesFilter, prepare, search } from '../browse';
+import { byDistance } from '../geo';
 import type { Rink } from '@/data/types';
 
 const BASE: Rink = {
@@ -40,6 +41,39 @@ describe('prepare', () => {
     // A refused location is a normal answer, not an error: the list just keeps
     // whatever order it was given.
     expect(prepare(SET, null).map((r) => r.id)).toEqual(['far', 'near', 'mid']);
+  });
+
+  // `prepare` measures and tags in one pass rather than calling `byDistance`
+  // and copying its result. These pin the behaviour that change could have
+  // moved: the order, the distances themselves, and whether the key is there
+  // at all when there is no location to measure from.
+  it('orders and measures exactly as byDistance does', () => {
+    const want = byDistance(SET, HERE);
+    const got = prepare(SET, HERE);
+    expect(got.map((r) => r.id)).toEqual(want.map((r) => r.id));
+    expect(got.map((r) => r.distance_mi)).toEqual(want.map((r) => r.distance_mi));
+  });
+
+  it('agrees with byDistance when rinks sit on the same spot', () => {
+    // A stable sort leaves equal distances in input order, and so must this —
+    // the browse list is rebuilt whenever the location changes, and rows that
+    // swap for no reason are rows that move under a thumb.
+    const same = [
+      rink({ id: 'a', name: 'A', lat: 45, lon: -93.1 }),
+      rink({ id: 'b', name: 'B', lat: 45, lon: -93.1 }),
+      rink({ id: 'c', name: 'C', lat: 44.99, lon: -93.2 }),
+      rink({ id: 'd', name: 'D', lat: 45, lon: -93.1 }),
+    ];
+    expect(prepare(same, HERE).map((r) => r.id)).toEqual(byDistance(same, HERE).map((r) => r.id));
+  });
+
+  it('adds no distance key when there is no location', () => {
+    // Not merely undefined: `byDistance` was never called, so the field was
+    // never introduced, and the cache and the API see what JSON.stringify of
+    // these objects gives.
+    const out = prepare(SET, null);
+    expect('distance_mi' in out[0]).toBe(false);
+    expect('distance_mi' in prepare(SET, HERE)[0]).toBe(true);
   });
 });
 
