@@ -71,6 +71,14 @@ index and 19 were `ANALYZE` writing its statistics. That is the floor a release
 cannot go below, and it is the same 19-row residual the model left against the
 11,545.
 
+The next release separated the model's two terms, which that one could not: it
+added 646 rinks and changed nothing else, and reported **8,514** rows written at
+1,899 rinks. Take off the rebuild's 2 a rink and `ANALYZE`'s 19 and the 646 new
+rinks cost 4,697 — 7.27 each, which is the table row plus its six full index
+entries, plus the partial `pickup` index for the 27% of them that have the flag
+set. So both terms are confirmed on their own, and a release that changes
+nothing still costs what the one before it did.
+
 So what is left is almost entirely the `rink_fts` rebuild, which deletes and
 rewrites a row per rink however little changed. That moves the ceiling from about
 10,900 rinks to about 50,000, which is past where this is going. Making it
