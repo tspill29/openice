@@ -292,11 +292,35 @@ async function run(): Promise<RefreshOutcome> {
  * enough to make one of them hurt. It is further off than it was: the unpack
  * that trade was weighed against has since been cut by two thirds.
  *
- * Caching the packed form instead of the plain one, which an earlier note here
- * proposed, is a dead end: measured, it made a launch WORSE (270 ms against
- * 248 at 20,000, both before the unpack was rewritten), because rehydrating
- * the pooled form twice costs more than parsing plain JSON once. The 21 MB cache file would become 9.8 MB, which is
- * the only thing it buys.
+ * Caching the packed form instead of the plain one was recorded here as a dead
+ * end, and that is no longer true. The measurement was 270 ms against 248 at
+ * 20,000 -- packed being the worse one -- because rehydrating the pooled form
+ * cost more than parsing plain JSON. Both halves of that have since moved: the
+ * version-3 unpack was rewritten around one object shape, and the version-1
+ * path now returns the plain rows without copying them, so what used to pay for
+ * the bigger parse is gone.
+ *
+ * Re-measured 2026-11-27 on the real 1,899-rink dataset, parse plus unpack,
+ * median of 50:
+ *
+ *            file     parse    unpack     total
+ *   plain    2.0 MB   10.9 ms   0.0 ms   10.9 ms
+ *   packed   0.9 MB    3.9 ms   0.7 ms    4.6 ms
+ *
+ * So about 2.3x faster, and the same 2.3x smaller on disk -- 1,106 bytes a rink
+ * against 480. At 20,000 rinks that points at roughly 50 ms against roughly
+ * 120, and a cache file of 8.6 MB against 21. Those two are projections from
+ * the measured ratio and from docs/BUNDLE.md's own real-subset figures, NOT
+ * measurements: a grown dataset cannot settle this, because duplicated rinks
+ * share pooled strings and flatter the packed form -- growing this one to
+ * 20,000 reported a 3.85x size ratio where the real dataset gives 2.30.
+ *
+ * It is not free to take, and the cost is not in this file. `GET /v1/snapshot`
+ * is specified plain in docs/SPEC.md §5 so that anyone reusing the open dataset
+ * does not have to know the packing, so this needs the packed form served
+ * beside it -- a second R2 object and a query parameter, with plain staying the
+ * documented default -- before the app can cache what it is handed. That is an
+ * API decision, not a local one, which is why this note stops here.
  */
 export async function startDataset(): Promise<void> {
   const stored = await readCachedSnapshot();

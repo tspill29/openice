@@ -176,6 +176,22 @@ half the size on disk, and if storage is what starts mattering this comes back
 on the table — as a second format behind a query parameter, with plain staying
 the documented default.
 
+**Re-measured 2026-11-27, and this one is no longer a dead end.** The companion
+finding — that caching the packed form made a launch worse, 270 ms against 248
+at 20,000 — rested on an unpack that has since been rewritten twice. On the real
+1,899-rink dataset, parse plus unpack is now 10.9 ms for the plain form against
+4.6 ms for the packed one, about 2.3× either way, and the same 2.3× on disk:
+1,106 bytes a rink against 480. Projecting at the measured ratio, 20,000 rinks
+is roughly 50 ms against roughly 120, and a cache file of 8.6 MB against 21.
+
+So it would cut the larger half of the ~31 MB a refreshed phone holds *and* make
+every launch after the first refresh faster — the two things this document names
+as the ones to watch. It needs the packed form served beside the plain one, so
+it is an API decision; `app/src/data/dataset.ts` carries the numbers and says
+why it stops there. Note that a grown dataset cannot settle it: duplicated rinks
+share pooled strings, and growing this one to 20,000 reported a 3.85× size ratio
+where the real dataset gives 2.30.
+
 ## The options that are real
 
 ### A. Do nothing
@@ -241,6 +257,12 @@ and no data format.
 ## What I would do
 
 **A until there is a reason, then B — and watch the cache, not just the bundle.**
+
+Amended 2026-11-27: the packed cache above is now the cheapest thing on this
+page, and it is not an A-or-B question at all. It cuts the cache roughly in half
+and makes a launch roughly twice as fast, gives up no promise, and changes no
+data format that anyone outside the app can see. Do that first, whatever happens
+to A and B.
 
 Nothing is hurting, and B gives up something real — full detail offline on
 install day — to solve a problem the app does not have yet. Taking that now
