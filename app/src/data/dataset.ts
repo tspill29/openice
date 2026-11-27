@@ -274,6 +274,14 @@ async function run(): Promise<RefreshOutcome> {
  * shape and the snapshot started arriving in name order. See `rehydrate` in
  * ./rinks.ts and `byName` below.
  *
+ * Since then the cached copy's own unpack has gone from 12.9 ms to 0.1 ms at
+ * 20,000 rinks, because the plain form it holds has nothing to resolve and
+ * `rehydrate` no longer copies every row to discover that. So the 67 ms above
+ * overstates the cached copy by about 13 ms, and what remains of it is almost
+ * all `JSON.parse`. That one figure is measured in isolation and not by
+ * re-running this table -- which would have meant a file read of 22 MB, and
+ * timing the disk rather than the work.
+ *
  * Skipping it is not free, and the reason is the order things happen in: the
  * first render reads the dataset before `startDataset` has finished reading the
  * disk, so something has to be on screen by then. Doing it properly means

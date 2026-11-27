@@ -117,6 +117,23 @@ export function rehydrate(raw: Snapshot): Rink[] {
   // Version 1 and 2: the rinks are objects already, pooled by field name.
   if (!columns) {
     const fields = Object.keys(pool);
+
+    // Version 1 with nothing pooled, which is not a legacy case at all: it is
+    // the shape `GET /v1/snapshot` serves and the cache file holds, specified
+    // plain in docs/SPEC.md §5 so that anyone reusing the open dataset does not
+    // have to know the packing. So this is the path every launch takes once the
+    // app has refreshed once -- and with no pool and no source pool, the copy
+    // below resolves nothing and returns objects identical to the ones handed
+    // in. It cost 12.8 ms and 4.3 MB at 20,000 rinks to change nothing, on the
+    // one path that is in front of first paint.
+    //
+    // Still a new array, so `byName`'s in-place sort cannot reach the caller's
+    // snapshot. The rink objects themselves are now shared with it, which is
+    // safe for two reasons that want to stay true: nothing in the app mutates a
+    // rink, and `toDataset` takes only `etag`, `generated` and `regions` off
+    // the snapshot before dropping it.
+    if (fields.length === 0 && !sourcePool) return (packed as Rink[]).slice();
+
     return packed.map((row) => {
       const rink = { ...(row as Record<string, unknown>) };
       for (const field of fields) {

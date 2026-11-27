@@ -144,6 +144,52 @@ describe('rehydrate, on each packed format', () => {
     expect(alpha.notes).toBe('Lit until 10pm');
     expect(alpha.sources).toEqual([source]);
   });
+
+  // With no pool and no source pool there is nothing to resolve, so the plain
+  // form is handed back rather than copied row by row -- which is the path
+  // every launch after the first refresh takes. These pin the two halves of
+  // that: the array is fresh, so an in-place sort cannot reach the snapshot,
+  // and the rinks are the snapshot's own objects, which is only sound while
+  // nothing mutates one.
+  it('hands back the plain form without copying each rink', () => {
+    const snapshot = {
+      version: 1,
+      etag: 'x',
+      regions: ['US-CO'],
+      rinks: [
+        { id: 'b', name: 'Beta' },
+        { id: 'a', name: 'Alpha' },
+      ],
+    } as unknown as Snapshot;
+
+    const out = rehydrate(snapshot);
+    const rows = (snapshot as unknown as { rinks: unknown[] }).rinks;
+
+    expect(out[0]).toBe(rows[0]);
+    expect(out).not.toBe(rows);
+
+    // And a sort of the result leaves the snapshot's own order alone.
+    out.sort((x, y) => x.name.localeCompare(y.name));
+    expect(out.map((r) => r.id)).toEqual(['a', 'b']);
+    expect((rows as { id: string }[]).map((r) => r.id)).toEqual(['b', 'a']);
+  });
+
+  it('still copies when there is a pool to resolve', () => {
+    // The shortcut must not reach version 2: here the copy is what carries the
+    // resolved values, and handing back the rows would leave `notes` as 0.
+    const snapshot = {
+      version: 2,
+      etag: 'x',
+      regions: ['US-CO'],
+      pool: { notes: ['Lit until 10pm'] },
+      rinks: [{ id: 'a', name: 'Alpha', notes: 0 }],
+    } as unknown as Snapshot;
+
+    const rows = (snapshot as unknown as { rinks: { notes: unknown }[] }).rinks;
+    const [alpha] = rehydrate(snapshot);
+    expect(alpha.notes).toBe('Lit until 10pm');
+    expect(rows[0].notes).toBe(0);
+  });
 });
 
 // The bundle is what makes the sort skippable. `scripts/snapshot.mjs` emits

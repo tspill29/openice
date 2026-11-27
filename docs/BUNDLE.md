@@ -115,6 +115,13 @@ change allocates 8.8 MB less at 20,000 rinks and runs about a quarter faster.
 The reasoning is in `app/src/lib/browse.ts`; `rinks.ts` had recorded the idea
 and rejected it on the clock, which was the right call on the clock.
 
+A second one of the same kind, on the launch path: `/v1/snapshot` serves the
+plain form, so a launch that adopts a cached snapshot ran it through
+`rehydrate`'s version-1 branch — which copied every row to resolve a pool that
+is not there. 12.9 ms and 4.3 MB at 20,000 rinks to produce objects identical to
+the ones it was handed. It now hands back the rows in a fresh array, which is
+0.1 ms.
+
 Two caveats on the table above. These are V8's numbers, and Hermes keeps
 constant strings in the bytecode's own string table, so the bundle's share of it
 is probably smaller on a device — the structure still has to be built, the
