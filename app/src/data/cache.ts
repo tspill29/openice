@@ -2,10 +2,18 @@
 //
 // The cache directory, not documents. This copy is re-downloadable in a single
 // request, the bundle is still there if iOS reclaims the space, and at the size
-// the dataset is heading for — 22 MB at 20,000 rinks, since this file holds the
-// plain form the API serves and not the packed bundle — it has no business
-// sitting in somebody's iCloud backup forever. An eviction costs a skater the
-// rinks added since their app shipped, until the next refresh, and nothing else.
+// the dataset is heading for — a projected 8.6 MB at 20,000 rinks — it has no
+// business sitting in somebody's iCloud backup forever. An eviction costs a
+// skater the rinks added since their app shipped, until the next refresh, and
+// nothing else.
+//
+// It used to be a projected 22 MB, because the app asked `/v1/snapshot` for the
+// plain form and wrote that. It now asks for `?format=packed` and writes the
+// same packing the bundle uses, which is 480 bytes a rink against 1,106.
+//
+// Whatever form arrived is what is on disk, and both load: a phone upgrading
+// from a build that cached plain keeps that file until production moves past it,
+// and `./dataset.ts` does not care which it reads.
 //
 // The write is one synchronous call and is not atomic, so a crash mid-write can
 // leave a truncated file behind. That is deliberately not defended against with

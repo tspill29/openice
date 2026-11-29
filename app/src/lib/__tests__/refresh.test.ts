@@ -111,6 +111,24 @@ function snapshot(generated: string, rinks: Partial<Rink>[] = [rink('a'), rink('
   };
 }
 
+/**
+ * The same snapshot in the app bundle's version-3 packing, which is what
+ * `?format=packed` answers. Built from the plain form rather than written out by
+ * hand, so the two cannot drift into describing different rinks.
+ */
+function packed(generated: string, rinks: Partial<Rink>[] = [rink('a'), rink('b')]) {
+  const columns: string[] = [];
+  for (const r of rinks) for (const key of Object.keys(r)) if (!columns.includes(key)) columns.push(key);
+  return {
+    ...snapshot(generated, rinks),
+    version: 3,
+    columns,
+    pool: {},
+    sourcePool: [],
+    rinks: rinks.map((r) => columns.map((c) => (r as Record<string, unknown>)[c] ?? null)),
+  };
+}
+
 function reply(status: number, body?: unknown) {
   const text = body === undefined ? '' : JSON.stringify(body);
   return { status, ok: status >= 200 && status < 300, text: async () => text };
@@ -202,7 +220,7 @@ describe('a snapshot off the network', () => {
 
     const [url, init] = fetchMock.mock.calls[0] as [string, RequestInit];
     const headers = init.headers as Record<string, string>;
-    expect(url).toMatch(/\/v1\/snapshot$/);
+    expect(url).toMatch(/\/v1\/snapshot\?format=packed$/);
     expect(headers['if-modified-since']).toBe(new Date(api.getDataset().generated).toUTCString());
     expect(headers['if-none-match']).toBeUndefined();
   });
@@ -250,6 +268,71 @@ describe('a snapshot off the network', () => {
     expect(first).toBe('unchanged');
     expect(second).toBe('unchanged');
     expect(fetchMock).toHaveBeenCalledTimes(1);
+  });
+});
+
+// The app asks for the dataset in the bundle's packing rather than the plain
+// form the endpoint serves by default: it is 2.3x the parse and 2.3x the bytes
+// on disk to hold plain, and the app is the one client that already knows the
+// packing. Plain stays the documented default for everybody else, so the thing
+// worth pinning here is that the app still works against a Worker that answers
+// plain -- which every Worker older than the parameter does.
+describe('asking for the packed form', () => {
+  it('adopts a packed body and caches it as it arrived', async () => {
+    const api = load();
+    const body = packed(LATER);
+    serve(reply(200, body));
+
+    await expect(api.refreshDataset()).resolves.toBe('updated');
+    expect(api.getDataset().rinks.map((r) => r.id)).toEqual(['a', 'b']);
+    // The bytes, not a re-serialisation of the unpacked rinks: next launch
+    // parses the packed form, which is the saving.
+    expect(JSON.parse(mockDisk as string)).toEqual(body);
+  });
+
+  it('still adopts a plain body, because an older Worker ignores the parameter', async () => {
+    const api = load();
+    serve(reply(200, snapshot(LATER)));
+
+    await expect(api.refreshDataset()).resolves.toBe('updated');
+    expect(api.getDataset().rinks.map((r) => r.id)).toEqual(['a', 'b']);
+  });
+
+  it.each([400, 503])('asks again for plain after a %i', async (status) => {
+    // 400 is a Worker that does not know this value; 503 is one deployed
+    // without the second R2 object behind it. Both mean this Worker will never
+    // serve packed, so the second ask is worth its bytes.
+    const api = load();
+    const fetchMock = serve(reply(status), reply(200, snapshot(LATER)));
+
+    await expect(api.refreshDataset()).resolves.toBe('updated');
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect(fetchMock.mock.calls[0][0]).toMatch(/format=packed$/);
+    expect(fetchMock.mock.calls[1][0]).not.toMatch(/format=/);
+    expect(api.getDataset().source).toBe('fetched');
+  });
+
+  it('does not ask twice after a 500 or a 304', async () => {
+    // A 500 is a bad moment, not a Worker that cannot do this, and spending
+    // 2.3x the bytes on a second attempt over a connection that just failed is
+    // the wrong instinct at a cold rink. A 304 is the normal answer and needs
+    // nothing: both forms carry the same build stamp.
+    for (const [status, outcome] of [[500, 'offline'], [304, 'unchanged']] as const) {
+      const api = load();
+      const fetchMock = serve(reply(status));
+      await expect(api.refreshDataset()).resolves.toBe(outcome);
+      expect(fetchMock).toHaveBeenCalledTimes(1);
+    }
+  });
+
+  it('keeps the condition on the retry, so the Worker can still answer 304', async () => {
+    const api = load();
+    const fetchMock = serve(reply(503), reply(304));
+
+    await expect(api.refreshDataset()).resolves.toBe('unchanged');
+    const [, init] = fetchMock.mock.calls[1] as [string, RequestInit];
+    const headers = init.headers as Record<string, string>;
+    expect(headers['if-modified-since']).toBe(new Date(api.getDataset().generated).toUTCString());
   });
 });
 

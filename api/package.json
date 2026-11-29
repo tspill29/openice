@@ -4,7 +4,9 @@
   "type": "module",
   "scripts": {
     "dev": "wrangler dev",
-    "publish:snapshot": "wrangler r2 object put openice-data/snapshot.json --file ./snapshot.dist.json --content-type application/json --remote",
+    "publish:snapshot": "npm run publish:snapshot:plain && npm run publish:snapshot:packed",
+    "publish:snapshot:plain": "wrangler r2 object put openice-data/snapshot.json --file ./snapshot.dist.json --content-type application/json --remote",
+    "publish:snapshot:packed": "wrangler r2 object put openice-data/snapshot.packed.json --file ./snapshot.packed.dist.json --content-type application/json --remote",
     "deploy": "npm run publish:snapshot && wrangler deploy",
     "typecheck": "wrangler types --include-runtime=false --check && tsc --noEmit",
     "migrate:local": "wrangler d1 migrations apply openice --local",

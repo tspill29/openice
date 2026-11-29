@@ -18,5 +18,8 @@ data/.statuscache.json
 # Held while a builder run is working; never committed.
 data/.builder-lock
 
-# The plain dataset, built for upload to R2. Rebuild with npm run snapshot.
+# The dataset built for upload to R2, plain and packed. Both are rebuilt by
+# npm run snapshot; the packed one is byte-identical to app/assets/data/rinks.json,
+# which IS committed because the app build reads it off disk.
 api/snapshot.dist.json
+api/snapshot.packed.dist.json

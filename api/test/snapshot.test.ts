@@ -172,6 +172,80 @@ describe('GET /v1/snapshot', () => {
         expect(res.status).toBe(200);
       });
     });
+
+    // Plain is the default and the documented format; packed is the same dataset
+    // in the app bundle's version-3 packing, served from a second R2 object.
+    // The app reads packed because it pays for plain twice -- 2.3x the parse on
+    // every launch after a refresh, and 2.3x the bytes in its cache directory.
+    describe('?format=packed, which is what the app asks for', () => {
+      const PACKED_KEY = 'snapshot.packed.json';
+
+      beforeEach(async () => {
+        await env.DATA.put(
+          PACKED_KEY,
+          JSON.stringify({ version: 3, etag, count: 2, regions: ['US-MN'], columns: [], rinks: [] }),
+        );
+      });
+
+      it('streams the packed object, not the plain one', async () => {
+        const res = await SELF.fetch('https://t/v1/snapshot?format=packed');
+        expect(res.status).toBe(200);
+        const body = (await res.json()) as { version: number };
+        expect(body.version).toBe(3);
+      });
+
+      it('tags the two forms differently, because they are different bodies', async () => {
+        // Same dataset, same `etag` field inside both files -- but an etag
+        // identifies a representation. One tag over two bodies is how a client
+        // that reuses it, or an intermediary that drops the query string, ends
+        // up 304'd into keeping the wrong one.
+        const plain = await SELF.fetch('https://t/v1/snapshot');
+        const packed = await SELF.fetch('https://t/v1/snapshot?format=packed');
+        expect(plain.headers.get('etag')).toBe(`"${etag}"`);
+        expect(packed.headers.get('etag')).toBe(`"${etag}-packed"`);
+      });
+
+      it('does not 304 a packed request on the plain tag', async () => {
+        const res = await SELF.fetch('https://t/v1/snapshot?format=packed', {
+          headers: { 'If-None-Match': `"${etag}"` },
+        });
+        expect(res.status).toBe(200);
+      });
+
+      it('answers the If-Modified-Since the app sends the same way', async () => {
+        const res = await SELF.fetch('https://t/v1/snapshot?format=packed', {
+          headers: { 'If-Modified-Since': new Date(generated).toUTCString() },
+        });
+        expect(res.status).toBe(304);
+      });
+
+      // What a Worker deployed before the packed object was ever uploaded looks
+      // like. It must not fall back to plain: the app would parse plain rinks
+      // as packed rows and fail a long way from here.
+      it('answers 503 when only the packed object is missing', async () => {
+        await env.DATA.delete(PACKED_KEY);
+        const packed = await SELF.fetch('https://t/v1/snapshot?format=packed');
+        expect(packed.status).toBe(503);
+        expect((await SELF.fetch('https://t/v1/snapshot')).status).toBe(200);
+      });
+
+      it('serves plain for format=plain and for no format at all', async () => {
+        for (const url of ['https://t/v1/snapshot', 'https://t/v1/snapshot?format=plain']) {
+          const res = await SELF.fetch(url);
+          expect(res.status).toBe(200);
+          expect(((await res.json()) as { version: number }).version).toBe(3);
+          expect(res.headers.get('etag')).toBe(`"${etag}"`);
+        }
+      });
+
+      // Not a quiet fall back to plain. A client asking for a format it is not
+      // going to get should hear about it here rather than at `JSON.parse`.
+      it('refuses a format it does not serve', async () => {
+        const res = await SELF.fetch('https://t/v1/snapshot?format=xml');
+        expect(res.status).toBe(400);
+        expect(((await res.json()) as { error: string }).error).toMatch(/plain or packed/i);
+      });
+    });
   });
 });
 

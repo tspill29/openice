@@ -119,13 +119,18 @@ export function rehydrate(raw: Snapshot): Rink[] {
     const fields = Object.keys(pool);
 
     // Version 1 with nothing pooled, which is not a legacy case at all: it is
-    // the shape `GET /v1/snapshot` serves and the cache file holds, specified
-    // plain in docs/SPEC.md §5 so that anyone reusing the open dataset does not
-    // have to know the packing. So this is the path every launch takes once the
-    // app has refreshed once -- and with no pool and no source pool, the copy
-    // below resolves nothing and returns objects identical to the ones handed
-    // in. It cost 12.8 ms and 4.3 MB at 20,000 rinks to change nothing, on the
-    // one path that is in front of first paint.
+    // the shape `GET /v1/snapshot` serves by default, specified plain in
+    // docs/SPEC.md §3 so that anyone reusing the open dataset does not have to
+    // know the packing. With no pool and no source pool, the copy below resolves
+    // nothing and returns objects identical to the ones handed in -- 12.8 ms and
+    // 4.3 MB at 20,000 rinks to change nothing.
+    //
+    // It was once the path every launch took, because the app cached what it
+    // downloaded and it downloaded plain. Since 2026-11-28 it asks
+    // `?format=packed` and caches that, so a cached snapshot normally comes back
+    // through the version-3 path below. This stays the path for a phone holding
+    // a plain file written by an older build, for a Worker too old to know the
+    // parameter, and for anyone running this code against the public endpoint.
     //
     // Still a new array, so `byName`'s in-place sort cannot reach the caller's
     // snapshot. The rink objects themselves are now shared with it, which is

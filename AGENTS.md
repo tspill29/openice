@@ -8,9 +8,9 @@ Read `docs/SPEC.md` first. It is short and it is the contract.
   `app/assets/data/rinks.json` are both caches of it. Never edit either by hand.
 - Change a rink → edit its module in `scripts/regions/` → `npm run seed`
   (or `npm run seed us-mn` for one region) → `npm run validate` → then
-  `npm run release`, which rebuilds the snapshot, re-seeds D1, publishes the R2
-  object, deploys the Worker and checks from outside that the three copies
-  agree. Use it rather than the individual steps: they have drifted apart
+  `npm run release`, which rebuilds the snapshot, re-seeds D1, publishes both R2
+  objects — plain and packed — deploys the Worker and checks from outside that
+  the four copies agree. Use it rather than the individual steps: they have drifted apart
   before, silently, for days. The hourly builder is deliberately told not to
   deploy, so nothing a builder commits is live until somebody releases.
 - A **schema** change is not part of that. Add a file to `api/migrations/` and
@@ -83,8 +83,12 @@ and the lock goes stale after 90 so a crashed one cannot block you forever.
    newest condition report, and the copy says which is which.
 5. **The directory works offline.** Anything that makes the rink list, the map or
    a rink page depend on the network is a bug. The bundled snapshot is the floor
-   and is never discarded; the app refreshes it from `/v1/snapshot` on top of
-   that, and every failure on that path is silent by design. A refresh is only
+   and is never discarded; the app refreshes it from `/v1/snapshot?format=packed`
+   on top of that, and every failure on that path is silent by design. Plain is
+   what that endpoint serves by default and what SPEC §3 promises an open
+   dataset's readers; packed is the app bundle's packing, served from a second R2
+   object because the app pays 2.3x the parse and 2.3x the disk to hold plain.
+   Both unpack through `rehydrate`, so nothing in the app cares which arrived. A refresh is only
    ever adopted when its `generated` stamp is later than the copy on screen —
    see `app/src/data/dataset.ts` for why ordering by content hash cannot work.
 6. **No raw hex outside `src/theme`.**
@@ -123,7 +127,7 @@ cd api; npm run typecheck; if ($?) { npm test }
 | `scripts/snapshot.mjs`      | merge regions into the app bundle and the Worker |
 | `api/src/index.ts`          | the whole Worker |
 | `app/src/data/dataset.ts`   | which copy of the dataset is on screen, and when it changes |
-| `docs/BUNDLE.md`            | what the directory costs three ways — in the binary, over the wire, and on the heap — what each projects to at 20,000 rinks, and the four fixes that measured out as dead ends |
+| `docs/BUNDLE.md`            | what the directory costs three ways — in the binary, over the wire, and on the heap — what each projects to at 20,000 rinks, and four measured fixes: three dead ends and one that stopped being one when the code under its measurement changed |
 | `app/src/lib/outlook.ts`    | the ice model (pure, tested) |
 | `app/src/lib/geo.ts`        | distance, distance order, `anyWithin` and `nearest` — the map's two hot paths live here so they can be tested; both answer a bounded question without measuring or sorting the whole dataset, and `nearest` must agree with a stable sort down to ties |
 | `app/src/lib/browse.ts`     | search and filter; the per-keystroke path is deliberately one pass |

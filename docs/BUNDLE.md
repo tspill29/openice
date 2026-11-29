@@ -9,15 +9,21 @@ the heap found a copy that code could simply stop making. So: the *size* is a
 promise question, and the section on the heap below is not. If you are here
 looking for what is left to win, start there and not with the tables.
 
+Then on 2026-11-28 one of the four dead ends below stopped being one — not
+because anything was re-reasoned, but because the code its measurement rested on
+had been rewritten twice since. That is now the most useful thing on this page:
+every figure here has a date and a premise, and the premise is the part that
+rots.
+
 Open Ice ships the whole directory inside the binary. That is what makes the
 app work in a parking lot with no signal on the day it is installed, which is
 the second of the five promises in [SPEC.md](SPEC.md) §6. The directory is
 growing by design: the builder is aimed at 20,000 rinks and is at 1,899.
 
 Nothing here needs doing today. 621 KB is not a problem. It is written down now
-because the decision gets harder the later it is taken, and because four
-plausible fixes turn out not to work — which is worth knowing before somebody
-spends a weekend on one.
+because the decision gets harder the later it is taken, and because three of the
+four plausible fixes turn out not to work — which is worth knowing before
+somebody spends a weekend on one. The fourth has since been taken.
 
 ## What it costs now
 
@@ -60,28 +66,33 @@ one county.
 
 ### And the bundle is not the only copy
 
-A phone that has refreshed once also holds the cached snapshot, and that is the
-**plain** form the API serves, not the packed bundle: 1,136 bytes a rink, flat
-across every subset measured, because nothing in it is pooled. That is 1.4 MB
-today and **22 MB at 20,000 rinks**.
+A phone that has refreshed once also holds the cached snapshot. Until
+2026-11-28 that was the **plain** form the API serves, not the packed bundle:
+1,136 bytes a rink, flat across every subset measured, because nothing in it is
+pooled — 1.4 MB then and a projected **22 MB at 20,000 rinks**, the larger half
+of everything a refreshed phone held.
 
-| at 20,000 rinks | |
-|---|---|
-| bundle, in the binary | ~9 MB |
-| cached snapshot, in the cache directory | ~22 MB |
-| **total on a phone that has refreshed** | **~31 MB** |
+It now holds the packed form, because the app asks `/v1/snapshot?format=packed`.
+Measured on the 1,899-rink dataset, that is **480 bytes a rink against 1,106**
+for plain in the same run; the 1,136 above is an earlier run of plain alone and
+agrees with it within 3%.
 
-Two things follow. The cache is the larger half, and it is already handled
-correctly — it lives in the cache directory precisely so iOS can reclaim it, and
-`app/src/data/cache.ts` says why. But it means option B below cuts less of the
-total than it looks: it would take the bundle from 9 MB to 2.2 MB while leaving
-the 22 MB cache untouched.
+| at 20,000 rinks | was | now |
+|---|---|---|
+| bundle, in the binary | ~9 MB | ~9 MB |
+| cached snapshot, in the cache directory | ~22 MB | ~8.6 MB |
+| **total on a phone that has refreshed** | **~31 MB** | **~18 MB** |
 
-Serving the packed form from `/v1/snapshot` would halve the cache, and the
-measured reason not to is in the dead ends below — though note that reason was
-about transfer and parse time, which is not the same question as 22 MB of a
-skater's storage. If the cache size is what ends up mattering, that trade is
-worth re-opening with storage as the metric.
+Both "now" figures are projections from a measured ratio, not measurements — see
+the note at the end of the dead ends below for why growing the dataset to 20,000
+cannot settle this one.
+
+The cache was always handled correctly whatever its size: it lives in the cache
+directory precisely so iOS can reclaim it, and `app/src/data/cache.ts` says why.
+What changed is the arithmetic on option B below. Against the old 22 MB cache it
+cut less of the total than it looked — bundle 9 MB to 2.2 while the cache sat
+untouched. Against 8.6 MB it is now the larger half, so B has got **more**
+attractive by this fix landing, not less.
 
 A comment in `app/src/data/rinks.ts` said 13.6 MB raw and 2.9 MB gzipped. That
 predates the packing work and the name-ordered snapshot; the numbers above
@@ -145,9 +156,12 @@ The detail-only half is **77% of the gzipped bundle**. `notes` alone is 22% of
 it, and `hours_note` another 10%. (The two halves add up to more than the whole
 because each carries `id` and its own column list and string pool.)
 
-## Four fixes that do not work
+## Four fixes that were measured, three of which do not work
 
-Each of these was measured, not reasoned about.
+Each of these was measured, not reasoned about. The fourth stopped being a
+dead end when the code underneath it changed, which is the more useful lesson:
+a measurement is only as good as the premises it was taken under, and nothing
+in a repository tells you when one of those has moved.
 
 **Ship it as a string and `JSON.parse` at runtime.** The intuition is that a
 string is cheaper than an object literal. It is the opposite: the same data as
@@ -164,33 +178,38 @@ in the packer, the unpacker and the cache. Not worth it.
 the app. Together they are **0.5 KB gzipped of 140**. (`country` looks unread
 and is not — `regionSummary` builds its region codes from it.)
 
-**Serve the packed form from the API so refreshes are cheaper.** Unrelated to
-binary size, and measured in passing: compressed, the plain and packed forms are
-106 KB against 104 KB over the wire. The whole saving is about 3 ms on a
-background refresh, and `/snapshot` is specified as plain in [SPEC.md](SPEC.md)
-§5 so that anyone reusing the open dataset does not have to know the packing.
+**Serve the packed form from the API so refreshes are cheaper.** — **taken
+2026-11-28, after being a dead end for a week.** Asked as a transfer-time
+question it really is one: compressed, the plain and packed forms are 106 KB
+against 104 KB over the wire, so the whole saving is about 3 ms on a background
+refresh. A companion finding said caching the packed form made a launch *worse*,
+270 ms against 248 at 20,000 — and then added, in its own words, "both before
+the unpack was rewritten".
 
-Dead end *for transfer time*, which is the question it was asked. It is not the
-answer to the 22 MB cache above: that is a storage question, the packed form is
-half the size on disk, and if storage is what starts mattering this comes back
-on the table — as a second format behind a query parameter, with plain staying
-the documented default.
+It was rewritten twice: once around a single object shape, and once when the
+version-1 path stopped copying rows it has nothing to resolve. The work that
+used to pay for the bigger parse was gone, and nothing went back to look.
 
-**Re-measured 2026-11-27, and this one is no longer a dead end.** The companion
-finding — that caching the packed form made a launch worse, 270 ms against 248
-at 20,000 — rested on an unpack that has since been rewritten twice. On the real
-1,899-rink dataset, parse plus unpack is now 10.9 ms for the plain form against
-4.6 ms for the packed one, about 2.3× either way, and the same 2.3× on disk:
-1,106 bytes a rink against 480. Projecting at the measured ratio, 20,000 rinks
-is roughly 50 ms against roughly 120, and a cache file of 8.6 MB against 21.
+Re-measured on the real 1,899-rink dataset, parse plus unpack is 10.9 ms for the
+plain form against 4.6 ms for the packed one, about 2.3× either way, and the same
+2.3× on disk: 1,106 bytes a rink against 480. Projecting at the measured ratio,
+20,000 rinks is roughly 50 ms against roughly 120, and a cache file of 8.6 MB
+against 21.
 
-So it would cut the larger half of the ~31 MB a refreshed phone holds *and* make
-every launch after the first refresh faster — the two things this document names
-as the ones to watch. It needs the packed form served beside the plain one, so
-it is an API decision; `app/src/data/dataset.ts` carries the numbers and says
-why it stops there. Note that a grown dataset cannot settle it: duplicated rinks
-share pooled strings, and growing this one to 20,000 reported a 3.85× size ratio
-where the real dataset gives 2.30.
+So it cuts the larger half of the ~31 MB a refreshed phone held *and* makes every
+launch after the first refresh faster — the two things this document names as the
+ones to watch — while giving up no promise. It is live as a second R2 object
+behind `?format=packed`, built by the same `npm run snapshot`, with plain staying
+what [SPEC.md](SPEC.md) §3 promises so that anyone reusing the open dataset still
+does not have to know the packing. The app asks for packed; everyone else gets
+plain, including an older build of our own app, because an unknown query string
+is ignored.
+
+One caveat on the method, because it nearly went the other way. A grown dataset
+cannot settle this: duplicated rinks share pooled strings, so growth flatters the
+packed form — growing this one to 20,000 reported a 3.85× size ratio where the
+real dataset gives 2.30. The headline figures above are the real dataset's, and
+every 20,000 figure here is a projection from its ratio.
 
 ## The options that are real
 
@@ -258,11 +277,11 @@ and no data format.
 
 **A until there is a reason, then B — and watch the cache, not just the bundle.**
 
-Amended 2026-11-27: the packed cache above is now the cheapest thing on this
-page, and it is not an A-or-B question at all. It cuts the cache roughly in half
-and makes a launch roughly twice as fast, gives up no promise, and changes no
-data format that anyone outside the app can see. Do that first, whatever happens
-to A and B.
+Amended 2026-11-28: the packed cache is **done**, and it was never an A-or-B
+question — it cut the cache roughly in half and made a launch after a refresh
+roughly twice as fast without giving up anything. What is left on this page is
+the A-or-B decision, unchanged in shape and with one number moved: the bundle is
+now the larger half of what a refreshed phone holds, not the smaller.
 
 Nothing is hurting, and B gives up something real — full detail offline on
 install day — to solve a problem the app does not have yet. Taking that now
@@ -278,10 +297,12 @@ C is the wrong shape. D is worth doing on its own merits whenever the launch
 profile from a real device says the bundle read is hurting, and it does not
 compete with B — they would compose.
 
-And if what a skater actually complains about is storage rather than install
-size, B is the wrong lever: the cache is 22 MB of the 31, and serving the packed
-form behind a query parameter would halve it for a fraction of B's cost in
-promises. Take whichever the complaint points at.
+If what a skater complains about is storage rather than install size, that used
+to point somewhere else — the cache was 22 MB of the 31, and halving it cost
+nothing in promises. That lever has been pulled. What is left of a storage
+complaint is ~9 MB of bundle and ~8.6 MB of cache, and the bundle is the half
+with a real fix: B. So storage and install size now point at the same answer,
+which they did not before.
 
 ## Before deciding
 
@@ -295,6 +316,12 @@ want a real build to settle:
    desktop V8. A phone is 3–5× slower, which would make it 200–350 ms — or
    Hermes may load bytecode faster than V8 parses source, and it may be less.
    None of this session's app work has run on real hardware.
+3. **The memory profile, and the packed cache's two ratios.** The heap figures
+   are V8's, and Hermes keeps constant strings in its bytecode string table, so
+   V8 overstates the bundle's share. The packed cache's 2.3× parse and 2.3× disk
+   are desktop V8 on a warm file; on a phone the parse is Hermes's and the file
+   comes off flash. Every 20,000-rink figure for it is a projection from the
+   1,899-rink ratio, deliberately, because a grown dataset flatters it.
 
-The iOS build quota resets 1 December 2026. Both numbers are one TestFlight
+The iOS build quota resets 1 December 2026. All of these are one TestFlight
 build away.

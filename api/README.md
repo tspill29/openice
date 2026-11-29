@@ -178,14 +178,24 @@ That validates, rebuilds the snapshot, re-seeds D1, publishes the R2 object,
 deploys the Worker, and then checks from outside that production's count and
 etag match what was just built.
 
-Use it rather than the individual steps. There are three copies of the dataset
+Use it rather than the individual steps. There are four copies of the dataset
 and they drift independently:
 
 | Copy | Serves | Refreshed by |
 |------|--------|--------------|
 | D1 `rink` table | `/v1/rinks` | `npm run seed:remote` |
 | R2 `openice-data/snapshot.json` | `/v1/snapshot` | `npm run publish:snapshot` |
+| R2 `openice-data/snapshot.packed.json` | `/v1/snapshot?format=packed` | `npm run publish:snapshot` |
 | `src/snapshot-meta.json` in the Worker | `/`, `/v1/health`, the 304 | `wrangler deploy` |
+
+The two R2 objects are the same dataset: plain, which is what SPEC §3 promises
+and what everyone gets by default, and the app bundle's packing, which the app
+asks for because plain costs it 2.3x the parse on every launch after a refresh
+and 2.3x the bytes in its cache directory. One `npm run snapshot` writes both, so
+they cannot describe different rinks, and `npm run release` verifies both from
+outside — a half-succeeded upload would otherwise be invisible, since the app
+would download a stale packed body, find it no newer than what it holds, and
+discard it in silence.
 
 Every copy also carries a `generated` stamp from the snapshot build, and the app
 adopts a snapshot only if that stamp is later than the copy it is already
@@ -201,7 +211,7 @@ Nothing was broken, so nothing complained. `npm run release` is the fix, and its
 verify step is there to catch the next version of the same mistake.
 
 Order matters inside it: the Worker streams `/v1/snapshot` from R2 and answers
-503 if the object is missing, so the object goes up before the deploy.
+503 if the object is missing, so the objects go up before the deploy.
 
 The dataset is not compiled into the Worker. It used to be, and at 399 rinks it
 was 94% of a 450 KB upload — on the way to a national dataset that would have
@@ -234,7 +244,7 @@ something in it broke or could break silently:
 
 | Group | The failure it is there to catch |
 |-------|----------------------------------|
-| `snapshot` | A deploy with no R2 object behind it (503), the 304 that must not need R2 at all, and both conditional forms. Cloudflare hands out a *weak* tag once it compresses the body, so comparing against our strong one meant only our own app ever got a 304; and `If-Modified-Since` has to answer 304 when the client is *ahead* of us, which is the case an etag cannot express |
+| `snapshot` | A deploy with no R2 object behind it (503), the 304 that must not need R2 at all, both conditional forms, and the packed form — including the deploy that has the parameter but not the second object, and that the two forms never share an etag. Cloudflare hands out a *weak* tag once it compresses the body, so comparing against our strong one meant only our own app ever got a 304; and `If-Modified-Since` has to answer 304 when the client is *ahead* of us, which is the case an etag cannot express |
 | `rinks` | The SQL distance: true distance, ordering, radius, and the bind order under every filter. And search: that FTS5 syntax typed into a search box is text and not a 500, that the plan takes matches from the index without sorting them, and that the index is numbered in name order — which is what makes paging by rowid the same as paging by name, and the one thing a wrong answer would not show. And the browse filters: that each one comes off its own index rather than a walk of the whole name index, that a two-filter page drives from the more selective side, and that all of them still return the same rinks in the same order — the results are identical with the indexes and without them, so only a test about the plan can tell |
 | `moderation` | A flagged report that stays readable, or a hidden report whose photo still serves. A flag refused for budget that hides a report anyway — the worst way to lose that gate, since it hides other people's content on the strength of a request we said no to. And what a photo costs: nothing for bytes we will not take, nothing for somebody else's report, once for the one we stored |
 | `writes` | A write with no device id, a rating outside 1–5, a submission under terms we never showed. And what a refusal leaves behind: the check, the charge and the write are one batch, so each statement carries the condition that used to stop it, and a gate that quietly stopped working would leave every other test here passing. A 404 must cost no budget; a 429 must write nothing, including over a rating the device already had |
@@ -255,7 +265,7 @@ fails if it has gone stale. Rerun it after changing a binding.
 | Method | Path                       | Notes |
 |--------|----------------------------|-------|
 | GET    | `/v1/health`               | |
-| GET    | `/v1/snapshot`             | whole dataset + `ETag` and `Last-Modified`, streamed from R2. The app bundles its own copy and refreshes from here every few hours under `If-Modified-Since`, so the usual answer is a 304 — including when our copy is the older one |
+| GET    | `/v1/snapshot`             | whole dataset + `ETag` and `Last-Modified`, streamed from R2. The app bundles its own copy and refreshes from here every few hours under `If-Modified-Since`, so the usual answer is a 304 — including when our copy is the older one. `?format=packed` serves the app's packing from a second object, with its own `ETag`; anything else is a 400 |
 | GET    | `/v1/rinks`                | `?near=lat,lon&radius=&region=&kind=&cost=&q=&pickup=1&lights=1&limit=`. `q=` matches whole words by prefix in the name and city, all of them, in any order — except alongside `near=`, where a bounding box has already made a substring scan free |
 | GET    | `/v1/rinks/:id`            | rink + recent reports + rating summary |
 | GET    | `/v1/rinks/:id/conditions` | |

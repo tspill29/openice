@@ -89,23 +89,48 @@ export type SnapshotResult =
  * The date is formatted from the `generated` field inside the snapshot rather
  * than kept from a response header, because we need one before the first
  * request has ever happened: the bundled copy carries its own stamp.
+ *
+ * `?format=packed` asks for the dataset in the same packing the app bundle
+ * uses. Plain is what SPEC §3 promises and what everyone else gets; this is the
+ * one client that already knows the packing, and it pays for plain twice --
+ * 2.3x the parse on every launch after a refresh, and 2.3x the bytes sitting in
+ * the cache directory. Measured: see `startDataset` in ../data/dataset.ts.
+ *
+ * Nothing downstream changes. `rehydrate` has unpacked both forms all along, so
+ * a reply in either is handled; the only difference is which one we ask for.
  */
 export async function fetchSnapshot(generated: string): Promise<SnapshotResult> {
   const since = new Date(generated);
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), config.snapshotTimeoutMs);
+  const headers = {
+    accept: 'application/json',
+    // A stamp we cannot format is no condition at all: ask for the body and let
+    // the dataset's own check decide. `datasetFrom` refuses a snapshot whose
+    // stamp is not a date, so this is belt and braces.
+    ...(Number.isNaN(since.getTime()) ? {} : { 'if-modified-since': since.toUTCString() }),
+  };
 
   try {
-    const res = await fetch(`${config.apiBase}/v1/snapshot`, {
+    let res = await fetch(`${config.apiBase}/v1/snapshot?format=packed`, {
       signal: controller.signal,
-      headers: {
-        accept: 'application/json',
-        // A stamp we cannot format is no condition at all: ask for the body and
-        // let the dataset's own check decide. `datasetFrom` refuses a snapshot
-        // whose stamp is not a date, so this is belt and braces.
-        ...(Number.isNaN(since.getTime()) ? {} : { 'if-modified-since': since.toUTCString() }),
-      },
+      headers,
     });
+
+    // Ask again for plain when the answer means this Worker is never going to
+    // serve packed: 400 is one that does not know the parameter's values, 503
+    // one deployed without the second R2 object behind it. A Worker older than
+    // the parameter needs no help -- it ignores an unknown query string and
+    // serves plain, which is why there is no version handshake here.
+    //
+    // Deliberately only those two. A 500 or a timeout is a bad moment rather
+    // than a Worker that cannot do this, and spending 2.3x the bytes on a
+    // second attempt over a connection that just failed is the wrong instinct
+    // at a cold rink. Those keep the dataset we have, like every other failure
+    // on this path.
+    if (res.status === 400 || res.status === 503) {
+      res = await fetch(`${config.apiBase}/v1/snapshot`, { signal: controller.signal, headers });
+    }
 
     if (res.status === 304) return { kind: 'unchanged' };
     if (!res.ok) return { kind: 'error' };

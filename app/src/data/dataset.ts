@@ -286,28 +286,30 @@ async function run(): Promise<RefreshOutcome> {
  * first render reads the dataset before `startDataset` has finished reading the
  * disk, so something has to be on screen by then. Doing it properly means
  * `File.textSync()` at module init, or holding the splash until the read
- * resolves -- either of which puts the cache's ~67 ms in FRONT of first paint
+ * resolves -- either of which puts the cache's read in FRONT of first paint
  * instead of behind it. That is a trade between a slow launch and a freeze
  * mid-scroll, not a saving, so it is a decision for when the dataset is big
- * enough to make one of them hurt. It is further off than it was: the unpack
- * that trade was weighed against has since been cut by two thirds.
+ * enough to make one of them hurt. It is further off than it was, twice over:
+ * the unpack that trade was weighed against was cut by two thirds, and what
+ * sits in front of first paint would now be the packed form's parse rather than
+ * the plain form's -- see below.
  *
- * Caching the packed form instead of the plain one was recorded here as a dead
- * end, and that is no longer true. The measurement was 270 ms against 248 at
- * 20,000 -- packed being the worse one -- because rehydrating the pooled form
- * cost more than parsing plain JSON. Both halves of that have since moved: the
- * version-3 unpack was rewritten around one object shape, and the version-1
- * path now returns the plain rows without copying them, so what used to pay for
- * the bigger parse is gone.
+ * What this cache HOLDS changed on 2026-11-28, and that is the other half of
+ * the number above. Caching the packed form instead of the plain one was
+ * recorded here for a long time as a measured dead end -- 270 ms against 248 at
+ * 20,000, packed being the worse one, because rehydrating the pooled form cost
+ * more than parsing plain JSON ever did. Both halves of that premise had since
+ * moved: the version-3 unpack was rewritten around one object shape, and the
+ * version-1 path stopped copying rows it has nothing to resolve. What used to
+ * pay for the bigger parse was gone, and nothing re-measured it.
  *
- * Re-measured 2026-11-27 on the real 1,899-rink dataset, parse plus unpack,
- * median of 50:
+ * Re-measured on the real 1,899-rink dataset, parse plus unpack, median of 50:
  *
  *            file     parse    unpack     total
  *   plain    2.0 MB   10.9 ms   0.0 ms   10.9 ms
  *   packed   0.9 MB    3.9 ms   0.7 ms    4.6 ms
  *
- * So about 2.3x faster, and the same 2.3x smaller on disk -- 1,106 bytes a rink
+ * About 2.3x faster, and the same 2.3x smaller on disk -- 1,106 bytes a rink
  * against 480. At 20,000 rinks that points at roughly 50 ms against roughly
  * 120, and a cache file of 8.6 MB against 21. Those two are projections from
  * the measured ratio and from docs/BUNDLE.md's own real-subset figures, NOT
@@ -315,12 +317,18 @@ async function run(): Promise<RefreshOutcome> {
  * share pooled strings and flatter the packed form -- growing this one to
  * 20,000 reported a 3.85x size ratio where the real dataset gives 2.30.
  *
- * It is not free to take, and the cost is not in this file. `GET /v1/snapshot`
- * is specified plain in docs/SPEC.md §5 so that anyone reusing the open dataset
- * does not have to know the packing, so this needs the packed form served
- * beside it -- a second R2 object and a query parameter, with plain staying the
- * documented default -- before the app can cache what it is handed. That is an
- * API decision, not a local one, which is why this note stops here.
+ * So the app asks for it: `?format=packed`, in `fetchSnapshot`. Plain stays what
+ * `/v1/snapshot` answers by default and what SPEC §3 promises, because the
+ * dataset is open and other people's code reads it; packed is a second R2
+ * object, built by the same `npm run snapshot`, for the one client that already
+ * knows the packing. Nothing in this file needed changing to read it -- both
+ * forms have always gone through `rehydrate` -- and nothing here assumes which
+ * arrived, which is what lets a phone that cached plain under an older build go
+ * on using that file until production moves past it.
+ *
+ * Both figures above are desktop V8 on a warm file. What is still unmeasured is
+ * the same thing that is unmeasured everywhere on this page: a phone. The parse
+ * is Hermes's, and the file comes off flash rather than a page cache.
  */
 export async function startDataset(): Promise<void> {
   const stored = await readCachedSnapshot();

@@ -1,10 +1,11 @@
 // One command that makes every copy of the dataset agree.
 //
-// There are three of them, and they drift independently:
+// There are four of them, and they drift independently:
 //
-//   api/snapshot.dist.json -> the R2 object that /v1/snapshot streams
-//   the D1 `rink` table    -> what /v1/rinks queries
-//   api/src/snapshot-meta.json -> the count and etag compiled into the Worker
+//   api/snapshot.dist.json        -> the R2 object /v1/snapshot streams
+//   api/snapshot.packed.dist.json -> the R2 object ?format=packed streams
+//   the D1 `rink` table           -> what /v1/rinks queries
+//   api/src/snapshot-meta.json    -> the count and etag compiled into the Worker
 //
 // Deploying used to publish the R2 object and the Worker but not re-seed D1.
 // The hourly builder is deliberately told not to deploy, so it just commits;
@@ -84,7 +85,7 @@ if (unapplied.length > 0) {
 process.stdout.write(`  ok   all ${onDisk.length} migrations applied\n`);
 
 run('seed remote D1', 'npm', ['run', 'seed:remote'], api);
-run('publish the R2 object', 'npm', ['run', 'publish:snapshot'], api);
+run('publish the R2 objects, plain and packed', 'npm', ['run', 'publish:snapshot'], api);
 run('deploy the Worker', 'npx', ['wrangler', 'deploy'], api);
 
 // The point of the whole exercise: prove the three copies agree, from outside.
@@ -134,6 +135,17 @@ async function healthOnceDeployed() {
 
 const health = await healthOnceDeployed();
 const snapshot = await (await fetch(`${BASE}/v1/snapshot`)).json();
+/**
+ * The packed copy, checked as its own object rather than assumed.
+ *
+ * Two uploads out of one build can half-succeed, and the half that fails is the
+ * one nothing looks at: the app would download a stale packed body, find it no
+ * newer than what it already holds, discard it, and go on looking exactly like
+ * a phone with nothing new to fetch. Silent, indefinitely. That is the failure
+ * mode this whole script exists to refuse, so the second object gets the same
+ * treatment as the first.
+ */
+const packed = await (await fetch(`${BASE}/v1/snapshot?format=packed`)).json();
 const near = await (await fetch(`${BASE}/v1/rinks?limit=1`)).json();
 
 const checks = [
@@ -147,6 +159,13 @@ const checks = [
   // to catch.
   ['health built', health.generated, expected.generated],
   ['snapshot built', snapshot.generated, expected.generated],
+  // Packed is a separate R2 object, so it needs its own checks. `version` is in
+  // there because a plain body answering this URL would pass the other two:
+  // both forms carry the same etag and the same stamp, and only the version
+  // tells them apart.
+  ['packed version', packed.version, 3],
+  ['packed count', packed.rinks?.length, expected.count],
+  ['packed built', packed.generated, expected.generated],
 ];
 
 let bad = 0;
@@ -168,4 +187,4 @@ if (bad > 0) {
   process.stdout.write(`\n${bad} check(s) failed. Production does not match what was just built.\n`);
   process.exit(1);
 }
-process.stdout.write(`\nAll three copies agree: ${expected.count} rinks, etag ${expected.etag}, built ${expected.generated}.\n`);
+process.stdout.write(`\nEvery copy agrees: ${expected.count} rinks, etag ${expected.etag}, built ${expected.generated}.\n`);

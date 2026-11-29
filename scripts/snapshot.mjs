@@ -22,6 +22,14 @@ const targets = [
   // The plain dataset, uploaded to R2 at deploy time rather than compiled into
   // the Worker. Build output, not committed — `npm run snapshot` rebuilds it.
   resolve(root, 'api/snapshot.dist.json'),
+  // The same dataset packed, uploaded alongside it and served by
+  // `/v1/snapshot?format=packed`. Byte-identical to the app bundle above, by
+  // construction rather than by promise — both are the same `bundled` string
+  // below. It is written out a second time instead of uploading the app's asset
+  // so that api/ builds and publishes only out of api/; a publish step that
+  // reached into app/assets would break the next time either tree moved.
+  // Build output, not committed.
+  resolve(root, 'api/snapshot.packed.dist.json'),
 ];
 
 const rinks = [];
@@ -157,9 +165,14 @@ const { columns, pool, sourcePool, rows } = pack(rinks);
 // counts against the download size, and nobody reads it by hand.
 const bundled = JSON.stringify({ ...snapshot, version: 3, columns, pool, sourcePool, rinks: rows });
 
-// The Worker's copy stays plain. GET /v1/snapshot is a public format for an open
-// dataset, so it should be readable without knowing our packing scheme, and it is
-// served gzipped, which recovers most of the difference anyway.
+// The Worker's default copy stays plain. GET /v1/snapshot is a public format for
+// an open dataset, so it should be readable without knowing our packing scheme,
+// and it is served gzipped, which recovers most of the difference anyway.
+//
+// `?format=packed` serves `bundled` instead, for our own client. Gzip does NOT
+// recover the difference where the app pays it: the phone parses what it stores,
+// and it stores 2.3x more bytes and spends 2.3x the parse to hold the plain form
+// in its cache directory. See startDataset in app/src/data/dataset.ts.
 const served = JSON.stringify(snapshot);
 
 // What the Worker imports: a few hundred bytes, so its upload stops growing
@@ -173,12 +186,13 @@ const meta = JSON.stringify(
 writeFileSync(targets[0], bundled + '\n');
 writeFileSync(targets[1], meta + '\n');
 writeFileSync(targets[2], served + '\n');
+writeFileSync(targets[3], bundled + '\n');
 
 const plain = JSON.stringify(snapshot, null, 2).length;
 const saved = ((1 - bundled.length / plain) * 100).toFixed(0);
 console.log(`snapshot etag ${etag}: ${rinks.length} rinks across ${snapshot.regions.length} regions`);
 console.log(`  built   ${generated}${generated === previousMeta?.generated ? '  (unchanged)' : ''}`);
 console.log(`  bundle  ${(bundled.length / 1024).toFixed(0)} KB  (${saved}% off the plain form, ${columns.length} columns, ${sourcePool.length} distinct sources)`);
-console.log(`  served  ${(served.length / 1024).toFixed(0)} KB  plain, for R2 — upload with: cd api; npm run publish:snapshot`);
+console.log(`  served  ${(served.length / 1024).toFixed(0)} KB  plain, for R2, and ${(bundled.length / 1024).toFixed(0)} KB packed — upload both with: cd api; npm run publish:snapshot`);
 console.log(`  meta    ${(meta.length / 1024).toFixed(1)} KB  compiled into the Worker`);
 for (const t of targets) console.log(`  -> ${t.replace(root, '.')}`);

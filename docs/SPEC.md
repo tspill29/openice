@@ -110,8 +110,20 @@ device and per IP, and every write lands as reviewable data, never straight live
 | POST   | `/conditions/:id/photo`     | attach a JPEG to your own report, once |
 | GET    | `/photos/:key`              | serve a photo, only while its report is visible |
 | POST   | `/submissions`              | new rink or correction |
-| GET    | `/snapshot`                 | whole dataset, plain, `ETag` — streamed from R2, not compiled into the Worker. What the app refreshes itself from |
+| GET    | `/snapshot`                 | whole dataset, plain, `ETag` — streamed from R2, not compiled into the Worker. What the app refreshes itself from. `?format=packed` for the app's own packing; see below |
 | GET    | `/health`                   | |
+
+**`/snapshot` is plain by default, and that is a promise.** The dataset is open,
+so the default form is ordinary objects with their field names on them: nobody
+reusing it should have to know how we pack anything. `?format=packed` serves the
+same dataset in the form the app bundle uses — repeated values pooled, rinks as
+rows against a shared column list — because the app is the one client that
+already knows that scheme and it pays for plain twice over: 2.3x the parse on
+every launch after a refresh, and 2.3x the bytes in the phone's cache directory.
+Two R2 objects out of one `npm run snapshot`, so they cannot disagree, each with
+its own `ETag`. Any other `format` is a 400 rather than a quiet fall back, and an
+unknown query string is ignored — which is what lets a new app talk to an old
+Worker. `packed` is ours and may change shape with the app; `plain` may not.
 
 ## 4. Moderation, and why it is in v1
 
@@ -188,9 +200,9 @@ v1 ships outside the EU.
 2. **Offline works, and does not stand still.** The snapshot ships in the
    build, so a rink detail page renders with no network on the day the app is
    installed — that copy is the floor and is never discarded. It also refreshes:
-   the app asks `GET /v1/snapshot` every few hours under `If-Modified-Since`,
-   carrying the `generated` stamp of the copy on screen, and adopts an answer
-   only if its own stamp is later. Ordering by the stamp and not by "newest
+   the app asks `GET /v1/snapshot?format=packed` every few hours under
+   `If-Modified-Since`, carrying the `generated` stamp of the copy on screen,
+   and adopts an answer only if its own stamp is later. Ordering by the stamp and not by "newest
    download" is the point: production is seeded by `npm run release` while the
    hourly builder only commits, so production has sat behind the bundle for
    days, and adopting it would have deleted rinks off a skater's map. A fetched

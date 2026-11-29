@@ -85,8 +85,22 @@ const WRITE_LIMITS: Record<string, number> = {
  */
 const PHOTO_MAX_BYTES = 5 * 1024 * 1024;
 
-/** Where `npm run publish:snapshot` puts the dataset. */
+/**
+ * Where `npm run publish:snapshot` puts the dataset. Two objects, one build.
+ *
+ * `snapshot.json` is the plain form and the documented default: SPEC §3 promises
+ * `/v1/snapshot` readable without knowing anything about our packing, because
+ * the dataset is open and other people's code reads it.
+ *
+ * `snapshot.packed.json` is the same dataset in the app bundle's version-3
+ * packing -- pooled repeated values, rinks as rows against a shared column
+ * list. It exists because the app pays for the plain form twice over: 2.3x the
+ * parse on every launch after a refresh, and 2.3x the bytes in the phone's
+ * cache directory, for a format only our own client reads. Both files come out
+ * of one `npm run snapshot`, so they cannot disagree about the dataset.
+ */
 const SNAPSHOT_KEY = 'snapshot.json';
+const SNAPSHOT_PACKED_KEY = 'snapshot.packed.json';
 
 /**
  * The contributor terms a submission must be made under. They grant us the CC
@@ -774,9 +788,30 @@ function notNewerThan(header: string | null): boolean {
  * `If-None-Match` wins when both are sent, because RFC 9110 13.1.3 says a
  * recipient must ignore `If-Modified-Since` in that case. Our own client
  * therefore sends only `If-Modified-Since`: see app/src/lib/api.ts.
+ *
+ * `?format=packed` serves the same dataset in the app's packing. Plain is the
+ * default and stays the documented one, so an existing reader of the open
+ * dataset -- including an older build of our own app -- sees no change.
+ *
+ * An unknown `format` is a 400 rather than a quiet fall back to plain. A client
+ * that asked for a format it cannot get should be told so: it would otherwise
+ * parse plain rinks as packed rows and fail somewhere much further along.
+ *
+ * The two forms carry DIFFERENT etags, suffixed, even though they are the same
+ * dataset and the snapshot's own `etag` field is identical in both. An etag
+ * identifies a representation, not a dataset, and two different bodies under
+ * one tag is how a client ends up with the wrong one -- an intermediary that
+ * ignores the query string, or a client that reuses a tag across formats, would
+ * get a 304 and keep what it had. Our own client sends neither tag back, since
+ * it asks with `If-Modified-Since`.
  */
-async function getSnapshot(request: Request, env: Env): Promise<Response> {
-  const tag = `"${snapshot.etag}"`;
+async function getSnapshot(request: Request, url: URL, env: Env): Promise<Response> {
+  const format = url.searchParams.get('format') ?? 'plain';
+  if (format !== 'plain' && format !== 'packed') {
+    throw new HttpError(400, 'format must be plain or packed');
+  }
+  const packed = format === 'packed';
+  const tag = packed ? `"${snapshot.etag}-packed"` : `"${snapshot.etag}"`;
   // Repeat on the 304 the caching headers a 200 would have carried, as a 304
   // should, so an intermediary's stored response stays usable.
   const caching: Record<string, string> = {
@@ -789,11 +824,14 @@ async function getSnapshot(request: Request, env: Env): Promise<Response> {
   const fresh = inm !== null ? etagMatches(inm, tag) : notNewerThan(request.headers.get('If-Modified-Since'));
   if (fresh) return new Response(null, { status: 304, headers: caching });
 
-  const object = await env.DATA.get(SNAPSHOT_KEY);
+  const key = packed ? SNAPSHOT_PACKED_KEY : SNAPSHOT_KEY;
+  const object = await env.DATA.get(key);
   if (!object) {
-    // The Worker deployed but the dataset was not uploaded. Say which, because
-    // the fix is one command and the alternative is a puzzling empty body.
-    console.error(`snapshot object ${SNAPSHOT_KEY} missing from R2`);
+    // The Worker deployed but the dataset was not uploaded. Say which object,
+    // because the fix is one command and the alternative is a puzzling empty
+    // body -- and because only one of the two can be missing, which is exactly
+    // what a deploy that predates the packed form looks like.
+    console.error(`snapshot object ${key} missing from R2`);
     throw new HttpError(503, 'The dataset is not published yet. Try again shortly.');
   }
 
@@ -993,7 +1031,7 @@ async function route(request: Request, env: Env): Promise<Response> {
       generated: snapshot.generated,
     });
   }
-  if (path === '/v1/snapshot' && method === 'GET') return getSnapshot(request, env);
+  if (path === '/v1/snapshot' && method === 'GET') return getSnapshot(request, url, env);
   if (path === '/v1/rinks' && method === 'GET') return listRinks(url, env);
   if (path === '/v1/submissions' && method === 'POST') return postSubmission(request, env);
 
