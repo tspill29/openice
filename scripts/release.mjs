@@ -111,6 +111,9 @@ const expected = { count: meta.count, etag: meta.etag, generated: meta.generated
  * Bounded, and it reports the wait rather than hiding it: after this it fails
  * exactly as it did before, because a deploy that has not landed in half a
  * minute has not landed.
+ *
+ * Returns health, but waits on health AND on the new code answering -- see the
+ * second condition in the loop for why the first is not enough on its own.
  */
 async function healthOnceDeployed() {
   const deadline = Date.now() + 30_000;
@@ -123,7 +126,36 @@ async function healthOnceDeployed() {
       health.etag === expected.etag &&
       health.generated === expected.generated;
 
-    if (agrees || Date.now() >= deadline) {
+    // ...and that the new CODE is answering, not just the right data.
+    //
+    // src/snapshot-meta.json is only rebuilt when the dataset changes, so on a
+    // release that changes code alone -- which the one that added ?format=packed
+    // did -- the OLD build agrees with all three checks above and this loop
+    // returned at once. The packed fetch below then hit an edge still serving
+    // the old Worker, which ignores an unknown query string and answered with
+    // the plain body: BAD packed version: 1 on a release that was in fact fine,
+    // and correct a few seconds later. Exactly the cried wolf this function
+    // exists to stop, arriving by the one route it did not cover.
+    //
+    // The question an old build cannot answer right: a conditional request for
+    // the packed form carrying the PACKED tag. Only a Worker that knows the
+    // parameter has that tag to compare against, so only it answers 304; one
+    // that does not sees a plain request whose tag does not match and sends the
+    // body. Which is 2 MB, so it is cancelled rather than read -- only the
+    // status is wanted, and this runs every two seconds while waiting.
+    const servesPacked = await (async () => {
+      try {
+        const res = await fetch(`${BASE}/v1/snapshot?format=packed`, {
+          headers: { 'if-none-match': `"${expected.etag}-packed"` },
+        });
+        await res.body?.cancel();
+        return res.status === 304;
+      } catch {
+        return false;
+      }
+    })();
+
+    if ((agrees && servesPacked) || Date.now() >= deadline) {
       if (waited) process.stdout.write(`  ..   ${waited}s for the new version to serve\n`);
       return health;
     }
