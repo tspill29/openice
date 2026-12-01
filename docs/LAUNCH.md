@@ -32,21 +32,34 @@ nothing failed, no test went red, and the links looked fine in review. Only
 asking the network found it. The third was the one that mattered -- a skater
 granting CC BY was shown a 404 for the terms.
 
-### 2. App Store Connect needs two URLs that do not exist
+### 2. ~~App Store Connect needs two URLs that do not exist~~ CLEARED 2026-12-01
 
-Both are required fields on the product page, and neither can be an in-app
-screen:
+    Privacy Policy URL   https://fjallout.com/openice/privacy
+    Support URL          https://fjallout.com/openice/support
 
-- **Privacy Policy URL.** The More tab's Privacy card is good and accurate
-  prose, but Apple wants a hosted page. It needs to say what the app sends: a
-  random per-install UUID (`lib/device.ts`, `X-Device-Id`) so one phone gets one
-  rating per rink, the text and optional photo of a condition report, and
-  nothing else. Location never leaves the phone. No accounts, no name, no email,
-  no analytics SDK.
-- **Support URL.** `openice@fjallout.com` is live and read, but a mailto is not
-  a support URL.
+Both live, both 200, written from what the code actually sends rather than from
+a template: the random keychain UUID, report text, the optional photo, rink
+submissions with a terms version. Location stays on the device and is not
+declared as collected. Open-Meteo is named as a third party rather than glossed,
+because the request leaves the phone even though the coordinates in it are the
+rink's.
 
-Simplest answer for both: pages under `fjallout.com`.
+Built in the website repo off the Anchor pages, so the two apps read as coming
+from the same place.
+
+**The part that nearly shipped broken:** fjallout.com answers Singapore with a
+bare 403 before any routing, and the only exemptions were APIs. That is exactly
+what rejected Bakery 1.3.0 under Guideline 2.1 when Review tested from a blocked
+country. A 403 on the Privacy Policy URL on a product page is the same rejection
+by a shorter route. Both pages are now in `GEO_EXEMPT_APP_PAGES`, and so are
+Anchor's two, which have had that hole the whole time Anchor has been live.
+
+### 4b. Listing copy, privacy labels and review notes: DRAFTED
+
+`docs/APP-STORE.md` holds paste-ready name, subtitle, keywords, promotional
+text, description, category, the age-rating answers, the App Privacy label
+answers with the one judgment call named, the review notes, and the territory
+and pricing choices. Character counts checked against the ASC limits.
 
 ### 3. Screenshots
 
