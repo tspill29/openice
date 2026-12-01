@@ -12,17 +12,26 @@ block, which matters — see the last section.
 
 ## Name and subtitle
 
-    Name      Open Ice                        (8 / 30)
-    Subtitle  Outdoor rinks and pond ice      (26 / 30)
+    Name      Open Ice: Outdoor Rinks         (23 / 30)
+    Subtitle  Pond hockey and skating ice     (27 / 30)
 
-"Open Ice" may already be taken on the App Store. ASC says so at creation; the
-fallbacks worth having ready are "Open Ice: Rink Finder" and "Open Ice Rinks".
+"Open Ice" alone was taken, so ASC generated "Open Ice (a2dbbd)" when it created
+the record on 2026-12-01. Set the real name in ASC > App Information before
+submitting for review; the generated one is a placeholder, not something to ship.
 
-## Keywords (95 / 100)
+The subtitle changed with the name. "Outdoor rinks and pond ice" repeated three
+words the name now carries, and Apple indexes name, subtitle and keywords as one
+token pool, so the repeat bought nothing. This one adds pond, hockey and skating
+instead.
 
-    hockey,pond hockey,outdoor rink,ice skating,skating,rink finder,pond ice,shinny,frozen,ice rink
+## Keywords (97 / 100)
 
-The app name is already indexed, so repeating it in here wastes the field.
+    rink finder,shinny,frozen,pickup,conditions,skate,lake,backyard,winter,puck,nearby,boards,flooded
+
+Every word here is absent from the name and subtitle, checked with a script
+rather than by eye. Apple matches token combinations across all three fields, so
+a keyword repeating "hockey" or "outdoor" is dead weight. The earlier list
+carried both and lost about a quarter of the field to them.
 
 ## Promotional text (132 / 170)
 
