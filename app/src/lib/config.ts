@@ -9,9 +9,21 @@ export const config = {
    */
   apiBase: process.env.EXPO_PUBLIC_API_BASE ?? 'https://rinks.fjallout.com',
 
-  /** Pages we link out to: the dataset, the privacy note, the contribution guide. */
-  datasetUrl: 'https://github.com/fjallout/openice/tree/main/data',
-  contributeUrl: 'https://github.com/fjallout/openice/blob/main/data/CONTRIBUTING.md',
+  /**
+   * Pages we link out to: the dataset and the contribution guide.
+   *
+   * These point at a real repository as of 2026-12-01. They used to point at
+   * github.com/fjallout/openice, which never existed -- there was no such org
+   * and this repo had no remote at all. Three 404s compiled into the binary,
+   * one of them the contributor terms below, which a skater is shown as the
+   * terms they are granting CC BY under.
+   *
+   * So: these are load-bearing, not decoration. A CC BY dataset nobody can
+   * reach is not open data whatever its LICENSE says. Check them against a
+   * real request before a submission, not just against a regex.
+   */
+  datasetUrl: 'https://github.com/tspill29/openice/tree/main/data',
+  contributeUrl: 'https://github.com/tspill29/openice/blob/main/data/CONTRIBUTING.md',
 
   /**
    * Published contact for content complaints. App Review guideline 1.2 requires a
@@ -30,7 +42,7 @@ export const config = {
    * data/CONTRIBUTOR-TERMS.md and TERMS_VERSION in the Worker.
    */
   contributorTermsVersion: '1',
-  contributorTermsUrl: 'https://github.com/fjallout/openice/blob/main/data/CONTRIBUTOR-TERMS.md',
+  contributorTermsUrl: 'https://github.com/tspill29/openice/blob/main/data/CONTRIBUTOR-TERMS.md',
 
   /** Open-Meteo needs no key and asks for no identity. */
   weatherBase: 'https://api.open-meteo.com/v1/forecast',

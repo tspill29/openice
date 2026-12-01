@@ -14,25 +14,23 @@ expo-doctor checks, clean typecheck, 118 app tests, 157 Worker tests.
 
 ## Blockers, in the order they have to be cleared
 
-### 1. Three links in the app point at a repository that does not exist
+### 1. ~~Three links in the app point at a repository that does not exist~~ CLEARED 2026-12-01
 
-`app/src/lib/config.ts` ships these, and all three are 404 right now:
+The repo is public at <https://github.com/tspill29/openice> and `main` is
+pushed. `config.ts` points at it and all three URLs answer 200, checked by
+request rather than by eye:
 
-    datasetUrl           github.com/fjallout/openice/tree/main/data
-    contributeUrl        github.com/fjallout/openice/blob/main/data/CONTRIBUTING.md
-    contributorTermsUrl  github.com/fjallout/openice/blob/main/data/CONTRIBUTOR-TERMS.md
+    datasetUrl           /tree/main/data
+    contributeUrl        /blob/main/data/CONTRIBUTING.md
+    contributorTermsUrl  /blob/main/data/CONTRIBUTOR-TERMS.md
 
-There is no `fjallout` GitHub org and this repo has no remote — it has never been
-pushed anywhere. The first two are rows in the More tab ("See the dataset", "How
-to add or fix a rink"). The third is worse than a dead row: `submit.tsx` offers
-it as the terms a contributor is agreeing to when they grant CC BY. A 404 there
-means somebody licenses their work under terms they were never shown.
+The branch was renamed `master` -> `main` to match the URLs the app already
+shipped, rather than editing the URLs to say master.
 
-It is also what CC BY attribution points at. A dataset nobody can reach is not
-open data, whatever the licence file says.
-
-**This gates the build**, because the URLs are compiled into the binary. Decide
-where the repo lives, push it, fix the three constants, then build.
+Kept here rather than deleted because it is the one blocker that was invisible:
+nothing failed, no test went red, and the links looked fine in review. Only
+asking the network found it. The third was the one that mattered -- a skater
+granting CC BY was shown a 404 for the terms.
 
 ### 2. App Store Connect needs two URLs that do not exist
 
