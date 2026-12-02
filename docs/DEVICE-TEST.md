@@ -29,12 +29,21 @@ Turn signal back on, force quit, relaunch.
 
 - [ ] No visible change, no error.
 
-Be clear about what that does and does not establish. Production is serving the
-same etag the bundle was built from (16452686d439eabc), so the refresh gets a
-304 and the app writes nothing. The cache write — packed snapshot into the
-Caches directory, which `src/data/cache.ts` describes at length — cannot run
-until production is ahead of the bundle. It stays untested after this pass.
-Do not record it as passed.
+This one changed on 2026-12-02 and is now worth running properly.
+
+Until the photo release, production served the same etag the bundle was built
+from, a refresh got a 304, and the cache write could never run. Production is
+now ahead: etag 84f71d77dbaf2ec7 against the bundle inside build 4. So the app
+should fetch the packed snapshot and write it into the Caches directory, which
+is the path `src/data/cache.ts` describes and which no device has ever taken.
+
+- [ ] Online relaunch, then force quit and relaunch once more with signal.
+      Still 1,899 rinks, still no error. The second launch is reading the
+      cached copy rather than the bundle.
+- [ ] Airplane mode, relaunch. The directory is still there.
+
+Build 4 has no photo rendering in it, so the five photos will not appear --
+that is build 5. The data arriving is the point here, not the pictures.
 
 ## 3. Location — When In Use
 

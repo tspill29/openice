@@ -172,10 +172,7 @@ describe('curated rink photos', () => {
     await env.DATA.put('rink-photos/us-ny-new-york-wollman-rink.jpg', jpeg());
     await env.PHOTOS.put('0123456789abcdef0123456789abcdef', jpeg());
 
-    await worker.scheduled(createScheduledController(), env, {
-      waitUntil() {},
-      passThroughOnException() {},
-    } as ExecutionContext);
+    await worker.scheduled(createScheduledController(), env);
 
     expect(await env.DATA.get('rink-photos/us-ny-new-york-wollman-rink.jpg')).not.toBeNull();
     expect(await env.PHOTOS.get('0123456789abcdef0123456789abcdef')).toBeNull();
