@@ -1838,6 +1838,49 @@
       "status": "seasonal"
     },
     {
+      "id": "ca-mb-winnipeg-nestaweya-river-trail",
+      "name": "Nestaweya River Trail",
+      "kind": "natural",
+      "lat": 49.8862,
+      "lon": -97.1281,
+      "city": "Winnipeg",
+      "region": "MB",
+      "country": "CA",
+      "timezone": "America/Winnipeg",
+      "sheets": 1,
+      "boards": "none",
+      "skate_rental": true,
+      "cost": "free",
+      "hours_note": "Open or closed is posted section by section on The Forks’ Skating Trail & Park Conditions page.",
+      "maintainer": "private",
+      "url": "https://www.theforks.com/attractions/nestaweya-river-trail",
+      "notes": "A naturally frozen trail on the Red and Assiniboine rivers, once the Guinness record holder for the longest naturally frozen skating trail. Sections run from The Forks Port up the Red to Churchill Drive and up the Assiniboine to the Hugo Docks. It is built on moving water, so the surface is nothing like an arena. The pin is the river landing at The Forks, where the trail starts.",
+      "sources": [
+        {
+          "name": "The Forks — Nestaweya River Trail",
+          "url": "https://www.theforks.com/attractions/nestaweya-river-trail",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "name": "The Forks — Skating Trail & Park Conditions",
+          "url": "https://www.theforks.com/events/skating-trail-and-park-conditions",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "name": "The Forks — Winter Park at The Forks",
+          "url": "https://www.theforks.com/attractions/winter-park-at-the-forks",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-12-02"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-12-02"
+    },
+    {
       "id": "ca-mb-winnipeg-old-market-square",
       "name": "Old Market Square Pleasure Rink",
       "kind": "flooded",

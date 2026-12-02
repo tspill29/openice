@@ -7494,6 +7494,64 @@
       "status": "seasonal"
     },
     {
+      "id": "ca-on-ottawa-rideau-canal-skateway",
+      "name": "Rideau Canal Skateway",
+      "kind": "natural",
+      "lat": 45.41155,
+      "lon": -75.68331,
+      "city": "Ottawa",
+      "region": "ON",
+      "country": "CA",
+      "timezone": "America/Toronto",
+      "sheets": 1,
+      "boards": "none",
+      "restrooms": true,
+      "skate_rental": true,
+      "cost": "free",
+      "season": {
+        "opens": "01-01",
+        "closes": "03-10"
+      },
+      "hours_note": "Free and open 24 hours a day, seven days a week whenever it is open at all. The season is weather-dependent and typically runs January to early March; the NCC posts ice conditions section by section.",
+      "maintainer": "district",
+      "url": "https://ncc-ccn.gc.ca/places/rideau-canal-skateway",
+      "notes": "The NCC clears 7.8 km of the Rideau Canal, a UNESCO World Heritage Site and the largest naturally frozen skating surface in the world. It runs from downtown Ottawa to the Hartwells Locks by way of Dow’s Lake. The average season is 50 days, and in 2022–23 it never opened at all. The map pin is the Pretoria Bridge entrance, about halfway along.",
+      "sources": [
+        {
+          "name": "National Capital Commission — Rideau Canal Skateway",
+          "url": "https://ncc-ccn.gc.ca/places/rideau-canal-skateway",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "name": "National Capital Commission — Skateway ice conditions",
+          "url": "https://ncc-ccn.gc.ca/places/skateway-ice-conditions",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "name": "National Capital Commission — Access points",
+          "url": "https://ncc-ccn.gc.ca/places/access-points-rideau-canal-skateway",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "name": "National Capital Commission — History of the Rideau Canal Skateway",
+          "url": "https://ncc-ccn.gc.ca/places/history-rideau-canal-skateway",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "name": "CBC News — Rideau Canal Skateway won’t open this winter (Feb. 24, 2023)",
+          "url": "https://www.cbc.ca/news/canada/ottawa/rideau-canal-skateway-2023-season-closed-1.6738557",
+          "retrieved": "2026-12-02"
+        },
+        {
+          "name": "OpenStreetMap Nominatim (geocode)",
+          "url": "https://nominatim.openstreetmap.org/",
+          "retrieved": "2026-12-02"
+        }
+      ],
+      "status": "seasonal",
+      "verified_at": "2026-12-02"
+    },
+    {
       "id": "ca-on-ottawa-rink-of-dreams",
       "name": "Rink of Dreams (City Hall)",
       "kind": "refrigerated",

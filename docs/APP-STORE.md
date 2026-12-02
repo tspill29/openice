@@ -35,13 +35,17 @@ carried both and lost about a quarter of the field to them.
 
 ## Promotional text (132 / 170)
 
-    1,899 outdoor rinks and skating ponds across the US and Canada, with an ice
+    1,901 outdoor rinks and skating ponds across the US and Canada, with an ice
     outlook built from recent weather. Works with no signal.
+
+The count is in the copy twice and the dataset keeps growing. Promotional text
+can be changed at any time without a review; the description cannot, so it says
+"more than 1,900" rather than a number that goes stale between versions.
 
 ## Description
 
     Open Ice is a directory of outdoor hockey rinks and skating ice across the
-    United States and Canada. Nearly 1,900 of them, from city rinks that get
+    United States and Canada. More than 1,900 of them, from city rinks that get
     flooded every night to ponds that freeze when they freeze.
 
     Find what is near you

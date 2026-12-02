@@ -3991,41 +3991,6 @@
       "blocked_on": "The city gives an intersection, which does not geocode; the name comes back as the whole neighbourhood."
     },
     {
-      "id": "ca-mb-winnipeg-nestaweya-river-trail",
-      "name": "Nestaweya River Trail and Forks Port Rink",
-      "city": "Winnipeg",
-      "kind": "natural",
-      "sheets": 1,
-      "boards": "unknown",
-      "cost": "unknown",
-      "maintainer": "private",
-      "url": "https://www.theforks.com/attractions/nestaweya-river-trail",
-      "sources": [
-        {
-          "name": "The Forks — Nestaweya River Trail",
-          "url": "https://www.theforks.com/attractions/nestaweya-river-trail",
-          "retrieved": "2026-11-25"
-        },
-        {
-          "name": "The Forks — Skating Trail & Park Conditions",
-          "url": "https://www.theforks.com/events/skating-trail-and-park-conditions",
-          "retrieved": "2026-11-25"
-        },
-        {
-          "name": "The Forks — Attractions",
-          "url": "https://www.theforks.com/attractions",
-          "retrieved": "2026-11-25"
-        }
-      ],
-      "status": "seasonal",
-      "skate_rental": true,
-      "hours_note": "Posted section by section on the Skating Trail & Park Conditions page.",
-      "notes": "A naturally frozen skating trail on the Red and Assiniboine rivers, with a rink at The Forks Port.",
-      "region": "MB",
-      "country": "CA",
-      "blocked_on": "A trail on two rivers with no single spot; neither the trail nor The Forks Port is in OpenStreetMap by name."
-    },
-    {
       "id": "ca-mb-winnipeg-parc-trottier",
       "name": "Parc Trottier Pleasure Rink",
       "address": "West end of Dorge Dr, south of Gendreau Ave",
