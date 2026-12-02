@@ -5,7 +5,7 @@
     "partial": 232,
     "closed": 123,
     "todo": 0,
-    "rinks": 1899
+    "rinks": 1901
   },
   "targets": [
     {
@@ -3156,7 +3156,7 @@
       "key": "ON/Ottawa",
       "region": "ON",
       "place": "Ottawa",
-      "rinks": 4,
+      "rinks": 5,
       "status": "partial",
       "note": "The four refrigerated rinks are in (ottawa.ca, Refrigerated ice surfaces, 2026-11-24). Missing: every neighbourhood rink. The Outdoor rink locations page is an interactive map and table that did not render on 2026-11-24, and the other copy is the open data download, which is not to be bulk imported. The Rideau Canal Skateway (NCC) was not checked."
     },
@@ -3972,7 +3972,7 @@
       "key": "MB/Winnipeg",
       "region": "MB",
       "place": "Winnipeg",
-      "rinks": 43,
+      "rinks": 44,
       "status": "partial",
       "note": "Every pond and pleasure rink on the city’s winter skating page (legacy.winnipeg.ca PleasureRinks.stm, dated March 24, 2026, all still marked closed) is in except Bridgwater Lakes, Shoreham Bay and Parc Trottier, parked in data/rinks/_pending.json with the CN Stage rink and the river trail at The Forks. Missing: the community centres’ rinks, which is where the hockey boards are; the city lists none and points to each centre. \"Free\" and \"flooded\" come from city stories of 2023 and 2025, not the list. Checked 2026-11-25."
     },
