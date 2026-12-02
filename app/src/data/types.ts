@@ -8,7 +8,29 @@ export type Maintainer = 'city' | 'county' | 'district' | 'volunteer' | 'private
 export type RinkStatus = 'active' | 'seasonal' | 'closed' | 'unverified';
 
 export type Source = { name: string; url: string; retrieved: string };
-export type Photo = { url: string; credit: string; caption?: string };
+/**
+ * A photo of a rink, and the terms it is used under.
+ *
+ * Everything but the caption is load-bearing. These are other photographers
+ * work, used under a licence that asks to be named and linked, so a photo the
+ * app cannot attribute is a photo the app has no right to show. The validator
+ * requires all four, which is why `license` and the two urls are not optional
+ * the way a caption is.
+ *
+ * `url` is a path on the API, not an absolute url, so the app joins it to
+ * whatever base it is pointed at. `modified` is there because CC BY-SA asks
+ * that a change be stated, and these are resized and re-encoded before they
+ * are hosted.
+ */
+export type Photo = {
+  url: string;
+  credit: string;
+  license: string;
+  license_url: string;
+  source_url: string;
+  modified?: string;
+  caption?: string;
+};
 
 export type Rink = {
   id: string;

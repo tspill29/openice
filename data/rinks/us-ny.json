@@ -192,7 +192,18 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-ny-new-york-bryant-park.jpg",
+          "credit": "VillageHero",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Bryant_Park_Ice_Skating_Rink_(New_York)_(45240083561).jpg",
+          "modified": "Resized to 1600 px and re-encoded.",
+          "caption": "The rink with the library behind it."
+        }
+      ]
     },
     {
       "id": "us-ny-new-york-clove-lakes",
@@ -347,7 +358,18 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-ny-new-york-rockefeller-center.jpg",
+          "credit": "Oleg Yunakov",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Rockefeller_Center_Ice_Rink_filled_with_winter_skaters.jpg",
+          "modified": "Resized to 1600 px and re-encoded.",
+          "caption": "The plaza rink below the tree."
+        }
+      ]
     },
     {
       "id": "us-ny-new-york-wollman-rink",
@@ -394,7 +416,18 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-ny-new-york-wollman-rink.jpg",
+          "credit": "Tomas Fano",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Central_Park_Wollman_Rink.jpg",
+          "modified": "Resized to 1600 px and re-encoded.",
+          "caption": "Skaters below the Central Park South skyline."
+        }
+      ]
     },
     {
       "id": "us-ny-rochester-mlk-park",

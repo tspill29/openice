@@ -136,3 +136,48 @@ describe('the nightly sweep', () => {
     expect(await env.PHOTOS.head('an-orphan-photo')).toBeNull();
   });
 });
+
+describe('curated rink photos', () => {
+  // These are editorial, licensed photos of a rink, not skater content. They
+  // live in the data bucket, under their own path, for a reason the sweep test
+  // below makes concrete.
+  it('serves a rink photo from the data bucket', async () => {
+    await env.DATA.put('rink-photos/us-ny-new-york-bryant-park.jpg', jpeg(), {
+      httpMetadata: { contentType: 'image/jpeg' },
+    });
+
+    const res = await SELF.fetch('https://t/v1/rink-photos/us-ny-new-york-bryant-park.jpg');
+
+    expect(res.status).toBe(200);
+    expect(res.headers.get('content-type')).toBe('image/jpeg');
+    expect(res.headers.get('cache-control')).toContain('86400');
+  });
+
+  it('404s a photo that is not there, and a key of the wrong shape', async () => {
+    for (const path of [
+      '/v1/rink-photos/no-such-rink.jpg',
+      '/v1/rink-photos/',
+      '/v1/rink-photos/../snapshot.json',
+      '/v1/rink-photos/Capitals.jpg',
+      '/v1/rink-photos/rink.png',
+    ]) {
+      expect((await SELF.fetch(`https://t${path}`)).status, path).toBe(404);
+    }
+  });
+
+  // The whole reason for the separate bucket. No report points at a curated
+  // photo, so had it gone in the photos bucket the orphan sweep would have been
+  // right to delete it, and would have, on the next cron run.
+  it('survives the orphan sweep that would have deleted it', async () => {
+    await env.DATA.put('rink-photos/us-ny-new-york-wollman-rink.jpg', jpeg());
+    await env.PHOTOS.put('0123456789abcdef0123456789abcdef', jpeg());
+
+    await worker.scheduled(createScheduledController(), env, {
+      waitUntil() {},
+      passThroughOnException() {},
+    } as ExecutionContext);
+
+    expect(await env.DATA.get('rink-photos/us-ny-new-york-wollman-rink.jpg')).not.toBeNull();
+    expect(await env.PHOTOS.get('0123456789abcdef0123456789abcdef')).toBeNull();
+  });
+});

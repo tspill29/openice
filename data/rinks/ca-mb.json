@@ -2430,7 +2430,18 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/ca-mb-winnipeg-the-forks-canopy.jpg",
+          "credit": "Ccyyrree",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ice_skating_under_the_canopy_at_The_Forks,_in_Winnipeg_Manitoba.JPG",
+          "modified": "Resized to 1600 px and re-encoded.",
+          "caption": "Skaters under the canopy at night."
+        }
+      ]
     },
     {
       "id": "ca-mb-winnipeg-tikinagaan-park",

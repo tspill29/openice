@@ -115,6 +115,8 @@ const TERMS_VERSION = '1';
 
 /** Shapes checked before either value reaches the database. */
 const PHOTO_KEY = /^[0-9a-f]{32}$/;
+/** A curated rink photo is named after the rink it belongs to. */
+const RINK_PHOTO_KEY = /^[a-z0-9-]+\.jpg$/;
 const REPORT_ID = /^[0-9a-f-]{36}$/;
 
 /**
@@ -918,6 +920,36 @@ async function postPhoto(reportId: string, request: Request, env: Env): Promise<
 }
 
 /**
+ * Serve a curated rink photo.
+ *
+ * Deliberately a different path and a different bucket from `/v1/photos/`.
+ * Those are skater photos: user content, served only while their report is
+ * visible, and swept out of R2 as soon as no report points at one. A rink
+ * photo is neither. It is editorial, licensed from a photographer who is
+ * credited for it, and nothing in D1 refers to it -- so in the photos bucket
+ * `sweepOrphanedPhotos` would have deleted every one of them on the next cron
+ * run, correctly, by its own rule. Separate buckets is also the honest model:
+ * one kind of photo is moderated, the other is attributed.
+ *
+ * Cached for a day. The dataset entry that names a photo changes long before
+ * the bytes under a key ever do, and a rink that loses its photo loses it from
+ * the dataset rather than from the bucket.
+ */
+async function getRinkPhoto(key: string, env: Env): Promise<Response> {
+  const object = await env.DATA.get(`rink-photos/${key}`);
+  if (!object) throw new HttpError(404, 'No such photo');
+
+  return new Response(object.body, {
+    headers: {
+      'content-type': object.httpMetadata?.contentType ?? 'image/jpeg',
+      'cache-control': 'public, max-age=86400',
+      etag: object.httpEtag,
+    },
+  });
+}
+
+
+/**
  * Serve a photo, but only while its report is visible.
  *
  * This is why the bucket is not public. A public R2 URL would keep working
@@ -1042,7 +1074,7 @@ async function route(request: Request, env: Env): Promise<Response> {
     if (!isRead) throw new HttpError(405, `${method} not allowed here`);
     return json({
       version: TERMS_VERSION,
-      url: 'https://github.com/fjallout/openice/blob/main/data/CONTRIBUTOR-TERMS.md',
+      url: 'https://github.com/tspill29/openice/blob/main/data/CONTRIBUTOR-TERMS.md',
       summary:
         'You keep your copyright. You grant permission to publish what you send under CC BY 4.0, the same licence as the rest of the rink dataset. No name, no account, no email — only a random id for your phone.',
     });
@@ -1051,6 +1083,11 @@ async function route(request: Request, env: Env): Promise<Response> {
 
   // Serving a photo and attaching one. Keys and report ids are checked by shape
   // before they reach the database.
+  if (path.startsWith('/v1/rink-photos/') && isRead) {
+    const key = path.slice('/v1/rink-photos/'.length);
+    if (RINK_PHOTO_KEY.test(key)) return getRinkPhoto(key, env);
+  }
+
   if (path.startsWith('/v1/photos/') && isRead) {
     const key = path.slice('/v1/photos/'.length);
     if (PHOTO_KEY.test(key)) return getPhoto(key, env);

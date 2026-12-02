@@ -9,6 +9,7 @@ import { Link } from 'expo-router';
 import * as Haptics from 'expo-haptics';
 import { Chip } from './ui';
 import { RinkPhoto } from './RinkPhoto';
+import { photoUrl } from '@/lib/api';
 import { BOARDS_LABEL, COST_LABEL, KIND_LABEL, miles, playable } from '@/lib/format';
 import { colors, radius, space, type } from '@/theme';
 import type { Rink } from '@/data/types';
@@ -50,7 +51,13 @@ export const RinkCard = memo(function RinkCard({ rink, distanceMi, rating, saved
           style={({ pressed }) => [styles.press, pressed && styles.pressed]}
         >
           <View style={styles.photoWrap}>
-            <RinkPhoto id={rink.id} kind={rink.kind} boards={rink.boards} height={148} />
+            <RinkPhoto
+              id={rink.id}
+              kind={rink.kind}
+              boards={rink.boards}
+              photo={rink.photos?.[0] ? photoUrl(rink.photos[0].url) : null}
+              height={148}
+            />
             <View style={styles.photoChips}>
               {playable(rink) ? <Chip label="Hockey" tone="accent" /> : null}
               {rink.provenance === 'contributed' ? (

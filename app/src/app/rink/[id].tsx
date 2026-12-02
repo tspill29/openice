@@ -105,6 +105,12 @@ export default function RinkScreen() {
     );
   }
 
+  // The one curated photo, where a rink has one. Most do not, and the card art
+  // draws a scene instead -- see components/RinkPhoto.
+  const photo = rink.photos?.[0];
+  // photoUrl refuses a path it does not recognise, so a bad entry draws the
+  // card art rather than an empty frame.
+  const photoUri = photo ? photoUrl(photo.url) : null;
   const latest = reports[0];
   const latestIsFresh = latest ? Date.now() - parseStamp(latest.created_at) < 24 * 3600 * 1000 : false;
   const season = seasonRange(rink);
@@ -112,6 +118,42 @@ export default function RinkScreen() {
 
   return (
     <ScreenScroll>
+      {/* A photo of the actual rink, above its name, where one is licensed.
+          The credit is not decoration: these are other peoples photographs,
+          used under licences that require the photographer to be named and the
+          licence to be reachable. Both are tappable for that reason. */}
+      {photo && photoUri ? (
+        <View>
+          <Image
+            source={{ uri: photoUri }}
+            style={styles.heroPhoto}
+            contentFit="cover"
+            transition={150}
+            accessibilityLabel={photo.caption ?? `Photo of ${rink.name}`}
+          />
+          <View style={styles.heroCredit}>
+            {photo.caption ? <Text style={styles.heroCaption}>{photo.caption}</Text> : null}
+            <Text style={styles.heroAttribution}>
+              Photo:{' '}
+              <Text
+                style={styles.heroLink}
+                onPress={() => void WebBrowser.openBrowserAsync(photo.source_url)}
+              >
+                {photo.credit}
+              </Text>
+              {' · '}
+              <Text
+                style={styles.heroLink}
+                onPress={() => void WebBrowser.openBrowserAsync(photo.license_url)}
+              >
+                {photo.license}
+              </Text>
+              {photo.modified ? ` · ${photo.modified}` : ''}
+            </Text>
+          </View>
+        </View>
+      ) : null}
+
       {/* Dark band: the one place the app goes dark, so the rink's identity reads first. */}
       <View style={styles.band}>
         <Text style={styles.bandKicker}>
@@ -418,6 +460,29 @@ function openDirections(lat: number, lon: number, label: string) {
 }
 
 const styles = StyleSheet.create({
+  heroPhoto: {
+    width: '100%',
+    aspectRatio: 3 / 2,
+    backgroundColor: colors.band,
+  },
+  heroCredit: {
+    backgroundColor: colors.band,
+    paddingHorizontal: space.lg,
+    paddingTop: space.sm,
+    gap: 2,
+  },
+  heroCaption: {
+    ...type.small,
+    color: colors.onBandFaint,
+  },
+  heroAttribution: {
+    ...type.small,
+    color: colors.onBandFaint,
+  },
+  heroLink: {
+    color: colors.onBand,
+    textDecorationLine: 'underline',
+  },
   band: {
     backgroundColor: colors.band,
     paddingHorizontal: space.lg,

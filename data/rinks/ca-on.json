@@ -10334,7 +10334,18 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/ca-on-toronto-nathan-phillips-square-rink.jpg",
+          "credit": "Brendan Church",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:A_man_ice_skating_in_Nathan_Phillips_Square_(Unsplash).jpg",
+          "modified": "Resized to 1600 px and re-encoded.",
+          "caption": "The rink in front of the Toronto sign."
+        }
+      ]
     },
     {
       "id": "ca-on-toronto-otter-creek-centre-rink",
