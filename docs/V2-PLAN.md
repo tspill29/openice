@@ -1,0 +1,227 @@
+# Open Ice 2.0: map first
+
+Written 2026-12-02. Trey asked for an interface closer to AllTrails, offline
+map downloads, check-ins, sharing, comments, and cost and hours as real fields
+instead of prose. The decision was to hold the 1.0 submission and build the
+whole list rather than ship the list-first app and follow up.
+
+Build 5 stays in TestFlight, so there is something to skate with meanwhile.
+Nothing here changes the dataset's licence, the no-account rule or the no-ads
+rule.
+
+## What was asked, against what the app already does
+
+Taking the list item by item, because half of it is already built and saying
+otherwise would waste a week.
+
+    Map first            Exists, wrong place. The map is behind a toggle on the
+                         Rinks tab. Becomes the opening screen.
+    Download option      Dataset: already ships in the bundle, works in
+                         airplane mode. Map tiles: not possible today, see
+                         "The tile stack".
+    Quick add a rink     Exists as an eight-field form reached from More.
+                         Needs to be two fields and a dropped pin.
+    Update a rink        Missing. Submissions have no notion of an edit.
+    Check in             Missing.
+    Rate                 Exists: 1-5, one per rink per phone, no text.
+    Share                Missing, and it needs a public web page per rink or
+                         the link lands nowhere.
+    Comments             Half exists. Condition reports carry text and a photo.
+                         There is no reply, and ratings carry no text.
+    Highlights           Derivable today from fields we already hold.
+    Driving directions   Exists as an "Open in Maps" row, buried under
+                         "Getting there". Becomes a primary button.
+    Cost as a field      enum only (free / fee / membership / unknown).
+    Schedule as a field  Prose only, in hours_note.
+
+So the genuinely new work is: the map engine, offline tiles, check-ins,
+replies, share pages, rink corrections, and two schema additions.
+
+## What we take from AllTrails, and what we don't
+
+Take: the map owns the screen; a draggable sheet over it lists what is in
+view; search and filter chips float on the map; a pin tap raises a peek card;
+the full rink page is a push from there. Photo-led cards in the sheet. A
+Download control that belongs to an area. Reviews with text and photos sitting
+apart from fresh conditions.
+
+Don't take: no accounts, so no profiles, no followers, no leaderboards and no
+"completed" state. No paywall, so no gated maps and no upsell. No GPS
+recording — nobody wants a track of their laps, and recording would turn a
+When-In-Use permission into an Always one.
+
+## The tile stack
+
+This is the part with real risk, so it goes first and it has to be proved
+rather than assumed.
+
+react-native-maps cannot do offline. On iOS it draws Apple Maps, and Apple's
+own offline maps are not exposed to third-party apps; the library's tile cache
+props apply to raster `UrlTile` overlays, not to the base map. So "download
+this area" means changing the map engine.
+
+The plan:
+
+    Engine   @maplibre/maplibre-react-native 11.5.1. Needs RN >= 0.80 and
+             React >= 19.1 and the New Architecture; this app is RN 0.86.3 and
+             React 19.2.3 on Expo SDK 57, so it qualifies. It ships an Expo
+             config plugin, does not run in Expo Go, and needs a prebuild. We
+             already build with EAS, so that costs nothing.
+    Basemap  Protomaps vector tiles, ODbL, OpenStreetMap attribution required.
+             We already render attribution for the dataset's sources, so the
+             line has a home.
+    Hosting  A PMTiles extract of the US and Canada in R2, served as ordinary
+             z/x/y tiles by Protomaps' own Cloudflare Worker. R2 has no egress
+             fee and Protomaps recommends it.
+    Offline  MapLibre's OfflineManager.createPack({ mapStyle, bounds, minZoom,
+             maxZoom }), with getPacks, deletePack and a progress listener.
+             setTileCountLimit guards against a user downloading a province.
+
+Serving plain tiles through a Worker, rather than pointing the app at a
+pmtiles:// URL, is deliberate. Whether MapLibre Native reads PMTiles directly
+is unsettled, and offline packs work by walking tile URLs — a single archive
+read over range requests is not obviously something the pack downloader can
+enumerate. A normal XYZ endpoint is a boring, known quantity on both counts.
+
+Two things fall out of the swap that are worth having anyway. MapLibre
+clusters a GeoJSON source natively, which react-native-maps does not, and
+1,901 pins need clustering. And the style is ours, so the map can be dark like
+the rest of the app instead of Apple's daylight grey.
+
+Size is an estimate until the extract is cut. The planet is about 120 GB at
+z0-15; dropping to z14 roughly halves it, and the US and Canada are a fraction
+of that again, so the guess is 10-15 GB, which is cents a month in R2. If it
+comes out far bigger, the fallback is not a lower zoom but a rink-shaped
+extract: we know all 1,901 coordinates, so tiles can be cut to a radius around
+them and nothing else. Nobody needs the middle of Nevada in detail.
+
+## Schema v2
+
+Both additions are additive. The API serves older app builds, so nothing is
+removed or retyped, and `cost` and `hours_note` stay exactly as they are.
+
+### Cost
+
+The enum stays as the coarse filter; it is the only cost field populated for
+all 1,901 rinks. Alongside it:
+
+    prices: [
+      { label: "Adult", amount: 6, currency: "USD", unit: "session", ages: "18+" },
+      { label: "Youth", amount: 3, currency: "USD", unit: "session" },
+      { label: "Skate rental", amount: 5, currency: "USD", unit: "rental" }
+    ]
+
+`label` and `amount` and `currency` required, `unit` one of session, hour, day,
+season, rental, punch_card, unknown. Currency is required and not defaulted:
+two fifths of the dataset is Canadian and "$6" means two different things.
+
+Be honest about the yield. 1,195 rinks are cost unknown, 618 free, 88 fee. Only
+148 carry a cost_note and only 96 of those contain a dollar amount. So `prices`
+will be populated on roughly a hundred rinks at first, and the field's value is
+mostly in what it does for new entries and for the ones people care about.
+`cost_note` stays, because "free most Fridays" is not a number.
+
+### Hours
+
+The temptation is a weekly open/close grid. The data says no. Of 1,617
+hours_notes, 1,169 contain a clock time, but a sample reads like this:
+
+    Flooded once the temperature holds at -10C for a week. First come, first
+    served; the city does not book outdoor rinks.
+
+    Spontaneous use 5 am-11 pm when not booked. Rink lights run 4-10 pm daily.
+
+    Closed for maintenance daily 9 pm-8 am, Mon-Fri 3-5 pm and Sat 4:45-6:15 pm.
+
+Those are conditions and carve-outs, not a timetable. A grid would either drop
+the qualifier or invent a precision the source does not have. So:
+
+    hours: {
+      regular: [ { days: ["mon","tue","wed","thu","fri"], open: "15:30", close: "21:00" } ],
+      closures: [ { days: ["mon"], open: "15:00", close: "17:00", reason: "maintenance" } ],
+      lights_until: "22:00",
+      conditions_permitting: true,
+      unposted: false
+    }
+
+A window whose `close` is earlier than its `open` runs past midnight.
+`conditions_permitting` is the honesty flag: when it is true the app will not
+say "Open now", because the hours describe the gate, not the ice. `unposted`
+records that a source explicitly declines to publish hours, which is a fact and
+not the same as missing. `season` stays as it is. `hours_note` stays and is
+always shown — it is the authoritative version.
+
+### Highlights
+
+No new dataset field for the common case. The chips come from what we already
+hold: kind, boards, sheets, lights, warming_house, restrooms, skate_rental,
+pickup, stick_and_puck, nets, cost. That is a rendering job, not a collection
+job across 1,901 rinks. An optional `highlights` array stays available for the
+handful where an editor wants to say something the booleans cannot.
+
+## New behaviour and the tables behind it
+
+    Check in     checkins(id, rink_id, device_id, created_at, skated, note).
+                 One per rink per device per day. Surfaces as "9 skaters this
+                 week" and as a popularity sort. Editorially worthless on
+                 purpose; it never touches the dataset.
+    Reviews      The ratings table gains text and a photo path, so a rating
+                 becomes a review. Fresh conditions stay a separate section —
+                 the thing you want before driving out is not last season's
+                 star rating.
+    Comments     One level of reply on a review or a report. Reuses the
+                 existing flag and two-reports-auto-hide machinery; no new
+                 moderation model.
+    Share        A public HTML page per rink off the API Worker, with Open
+                 Graph tags and a photo so it previews in Messages, plus an
+                 App Store link and a universal link into the app. This needs
+                 associated-domains entitlement work. It also gives the
+                 dataset a crawlable surface, which it has never had.
+    Corrections  POST /v1/submissions gains rink_id and a kind, so "suggest a
+                 fix" lands in the same queue a person already works through.
+                 Nothing auto-applies, same as today.
+
+## Order of work
+
+Riskiest first, so a dead end is cheap.
+
+    1  Tile stack      Cut the extract, put it in R2, stand up the Worker,
+                       render it in a throwaway screen. Done when a dark
+                       Protomaps style draws Colorado on a device.
+    2  Map first       MapLibre swap, bottom sheet, clustering, peek card,
+                       search and filter chips on the map, Directions and
+                       Share as primary buttons. Tabs become Map, Saved, More.
+                       Done when the list/map toggle is gone and nothing
+                       regressed.
+    3  Offline         Download this area, a Downloads screen with sizes, a
+                       size estimate before the tap. Done when the map draws
+                       in airplane mode.
+    4  Schema v2       Fields, validator, snapshot bump, API, app rendering,
+                       then the backfill: prices on the ~96, hours on what
+                       parses, by hand where it does not.
+    5  Social          Check-ins, reviews, replies, share pages, corrections.
+                       D1 migrations and the moderation surface.
+    6  Submit          Screenshots, the product page, DEVICE-TEST, review
+                       notes rewritten for offline maps and the new UGC.
+
+Phases 4 and 5 do not depend on 1 through 3 and can move up if the map stalls.
+
+## What would make us turn back
+
+If the MapLibre config plugin will not build on EAS, phase 1 ends and the
+answer is react-native-maps for display with no offline tiles, and Trey hears
+it straight away rather than at the end.
+
+If the extract is unreasonably large, cut tiles around the rinks instead of
+around the countries.
+
+If offline packs turn out to need a Mapbox account to be workable, that is a
+paid dependency on a free app and it needs a decision, not a workaround.
+
+## Cost
+
+R2 storage for the tiles is cents a month at this size and the egress is free;
+reads are per-request through a Worker, so the bill tracks use rather than the
+size of the dataset. Everything else is already paid for. Nothing here
+introduces a vendor that could start charging for the app to keep working,
+which is why Mapbox is the fallback and not the plan.
