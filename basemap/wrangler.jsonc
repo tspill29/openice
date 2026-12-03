@@ -1,0 +1,38 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "openice-basemap",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "account_id": "b6509987f73c0d82b0e9c5bbdecbc4be",
+  "workers_dev": true,
+  "preview_urls": false,
+
+  // tiles.fjallout.com. A separate Worker from openice-api on purpose: this one
+  // answers hundreds of requests per map pan and holds no D1 binding, so a bad
+  // deploy here cannot take the rinks API down with it, and the cache headers
+  // the two want are nothing alike.
+  "routes": [{ "pattern": "tiles.fjallout.com", "custom_domain": true }],
+
+  "r2_buckets": [
+    {
+      // The basemap: one PMTiles archive plus the fonts, sprites and style the
+      // archive is useless without. A fourth bucket rather than a corner of
+      // openice-data, for the same reason the dataset is not in openice-photos:
+      // the nightly sweep in openice-api deletes R2 objects it cannot tie to a
+      // condition report, and 1.6 GB of basemap is exactly the kind of thing
+      // that disappears when two unrelated things share a bucket.
+      "binding": "BASEMAP",
+      "bucket_name": "openice-tiles"
+    }
+  ],
+
+  "vars": {
+    // The archive key. Cut by `pmtiles extract` against the rink-shaped region
+    // from scripts/tile-region.mjs; see docs/V2-PLAN.md. Dated so a re-cut can
+    // be uploaded and served without a window where neither archive is whole:
+    // upload the new one, change this, deploy, then delete the old object.
+    "ARCHIVE": "openice-20261203.pmtiles"
+  },
+
+  "observability": { "enabled": true }
+}

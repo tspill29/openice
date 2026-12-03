@@ -223,8 +223,10 @@ handful where an editor wants to say something the booleans cannot.
 Riskiest first, so a dead end is cheap.
 
     1  Tile stack      Cut the extract, put it in R2, stand up the Worker,
-                       render it in a throwaway screen. Done when a dark
-                       Protomaps style draws Colorado on a device.
+                       render it in a throwaway screen. Done when the
+                       Protomaps style draws Colorado on a device, and an
+                       offline pack downloads there. ("Dark" was in this line
+                       for a day; the app is light-only in v1.)
     2  Map first       MapLibre swap, bottom sheet, clustering, peek card,
                        search and filter chips on the map, Directions and
                        Share as primary buttons. Tabs become Map, Saved, More.
@@ -234,14 +236,39 @@ Riskiest first, so a dead end is cheap.
                        size estimate before the tap. Done when the map draws
                        in airplane mode.
     4  Schema v2       Fields, validator, snapshot bump, API, app rendering,
-                       then the backfill: prices on the ~96, hours on what
-                       parses, by hand where it does not.
+                       then the backfill: prices on the ~120, hours on the 555
+                       the parser is confident about, by hand where it is not.
     5  Social          Check-ins, reviews, replies, share pages, corrections.
                        D1 migrations and the moderation surface.
     6  Submit          Screenshots, the product page, DEVICE-TEST, review
                        notes rewritten for offline maps and the new UGC.
 
 Phases 4 and 5 do not depend on 1 through 3 and can move up if the map stalls.
+
+### What phase 1 actually cost, now that it is built
+
+Nothing here needed a turn-back. The extract is 1.618 GB: 309,537 addressed
+tiles, which R2 stores as 298,423 entries and 293,904 distinct tile bodies,
+because an empty square of Hudson Bay is the same bytes wherever it appears.
+Seven minutes and 38 seconds to cut over 8 threads, from OpenStreetMap data
+stamped 2026-12-02 04:00Z.
+
+Two things were wrong and only showed up against the live Worker, which is the
+argument for checking rather than reasoning about it:
+
+  * `url.pathname` keeps percent-escapes, and MapLibre encodes the fontstack —
+    it asks for `/fonts/Noto%20Sans%20Regular/0-255.pbf`. Matching the raw
+    pathname against a pattern with a literal space in it 404s every glyph
+    range, and a map missing every fontstack has no labels at all. Not a
+    fallback font: nothing.
+  * The font licence was uploaded but not served, because the read allowlist and
+    the write allowlist were written separately and disagreed.
+
+The upload route is a wart worth naming. `wrangler r2 object put` refuses
+anything over 300 MiB, and R2's multipart API is S3-only, so the choice was
+minting an R2 access key and keeping that secret somewhere or giving the Worker
+a secret-gated multipart endpoint of its own. The Worker won: its R2 binding
+does multipart natively, and the only new credential can write one bucket.
 
 ## What would make us turn back
 

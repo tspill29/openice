@@ -13,9 +13,12 @@ import {
 } from '@maplibre/maplibre-react-native';
 import { colors, radius, space, type } from '@/theme';
 
-// A public style with no key, so the spike tests the engine and not our tiles.
-// Phase 1b swaps this for the Protomaps style served off R2.
-const STYLE = 'https://demotiles.maplibre.org/style.json';
+// Our own stack now: the Protomaps extract in R2, served as plain z/x/y by the
+// Worker in basemap/, with the style, glyphs and sprites from the same host. It
+// started out on demotiles.maplibre.org to prove the engine alone; what this
+// tests now is the engine, the tiles, the fonts and the offline downloader
+// together, which is the whole of phase 1.
+const STYLE = 'https://tiles.fjallout.com/style.json';
 
 // Colorado Springs, and a box around it to download.
 const CENTER: [number, number] = [-104.8214, 38.8339];
@@ -41,14 +44,16 @@ export default function MapLibreCheck() {
   }, [refresh]);
 
   const download = useCallback(async () => {
-    say('createPack z8-13 over Colorado Springs');
+    say('createPack z8-14 over Colorado Springs');
     try {
       await OfflineManager.createPack(
         {
           mapStyle: STYLE,
           bounds: BOUNDS,
           minZoom: 8,
-          maxZoom: 13,
+          // The archive stops at 14 and MapLibre overzooms above it, so asking
+          // for more would be asking for tiles that do not exist.
+          maxZoom: 14,
           metadata: { name: 'Colorado Springs', cut: new Date().toISOString() },
         },
         (_pack: OfflinePack, status: OfflinePackStatus) => {

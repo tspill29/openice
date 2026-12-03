@@ -32,3 +32,8 @@ data/_structure-review.json
 # from the dataset by scripts/tile-region.mjs, the archive from Protomaps.
 # Gigabytes do not belong in git; the archive lives in R2.
 tiles/
+
+# Worker secrets for local dev and for the publish scripts. basemap/.dev.vars
+# holds BASEMAP_INGEST_SECRET, which is the only thing standing between the
+# internet and a writable basemap bucket.
+.dev.vars
