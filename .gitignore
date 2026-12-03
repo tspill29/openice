@@ -27,3 +27,8 @@ api/snapshot.packed.dist.json
 # Derived from the prose by scripts/structure.mjs and regenerated in seconds.
 # The script is the artifact; this is its output.
 data/_structure-review.json
+
+# The basemap extract and the region it is cut to. Both are derived: the region
+# from the dataset by scripts/tile-region.mjs, the archive from Protomaps.
+# Gigabytes do not belong in git; the archive lives in R2.
+tiles/
