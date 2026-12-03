@@ -115,11 +115,18 @@ all 1,901 rinks. Alongside it:
 season, rental, punch_card, unknown. Currency is required and not defaulted:
 two fifths of the dataset is Canadian and "$6" means two different things.
 
-Be honest about the yield. 1,195 rinks are cost unknown, 618 free, 88 fee. Only
-148 carry a cost_note and only 96 of those contain a dollar amount. So `prices`
-will be populated on roughly a hundred rinks at first, and the field's value is
-mostly in what it does for new entries and for the ones people care about.
-`cost_note` stays, because "free most Fridays" is not a number.
+Be honest about the yield. 1,195 rinks are cost unknown, 618 free, 88 fee, and
+only 148 carry a cost_note at all. scripts/structure.mjs parses 124 of those
+148 into priced rows, 79 of them with every row labelled; the rest name an
+amount without saying whose it is. So `prices` lands on about 120 rinks at
+first, and most of the field's value is in what it does for new entries and
+for the rinks people actually ask about. `cost_note` stays, because "free most
+Fridays" is not a number.
+
+The parser is a dry run by default and writes a review file rather than the
+dataset. That is not caution for its own sake: the first version read CA$3.75
+as $3, because it split clauses on the full stop and the price has one in it.
+A wrong price is worse than no price, so a person promotes from the review.
 
 ### Hours
 
@@ -150,6 +157,11 @@ say "Open now", because the hours describe the gate, not the ice. `unposted`
 records that a source explicitly declines to publish hours, which is a fact and
 not the same as missing. `season` stays as it is. `hours_note` stays and is
 always shown — it is the authoritative version.
+
+Measured, not guessed: the parser gets windows out of 1,004 of the 1,617 notes
+and is confident about 555 of those. 553 notes are conditions-permitting and
+206 say the hours are posted somewhere else. So a bit over half the dataset can
+say "closes at 10" without being asked to lie, and the rest keeps its prose.
 
 ### Highlights
 

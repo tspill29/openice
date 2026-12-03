@@ -23,3 +23,7 @@ data/.builder-lock
 # which IS committed because the app build reads it off disk.
 api/snapshot.dist.json
 api/snapshot.packed.dist.json
+
+# Derived from the prose by scripts/structure.mjs and regenerated in seconds.
+# The script is the artifact; this is its output.
+data/_structure-review.json
