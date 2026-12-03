@@ -92,6 +92,45 @@ for (const file of files) {
     }
 
     /*
+     * Schema v2 fields. JSON Schema has them shaped right; these are the rules
+     * it cannot express, and they are the ones a backfill gets wrong.
+     */
+    for (const [i, price] of (rink.prices ?? []).entries()) {
+      // Paying to skate is not free. Paying for skates might be: a free rink
+      // that rents skates is normal, so rentals and memberships are exempt.
+      const forSkating = !['rental', 'membership'].includes(price.unit ?? 'session');
+      if (price.amount > 0 && forSkating && rink.cost === 'free') {
+        problems.push(`${at}: prices[${i}] charges ${price.amount} to skate but cost is 'free'`);
+      }
+      if (/^\$|^ca\$|^us\$/i.test(price.label.trim())) {
+        problems.push(`${at}: prices[${i}].label starts with a currency symbol — the amount is its own field`);
+      }
+    }
+    if (rink.prices?.length && rink.cost === 'unknown') {
+      problems.push(`${at}: prices are listed, so cost is not 'unknown'`);
+    }
+
+    if (rink.hours) {
+      // The prose is the authoritative version and the app always shows it.
+      // Structured hours without it means the source text was thrown away.
+      if (!rink.hours_note) {
+        problems.push(`${at}: hours is set without hours_note — keep the prose, it is what the app shows`);
+      }
+      if (rink.hours.lights_until && rink.lights !== true) {
+        problems.push(`${at}: hours.lights_until is set but lights is not true`);
+      }
+      // A window has to last some time. Equal open and close is a typo, not a
+      // 24-hour rink; those are written 00:00 to 23:59 by the source.
+      for (const key of ['regular', 'closures']) {
+        for (const [i, w] of (rink.hours[key] ?? []).entries()) {
+          if (w.open === w.close) {
+            problems.push(`${at}: hours.${key}[${i}] opens and closes at ${w.open}`);
+          }
+        }
+      }
+    }
+
+    /*
      * Where the rink came from decides what it must carry.
      *
      * A 'published' rink cites at least one operator page — that is rule 1 and
