@@ -6,10 +6,26 @@
  * MapLibre retry forever, and an archive whose zoom range disagrees with the
  * style means blank tiles above some zoom nobody tested.
  *
- *   node scripts/verify.mjs [--host https://tiles.fjallout.com]
+ *   node scripts/verify.mjs [--host https://tiles.fjallout.com] [--coverage]
+ *
+ * --coverage is the one that matters for the product rather than the plumbing.
+ * The extract is cut to boxes around rinks, so a region whose boxes went
+ * missing is not a broken route or a bad status code: it is a rink that opens
+ * to a blank screen, in one province, and nothing else complains. It samples
+ * across the region files and asks for the z-max tile at each.
  */
+import { readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+
 const i = process.argv.indexOf('--host');
 const host = (i === -1 ? 'https://tiles.fjallout.com' : process.argv[i + 1]).replace(/\/$/, '');
+const withCoverage = process.argv.includes('--coverage');
+
+/** Tiles are small; a tile with nothing in it still carries the earth polygon. */
+const THIN = 500;
+
+/** How many rinks to sample. One per region file, give or take. */
+const SAMPLE = 40;
 
 let failures = 0;
 function check(name, ok, detail = '') {
@@ -101,6 +117,32 @@ check('the archive is not served directly', archive.status === 404, `${archive.s
 
 const unauthorized = await get('/_ingest/start?key=x.pmtiles', { method: 'POST' });
 check('ingest refuses an unauthenticated caller', unauthorized.status === 401, `${unauthorized.status}`);
+
+if (withCoverage) {
+  const dir = join(import.meta.dirname, '..', '..', 'data', 'rinks');
+  const rinks = [];
+  for (const file of readdirSync(dir)) {
+    if (!file.endsWith('.json')) continue;
+    const parsed = JSON.parse(readFileSync(join(dir, file), 'utf8'));
+    for (const rink of Array.isArray(parsed) ? parsed : (parsed.rinks ?? [])) {
+      if (typeof rink.lat === 'number' && typeof rink.lon === 'number') rinks.push(rink);
+    }
+  }
+  // Every Nth rink rather than N random ones, so two runs sample the same rinks
+  // and a regression is the same line twice instead of a new name every time.
+  const step = Math.max(1, Math.floor(rinks.length / SAMPLE));
+  const sample = rinks.filter((_, n) => n % step === 0).slice(0, SAMPLE);
+
+  const thin = [];
+  for (const rink of sample) {
+    const [z, x, y] = tileFor(rink.lon, rink.lat, tileJson.maxzoom);
+    const { status, response } = await get(`/${z}/${x}/${y}.mvt`);
+    const size = status === 200 ? (await response.arrayBuffer()).byteLength : 0;
+    if (size < THIN) thin.push(`${rink.region} ${rink.name} (${status}, ${size}B)`);
+  }
+  check(`every sampled rink has tiles`, thin.length === 0, `${sample.length - thin.length}/${sample.length} of ${rinks.length} rinks`);
+  for (const line of thin) console.log(`        ${line}`);
+}
 
 console.log(failures === 0 ? '\nall checks passed' : `\n${failures} check${failures === 1 ? '' : 's'} failed`);
 process.exit(failures === 0 ? 0 : 1);

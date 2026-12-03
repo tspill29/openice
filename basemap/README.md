@@ -60,6 +60,17 @@ Then set `ARCHIVE` in `wrangler.jsonc` to the new key, `npm run deploy`, and
 delete the old object once the new one is serving. Dating the key means there is
 never a window where neither archive is whole.
 
+Finally:
+
+    npm run verify:coverage
+
+`npm run verify` checks the plumbing — the style, the glyph ranges the style
+actually asks for, the sprite sheet, and that a tile outside the cut region is a
+204 rather than something MapLibre will retry forever. `verify:coverage` adds
+the check that matters for the product: a region whose boxes went missing from
+the extract is not a bad status code anywhere, it is a rink that opens to a
+blank screen in one province, and nothing else complains.
+
 The archive goes through `/_ingest`, a secret-gated multipart route on this
 Worker, because `wrangler r2 object put` refuses anything over 300 MiB and R2's
 own multipart API is S3-only — which would mean minting an R2 access key and
