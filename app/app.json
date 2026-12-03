@@ -75,7 +75,8 @@
           "locationWhenInUsePermission": "Open Ice uses your location on this iPhone to sort rinks by how close they are and to show where you are on the map. Your location is not sent anywhere.",
           "isIosBackgroundLocationEnabled": false
         }
-      ]
+      ],
+      "@maplibre/maplibre-react-native"
     ],
     "experiments": {
       "typedRoutes": true,
