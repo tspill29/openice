@@ -85,15 +85,40 @@ enumerate. A normal XYZ endpoint is a boring, known quantity on both counts.
 
 Two things fall out of the swap that are worth having anyway. MapLibre
 clusters a GeoJSON source natively, which react-native-maps does not, and
-1,901 pins need clustering. And the style is ours, so the map can be dark like
-the rest of the app instead of Apple's daylight grey.
+1,901 pins need clustering. And the style is ours, so the map can belong to
+the app's palette instead of being Apple's daylight grey. Not dark: v1 is
+light-only by docs/SPEC.md, and an earlier draft of this plan said dark
+because it had not read the theme. `scripts/map-style.mjs` pulls the stock
+Protomaps light flavor back towards app/src/theme, whose palette is cold and
+low-chroma on purpose so the one warm thing on screen is the ice verdict. The
+stock water is #80deea, which is not that.
 
-Size is an estimate until the extract is cut. The planet is about 120 GB at
-z0-15; dropping to z14 roughly halves it, and the US and Canada are a fraction
-of that again, so the guess is 10-15 GB, which is cents a month in R2. If it
-comes out far bigger, the fallback is not a lower zoom but a rink-shaped
-extract: we know all 1,901 coordinates, so tiles can be cut to a radius around
-them and nothing else. Nobody needs the middle of Nevada in detail.
+Size is not a guess any more, because the region came first. A continental box
+from -152,37 to -52,65 is 12.8 million tiles at z0-14. A quarter-degree box
+around each of the 1,901 rinks is 309,537 — forty times less, since almost all
+of that rectangle is ocean, tundra and places nobody is going skating. Call it
+1.2 to 3.7 GB at 4-12 KB a tile, which is pennies a month in R2.
+
+What the tile host has to serve, all of it from one Worker on its own
+subdomain:
+
+    /{z}/{x}/{y}.mvt           the extract, read out of R2 by range request
+    /fonts/{stack}/{range}.pbf Noto Sans Regular, Medium and Italic. Three
+                               stacks, and a missing one means no labels.
+    /sprites/v4/light          the POI icons, json and png at 1x and 2x
+    /style.json                built by scripts/map-style.mjs
+
+The fonts and sprites come from protomaps/basemaps-assets and get copied into
+R2 beside the tiles rather than hotlinked: the app has to work offline, and a
+GitHub Pages URL is not something to build a product's labels on.
+
+Checked against the real archive rather than assumed. The 2026-12-02 daily
+build is 140 GB, PMTiles spec 3, MVT, gzipped, clustered, z0-15, and carries
+the nine layers boundaries, buildings, earth, landcover, landuse, places,
+pois, roads and water. @protomaps/basemaps 5.7.2 generates 71 style layers
+referencing exactly those nine. Range requests against the build server
+answer 206, which is what makes cutting an extract possible without
+downloading 140 GB.
 
 ## Schema v2
 
