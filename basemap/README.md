@@ -82,6 +82,49 @@ missing fontstack is a map with no labels at all — not a fallback font, nothin
 They are copied into R2 rather than hotlinked from `protomaps.github.io` because
 the point of all this is a map that draws with the phone in airplane mode.
 
+## Tiles go out uncompressed, and that is not an oversight
+
+Cloudflare does not compress `application/vnd.mapbox-vector-tile`. Its
+automatic compression covers a fixed list of content types and this is not one
+of them. Measured on the wire 2026-12-04, asking for gzip and brotli both:
+`/12/855/1567.mvt` answers 72,902 bytes with `Vary: Accept-Encoding` set and no
+`Content-Encoding` at all. The archive holds that tile gzipped at 52,823.
+
+So there is roughly 30% of tile bandwidth sitting on the table. Over 315 tiles
+sampled around five towns with rinks, stored is 34,055 bytes mean against
+48,313 inflated — 1.42x, not the 5x the archive's 5.4 KB mean entry size
+suggests, because that average is 298,423 entries over a region which is mostly
+ocean and tundra. A tile with a town in it is 25-57 KB stored.
+
+Serving the stored bytes from the Worker was tried and reverted, twice, and
+both failures are worth knowing about:
+
+  * Setting `Content-Encoding: gzip` on an ordinary `Response` does not work.
+    The runtime does not believe the header: it strips it and treats the body
+    as identity content. A client asking for gzip gets the tile gzipped a
+    second time; a client asking for nothing gets gzip bytes labelled as plain
+    MVT. Both measured live.
+  * `encodeBody: 'manual'` fixes that, and the cold path then verifies
+    byte-for-byte on both paths — but `caches.default` does not preserve the
+    encoding. Every warm hit serves the compressed body with the header gone,
+    which is the mislabelled case again and this time cached for a week.
+
+Keeping it would mean re-applying the encoding on the way out of the cache by
+hand, i.e. a bespoke content-negotiation layer in front of the edge cache,
+where every mistake is a blank map on a phone. Not worth 30% unprompted.
+
+The right fix is a **Cloudflare Compression Rule on the zone** adding this
+content type, which needs no code and no cache games. It is a zone-level change
+on fjallout.com, which carries other sites, so it is Trey's call rather than
+something to do in passing. Until then the app downloads inflated tiles, and
+`app/src/lib/offline.ts` sizes its estimates from the inflated numbers above.
+
+For the record, the pmtiles library would cooperate: the header and directories
+are inflated by the *cache*, which keeps its own decompress function, so a
+passthrough `decompress` on a `PMTiles` built over a shared `SharedPromiseCache`
+yields raw tile bodies while directory reads still work. `getMetadata` is the
+other caller of the instance's decompress, and nothing here reads it.
+
 ## Licences
 
 The tileset is OpenStreetMap data under **ODbL**; attribution is in the style and

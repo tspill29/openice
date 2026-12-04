@@ -62,6 +62,7 @@ export default function RootLayout() {
           <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
           <Stack.Screen name="rink/[id]" options={{ title: '', headerBackTitle: 'Map' }} />
           <Stack.Screen name="submit" options={{ title: 'Add a rink', presentation: 'modal' }} />
+          <Stack.Screen name="downloads" options={{ title: 'Downloads', headerBackTitle: 'More' }} />
         </Stack>
       </SafeAreaProvider>
     </GestureHandlerRootView>

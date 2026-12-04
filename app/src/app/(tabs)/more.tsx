@@ -79,6 +79,19 @@ export default function MoreScreen() {
         </Card>
 
         <Card style={styles.card}>
+          <Label>Offline maps</Label>
+          <Body>
+            The rinks work with no signal already. The map underneath them does not, so download the
+            area you skate in and it will still draw at a rink with no bars.
+          </Body>
+          <Link href="/downloads" asChild>
+            <Pressable accessibilityRole="link" style={({ pressed }) => [styles.action, pressed && styles.actionPressed]}>
+              <Text style={styles.actionText}>Downloads ›</Text>
+            </Pressable>
+          </Link>
+        </Card>
+
+        <Card style={styles.card}>
           <Label>Ice safety</Label>
           <Body>
             Ponds and lakes in here are natural water. No app and no forecast can tell you the ice is

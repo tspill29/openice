@@ -17,10 +17,12 @@ import { RinkCard } from '@/components/RinkCard';
 import { RinkMap } from '@/components/RinkMap';
 import { RinkPeek } from '@/components/RinkPeek';
 import { MapSearch } from '@/components/MapSearch';
+import { DownloadArea } from '@/components/DownloadArea';
 import { useDataset } from '@/data/dataset';
 import { prepare, search, type Filter, type Searchable } from '@/lib/browse';
 import { inBounds, type Bounds } from '@/lib/bounds';
 import { currentLocation, type Coords } from '@/lib/geo';
+import { useDownloadedAreas } from '@/lib/packs';
 import { useSaved } from '@/lib/saved';
 import { colors, space, type } from '@/theme';
 import type { Rink } from '@/data/types';
@@ -50,6 +52,7 @@ export default function MapScreen() {
   const [bounds, setBounds] = useState<Bounds | null>(null);
   const [selected, setSelected] = useState<Rink | null>(null);
   const { saved, toggle } = useSaved();
+  const { progress, error: downloadError, download } = useDownloadedAreas();
 
   // Ask once, on mount. A refusal is fine — the map just opens on the country
   // and the sheet stays name-sorted.
@@ -103,6 +106,22 @@ export default function MapScreen() {
 
   const clearSelection = useCallback(() => setSelected(null), []);
 
+  /**
+   * Name the area after the town you were looking at.
+   *
+   * `visible` is in `prepare`'s order, so its first entry is the closest rink
+   * on screen — which is a better name for a box than its coordinates, and the
+   * only one available without a network call. The Downloads screen shows the
+   * centre point underneath it for the cases where it is not obvious.
+   */
+  const startDownload = useCallback(
+    (box: Bounds) => {
+      const nearest = visible[0];
+      void download(nearest ? `${nearest.city}, ${nearest.region}` : 'Downloaded area', box);
+    },
+    [download, visible],
+  );
+
   const renderItem = useCallback(
     ({ item }: { item: Searchable }) => (
       <RinkCard
@@ -132,6 +151,7 @@ export default function MapScreen() {
 
       <View style={[styles.chrome, { top: insets.top + space.sm }]} pointerEvents="box-none">
         <MapSearch query={query} onQuery={setQuery} filter={filter} onFilter={setFilter} />
+        <DownloadArea bounds={bounds} progress={progress} onDownload={startDownload} />
       </View>
 
       {selected ? (
@@ -161,6 +181,7 @@ export default function MapScreen() {
               : `${visible.length} ${visible.length === 1 ? 'rink' : 'rinks'} in view`}
             {here ? ', closest first' : ', by name'}
           </Text>
+          {downloadError ? <Small style={styles.warn}>{downloadError}</Small> : null}
           {locationNote ? <Small style={styles.note}>{locationNote}</Small> : null}
           {filter === 'hockey' ? (
             <Small style={styles.note}>
@@ -203,6 +224,7 @@ const styles = StyleSheet.create({
     position: 'absolute',
     left: space.lg,
     right: space.lg,
+    gap: space.sm,
   },
   peek: {
     position: 'absolute',
@@ -227,6 +249,11 @@ const styles = StyleSheet.create({
   },
   note: {
     color: colors.textFaint,
+    fontSize: 12,
+    lineHeight: 17,
+  },
+  warn: {
+    color: colors.poor,
     fontSize: 12,
     lineHeight: 17,
   },

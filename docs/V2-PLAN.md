@@ -234,7 +234,7 @@ Riskiest first, so a dead end is cheap.
                        regressed.
     3  Offline         Download this area, a Downloads screen with sizes, a
                        size estimate before the tap. Done when the map draws
-                       in airplane mode.
+                       in airplane mode — docs/OFFLINE-TEST.md, still open.
     4  Schema v2       Fields, validator, snapshot bump, API, app rendering,
                        then the backfill: prices on the ~120, hours on the 555
                        the parser is confident about, by hand where it is not.
@@ -298,6 +298,62 @@ URL and not the text around it.
 Still unverified on hardware: this all typechecks and the suite is green at 149
 tests, but nothing has drawn on a phone since build 7. docs/BASEMAP-TEST.md is
 the phase 1 gate and it is still open.
+
+### What phase 3 actually cost, now that it is built
+
+The offline API did the easy half. `OfflineManager.createPack` takes a style, a
+box and a zoom range and gets on with it, and the phase 1 spike had already
+proved it works against our Worker. What cost the time was everything the API
+does not do.
+
+It will not tell you what a pack weighs before you download it. There is no
+estimate call, and the status it reports is of a download already running. So
+`app/src/lib/offline.ts` counts the tile pyramid over the box itself and
+multiplies by measured per-zoom byte figures — 22 tests, and the count agrees
+with the one MapLibre reported on hardware in phase 1: 452 tiles for the spike's
+box, which this file arrives at independently.
+
+A pack also remembers almost nothing. Its id, its bounds, and whatever you put
+in `metadata` — not its name, not its zoom range, not when it was made. All of
+that goes in metadata or it is gone, and metadata crosses the bridge as a JSON
+string, so it is read back defensively: a pack made by an older build of the app
+is a thing that will be sitting on somebody's phone.
+
+#### The tile compression detour, which did not land
+
+Chasing the size estimate turned up that the Worker serves tiles decompressed.
+That looked like a five-fold saving and it is not: MVT is protobuf and already
+compact. Measured over 315 tiles around five towns with rinks, stored is 34,055
+bytes mean against 48,313 inflated — 1.42x. The 5x the archive's 5.4 KB mean
+entry size suggests is an artefact of a region that is mostly ocean and tundra.
+
+Serving the stored bytes was tried twice and reverted twice, and production was
+briefly broken by the first attempt:
+
+  * Setting `Content-Encoding: gzip` on an ordinary `Response` does not work in
+    a Worker. The runtime strips the header and treats the body as identity
+    content, so a client that asks for gzip gets the tile gzipped twice and a
+    client that asks for nothing gets gzip bytes labelled as plain MVT.
+  * `encodeBody: 'manual'` fixes that and verifies byte-for-byte cold — but
+    `caches.default` does not preserve the encoding, so every warm hit serves
+    the compressed body with the header gone. Same breakage, cached for a week.
+
+Keeping it would mean re-applying the encoding on the way out of the cache by
+hand: a bespoke content-negotiation layer in front of the edge cache, where
+every mistake is a blank map on a phone at a rink. Not worth 30% unasked. The
+right fix is a Cloudflare Compression Rule on the fjallout.com zone adding this
+content type — no code, no cache games — and that is a zone-level change on a
+zone carrying other sites, so it is Trey's call. `basemap/README.md` has the
+measurements and the two failure modes written down so nobody rediscovers them.
+
+Until then the estimator uses the inflated figures, which makes every size it
+quotes about a third too high rather than too low.
+
+#### Still unverified on hardware
+
+The estimator, the pack store, the map control and the Downloads screen all
+typecheck and the suite is green at 171 tests. Whether a downloaded area draws
+with the radio off is a device question: `docs/OFFLINE-TEST.md` is that pass.
 
 ## What would make us turn back
 
