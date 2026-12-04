@@ -10,6 +10,7 @@
     "icon": "./assets/icon-1024.png",
     "ios": {
       "bundleIdentifier": "com.fjallout.openice",
+      "associatedDomains": ["applinks:rinks.fjallout.com"],
       "supportsTablet": false,
       "backgroundColor": "#f7fafc",
       "config": {

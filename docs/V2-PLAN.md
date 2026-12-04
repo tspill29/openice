@@ -242,6 +242,8 @@ Riskiest first, so a dead end is cheap.
                        was the flag's claim, not the prose's — see below.
     5  Social          Check-ins, reviews, replies, share pages, corrections.
                        D1 migrations and the moderation surface.
+                       Done: all five, but the moderation surface had to be
+                       rebuilt rather than reused — see below.
     6  Submit          Screenshots, the product page, DEVICE-TEST, review
                        notes rewritten for offline maps and the new UGC.
 
@@ -416,6 +418,89 @@ operator's intent, not a promise. Suite at 202 tests.
 
 Left for a later pass: the 449 rinks whose hours notes the parser is not
 confident about. The worklist prints every run of `scripts/promote.mjs`.
+
+### What phase 5 actually cost, now that it is built
+
+All five parts landed. One line of the plan above was wrong, one feature was
+dropped on purpose, and the tests for the new endpoints found a bug that had
+been answering 500 in production for a fortnight.
+
+#### "No new moderation model" was not available
+
+The plan said replies would reuse "the existing flag and two-reports-auto-hide
+machinery; no new moderation model". That machinery was welded to one table:
+`flag.report_id` carried a foreign key to `condition_report (id)`, so a flag on
+a review or a reply could not be written at all. The choice was three flag
+tables with three copies of the auto-hide rule — the rule in this codebase it
+would be worst to get subtly different in one place — or one polymorphic
+`flag (target_kind, target_id, device_id)`.
+
+Migration 0009 rebuilds it the second way, and the timing is the argument:
+production holds no flags and no ratings, so this was the last moment the
+rebuild was free. A month of either and it would have been a data migration.
+
+The cost is the foreign key. No SQLite table can reference one of three, so
+`flag` and `comment` have no `ON DELETE CASCADE` — which the seed relied on when
+it deletes a rink that has left the dataset. A nightly sweep collects the
+orphans instead, replies first and flags second in one transaction, so the same
+run takes the flags on the replies it just deleted.
+
+#### A check-in is a count, and that is the feature
+
+The plan sketched `checkins(..., note)`. There is no note. A note that is stored
+and never shown is content we hold and cannot moderate; a note that is shown is
+a second, worse condition report — no ice reading, no crowd, no photo, bolted
+onto a tally. Dropping it removes moderation surface and loses nothing the
+feature was for: "9 skaters this week" and a popularity order.
+
+#### Two things that would have been quiet disasters
+
+A review needed a surrogate `id`. `rating`'s natural key is
+`(rink_id, device_id)`, and a reply or a flag has to name its target in a URL —
+which would have published the device id, the only identifier this project
+holds, to everyone who reads a rink page.
+
+And `keptPhotoKeys`, which tells the nightly photo sweep what is still
+referenced, listed only `condition_report`. A review photo it does not name is
+an orphan by the sweep's own rule, so the first cron after release would have
+deleted every review photo in the bucket. It is one `UNION` and the comment
+above it says why it is there.
+
+#### The new tests found a shipped 500
+
+`str(value, field, { required: true })` checked `required` before trimming, so
+`"   "` passed the required test, trimmed to empty, came back null, and the
+`!` assertion lied — then NULL hit a NOT NULL column and the Worker answered
+500. Confirmed against production: `POST /v1/rinks/:id/conditions` with
+`{"ice":"   "}` returned 500, not 400. Every required field in the Worker went
+through that helper. Fixed, with a regression test.
+
+#### Sharing gave the dataset its first crawlable surface
+
+`api/src/share.ts` serves an HTML page per rink with Open Graph tags, plus
+`/.well-known/apple-app-site-association`, `robots.txt` and a sitemap of every
+rink. It publishes the dataset and none of the user-written half — no reviews,
+no check-ins, no reports — and it carries the CC BY notice the licence asks for.
+It is also the universal link, so `shareMessage` now hands out
+`rinks.fjallout.com/r/<id>` instead of an Apple Maps pin: it previews in
+Messages, it carries an App Store link, and on a phone with the app it opens the
+rink rather than Safari. `config.shareBase` is deliberately not `apiBase`,
+because an entitlement cannot be overridden at runtime and a build with a
+redirected API would otherwise hand out links that open nothing.
+
+Corrections share `submit.tsx` for the parts that are hard to get right — the
+licence grant, the sent state, the failure copy — and not the field list. Making
+somebody retype a rink's name, town and province to tell us its lights have gone
+is the quickest way to be told nothing at all.
+
+The popularity sort needed a control and the sheet had none, so the line that
+already states the order became it. It is plain text until some rink in view has
+a check-in, which is also the no-signal case: with the radio off there are no
+counts, and an order that reorders nothing reads as broken.
+
+API suite at 196 tests, app at 213. Migration 0009 is applied to the local D1
+only — the remote migration and the Worker deploy have not been run, so none of
+this is live yet.
 
 ## What would make us turn back
 

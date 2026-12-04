@@ -61,6 +61,9 @@ export default function RootLayout() {
         >
           <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
           <Stack.Screen name="rink/[id]" options={{ title: '', headerBackTitle: 'Map' }} />
+          {/* A shared link, forwarded to the rink screen. Headerless because it
+              renders nothing: a header here would flash on every opened link. */}
+          <Stack.Screen name="r/[id]" options={{ headerShown: false }} />
           {/* Also the correction form, when opened with a `rink` parameter; the
               screen sets its own title for that. See submit.tsx. */}
           <Stack.Screen name="submit" options={{ title: 'Add a rink', presentation: 'modal' }} />

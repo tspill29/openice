@@ -10,6 +10,19 @@ export const config = {
   apiBase: process.env.EXPO_PUBLIC_API_BASE ?? 'https://rinks.fjallout.com',
 
   /**
+   * Where a shared rink link points: the share pages the API Worker serves at
+   * /r/<id>, and the universal link that opens the app on that rink.
+   *
+   * Deliberately NOT `apiBase`, which an EXPO_PUBLIC_API_BASE can repoint at a
+   * laptop or at workers.dev. This host is also the one compiled into
+   * ios.associatedDomains in app.json, and an entitlement cannot be overridden
+   * at runtime -- so a build whose apiBase was redirected would hand out links
+   * that open nothing. Change this and that entitlement together, or sharing
+   * silently stops opening the app.
+   */
+  shareBase: 'https://rinks.fjallout.com',
+
+  /**
    * Pages we link out to: the dataset and the contribution guide.
    *
    * These point at a real repository as of 2026-12-01. They used to point at

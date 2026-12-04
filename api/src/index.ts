@@ -11,6 +11,7 @@
  * write throttle, and nothing else — we never learn who anyone is.
  */
 import snapshotMeta from './snapshot-meta.json';
+import { APP_SITE_ASSOCIATION, ROBOTS, sharePage, sitemap } from './share';
 
 // `Env` is generated from wrangler.jsonc into worker-configuration.d.ts by
 // `npm run types`, and `npm run typecheck` fails if it is stale. It used to be
@@ -1361,6 +1362,51 @@ export async function sweepOrphanedRows(env: Env): Promise<number> {
   return (comments.meta.changes ?? 0) + (flags.meta.changes ?? 0);
 }
 
+/**
+ * A rink's public page, and the files that make it work.
+ *
+ * These are the only endpoints here that answer HTML, and the only ones outside
+ * `/v1`. That is on purpose: `/v1` is a versioned contract for clients, and a
+ * web page is not part of it — see src/share.ts.
+ *
+ * Cached at the edge for an hour. A page is built from the `rink` cache, which
+ * only `npm run seed` writes, and that runs on a release — so an hour is well
+ * inside how often the content can actually change, and it keeps a crawler
+ * walking 1,901 pages off D1.
+ */
+const SHARE_CACHE = 'public, max-age=300, s-maxage=3600';
+
+async function getSharePage(id: string, request: Request, env: Env): Promise<Response> {
+  const doc = await env.DB.prepare('SELECT doc FROM rink WHERE id = ?')
+    .bind(id)
+    .first<{ doc: string }>();
+
+  // An HTML 404, because this one is read by people and by crawlers. A JSON
+  // error body here would be indexed as the page.
+  if (!doc) {
+    return new Response(
+      '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>No such rink | Open Ice</title></head>' +
+        '<body><h1>No such rink</h1><p>Nothing in the Open Ice dataset has that id.</p></body></html>',
+      { status: 404, headers: { 'content-type': 'text/html; charset=utf-8' } },
+    );
+  }
+
+  const origin = new URL(request.url).origin;
+  return new Response(sharePage(JSON.parse(doc.doc), origin), {
+    headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': SHARE_CACHE },
+  });
+}
+
+async function getSitemap(request: Request, env: Env): Promise<Response> {
+  const { results } = await env.DB
+    .prepare('SELECT id, updated_at FROM rink ORDER BY id')
+    .all<{ id: string; updated_at: string }>();
+
+  return new Response(sitemap(results ?? [], new URL(request.url).origin), {
+    headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': SHARE_CACHE },
+  });
+}
+
 async function route(request: Request, env: Env): Promise<Response> {
   const url = new URL(request.url);
   const path = url.pathname.replace(/\/+$/, '') || '/';
@@ -1380,6 +1426,29 @@ async function route(request: Request, env: Env): Promise<Response> {
       dataset: 'https://github.com/fjallout/openice (data/, CC BY 4.0)',
     });
   }
+
+  /*
+   * The public web, before the API's own routes.
+   *
+   * apple-app-site-association must be JSON, over HTTPS, with no redirect:
+   * Apple fetches it through its own CDN and will not follow one. It is what
+   * makes /r/<id> open the app on a phone that has it, so a share link opens
+   * the rink rather than this page.
+   */
+  if (path === '/.well-known/apple-app-site-association' && isRead) {
+    return json(APP_SITE_ASSOCIATION, { headers: { 'cache-control': 'public, max-age=3600' } });
+  }
+
+  if (path === '/robots.txt' && isRead) {
+    return new Response(ROBOTS(url.origin), {
+      headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': SHARE_CACHE },
+    });
+  }
+
+  if (path === '/sitemap.xml' && isRead) return getSitemap(request, env);
+
+  const shareMatch = /^\/r\/([a-z0-9-]+)$/.exec(path);
+  if (shareMatch && isRead) return getSharePage(shareMatch[1], request, env);
 
   if (path === '/v1/health') {
     if (!isRead) throw new HttpError(405, `${method} not allowed here`);
