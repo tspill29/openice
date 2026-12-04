@@ -37,3 +37,11 @@ tiles/
 # holds BASEMAP_INGEST_SECRET, which is the only thing standing between the
 # internet and a writable basemap bucket.
 .dev.vars
+
+# Staged rink photos. They live in R2, not in git.
+photos/
+
+# Photo search working files. The review verdict (_photo-rejected.json) is kept.
+data/_photo-candidates.json
+data/_photo-staged.json
+data/_photo-sheets.json
