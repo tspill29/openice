@@ -180,8 +180,44 @@ export type ConditionReport = {
 
 export type RatingSummary = { count: number; average: number | null };
 
+/**
+ * A rating with something to read in it.
+ *
+ * The API only lists the ones carrying words or a photo; a bare four stars is a
+ * vote and lives in `RatingSummary`. So `review` and `photo_url` are optional
+ * in the type and never both absent in practice.
+ */
+export type Review = {
+  id: string;
+  stars: number;
+  review?: string | null;
+  photo_url?: string | null;
+  created_at: string;
+};
+
+/** One level of reply, on a condition report or on a review. Never on a reply. */
+export type Reply = {
+  id: string;
+  target_kind: 'report' | 'review';
+  target_id: string;
+  body: string;
+  created_at: string;
+};
+
+/**
+ * How many people said they were here in the last seven days, and how many of
+ * them got on the ice. A tally, with no text in it and nothing to moderate.
+ */
+export type CheckinTally = { week: number; skated: number };
+
 export type RinkDetail = {
   rink: Rink;
   conditions: ConditionReport[];
   rating: RatingSummary;
+  reviews: Review[];
+  replies: Reply[];
+  checkins: CheckinTally;
 };
+
+/** What a flag can be aimed at. The API has one endpoint shape for each. */
+export type FlagKind = 'report' | 'review' | 'comment';

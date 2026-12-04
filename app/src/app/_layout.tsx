@@ -61,6 +61,8 @@ export default function RootLayout() {
         >
           <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
           <Stack.Screen name="rink/[id]" options={{ title: '', headerBackTitle: 'Map' }} />
+          {/* Also the correction form, when opened with a `rink` parameter; the
+              screen sets its own title for that. See submit.tsx. */}
           <Stack.Screen name="submit" options={{ title: 'Add a rink', presentation: 'modal' }} />
           <Stack.Screen name="downloads" options={{ title: 'Downloads', headerBackTitle: 'More' }} />
         </Stack>

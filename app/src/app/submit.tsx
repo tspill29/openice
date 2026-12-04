@@ -1,20 +1,29 @@
-// Add a rink. Nothing here goes live: it lands in the submissions table and a
-// person promotes it into the dataset by pull request. The form says so, because
-// a contributor deserves to know what happens to their work.
-import { useState } from 'react';
+// Add a rink, or correct one. Nothing here goes live: it lands in the
+// submissions table and a person promotes it into the dataset by pull request.
+// The form says so, because a contributor deserves to know what happens to
+// their work.
+//
+// Both jobs are this one screen, reached with or without a `rink` parameter.
+// They share everything that is hard to get right -- the licence grant and its
+// checkbox, the sent state, what a failure says -- and differ only in which
+// fields they ask for. What they do NOT share is the field list: making
+// somebody retype a rink's name, town and province to tell us its lights have
+// gone is the quickest way to be told nothing at all.
+import { useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
-import { useRouter } from 'expo-router';
+import { useLocalSearchParams, useNavigation, useRouter } from 'expo-router';
 import * as Haptics from 'expo-haptics';
 import * as WebBrowser from 'expo-web-browser';
 import { Body, Button, Card, Label, Small } from '@/components/ui';
 import { postSubmission } from '@/lib/api';
 import { config } from '@/lib/config';
 import { currentLocation } from '@/lib/geo';
+import { useDataset } from '@/data/dataset';
 import { colors, radius, space, type } from '@/theme';
 
 type Field = { key: string; label: string; hint?: string; required?: boolean; lines?: number };
 
-const FIELDS: Field[] = [
+const NEW_FIELDS: Field[] = [
   { key: 'name', label: 'Rink name', hint: 'As it is signed at the rink.', required: true },
   { key: 'city', label: 'Town', required: true },
   { key: 'region', label: 'State or province', hint: 'Two letters, like CO or ON.', required: true },
@@ -25,14 +34,52 @@ const FIELDS: Field[] = [
   { key: 'notes', label: 'Anything else', lines: 4 },
 ];
 
+/**
+ * A correction asks two things, and the second one is the whole point.
+ *
+ * We already hold the rink; what we do not hold is what changed and how anybody
+ * could check it. A correction with no source is one person's word against a
+ * parks department's, and the reviewer needs to know which they have.
+ */
+const FIX_FIELDS: Field[] = [
+  {
+    key: 'correction',
+    label: "What's wrong?",
+    hint: 'What the app says, and what it should say.',
+    required: true,
+    lines: 5,
+  },
+  {
+    key: 'source',
+    label: 'Where can we check it?',
+    hint: 'A page, a notice, a news story. If there is nothing to link, say how you know.',
+  },
+];
+
 export default function SubmitScreen() {
   const router = useRouter();
+  // Present when this screen was opened from a rink. Absent means a new rink,
+  // which is how the More tab opens it.
+  const { rink: rinkId } = useLocalSearchParams<{ rink?: string }>();
+  const { byId } = useDataset();
+  const subject = rinkId ? byId.get(rinkId) : undefined;
+  const fixing = Boolean(rinkId);
+  const FIELDS = fixing ? FIX_FIELDS : NEW_FIELDS;
+
   const [values, setValues] = useState<Record<string, string>>({});
   const [coords, setCoords] = useState<string | null>(null);
   const [sending, setSending] = useState(false);
   const [agreed, setAgreed] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [done, setDone] = useState<string | null>(null);
+
+  // _layout.tsx registers this screen as "Add a rink", which is half of what it
+  // does now. The header is set from the parameter rather than from two routes
+  // pointing at one component.
+  const navigation = useNavigation();
+  useEffect(() => {
+    navigation.setOptions({ title: fixing ? 'Correct a rink' : 'Add a rink' });
+  }, [navigation, fixing]);
 
   const missing = FIELDS.filter((f) => f.required && !values[f.key]?.trim()).map((f) => f.label);
 
@@ -57,7 +104,11 @@ export default function SubmitScreen() {
     }
     if (coords) payload.coords_from_phone = coords;
 
-    const result = await postSubmission(payload, values.notes?.trim() || undefined);
+    const result = await postSubmission(
+      payload,
+      (fixing ? values.correction : values.notes)?.trim() || undefined,
+      rinkId,
+    );
 
     if (result.ok) {
       void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
@@ -81,7 +132,9 @@ export default function SubmitScreen() {
           <Label>Sent</Label>
           <Body>{done}</Body>
           <Body>
-            If it checks out it joins the open dataset, where anyone can see it and correct it.
+            {fixing
+              ? 'If it checks out the dataset is corrected, and the change is public like the rest of it.'
+              : 'If it checks out it joins the open dataset, where anyone can see it and correct it.'}
           </Body>
           <Button title="Done" onPress={() => router.back()} />
         </Card>
@@ -92,16 +145,29 @@ export default function SubmitScreen() {
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.body} keyboardDismissMode="on-drag">
       <Card style={styles.card}>
-        <Label>Before you start</Label>
-        <Body>
-          Outdoor ice only — indoor rinks aren't what this app is for. If there is a page we can
-          check — a parks listing, a news story — give us the link, and the rink goes in confirmed.
-        </Body>
-        <Body>
-          No page for it? Send it anyway. A rink the parks department has never written down is
-          exactly the kind worth having, and it goes in marked as added by a skater until somebody
-          checks it.
-        </Body>
+        <Label>{fixing ? 'Correcting' : 'Before you start'}</Label>
+        {fixing ? (
+          <>
+            <Body>{subject ? `${subject.name} — ${subject.city}, ${subject.region}` : rinkId}</Body>
+            <Body>
+              Nothing changes straight away. A person reads every correction and edits the dataset
+              by hand, so tell us what you know and how you know it.
+            </Body>
+          </>
+        ) : (
+          <>
+            <Body>
+              Outdoor ice only — indoor rinks aren't what this app is for. If there is a page we can
+              check — a parks listing, a news story — give us the link, and the rink goes in
+              confirmed.
+            </Body>
+            <Body>
+              No page for it? Send it anyway. A rink the parks department has never written down is
+              exactly the kind worth having, and it goes in marked as added by a skater until
+              somebody checks it.
+            </Body>
+          </>
+        )}
       </Card>
 
       {FIELDS.map((field) => (
@@ -126,6 +192,10 @@ export default function SubmitScreen() {
         </View>
       ))}
 
+      {/* Placing the ice rather than the parking lot is a problem a new rink
+          has. A rink we already hold has coordinates, and a correction to them
+          belongs in the words above. */}
+      {fixing ? null : (
       <Card style={styles.card}>
         <Label>Standing at it?</Label>
         <Body>
@@ -139,6 +209,7 @@ export default function SubmitScreen() {
           onPress={() => void attachLocation()}
         />
       </Card>
+      )}
 
       <Card style={styles.card}>
         <Label>Before you send</Label>

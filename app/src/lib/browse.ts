@@ -118,3 +118,28 @@ export function search(prepared: Searchable[], query: string, filter: Filter): S
     return rink.search.includes(needle) || rink.region.toLowerCase() === needle;
   });
 }
+
+/**
+ * The same list, busiest first.
+ *
+ * Separate from `search` and only called while that order is chosen, because
+ * this is the one ordering in the app that has to copy and re-sort: everything
+ * else rides on `prepare`'s single sort, and filtering a sorted list leaves it
+ * sorted.
+ *
+ * Ties keep the order they came in, which is distance where there is a fix.
+ * `Array.prototype.sort` is specified as stable, so the comparator does not
+ * strictly need the index term — but the input is a filtered copy whose
+ * positions are the only record of that order, and writing the fallback down
+ * says what the rule is rather than leaving it to a property of the sort.
+ */
+export function byCheckins<T extends { id: string }>(
+  rinks: T[],
+  counts: Record<string, number>,
+): T[] {
+  const rank = new Map(rinks.map((rink, index) => [rink.id, index]));
+  return [...rinks].sort(
+    (a, b) =>
+      (counts[b.id] ?? 0) - (counts[a.id] ?? 0) || (rank.get(a.id) ?? 0) - (rank.get(b.id) ?? 0),
+  );
+}

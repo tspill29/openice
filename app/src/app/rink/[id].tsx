@@ -2,18 +2,22 @@
 // bundled dataset, so this page renders in full with no signal.
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Alert, Linking, Pressable, StyleSheet, Text, View } from 'react-native';
-import { useLocalSearchParams, useNavigation } from 'expo-router';
+import { useLocalSearchParams, useNavigation, useRouter } from 'expo-router';
 import * as WebBrowser from 'expo-web-browser';
 import * as Haptics from 'expo-haptics';
 import { Image } from 'expo-image';
 import { Body, Button, Card, Chip, Empty, Label, ScreenScroll, Small } from '@/components/ui';
 import { OutlookPanel } from '@/components/OutlookPanel';
 import { ReportSheet } from '@/components/ReportSheet';
+import { ReviewSheet } from '@/components/ReviewSheet';
+import { Replies } from '@/components/Replies';
+import { FlagButton } from '@/components/Flag';
 import { useDataset } from '@/data/dataset';
-import { fetchRinkLive, flagCondition, photoUrl } from '@/lib/api';
+import { fetchRinkLive, photoUrl, postCheckin } from '@/lib/api';
 import { fetchOutlook, type Outlook } from '@/lib/outlook';
 import { openDirections, shareRink } from '@/lib/links';
 import { useSaved } from '@/lib/saved';
+import { useMyReview } from '@/lib/myreviews';
 import {
   BOARDS_LABEL,
   COST_LABEL,
@@ -33,7 +37,14 @@ import {
   timeAgo,
 } from '@/lib/format';
 import { colors, radius, space, type } from '@/theme';
-import type { ConditionReport, Ice, RatingSummary } from '@/data/types';
+import type {
+  CheckinTally,
+  ConditionReport,
+  Ice,
+  RatingSummary,
+  Reply,
+  Review,
+} from '@/data/types';
 
 type OutlookState =
   | { status: 'loading' }
@@ -52,17 +63,29 @@ const ICE_TONE: Record<Ice, 'good' | 'fair' | 'poor'> = {
 export default function RinkScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const navigation = useNavigation();
+  const router = useRouter();
   const { byId } = useDataset();
   const rink = id ? byId.get(id) : undefined;
 
   const { saved, toggle } = useSaved();
+  // What this phone said last time, so "Edit your review" opens on it. Local,
+  // because the API will not tell a client which review is its own — see
+  // lib/myreviews.ts.
+  const mine = useMyReview(id);
   const isSaved = useMemo(() => saved.includes(id ?? ''), [saved, id]);
 
   const [reports, setReports] = useState<ConditionReport[]>([]);
   const [rating, setRating] = useState<RatingSummary>({ count: 0, average: null });
+  const [reviews, setReviews] = useState<Review[]>([]);
+  const [replies, setReplies] = useState<Reply[]>([]);
+  const [checkins, setCheckins] = useState<CheckinTally>({ week: 0, skated: 0 });
   const [liveFailed, setLiveFailed] = useState(false);
   const [outlook, setOutlook] = useState<OutlookState>({ status: 'loading' });
   const [reporting, setReporting] = useState(false);
+  const [reviewing, setReviewing] = useState(false);
+  // Set the moment the tap lands, because the count it changes comes back from
+  // the server and a button that does nothing for a second reads as broken.
+  const [checkedIn, setCheckedIn] = useState(false);
 
   useEffect(() => {
     navigation.setOptions({ title: rink?.name ?? 'Rink' });
@@ -74,6 +97,9 @@ export default function RinkScreen() {
     if (result.ok) {
       setReports(result.data.conditions ?? []);
       setRating(result.data.rating ?? { count: 0, average: null });
+      setReviews(result.data.reviews ?? []);
+      setReplies(result.data.replies ?? []);
+      setCheckins(result.data.checkins ?? { week: 0, skated: 0 });
       setLiveFailed(false);
     } else {
       setLiveFailed(true);
@@ -120,6 +146,39 @@ export default function RinkScreen() {
   const latestIsFresh = latest ? Date.now() - parseStamp(latest.created_at) < 24 * 3600 * 1000 : false;
   const season = seasonRange(rink);
   const elev = elevation(rink.elevation_ft);
+
+  /**
+   * Tapping it again the same day is not a second skater -- the API keys a
+   * check-in on the day, so the repeat is an upsert. So the button says
+   * "Checked in" and stays tappable rather than going dead: somebody who
+   * arrived, left and came back can say they skated after all.
+   */
+  // `rinkId` rather than `rink.id`: the guard above narrowed `rink`, and a
+  // hoisted function declaration does not inherit that narrowing.
+  const rinkId = rink.id;
+
+  // Split once rather than filtering inside every reply list: the API sends
+  // every reply on the rink in one array, and each `Replies` picks its own out
+  // by target, so handing each of them only its own kind keeps that O(replies)
+  // instead of O(replies x reports).
+  const reportReplies = replies.filter((reply) => reply.target_kind === 'report');
+  const reviewReplies = replies.filter((reply) => reply.target_kind === 'review');
+
+  async function checkIn() {
+    void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
+    setCheckedIn(true);
+    const result = await postCheckin(rinkId, true);
+    if (result.ok) {
+      void loadLive();
+      return;
+    }
+    // Put the button back, because nothing was recorded.
+    setCheckedIn(false);
+    Alert.alert(
+      'Could not check in',
+      result.offline ? 'A check-in needs a connection.' : result.error,
+    );
+  }
   // `unposted` on its own is a source saying it publishes no hours, so there
   // are no rows to draw and only the caveat has anything to say.
   const hourRows = rink.hours ? hoursLines(rink.hours) : [];
@@ -254,8 +313,11 @@ export default function RinkScreen() {
                 ) : (
                   <View />
                 )}
-                {latest.id ? <FlagButton reportId={latest.id} onDone={loadLive} /> : null}
+                {latest.id ? <FlagButton kind="report" id={latest.id} onDone={loadLive} /> : null}
               </View>
+              {latest.id ? (
+                <Replies kind="report" targetId={latest.id} replies={reportReplies} onPosted={loadLive} />
+              ) : null}
             </>
           ) : liveFailed ? (
             <Body>
@@ -282,6 +344,20 @@ export default function RinkScreen() {
             }}
           />
         </View>
+
+        {/* A check-in is one tap and says nothing about the ice -- that is what
+            the report above is for. It exists so a quiet rink and a busy one
+            look different before you drive out. */}
+        <View style={styles.actions}>
+          <Button
+            title={checkedIn ? 'Checked in ✓' : 'I was here'}
+            variant="quiet"
+            onPress={() => void checkIn()}
+          />
+        </View>
+        {checkins.week > 0 || checkedIn ? (
+          <Small style={styles.tally}>{tallyLine(checkins, checkedIn)}</Small>
+        ) : null}
 
         <Card style={styles.card}>
           <Label>The rink</Label>
@@ -353,14 +429,50 @@ export default function RinkScreen() {
           {rink.url ? <Row label="Official page" onPress={() => void WebBrowser.openBrowserAsync(rink.url!)} /> : null}
         </Card>
 
-        {rating.count > 0 ? (
-          <Card style={styles.card}>
-            <Label>Skater rating</Label>
+        {/* Reviews are about the rink; the reports above are about today. They
+            are two cards and not one section for that reason -- the thing you
+            want before driving out is not last season's star rating. */}
+        <Card style={styles.card}>
+          <Label>Skater reviews</Label>
+          {rating.count > 0 ? (
             <Body>
-              {rating.average?.toFixed(1)} out of 5, from {rating.count === 1 ? '1 skater' : `${rating.count} skaters`}.
+              {rating.average?.toFixed(1)} out of 5, from{' '}
+              {rating.count === 1 ? '1 skater' : `${rating.count} skaters`}.
             </Body>
-          </Card>
-        ) : null}
+          ) : (
+            <Body>Nobody has reviewed this rink yet.</Body>
+          )}
+
+          {reviews.map((review) => (
+            <View key={review.id} style={styles.oldReport}>
+              <View style={styles.reportHead}>
+                <Text style={styles.stars}>{'★'.repeat(review.stars)}{'☆'.repeat(5 - review.stars)}</Text>
+                <Text style={styles.reportWhen}>{timeAgo(review.created_at)}</Text>
+              </View>
+              {review.review ? <Small style={styles.oldNote}>“{review.review}”</Small> : null}
+              {photoUrl(review.photo_url) ? (
+                <Image
+                  source={{ uri: photoUrl(review.photo_url)! }}
+                  style={styles.oldPhoto}
+                  contentFit="cover"
+                  transition={150}
+                  accessibilityLabel="Photo attached to this review"
+                />
+              ) : null}
+              <View style={styles.reportFoot}>
+                <View />
+                <FlagButton kind="review" id={review.id} onDone={loadLive} />
+              </View>
+              <Replies kind="review" targetId={review.id} replies={reviewReplies} onPosted={loadLive} />
+            </View>
+          ))}
+
+          <Button
+            title={mine ? 'Edit your review' : 'Write a review'}
+            variant="quiet"
+            onPress={() => setReviewing(true)}
+          />
+        </Card>
 
         {reports.length > 1 ? (
           <Card style={styles.card}>
@@ -382,10 +494,13 @@ export default function RinkScreen() {
                   />
                 ) : null}
                 {report.id ? (
-                  <View style={styles.reportFoot}>
-                    <View />
-                    <FlagButton reportId={report.id} onDone={loadLive} />
-                  </View>
+                  <>
+                    <View style={styles.reportFoot}>
+                      <View />
+                      <FlagButton kind="report" id={report.id} onDone={loadLive} />
+                    </View>
+                    <Replies kind="report" targetId={report.id} replies={reportReplies} onPosted={loadLive} />
+                  </>
                 ) : null}
               </View>
             ))}
@@ -416,6 +531,14 @@ export default function RinkScreen() {
               onPress={() => void WebBrowser.openBrowserAsync(source.url)}
             />
           ))}
+          {/* Under the sources on purpose: somebody who has just looked at
+              where this came from is exactly the person who can tell us it is
+              wrong. A correction goes in the same queue a new rink does and a
+              person reads both. */}
+          <Row
+            label="Something wrong? Tell us"
+            onPress={() => router.push({ pathname: '/submit', params: { rink: rink.id } })}
+          />
         </Card>
       </View>
 
@@ -424,6 +547,15 @@ export default function RinkScreen() {
         rinkId={rink.id}
         rinkName={rink.name}
         onClose={() => setReporting(false)}
+        onPosted={() => void loadLive()}
+      />
+
+      <ReviewSheet
+        visible={reviewing}
+        rinkId={rink.id}
+        rinkName={rink.name}
+        mine={mine}
+        onClose={() => setReviewing(false)}
         onPosted={() => void loadLive()}
       />
     </ScreenScroll>
@@ -440,42 +572,18 @@ function Fact({ label, value }: { label: string; value: string }) {
 }
 
 /**
- * Report somebody else's report. Guideline 1.2 wants this reachable from the
- * content itself, not buried in settings, so it sits on every report.
+ * How busy it has been, from the check-ins. Not a verdict and not a sort key
+ * here -- a sentence, because the useful version of this number is comparative
+ * and the comparison happens on the map.
  */
-function FlagButton({ reportId, onDone }: { reportId: string; onDone: () => void }) {
-  return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityLabel="Report this to us"
-      hitSlop={8}
-      onPress={() =>
-        Alert.alert(
-          'Report this?',
-          'Tell us what is wrong with it and we will take a look.',
-          [
-            { text: 'Cancel', style: 'cancel' },
-            { text: 'It is wrong', onPress: () => void send('wrong') },
-            { text: 'Spam', onPress: () => void send('spam') },
-            { text: 'Offensive', style: 'destructive', onPress: () => void send('offensive') },
-          ],
-          { cancelable: true },
-        )
-      }
-      style={({ pressed }) => [styles.flag, pressed && styles.rowPressed]}
-    >
-      <Text style={styles.flagText}>Report</Text>
-    </Pressable>
-  );
-
-  async function send(reason: 'wrong' | 'spam' | 'offensive') {
-    const result = await flagCondition(reportId, reason);
-    Alert.alert(
-      result.ok ? 'Thanks' : 'Could not send that',
-      result.ok ? result.data.message : result.error,
-    );
-    if (result.ok) onDone();
-  }
+function tallyLine(tally: CheckinTally, justNow: boolean): string {
+  // Our own tap is in `justNow` until the server's count catches up, so it is
+  // added here rather than left to make the line read "0 skaters" for a second.
+  const week = tally.week + (justNow && tally.week === 0 ? 1 : 0);
+  if (week === 1) return 'One skater checked in here this week.';
+  const skated = tally.skated;
+  const got = skated > 0 && skated < week ? `, ${skated} of them on the ice` : '';
+  return `${week} skaters checked in here this week${got}.`;
 }
 
 function Row({ label, onPress }: { label: string; onPress: () => void }) {
@@ -624,6 +732,17 @@ const styles = StyleSheet.create({
   actions: {
     flexDirection: 'row',
     gap: space.sm,
+  },
+  stars: {
+    ...type.bodyStrong,
+    color: colors.accent,
+    letterSpacing: 1,
+  },
+  // The check-in line sits under its button, quiet, because the number only
+  // means something next to other rinks' numbers.
+  tally: {
+    color: colors.textMuted,
+    marginTop: -space.xs,
   },
   // A footnote under a list, not beside it: the rate list and the hours both
   // end with a line about how far to trust them.

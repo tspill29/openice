@@ -20,6 +20,8 @@ type Props = {
   distanceMi?: number;
   /** Shown only where somebody has actually rated the rink. */
   rating?: { average: number | null; count: number } | null;
+  /** Check-ins in the last week. Absent, or zero, means nothing is shown. */
+  checkins?: number;
   saved: boolean;
   onToggleSave: (id: string) => void;
 };
@@ -28,9 +30,11 @@ type Props = {
  * The stats line. Only facts the dataset asserts, in the order a skater cares
  * about them: how far, how much ice, and whether it is a real sheet.
  */
-function stats(rink: Rink, distanceMi?: number): string[] {
+function stats(rink: Rink, distanceMi?: number, checkins?: number): string[] {
   const bits: string[] = [];
   if (distanceMi !== undefined) bits.push(miles(distanceMi));
+  // Before the fixed facts, because it is the only one that changed this week.
+  if (checkins) bits.push(checkins === 1 ? '1 skater this week' : `${checkins} this week`);
   bits.push(rink.sheets === 1 ? '1 sheet' : `${rink.sheets} sheets`);
   if (rink.boards === 'full') bits.push('boards');
   if (rink.lights) bits.push('lights');
@@ -39,7 +43,14 @@ function stats(rink: Rink, distanceMi?: number): string[] {
   return bits;
 }
 
-export const RinkCard = memo(function RinkCard({ rink, distanceMi, rating, saved, onToggleSave }: Props) {
+export const RinkCard = memo(function RinkCard({
+  rink,
+  distanceMi,
+  rating,
+  checkins,
+  saved,
+  onToggleSave,
+}: Props) {
   const rated = rating && rating.count > 0 && rating.average !== null;
 
   return (
@@ -89,7 +100,7 @@ export const RinkCard = memo(function RinkCard({ rink, distanceMi, rating, saved
             ) : null}
 
             <Text style={styles.stats} numberOfLines={1}>
-              {stats(rink, distanceMi).join(' · ')}
+              {stats(rink, distanceMi, checkins).join(' · ')}
             </Text>
           </View>
         </Pressable>

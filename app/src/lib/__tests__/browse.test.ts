@@ -1,4 +1,4 @@
-import { matchesFilter, prepare, search } from '../browse';
+import { byCheckins, matchesFilter, prepare, search } from '../browse';
 import { byDistance } from '../geo';
 import type { Rink } from '@/data/types';
 
@@ -139,5 +139,42 @@ describe('matchesFilter', () => {
     expect(matchesFilter(rink({ lights: true }), 'lights')).toBe(true);
     expect(matchesFilter(rink(), 'lights')).toBe(false);
     expect(matchesFilter(rink({ lights: false }), 'lights')).toBe(false);
+  });
+});
+
+describe('byCheckins', () => {
+  const rinks = [
+    { id: 'near-quiet' },
+    { id: 'middling-busy' },
+    { id: 'far-quiet' },
+    { id: 'far-busiest' },
+  ];
+
+  it('puts the busiest first', () => {
+    const order = byCheckins(rinks, { 'middling-busy': 4, 'far-busiest': 9 }).map((r) => r.id);
+    expect(order).toEqual(['far-busiest', 'middling-busy', 'near-quiet', 'far-quiet']);
+  });
+
+  it('keeps the order it was given where counts tie', () => {
+    // The input arrives distance-sorted, so two rinks with the same tally are
+    // still listed nearest first.
+    const order = byCheckins(rinks, { 'near-quiet': 3, 'far-quiet': 3 }).map((r) => r.id);
+    expect(order).toEqual(['near-quiet', 'far-quiet', 'middling-busy', 'far-busiest']);
+  });
+
+  it('treats a rink nobody checked into as zero, not as missing', () => {
+    // The API leaves quiet rinks out of the counts entirely, so absent and zero
+    // have to mean the same thing here or those rinks fall off the list.
+    const order = byCheckins(rinks, {});
+    expect(order.map((r) => r.id)).toEqual(rinks.map((r) => r.id));
+    expect(order).toHaveLength(rinks.length);
+  });
+
+  it('does not reorder the array it was handed', () => {
+    const input = [...rinks];
+    byCheckins(input, { 'far-busiest': 9 });
+    // `visible` is a memo the map screen hands straight to the list; sorting it
+    // in place would change what the other order shows.
+    expect(input.map((r) => r.id)).toEqual(rinks.map((r) => r.id));
   });
 });

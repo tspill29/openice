@@ -6,10 +6,13 @@
 // the search and filters float on the map so they apply to both at once —
 // there is no second place for a filter to be set and not take effect.
 //
-// Still no network on this screen: pins, search, filters and the sheet all run
-// against the bundled dataset. Only the base tiles come from a server.
+// Pins, search, filters and the sheet all run against the bundled dataset, so
+// this screen works with the radio off. Two things come from a server and both
+// are additions rather than requirements: the base tiles, and the check-in
+// counts behind the "busiest" order. With no signal there are no counts, so
+// that order is not offered and everything else behaves as it always did.
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
 import BottomSheet, { BottomSheetFlatList, BottomSheetView } from '@gorhom/bottom-sheet';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Empty, Small } from '@/components/ui';
@@ -19,9 +22,10 @@ import { RinkPeek } from '@/components/RinkPeek';
 import { MapSearch } from '@/components/MapSearch';
 import { DownloadArea } from '@/components/DownloadArea';
 import { useDataset } from '@/data/dataset';
-import { prepare, search, type Filter, type Searchable } from '@/lib/browse';
+import { byCheckins, prepare, search, type Filter, type Searchable } from '@/lib/browse';
 import { inBounds, type Bounds } from '@/lib/bounds';
 import { currentLocation, type Coords } from '@/lib/geo';
+import { fetchCheckinCounts } from '@/lib/api';
 import { useDownloadedAreas } from '@/lib/packs';
 import { useSaved } from '@/lib/saved';
 import { colors, space, type } from '@/theme';
@@ -51,6 +55,10 @@ export default function MapScreen() {
   const [locationNote, setLocationNote] = useState<string | null>(null);
   const [bounds, setBounds] = useState<Bounds | null>(null);
   const [selected, setSelected] = useState<Rink | null>(null);
+  const [sort, setSort] = useState<'near' | 'busy'>('near');
+  /** Check-ins per rink over the last week. Empty until the request lands, and
+      empty for good with no signal. */
+  const [checkins, setCheckins] = useState<Record<string, number>>({});
   const { saved, toggle } = useSaved();
   const { progress, error: downloadError, download } = useDownloadedAreas();
 
@@ -107,6 +115,30 @@ export default function MapScreen() {
    */
   const visible = useMemo(() => (bounds ? inBounds(matching, bounds) : matching), [matching, bounds]);
 
+  /**
+   * How the sheet is ordered.
+   *
+   * 'near' is `prepare`'s order and costs nothing — the list arrives sorted and
+   * filtering a sorted list leaves it sorted, which is why that sort happens
+   * once per location fix instead of once per keystroke. 'busy' has to copy and
+   * re-sort, so it does that only while it is the chosen order.
+   *
+   * Ties fall back to the order already there, which is distance where we have
+   * a fix: two rinks with four check-ins each are listed nearest first rather
+   * than in whatever order the counts came back in.
+   */
+  // Nothing to sort by until some rink has a check-in, and a control that
+  // reorders nothing reads as broken.
+  const anyCheckins = useMemo(
+    () => visible.some((rink) => (checkins[rink.id] ?? 0) > 0),
+    [visible, checkins],
+  );
+
+  const ordered = useMemo(
+    () => (sort === 'near' ? visible : byCheckins(visible, checkins)),
+    [visible, sort, checkins],
+  );
+
   const savedSet = useMemo(() => new Set(saved), [saved]);
 
   // A tap on a pin brings the sheet down to its collapsed stop, because the
@@ -134,16 +166,29 @@ export default function MapScreen() {
     [download, visible],
   );
 
+  // Once per visit to this screen. The counts are a week-long tally, so polling
+  // them would spend a request to watch a number that barely moves.
+  useEffect(() => {
+    let alive = true;
+    void fetchCheckinCounts().then((result) => {
+      if (alive && result.ok) setCheckins(result.data.counts ?? {});
+    });
+    return () => {
+      alive = false;
+    };
+  }, []);
+
   const renderItem = useCallback(
     ({ item }: { item: Searchable }) => (
       <RinkCard
         rink={item}
         distanceMi={item.distance_mi}
+        checkins={checkins[item.id]}
         saved={savedSet.has(item.id)}
         onToggleSave={toggle}
       />
     ),
-    [savedSet, toggle],
+    [savedSet, toggle, checkins],
   );
 
   const selectedDistance = selected
@@ -189,12 +234,31 @@ export default function MapScreen() {
         handleIndicatorStyle={styles.handle}
       >
         <BottomSheetView style={styles.sheetHeader}>
-          <Text style={styles.count}>
-            {visible.length === allRinks.length
-              ? `${allRinks.length} outdoor rinks`
-              : `${visible.length} ${visible.length === 1 ? 'rink' : 'rinks'} in view`}
-            {here ? ', closest first' : ', by name'}
-          </Text>
+          {/* The line that says what the order is becomes the control that
+              changes it, rather than a separate chip row over the map: there is
+              one statement of the order and tapping it is how you change it.
+              It is plain text until there is a second order to offer. */}
+          <Pressable
+            accessibilityRole={anyCheckins ? 'button' : 'text'}
+            accessibilityLabel={
+              anyCheckins
+                ? sort === 'near'
+                  ? 'Sorted by distance. Tap to sort by check-ins this week.'
+                  : 'Sorted by check-ins this week. Tap to sort by distance.'
+                : undefined
+            }
+            disabled={!anyCheckins}
+            hitSlop={8}
+            onPress={() => setSort((prev) => (prev === 'near' ? 'busy' : 'near'))}
+          >
+            <Text style={styles.count}>
+              {visible.length === allRinks.length
+                ? `${allRinks.length} outdoor rinks`
+                : `${visible.length} ${visible.length === 1 ? 'rink' : 'rinks'} in view`}
+              {sort === 'busy' ? ', busiest this week' : here ? ', closest first' : ', by name'}
+              {anyCheckins ? <Text style={styles.sortHint}>  change</Text> : null}
+            </Text>
+          </Pressable>
           {downloadError ? <Small style={styles.warn}>{downloadError}</Small> : null}
           {locationNote ? <Small style={styles.note}>{locationNote}</Small> : null}
           {filter === 'hockey' ? (
@@ -206,7 +270,7 @@ export default function MapScreen() {
         </BottomSheetView>
 
         <BottomSheetFlatList
-          data={visible}
+          data={ordered}
           keyExtractor={(rink) => rink.id}
           renderItem={renderItem}
           contentContainerStyle={styles.list}
@@ -251,6 +315,10 @@ const styles = StyleSheet.create({
   },
   handle: {
     backgroundColor: colors.borderStrong,
+  },
+  sortHint: {
+    ...type.small,
+    color: colors.accent,
   },
   sheetHeader: {
     paddingHorizontal: space.lg,

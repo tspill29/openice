@@ -5,7 +5,16 @@
 // which is the normal state at a rink with no signal.
 import { config } from './config';
 import { deviceId } from './device';
-import type { ConditionReport, Crowd, Ice, RatingSummary } from '@/data/types';
+import type {
+  CheckinTally,
+  ConditionReport,
+  Crowd,
+  FlagKind,
+  Ice,
+  RatingSummary,
+  Reply,
+  Review,
+} from '@/data/types';
 
 export type ApiResult<T> =
   | { ok: true; data: T }
@@ -146,9 +155,22 @@ export async function fetchSnapshot(generated: string): Promise<SnapshotResult> 
   }
 }
 
-/** Reports and ratings for a rink. The rink itself comes from the bundle. */
+/**
+ * Everything live about a rink: reports, reviews, replies and the week's
+ * check-ins. The rink itself comes from the bundle.
+ *
+ * One request, because the Worker answers all of it in one batch. Splitting it
+ * into a call per card would be four round trips at a rink with one bar of
+ * signal, and the page would fill in four jumps.
+ */
 export function fetchRinkLive(id: string) {
-  return request<{ conditions: ConditionReport[]; rating: RatingSummary }>(`/v1/rinks/${id}`);
+  return request<{
+    conditions: ConditionReport[];
+    rating: RatingSummary;
+    reviews: Review[];
+    replies: Reply[];
+    checkins: CheckinTally;
+  }>(`/v1/rinks/${id}`);
 }
 
 export function fetchConditions(id: string, limit = 25) {
@@ -194,8 +216,14 @@ export function photoUrl(path: string | null | undefined): string | null {
   return path.startsWith('/') ? `${config.apiBase}${path}` : path;
 }
 
+/**
+ * Rate or review a rink. One per phone per rink; sending again replaces it.
+ *
+ * The answer carries the review's id, which is what a photo upload needs —
+ * so the client never has to ask which of a rink's reviews is its own.
+ */
 export function postRating(id: string, stars: number, review?: string) {
-  return request<{ ok: true }>(`/v1/rinks/${id}/rating`, {
+  return request<{ ok: true; id: string }>(`/v1/rinks/${id}/rating`, {
     method: 'POST',
     withDevice: true,
     headers: { 'content-type': 'application/json' },
@@ -203,12 +231,82 @@ export function postRating(id: string, stars: number, review?: string) {
   });
 }
 
+/** A photo on your own review. A second call, for the reason given above. */
+export async function uploadReviewPhoto(reviewId: string, jpeg: Blob) {
+  return request<{ ok: true; photo_url: string }>(`/v1/reviews/${reviewId}/photo`, {
+    method: 'POST',
+    withDevice: true,
+    headers: { 'content-type': 'image/jpeg' },
+    body: jpeg,
+  });
+}
+
 /**
- * Report somebody else's condition report. Required by App Review guideline 1.2
- * for any app carrying user content — and the notes field is user content.
+ * Today, where the phone is.
+ *
+ * Not `toISOString().slice(0, 10)`, which is UTC and would be the wrong day for
+ * an evening skate anywhere west of Greenwich — a 9 pm skate in Calgary is the
+ * 4th there and the 5th in UTC. The API keys a check-in on this value precisely
+ * so it matches the day somebody thinks they skated on, and it refuses one more
+ * than a day either side of its own, so a wrong clock is a 400 and not a
+ * check-in that never ages out.
  */
-export function flagCondition(reportId: string, reason: 'wrong' | 'offensive' | 'spam' | 'other') {
-  return request<{ ok: true; message: string }>(`/v1/conditions/${reportId}/flag`, {
+export function localDay(now = new Date()): string {
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+}
+
+/** "I was here." Tapping it again the same day changes the answer, not the count. */
+export function postCheckin(id: string, skated: boolean) {
+  return request<{ ok: true; day: string }>(`/v1/rinks/${id}/checkin`, {
+    method: 'POST',
+    withDevice: true,
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ day: localDay(), skated }),
+  });
+}
+
+/**
+ * Check-in counts per rink, for sorting the sheet by how busy somewhere has
+ * been. Counts only — the client already has every rink.
+ */
+export function fetchCheckinCounts(days = 7) {
+  return request<{ since: string; days: number; counts: Record<string, number> }>(
+    `/v1/checkins?days=${days}`,
+  );
+}
+
+/** Reply to a report or a review. There is no replying to a reply. */
+export function postReply(kind: 'report' | 'review', targetId: string, body: string) {
+  const where = kind === 'report' ? 'conditions' : 'reviews';
+  return request<{ ok: true; id: string }>(`/v1/${where}/${targetId}/comments`, {
+    method: 'POST',
+    withDevice: true,
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ body }),
+  });
+}
+
+/**
+ * Report somebody else's report, review or reply. Required by App Review
+ * guideline 1.2 for any app carrying user content, and all three are that.
+ *
+ * One function over three kinds because the Worker is one handler over three
+ * kinds — see its `flagContent`. Two flags from different phones hide the thing
+ * until a person looks at it, and we never say how many there have been.
+ */
+const FLAG_PATH: Record<FlagKind, string> = {
+  report: 'conditions',
+  review: 'reviews',
+  comment: 'comments',
+};
+
+export function flagContent(
+  kind: FlagKind,
+  id: string,
+  reason: 'wrong' | 'offensive' | 'spam' | 'other',
+) {
+  return request<{ ok: true; message: string }>(`/v1/${FLAG_PATH[kind]}/${id}/flag`, {
     method: 'POST',
     withDevice: true,
     headers: { 'content-type': 'application/json' },
