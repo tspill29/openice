@@ -140,6 +140,18 @@ describe('shareDescription', () => {
     expect(text).not.toContain('warming');
   });
 
+  // The list is the sentence after a full stop, so it is capitalised. A rink
+  // whose only notable fact is being free is the case that exposes it: the
+  // description read "... in Ely, MN. free." on the first deploy.
+  it('capitalises the list, whatever happens to be first in it', () => {
+    expect(
+      shareDescription({
+        id: 'x', name: 'X', kind: 'flooded', lat: 0, lon: 0, city: 'Ely', region: 'MN',
+        country: 'US', cost: 'free',
+      }),
+    ).toBe('Flooded outdoor rink in Ely, MN. Free.');
+  });
+
   it('calls an unstated kind outdoor ice rather than guessing', () => {
     const text = shareDescription({
       id: 'x', name: 'X', kind: 'unknown', lat: 0, lon: 0, city: 'Ely', region: 'MN', country: 'US',

@@ -95,7 +95,12 @@ export function shareDescription(doc: Doc): string {
   if (doc.cost === 'free') bits.push('free');
 
   const where = `${KIND[doc.kind] ?? KIND.unknown} in ${doc.city}, ${doc.region}.`;
-  return bits.length ? `${where} ${bits.join(', ')}.` : where;
+  if (!bits.length) return where;
+  // The list is a second sentence, so it starts with a capital. Without this a
+  // rink whose only notable fact is that it is free reads "... in Alamosa, CO.
+  // free." -- which is what Messages previews and what a search result shows.
+  const said = `${bits[0][0].toUpperCase()}${bits[0].slice(1)}${bits.slice(1).map((bit) => `, ${bit}`).join('')}`;
+  return `${where} ${said}.`;
 }
 
 const yesNo = (value?: boolean) => (value === true ? 'Yes' : value === false ? 'No' : 'Nobody has said');
