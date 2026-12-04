@@ -57,21 +57,21 @@
       "warming_house": true,
       "skate_rental": true,
       "cost": "fee",
-      "cost_note": "Drop-in public skate: adult (19â€“64) $10, older adult (65â€“79) $9, youth (3â€“18) and 80+ $8, 3 and under free; skate rental $4. Out-of-district residents pay 20% more. Family Skate, Cheap Skate and With A Child Skate sessions are $8 including rentals.",
+      "cost_note": "Drop-in public skate: adult (19–64) $10, older adult (65–79) $9, youth (3–18) and 80+ $8, 3 and under free; skate rental $4. Out-of-district residents pay 20% more. Family Skate, Cheap Skate and With A Child Skate sessions are $8 including rentals.",
       "pickup": true,
-      "hours_note": "Ice season Oct. 21 to early April (opening tentative); session times vary, check the schedule. Closed Nov. 26 and Dec. 25; closes 5:30 pm Dec. 24; Dec. 31 8 amâ€“4 pm; Jan. 1 10 amâ€“8 pm.",
+      "hours_note": "Ice season Oct. 21 to early April (opening tentative); session times vary, check the schedule. Closed Nov. 26 and Dec. 25; closes 5:30 pm Dec. 24; Dec. 31 8 am–4 pm; Jan. 1 10 am–8 pm.",
       "maintainer": "district",
       "phone": "541-389-7588",
       "url": "https://www.bendparksandrec.org/facility/the-pavilion/",
       "notes": "Bend Park and Recreation District rink with public skating, hockey programs (Learn to Play, pickup hockey, stick time, leagues) and curling. No sticks during open skate. The district describes skating in the fresh air, an outdoor pavilion and an indoor viewing/warming room with a fireplace; it does not say whether the sheet is roofed. Roller skating in the off-season.",
       "sources": [
         {
-          "name": "Bend Park and Recreation District â€” The Pavilion",
+          "name": "Bend Park and Recreation District — The Pavilion",
           "url": "https://www.bendparksandrec.org/facility/the-pavilion/",
           "retrieved": "2026-11-21"
         },
         {
-          "name": "Bend Park and Recreation District â€” Ice Sports",
+          "name": "Bend Park and Recreation District — Ice Sports",
           "url": "https://www.bendparksandrec.org/activities/sports/ice-sports/",
           "retrieved": "2026-11-21"
         },
