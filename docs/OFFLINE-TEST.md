@@ -68,8 +68,8 @@ on the disk, so it is worth the walk through Settings.
 
 ## 5. Also worth a look: the filter chips
 
-Needs a build cut after 2026-12-03 — build 10 and earlier still draw the pins
-the old way. Radio back on for this one.
+Needs build 12 or newer — build 11 and earlier still draw the pins the old
+way. Radio back on for this one.
 
 The chips used to rebuild the whole pin layer every time you touched one. Now
 they are a filter the map applies to pins it already has, and a cluster bubble
