@@ -12,12 +12,15 @@
 // web — importing the native module for its types would pull MapLibre into the
 // bundle.
 import { Empty } from './ui';
+import type { Filter } from '@/lib/browse';
 import type { Bounds } from '@/lib/bounds';
 import type { Coords } from '@/lib/geo';
 import type { Rink } from '@/data/types';
 
 export function RinkMap(_props: {
   rinks: Rink[];
+  matches: Rink[];
+  chip: Filter;
   here: Coords | null;
   selectedId: string | null;
   onSelect: (rink: Rink | null) => void;

@@ -66,6 +66,27 @@ telling me straight away.
 That last one is the only check on whether the number we report is the number
 on the disk, so it is worth the walk through Settings.
 
+## 5. Also worth a look: the filter chips
+
+Needs a build cut after 2026-12-03 — build 10 and earlier still draw the pins
+the old way. Radio back on for this one.
+
+The chips used to rebuild the whole pin layer every time you touched one. Now
+they are a filter the map applies to pins it already has, and a cluster bubble
+keeps its own tally for each chip. That tally is the part no test here can
+reach: it is computed inside MapLibre on the phone.
+
+- [ ] Zoom out until the pins group into numbered bubbles.
+- [ ] Tap **Free**. The bubbles stay, and their numbers get smaller. Bubbles
+      holding no free rink at all disappear.
+- [ ] Add up a small bubble's number against what the sheet says is in view.
+      They should agree.
+- [ ] Tap the chip off. The numbers go back up.
+
+Bubbles vanishing entirely when a chip is on, or every number reading 0, means
+the per-cluster tallies did not survive the trip to the native side — tell me
+and it goes back to the old way for the chips.
+
 ## Tidy up
 
 - [ ] Delete any test areas you do not want to keep.

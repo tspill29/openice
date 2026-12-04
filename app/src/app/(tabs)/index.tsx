@@ -86,6 +86,18 @@ export default function MapScreen() {
   const matching = useMemo(() => search(prepared, query, filter), [prepared, query, filter]);
 
   /**
+   * What the map's source holds.
+   *
+   * The chips do not change it: they are filter expressions the map applies to
+   * the pins it already has, which is the difference between a tap costing
+   * nothing and a tap shipping the whole dataset across the bridge again — see
+   * lib/pins.ts. A typed query does rebuild it, because a clustered source
+   * cannot be narrowed to a list of ids, and by then the set is small anyway.
+   */
+  const searching = query.trim().length > 0;
+  const pins = searching ? matching : allRinks;
+
+  /**
    * What the sheet lists: the ones actually in frame, in the order `prepare`
    * left them, so the top of the list is the closest rink on screen.
    *
@@ -141,7 +153,9 @@ export default function MapScreen() {
   return (
     <View style={styles.fill}>
       <RinkMap
-        rinks={matching}
+        rinks={pins}
+        matches={matching}
+        chip={filter}
         here={here}
         selectedId={selected?.id ?? null}
         onSelect={handleSelect}

@@ -26,13 +26,22 @@ import {
   UserLocation,
   type CameraRef,
   type GeoJSONSourceRef,
+  type FilterSpecification,
+  type GeoJSONSourceSpecification,
   type PressEventWithFeatures,
   type ViewStateChangeEvent,
 } from '@maplibre/maplibre-react-native';
 import * as Haptics from 'expo-haptics';
 import { config } from '@/lib/config';
-import { playable } from '@/lib/format';
 import { anyWithin, type Coords } from '@/lib/geo';
+import {
+  CLUSTER_PROPERTIES,
+  chipFilter,
+  clusterCount,
+  clusterFilter,
+  pinSource,
+} from '@/lib/pins';
+import type { Filter } from '@/lib/browse';
 import { boundsAround, boundsOf, type Bounds } from '@/lib/bounds';
 import { colors } from '@/theme';
 import type { Rink } from '@/data/types';
@@ -67,7 +76,21 @@ const CLUSTER_RADIUS = 48;
 const CLUSTER_MAX_ZOOM = 12;
 
 export type RinkMapProps = {
+  /**
+   * What goes in the source. Every rink while you are only using the chips —
+   * those are filter expressions and the source stays put — and the matches
+   * while something is typed, because a clustered source cannot be narrowed to
+   * a list of ids. See lib/pins.ts.
+   */
   rinks: Rink[];
+  /**
+   * What the search and the chips left: the set the sheet is listing. Drives the
+   * camera and tells a stale selection it is gone. A subset of `rinks` when the
+   * chips are doing the narrowing, equal to it when the search is.
+   */
+  matches: Rink[];
+  /** Which chip is on, so the layers and the cluster counts can answer for it. */
+  chip: Filter;
   here: Coords | null;
   /** The peeked rink, drawn with a ring. Owned by the screen, because the sheet can set it too. */
   selectedId: string | null;
@@ -78,8 +101,26 @@ export type RinkMapProps = {
   bottomInset: number;
 };
 
+/**
+ * Two filters at once, skipping the one that is not there.
+ *
+ * Expressions arrive from lib/pins.ts typed loosely, because that module has no
+ * business importing the map library. This is the one place they meet the style
+ * spec, so it is the one place that casts.
+ */
+function both(always: unknown[], chip: unknown[] | null): FilterSpecification {
+  return (chip ? ['all', always, chip] : always) as FilterSpecification;
+}
+
+/** The same crossing, for an expression that is a style value rather than a filter. */
+function styled<T>(value: unknown[]): T {
+  return value as T;
+}
+
 export function RinkMap({
   rinks,
+  matches,
+  chip,
   here,
   selectedId,
   onSelect,
@@ -94,25 +135,16 @@ export function RinkMap({
   const byId = useMemo(() => new Map(rinks.map((rink) => [rink.id, rink])), [rinks]);
 
   /**
-   * One FeatureCollection, rebuilt only when the filtered set changes.
-   *
-   * Properties are kept to what the layers actually paint with. Putting the
-   * whole rink in here would copy the directory into a second representation
-   * and ship it across the bridge on every filter change — the same cost
-   * `prepare` in lib/browse.ts goes out of its way to pay only once.
+   * The source itself. This is the expensive thing on the screen — it is
+   * serialised, crosses the bridge and is re-clustered natively — so it is
+   * rebuilt only when `rinks` is actually a different set, which under the
+   * chips alone is never. lib/pins.ts has the measurement.
    */
-  const shape = useMemo(
-    () => ({
-      type: 'FeatureCollection' as const,
-      features: rinks.map((rink) => ({
-        type: 'Feature' as const,
-        id: rink.id,
-        properties: { id: rink.id, playable: playable(rink) ? 1 : 0 },
-        geometry: { type: 'Point' as const, coordinates: [rink.lon, rink.lat] },
-      })),
-    }),
-    [rinks],
-  );
+  const shape = useMemo(() => pinSource(rinks), [rinks]);
+
+  // The chips, as expressions the engine applies to the source it already has.
+  const chipPins = useMemo(() => chipFilter(chip), [chip]);
+  const chipClusters = useMemo(() => clusterFilter(chip), [chip]);
 
   // Open where the skater is, but only if there is actually a rink within
   // reach — otherwise map-first means opening on an empty field. `anyWithin`
@@ -130,19 +162,22 @@ export function RinkMap({
    * wherever it was. Only when the result is small: fitting 1,400 rinks is a
    * zoom all the way out, which is not what asking for "free" means.
    */
-  const previous = useRef(rinks.length);
+  const previous = useRef(matches.length);
   useEffect(() => {
-    const wasDifferent = previous.current !== rinks.length;
-    previous.current = rinks.length;
-    if (!wasDifferent || rinks.length === 0 || rinks.length > 12) return;
-    const box = boundsOf(rinks);
+    const wasDifferent = previous.current !== matches.length;
+    previous.current = matches.length;
+    if (!wasDifferent || matches.length === 0 || matches.length > 12) return;
+    const box = boundsOf(matches);
     if (box) camera.current?.fitBounds(box, { duration: 500, padding: { top: 80, left: 40, right: 40, bottom: bottomInset + 40 } });
-  }, [rinks, bottomInset]);
+  }, [matches, bottomInset]);
 
-  // A rink that has dropped out of the filtered set should not keep its ring.
+  // A rink that has dropped out of the matching set should not keep its ring.
+  // Against `matches` rather than the source, because under a chip the source
+  // still holds every rink and the filtered-out one is simply not drawn.
   useEffect(() => {
-    if (selectedId && !byId.has(selectedId)) onSelect(null);
-  }, [byId, selectedId, onSelect]);
+    if (!selectedId) return;
+    if (!matches.some((rink) => rink.id === selectedId)) onSelect(null);
+  }, [matches, selectedId, onSelect]);
 
   const handleSourcePress = useCallback(
     async (event: NativeSyntheticEvent<PressEventWithFeatures>) => {
@@ -207,12 +242,15 @@ export function RinkMap({
           cluster
           clusterRadius={CLUSTER_RADIUS}
           clusterMaxZoom={CLUSTER_MAX_ZOOM}
+          // So a cluster knows how many of its own pins each chip would keep,
+          // and can be filtered and counted without rebuilding the source.
+          clusterProperties={CLUSTER_PROPERTIES as GeoJSONSourceSpecification['clusterProperties']}
           onPress={handleSourcePress}
         >
           <Layer
             id="rink-clusters"
             type="circle"
-            filter={['has', 'point_count']}
+            filter={both(['has', 'point_count'], chipClusters)}
             paint={{
               // Stepped rather than interpolated: a cluster of 4 and a cluster
               // of 400 should be obviously different sizes, and a smooth ramp
@@ -227,9 +265,9 @@ export function RinkMap({
           <Layer
             id="rink-cluster-count"
             type="symbol"
-            filter={['has', 'point_count']}
+            filter={both(['has', 'point_count'], chipClusters)}
             layout={{
-              'text-field': ['get', 'point_count_abbreviated'],
+              'text-field': styled(clusterCount(chip)),
               'text-font': MAP_FONT,
               'text-size': 13,
               'text-allow-overlap': true,
@@ -239,12 +277,12 @@ export function RinkMap({
           <Layer
             id="rink-points"
             type="circle"
-            filter={['!', ['has', 'point_count']]}
+            filter={both(['!', ['has', 'point_count']], chipPins)}
             paint={{
               'circle-radius': ['interpolate', ['linear'], ['zoom'], 8, 5, 14, 9],
               // Hockey rinks take the accent, everything else is muted, so the
               // map answers "where can I play" without being read.
-              'circle-color': ['case', ['==', ['get', 'playable'], 1], colors.accent, colors.steel],
+              'circle-color': ['case', ['==', ['get', 'hockey'], 1], colors.accent, colors.steel],
               'circle-stroke-width': 2,
               'circle-stroke-color': colors.white,
             }}
