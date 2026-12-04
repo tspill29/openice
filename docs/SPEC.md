@@ -78,10 +78,16 @@ Conditions are not a tab — they belong to a rink, so they live in rink detail.
 
 ### 2.2 Live tables (D1 only)
 
-- `condition_report` — `rink_id`, `created_at`, `device_id`, `ice` (`great|good|fair|rough|unskateable|no_ice`), `crowd` (`empty|light|busy|packed`), `cleared`, `note`, `photo_url?`
-- `rating` — `rink_id`, `device_id`, `stars` 1–5, `review?`; one per device per rink
+- `condition_report` — `rink_id`, `created_at`, `device_id`, `ice` (`great|good|fair|rough|unskateable|no_ice`), `crowd` (`empty|light|busy|packed`), `cleared`, `note`, `photo_url?`, `hidden`
+- `rating` — a review: `id`, `rink_id`, `device_id`, `stars` 1–5, `review?`, `photo_url?`, `hidden`; one per device per rink, and re-rating keeps the `id` so replies survive a rewrite
+- `checkin` — `rink_id`, `device_id`, `day`, `skated?`; one per device per rink per day, keyed on the day the **client** says it is. A tally and nothing else: no text, so nothing to moderate
+- `comment` — one level of reply: `id`, `target_kind` (`report|review`), `target_id`, `device_id`, `body`, `hidden`. Never a reply to a reply
+- `flag` — `target_kind` (`report|review|comment`), `target_id`, `device_id`, `reason?`. One flag per device per thing; two hides it
 - `submission` — a proposed new rink or a correction: `kind` (`new|edit`), `rink_id?`, `payload` JSON, `status` (`pending|accepted|rejected`), `device_id`, `created_at`
 - `rink` — mirror of the dataset, seeded by `npm run seed`. Never hand-edited.
+
+`flag` and `comment` name their target across three tables, so neither can have
+a foreign key, and a nightly sweep clears rows whose target the seed deleted.
 
 A `device_id` is a random UUID in `expo-secure-store`. No accounts in v1, so no
 email, no name, nothing that identifies a person.
@@ -112,10 +118,19 @@ device and per IP, and every write lands as reviewable data, never straight live
 | GET    | `/rinks/:id`               | one rink, with recent reports + rating summary |
 | GET    | `/rinks/:id/conditions`    | reports, newest first |
 | POST   | `/rinks/:id/conditions`    | file a report |
-| POST   | `/rinks/:id/rating`        | rate (upsert by device) |
+| POST   | `/rinks/:id/rating`        | rate or review (upsert by device); answers with the review's `id` |
+| GET    | `/rinks/:id/reviews`       | reviews with words or a photo, newest first, plus their replies. Bare stars stay in the average and out of the list |
+| POST   | `/rinks/:id/checkin`       | "I was here" — body `{ day, skated? }`, one per device per day |
+| GET    | `/checkins`                 | `{ rink_id: count }` over the last `?days=` (1–30, default 7), for the popularity sort. Counts only; the client already has the rinks |
 | POST   | `/conditions/:id/photo`     | attach a JPEG to your own report, once |
-| GET    | `/photos/:key`              | serve a photo, only while its report is visible |
-| POST   | `/submissions`              | new rink or correction |
+| POST   | `/reviews/:id/photo`        | the same, for your own review |
+| POST   | `/conditions/:id/comments`  | reply to a report |
+| POST   | `/reviews/:id/comments`     | reply to a review |
+| POST   | `/conditions/:id/flag`      | report a report |
+| POST   | `/reviews/:id/flag`         | report a review |
+| POST   | `/comments/:id/flag`        | report a reply |
+| GET    | `/photos/:key`              | serve a photo, only while the report or review it belongs to is visible |
+| POST   | `/submissions`              | new rink or correction — a correction is `kind: 'edit'` with a `rink_id`, which is the same queue and the same review |
 | GET    | `/snapshot`                 | whole dataset, plain, `ETag` — streamed from R2, not compiled into the Worker. What the app refreshes itself from. `?format=packed` for the app's own packing; see below |
 | GET    | `/health`                   | |
 

@@ -39,6 +39,19 @@ describe('identity', () => {
     expect(res.status).toBe(415);
   });
 
+  // `required` used to be checked before trimming, so whitespace passed the
+  // check, trimmed to nothing and reached a NOT NULL column as null -- a 500
+  // from a field the validator had just said was present. Every required field
+  // in the Worker goes through the same helper, so all of them had it.
+  it('rejects a required field that is only whitespace', async () => {
+    const res = await SELF.fetch(`https://t/v1/rinks/${RINK}/conditions`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', 'X-Device-Id': device() },
+      body: JSON.stringify({ ice: '   ' }),
+    });
+    expect(res.status).toBe(400);
+  });
+
   it('rejects a body that is not valid JSON', async () => {
     const res = await SELF.fetch(`https://t/v1/rinks/${RINK}/conditions`, {
       method: 'POST',

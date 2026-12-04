@@ -361,8 +361,14 @@ describe('the listing orders from an index, not a sort', () => {
     expect(plan).toContain('rating_rink_stars_idx');
   });
 
+  // Migration 0009 rebuilt `flag` as (target_kind, target_id, device_id) so one
+  // table can flag a report, a review or a reply. The primary key's own index
+  // still covers the hide gate's COUNT, which is the thing being asserted: the
+  // column names changed and the reason there is no second index did not.
   it('counts flags from the primary key, with no second index to keep', async () => {
-    const plan = await planFor("SELECT COUNT(*) AS n FROM flag WHERE report_id = 'x'");
+    const plan = await planFor(
+      "SELECT COUNT(*) AS n FROM flag WHERE target_kind = 'report' AND target_id = 'x'",
+    );
     expect(plan).toContain('COVERING INDEX');
     expect(plan).toContain('sqlite_autoindex_flag_1');
   });

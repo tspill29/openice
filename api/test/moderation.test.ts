@@ -86,7 +86,8 @@ describe('flagging a condition report', () => {
     const target = await postReport(RINK);
     expect((await flag(target, spender)).status).toBe(429);
 
-    const rows = await env.DB.prepare('SELECT COUNT(*) AS n FROM flag WHERE report_id = ?')
+    const rows = await env.DB
+      .prepare("SELECT COUNT(*) AS n FROM flag WHERE target_kind = 'report' AND target_id = ?")
       .bind(target)
       .first<{ n: number }>();
     expect(rows?.n).toBe(0);

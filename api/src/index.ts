@@ -76,6 +76,11 @@ const WRITE_LIMITS: Record<string, number> = {
   submission: 3,
   flag: 10,
   photo: 6,
+  // A check-in is one row a day per rink, so the limit is really "how many
+  // rinks could you plausibly visit in an hour" -- generous, because it costs
+  // nothing and a day of outdoor rink-hopping is a real thing.
+  checkin: 8,
+  comment: 6,
 };
 
 /**
@@ -117,7 +122,32 @@ const TERMS_VERSION = '1';
 const PHOTO_KEY = /^[0-9a-f]{32}$/;
 /** A curated rink photo is named after the rink it belongs to. */
 const RINK_PHOTO_KEY = /^[a-z0-9-]+\.jpg$/;
-const REPORT_ID = /^[0-9a-f-]{36}$/;
+/**
+ * A UUID naming a piece of user content: a report, a review or a reply.
+ *
+ * One shape for all three is why migration 0009 gives a review a surrogate id
+ * in UUID form rather than bare hex -- three kinds of content reach the same
+ * flag endpoint, and one pattern is one thing to be right about.
+ */
+const CONTENT_ID = /^[0-9a-f-]{36}$/;
+
+/**
+ * What can be flagged, and which table it lives in.
+ *
+ * The table name is interpolated into SQL below. It is safe because it is never
+ * input: the key comes from a literal in `route`, and anything else never gets
+ * as far as a lookup here.
+ *
+ * `noun` is what a 404 calls the thing, so "No such reply" rather than the
+ * table's name -- a reply is a `comment` row and nobody outside this file calls
+ * it that.
+ */
+const FLAGGABLE = {
+  report: { table: 'condition_report', noun: 'report' },
+  review: { table: 'rating', noun: 'review' },
+  comment: { table: 'comment', noun: 'reply' },
+} as const;
+type Flaggable = keyof typeof FLAGGABLE;
 
 /**
  * Flags that hide a condition report from everyone, pending human review.
@@ -213,6 +243,11 @@ function present(from: string, ...binds: unknown[]): Gate {
  * `writes` is given the full gate so each handler can put it in its own
  * statement, which is why they are all `INSERT ... SELECT ... WHERE` rather
  * than `INSERT ... VALUES`: a VALUES insert has nowhere to hang a condition.
+ *
+ * `read` is for a write with something to say -- `RETURNING` on an upsert that
+ * may have inserted or updated, where only the database knows which. It runs
+ * after both refusals, so a handler can never read a row out of a batch that
+ * should have been a 404 or a 429.
  */
 async function checkChargeWrite(
   env: Env,
@@ -221,10 +256,11 @@ async function checkChargeWrite(
   required: Gate,
   missing: string,
   writes: (gate: Gate) => D1PreparedStatement[],
+  read?: (results: D1Result[]) => void,
 ): Promise<void> {
   const { charge, gate, refuseIfSpent } = budgetFor(env, device, action, required);
 
-  const [found, charged] = await env.DB.batch([
+  const [found, charged, ...written] = await env.DB.batch([
     env.DB.prepare(`SELECT (${required.sql}) AS ok`).bind(...required.binds),
     charge,
     ...writes(gate),
@@ -232,6 +268,7 @@ async function checkChargeWrite(
 
   if (!(found.results?.[0] as { ok: number } | undefined)?.ok) throw new HttpError(404, missing);
   refuseIfSpent(charged);
+  read?.(written);
 }
 
 /**
@@ -283,6 +320,17 @@ async function readJson<T>(request: Request): Promise<T> {
   }
 }
 
+/**
+ * A trimmed string, or null, or a 400.
+ *
+ * `required` is checked AFTER trimming, and that is the whole of this function
+ * worth reading. It used to be checked before: `"   "` passed the required
+ * test, trimmed to empty, and came back null -- so every caller that wrote
+ * `str(..., { required: true })!` and handed the result to a NOT NULL column
+ * got a constraint violation and answered 500. `{"ice":"   "}` on
+ * /v1/rinks/:id/conditions did exactly that, in shipped code, and
+ * test/writes.test.ts now holds that door shut.
+ */
 function str(value: unknown, field: string, { max = MAX_NOTE, required = false } = {}): string | null {
   if (value === undefined || value === null || value === '') {
     if (required) throw new HttpError(400, `${field} is required`);
@@ -291,7 +339,11 @@ function str(value: unknown, field: string, { max = MAX_NOTE, required = false }
   if (typeof value !== 'string') throw new HttpError(400, `${field} must be a string`);
   const trimmed = value.trim();
   if (trimmed.length > max) throw new HttpError(400, `${field} must be ${max} characters or fewer`);
-  return trimmed || null;
+  if (!trimmed) {
+    if (required) throw new HttpError(400, `${field} is required`);
+    return null;
+  }
+  return trimmed;
 }
 
 function oneOf<T extends string>(value: unknown, allowed: readonly T[], field: string, required = false): T | null {
@@ -518,8 +570,51 @@ async function listRinks(url: URL, env: Env): Promise<Response> {
  * are indexed lookups that return nothing for an id that is not there, and the
  * 404 is decided from the first result either way.
  */
+/**
+ * Reviews worth reading: the ones with words or a picture in them.
+ *
+ * A bare four stars with no text is a vote, and it is already counted in the
+ * average. Listing it as a review would pad the page with rows that say
+ * nothing. Hidden reviews are gone from both -- out of the list and out of the
+ * average -- because an average that still includes content we took down is
+ * moderation that did not happen.
+ */
+const REVIEWS_SQL = `
+  SELECT id, stars, review, photo_url, created_at
+    FROM rating
+   WHERE rink_id = ? AND hidden = 0 AND (review IS NOT NULL OR photo_url IS NOT NULL)
+   ORDER BY created_at DESC LIMIT ?`;
+
+/**
+ * Every visible reply on a rink, both kinds, in one statement.
+ *
+ * The obvious shape is to list the reports and reviews, then ask for the
+ * replies to those ids -- which cannot be batched, because the ids are not
+ * known until the first answer comes back, so it is a second round trip
+ * (about 40 ms from the Worker) on the app's hottest endpoint. Asking the
+ * database to work out the parents instead keeps it to one.
+ *
+ * The client attaches each reply to its parent by `target_id`. A reply whose
+ * parent is hidden is not here, because the subqueries only match visible
+ * parents -- hiding a report closes the conversation under it.
+ */
+const REPLIES_SQL = `
+  SELECT id, target_kind, target_id, body, created_at
+    FROM comment
+   WHERE hidden = 0
+     AND ( (target_kind = 'review'
+            AND target_id IN (SELECT id FROM rating WHERE rink_id = ? AND hidden = 0))
+        OR (target_kind = 'report'
+            AND target_id IN (SELECT id FROM condition_report WHERE rink_id = ? AND hidden = 0)) )
+   ORDER BY created_at LIMIT 200`;
+
+/** The start of the seven-day window the check-in tally counts over. */
+function weekAgo(): string {
+  return new Date(Date.now() - 6 * 86400000).toISOString().slice(0, 10);
+}
+
 async function getRink(id: string, env: Env): Promise<Response> {
-  const [rink, reports, rating] = await env.DB.batch<Record<string, unknown>>([
+  const [rink, reports, rating, reviews, replies, checkins] = await env.DB.batch<Record<string, unknown>>([
     env.DB.prepare('SELECT doc FROM rink WHERE id = ?').bind(id),
     env.DB.prepare(
       `SELECT id, ice, crowd, cleared, note, photo_url, created_at
@@ -527,20 +622,75 @@ async function getRink(id: string, env: Env): Promise<Response> {
         ORDER BY created_at DESC LIMIT 10`,
     ).bind(id),
     env.DB.prepare(
-      'SELECT COUNT(*) AS n, ROUND(AVG(stars), 2) AS avg FROM rating WHERE rink_id = ?',
+      'SELECT COUNT(*) AS n, ROUND(AVG(stars), 2) AS avg FROM rating WHERE rink_id = ? AND hidden = 0',
     ).bind(id),
+    env.DB.prepare(REVIEWS_SQL).bind(id, 10),
+    env.DB.prepare(REPLIES_SQL).bind(id, id),
+    // Counted over a UTC window rather than the rink's own, deliberately: this
+    // is "how busy has it been lately", and which side of midnight a skate fell
+    // on does not change the answer to that. The per-day KEY is the client's,
+    // which is the part that has to match what somebody thinks they did.
+    env.DB
+      .prepare(
+        `SELECT COUNT(*) AS n, COALESCE(SUM(skated = 1), 0) AS skated
+           FROM checkin WHERE rink_id = ? AND day >= ?`,
+      )
+      .bind(id, weekAgo()),
   ]);
 
   const doc = (rink.results?.[0] as { doc?: string } | undefined)?.doc;
   if (!doc) throw new HttpError(404, 'No such rink');
 
   const summary = (rating.results?.[0] ?? {}) as { n?: number; avg?: number | null };
+  const week = (checkins.results?.[0] ?? {}) as { n?: number; skated?: number };
 
   return json({
     rink: JSON.parse(doc),
     conditions: reports.results ?? [],
     rating: { count: summary.n ?? 0, average: summary.avg ?? null },
+    reviews: reviews.results ?? [],
+    replies: replies.results ?? [],
+    checkins: { week: week.n ?? 0, skated: week.skated ?? 0 },
   });
+}
+
+/**
+ * Reviews for one rink, newest first, with their replies.
+ *
+ * `getRink` carries the first ten; this is the "see all" behind them, and it is
+ * two statements in one batch because here the reply query can be told the rink
+ * directly instead of guessing at parents.
+ */
+async function listReviews(id: string, url: URL, env: Env): Promise<Response> {
+  const limit = Math.min(Number(url.searchParams.get('limit') ?? 25) || 25, 100);
+  const [reviews, replies] = await env.DB.batch<Record<string, unknown>>([
+    env.DB.prepare(REVIEWS_SQL).bind(id, limit),
+    env.DB.prepare(REPLIES_SQL).bind(id, id),
+  ]);
+  return json({ reviews: reviews.results ?? [], replies: replies.results ?? [] });
+}
+
+/**
+ * How many people checked in at each rink lately, for the popularity sort.
+ *
+ * Counts only, no rinks: the client already has every rink in its bundle, so
+ * sending them again to carry a number would be the dataset twice. Rinks with
+ * no check-ins are absent rather than zero, which is most of them.
+ */
+async function listCheckins(url: URL, env: Env): Promise<Response> {
+  const days = Math.min(Math.max(Number(url.searchParams.get('days') ?? 7) || 7, 1), 30);
+  const since = new Date(Date.now() - (days - 1) * 86400000).toISOString().slice(0, 10);
+  const { results } = await env.DB
+    .prepare(
+      `SELECT rink_id, COUNT(*) AS n FROM checkin
+        WHERE day >= ? GROUP BY rink_id ORDER BY n DESC LIMIT 500`,
+    )
+    .bind(since)
+    .all<{ rink_id: string; n: number }>();
+
+  const counts: Record<string, number> = {};
+  for (const row of results ?? []) counts[row.rink_id] = row.n;
+  return json({ since, days, counts });
 }
 
 async function listConditions(id: string, url: URL, env: Env): Promise<Response> {
@@ -556,12 +706,18 @@ async function listConditions(id: string, url: URL, env: Env): Promise<Response>
 }
 
 /**
- * Report a condition report as abusive or wrong (guideline 1.2). One flag per
- * device; at FLAG_THRESHOLD the report is hidden from everyone until a human
- * clears it. We never tell the flagger how many others agreed — that is an
- * invitation to brigade.
+ * Report a piece of user content as abusive or wrong (guideline 1.2). One flag
+ * per device; at FLAG_THRESHOLD it is hidden from everyone until a human clears
+ * it. We never tell the flagger how many others agreed — that is an invitation
+ * to brigade.
+ *
+ * One handler over three kinds, reached from three paths. Three handlers would
+ * be three copies of the hide gate, which is the rule in this file it would be
+ * worst to get subtly different in one place: see migration 0009 for why `flag`
+ * stopped naming a single table.
  */
-async function flagReport(reportId: string, request: Request, env: Env): Promise<Response> {
+async function flagContent(kind: Flaggable, id: string, request: Request, env: Env): Promise<Response> {
+  const { table, noun } = FLAGGABLE[kind];
   const device = deviceId(request);
   const body = await readJson<Record<string, unknown>>(request).catch(() => ({}) as Record<string, unknown>);
   const reason = oneOf(
@@ -579,23 +735,25 @@ async function flagReport(reportId: string, request: Request, env: Env): Promise
     env,
     device,
     'flag',
-    present('condition_report WHERE id = ?', reportId),
-    'No such report',
+    present(`${table} WHERE id = ?`, id),
+    `No such ${noun}`,
     (gate) => [
       env.DB
         .prepare(
-          `INSERT INTO flag (report_id, device_id, reason)
-           SELECT ?, ?, ? WHERE ${gate.sql}
-           ON CONFLICT (report_id, device_id) DO UPDATE SET reason = excluded.reason`,
+          `INSERT INTO flag (target_kind, target_id, device_id, reason)
+           SELECT ?, ?, ?, ? WHERE ${gate.sql}
+           ON CONFLICT (target_kind, target_id, device_id) DO UPDATE SET reason = excluded.reason`,
         )
-        .bind(reportId, device, reason, ...gate.binds),
-      // Gated too: a flag we refused must not be the one that hides a report.
+        .bind(kind, id, device, reason, ...gate.binds),
+      // Gated too: a flag we refused must not be the one that hides anything.
       env.DB
         .prepare(
-          `UPDATE condition_report SET hidden = 1
-            WHERE id = ? AND (SELECT COUNT(*) FROM flag WHERE report_id = ?) >= ? AND ${gate.sql}`,
+          `UPDATE ${table} SET hidden = 1
+            WHERE id = ?
+              AND (SELECT COUNT(*) FROM flag WHERE target_kind = ? AND target_id = ?) >= ?
+              AND ${gate.sql}`,
         )
-        .bind(reportId, reportId, FLAG_THRESHOLD, ...gate.binds),
+        .bind(id, kind, id, FLAG_THRESHOLD, ...gate.binds),
     ],
   );
 
@@ -647,6 +805,16 @@ async function putRating(id: string, request: Request, env: Env): Promise<Respon
   }
   const review = str(body.review, 'review');
 
+  // A new review gets an id; an edited one keeps the one it has, which is what
+  // the absence of `id` from the DO UPDATE list means. Replies hang off that id,
+  // so reassigning it would orphan every reply to a review somebody rewrote.
+  //
+  // `hidden` is not in the list either, and that is the load-bearing omission:
+  // editing your own review must not be a way to unhide it after flags took it
+  // down. Only a person clears that.
+  const fresh = crypto.randomUUID();
+  let reviewId = fresh;
+
   await checkChargeWrite(
     env,
     device,
@@ -656,15 +824,107 @@ async function putRating(id: string, request: Request, env: Env): Promise<Respon
     (gate) => [
       env.DB
         .prepare(
-          `INSERT INTO rating (rink_id, device_id, stars, review)
-           SELECT ?, ?, ?, ? WHERE ${gate.sql}
-           ON CONFLICT (rink_id, device_id) DO UPDATE SET stars = excluded.stars, review = excluded.review`,
+          `INSERT INTO rating (id, rink_id, device_id, stars, review)
+           SELECT ?, ?, ?, ?, ? WHERE ${gate.sql}
+           ON CONFLICT (rink_id, device_id) DO UPDATE SET stars = excluded.stars, review = excluded.review
+           RETURNING id`,
         )
-        .bind(id, device, stars, review, ...gate.binds),
+        .bind(fresh, id, device, stars, review, ...gate.binds),
+    ],
+    (results) => {
+      reviewId = (results[0]?.results?.[0] as { id?: string } | undefined)?.id ?? fresh;
+    },
+  );
+
+  // The id is in the response so the client can attach a photo to the review it
+  // just wrote without having to ask which one is its own.
+  return json({ ok: true, id: reviewId });
+}
+
+/**
+ * "I was here." A tally, not a report.
+ *
+ * One row per device per rink per day, which the primary key enforces, so a
+ * second tap the same day is an upsert and not a second skater. There is no
+ * text in a check-in on purpose -- see migration 0009.
+ *
+ * `day` comes from the client because only the client knows what day it is
+ * where the rink is. A 9 pm skate in Calgary is the 4th there and the 5th in
+ * UTC, and the whole point of the daily key is that it matches the day somebody
+ * thinks they skated on.
+ */
+async function postCheckin(id: string, request: Request, env: Env): Promise<Response> {
+  const device = deviceId(request);
+  const body = await readJson<Record<string, unknown>>(request);
+
+  const day = str(body.day, 'day', { max: 10, required: true })!;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) throw new HttpError(400, 'day must be YYYY-MM-DD');
+  // A client whose clock is wrong is a client, not an attacker, but a check-in
+  // dated 2031 would sit in every "this week" count forever. One day either
+  // side of ours covers every real timezone.
+  const today = new Date();
+  const edge = (offset: number) => new Date(today.getTime() + offset * 86400000).toISOString().slice(0, 10);
+  if (day > edge(1) || day < edge(-1)) throw new HttpError(400, 'day must be today');
+
+  const skated = body.skated === undefined || body.skated === null ? null : body.skated ? 1 : 0;
+
+  await checkChargeWrite(
+    env,
+    device,
+    'checkin',
+    present('rink WHERE id = ?', id),
+    'No such rink',
+    (gate) => [
+      env.DB
+        .prepare(
+          `INSERT INTO checkin (rink_id, device_id, day, skated)
+           SELECT ?, ?, ?, ? WHERE ${gate.sql}
+           ON CONFLICT (rink_id, device_id, day) DO UPDATE SET skated = excluded.skated`,
+        )
+        .bind(id, device, day, skated, ...gate.binds),
     ],
   );
 
-  return json({ ok: true });
+  return json({ ok: true, day });
+}
+
+/**
+ * Reply to a report or a review. One level deep, and the database says so.
+ *
+ * A reply to a hidden parent is refused rather than stored: the gate requires
+ * the parent to be visible, so flags that take a report down also close the
+ * conversation under it. That is the point of hiding it.
+ */
+async function postComment(
+  kind: 'report' | 'review',
+  targetId: string,
+  request: Request,
+  env: Env,
+): Promise<Response> {
+  const device = deviceId(request);
+  const body = await readJson<Record<string, unknown>>(request);
+  const text = str(body.body, 'body', { required: true })!;
+
+  const table = FLAGGABLE[kind].table;
+  const commentId = crypto.randomUUID();
+
+  await checkChargeWrite(
+    env,
+    device,
+    'comment',
+    present(`${table} WHERE id = ? AND hidden = 0`, targetId),
+    `No such ${FLAGGABLE[kind].noun}`,
+    (gate) => [
+      env.DB
+        .prepare(
+          `INSERT INTO comment (id, target_kind, target_id, device_id, body)
+           SELECT ?, ?, ?, ?, ? WHERE ${gate.sql}`,
+        )
+        .bind(commentId, kind, targetId, device, text, ...gate.binds),
+    ],
+  );
+
+  return json({ ok: true, id: commentId }, { status: 201 });
 }
 
 async function postSubmission(request: Request, env: Env): Promise<Response> {
@@ -854,7 +1114,21 @@ async function getSnapshot(request: Request, url: URL, env: Env): Promise<Respon
  * The body is raw JPEG bytes. Only the device that wrote the report may attach
  * to it, and only once.
  */
-async function postPhoto(reportId: string, request: Request, env: Env): Promise<Response> {
+/**
+ * Attach a JPEG to your own report or your own review, once.
+ *
+ * Both tables have the same three columns this needs -- `id`, `device_id`,
+ * `photo_url` -- so one handler covers both and the one thing in here worth
+ * being careful about stays written once: the order of the put and the update,
+ * and what a race between two uploads does.
+ */
+async function postPhoto(
+  kind: 'report' | 'review',
+  targetId: string,
+  request: Request,
+  env: Env,
+): Promise<Response> {
+  const { table, noun } = FLAGGABLE[kind];
   const device = deviceId(request);
 
   // The bytes are checked before D1 is asked anything, which is the order the
@@ -883,27 +1157,27 @@ async function postPhoto(reportId: string, request: Request, env: Env): Promise<
   // already has one -- and a gate that is simply false cannot say which, so the
   // row is read in the same breath and the gate repeats the eligibility.
   const eligible = present(
-    'condition_report WHERE id = ? AND device_id = ? AND photo_url IS NULL',
-    reportId,
+    `${table} WHERE id = ? AND device_id = ? AND photo_url IS NULL`,
+    targetId,
     device,
   );
   const { charge, refuseIfSpent } = budgetFor(env, device, 'photo', eligible);
 
   const [found, charged] = await env.DB.batch([
-    env.DB.prepare('SELECT device_id, photo_url FROM condition_report WHERE id = ?').bind(reportId),
+    env.DB.prepare(`SELECT device_id, photo_url FROM ${table} WHERE id = ?`).bind(targetId),
     charge,
   ]);
 
-  const report = found.results?.[0] as { device_id: string; photo_url: string | null } | undefined;
-  if (!report) throw new HttpError(404, 'No such report');
-  if (report.device_id !== device) throw new HttpError(403, 'That is not your report');
-  if (report.photo_url) throw new HttpError(409, 'That report already has a photo');
+  const owner = found.results?.[0] as { device_id: string; photo_url: string | null } | undefined;
+  if (!owner) throw new HttpError(404, `No such ${noun}`);
+  if (owner.device_id !== device) throw new HttpError(403, `That is not your ${noun}`);
+  if (owner.photo_url) throw new HttpError(409, `That ${noun} already has a photo`);
   refuseIfSpent(charged);
 
   const key = crypto.randomUUID().split('-').join('');
   await env.PHOTOS.put(key, bytes, {
     httpMetadata: { contentType: 'image/jpeg' },
-    customMetadata: { reportId, device },
+    customMetadata: { kind, targetId, device },
   });
 
   const path = `/v1/photos/${key}`;
@@ -911,10 +1185,10 @@ async function postPhoto(reportId: string, request: Request, env: Env): Promise<
   // changes nothing and is told so, and the nightly sweep collects the object
   // it had already put in the bucket.
   const stored = await env.DB
-    .prepare('UPDATE condition_report SET photo_url = ? WHERE id = ? AND photo_url IS NULL')
-    .bind(path, reportId)
+    .prepare(`UPDATE ${table} SET photo_url = ? WHERE id = ? AND photo_url IS NULL`)
+    .bind(path, targetId)
     .run();
-  if (!stored.meta.changes) throw new HttpError(409, 'That report already has a photo');
+  if (!stored.meta.changes) throw new HttpError(409, `That ${noun} already has a photo`);
 
   return json({ ok: true, photo_url: path }, { status: 201 });
 }
@@ -950,20 +1224,31 @@ async function getRinkPhoto(key: string, env: Env): Promise<Response> {
 
 
 /**
- * Serve a photo, but only while its report is visible.
+ * Serve a photo, but only while the thing it belongs to is visible.
  *
  * This is why the bucket is not public. A public R2 URL would keep working
  * after the report was hidden by flags, which would make the moderation a lie.
  * The cache is deliberately short for the same reason: five minutes bounds how
  * long a hidden photo can still be served from a cache somewhere.
+ *
+ * Both tables, because a review carries a photo too since migration 0009. A
+ * key belongs to one row of one of them; the union asks both without a second
+ * round trip, and `hidden` anywhere in the answer is enough to refuse.
  */
 async function getPhoto(key: string, env: Env): Promise<Response> {
-  const row = await env.DB.prepare('SELECT hidden FROM condition_report WHERE photo_url = ?')
-    .bind(`/v1/photos/${key}`)
-    .first<{ hidden: number }>();
+  const path = `/v1/photos/${key}`;
+  const { results } = await env.DB
+    .prepare(
+      `SELECT hidden FROM condition_report WHERE photo_url = ?
+       UNION ALL
+       SELECT hidden FROM rating WHERE photo_url = ?`,
+    )
+    .bind(path, path)
+    .all<{ hidden: number }>();
 
-  // A hidden report is a 404, not a 403: we do not confirm what we are hiding.
-  if (!row || row.hidden) throw new HttpError(404, 'No such photo');
+  const rows = results ?? [];
+  // Hidden content is a 404, not a 403: we do not confirm what we are hiding.
+  if (rows.length === 0 || rows.some((row) => row.hidden)) throw new HttpError(404, 'No such photo');
 
   const object = await env.PHOTOS.get(key);
   if (!object) throw new HttpError(404, 'No such photo');
@@ -979,16 +1264,22 @@ async function getPhoto(key: string, env: Env): Promise<Response> {
 
 
 /**
- * Photo keys that still belong to a report.
+ * Photo keys that still belong to a report or a review.
  *
- * A HIDDEN report keeps its photo. Hiding is reversible by a human reviewer,
- * and deleting the evidence would make the review pointless. Only a photo with
- * no row at all is an orphan, which is what a half-finished `postPhoto` leaves
+ * A HIDDEN one keeps its photo. Hiding is reversible by a human reviewer, and
+ * deleting the evidence would make the review pointless. Only a photo with no
+ * row at all is an orphan, which is what a half-finished `postPhoto` leaves
  * behind: the R2 put lands and the D1 update does not.
+ *
+ * `rating` is in here for a reason worth stating plainly: a review photo this
+ * query forgot would be an orphan by the sweep's own rule, and the next nightly
+ * cron would delete every review photo in the bucket.
  */
 async function keptPhotoKeys(env: Env): Promise<Set<string>> {
   const { results } = await env.DB.prepare(
-    'SELECT photo_url FROM condition_report WHERE photo_url IS NOT NULL',
+    `SELECT photo_url FROM condition_report WHERE photo_url IS NOT NULL
+     UNION
+     SELECT photo_url FROM rating WHERE photo_url IS NOT NULL`,
   ).all<{ photo_url: string }>();
   return new Set((results ?? []).map((r) => r.photo_url.slice('/v1/photos/'.length)));
 }
@@ -1032,6 +1323,42 @@ export async function sweepOrphanedPhotos(
   }
 
   return swept;
+}
+
+/**
+ * Delete flags and replies whose target no longer exists.
+ *
+ * `flag` and `comment` name their target by (kind, id) across three tables, and
+ * no foreign key can span three tables, so neither gets the ON DELETE CASCADE
+ * that `flag` had when it only ever pointed at `condition_report`. Something
+ * still has to collect them, because rows do disappear: `npm run seed` deletes
+ * a rink that has left the dataset, and that cascades its reports and its
+ * ratings away underneath whatever was attached to them.
+ *
+ * Nightly rather than on the write path. A flag whose report vanished an hour
+ * ago is invisible either way -- nothing reads a flag except the hide gate,
+ * which counts flags on a row it has already found -- so this is housekeeping,
+ * not correctness, and it does not belong in a request.
+ */
+export async function sweepOrphanedRows(env: Env): Promise<number> {
+  // Replies first, flags second, in one transaction: a flag can point at a
+  // reply, so sweeping the replies first means the same run collects the flags
+  // on them. The other order would leave those behind until tomorrow night.
+  const [comments, flags] = await env.DB.batch([
+    env.DB.prepare(
+      `DELETE FROM comment WHERE NOT EXISTS (
+         SELECT 1 FROM condition_report WHERE comment.target_kind = 'report' AND id = comment.target_id
+         UNION ALL SELECT 1 FROM rating  WHERE comment.target_kind = 'review' AND id = comment.target_id)`,
+    ),
+    env.DB.prepare(
+      `DELETE FROM flag WHERE NOT EXISTS (
+         SELECT 1 FROM condition_report WHERE flag.target_kind = 'report' AND id = flag.target_id
+         UNION ALL SELECT 1 FROM rating  WHERE flag.target_kind = 'review' AND id = flag.target_id
+         UNION ALL SELECT 1 FROM comment WHERE flag.target_kind = 'comment' AND id = flag.target_id)`,
+    ),
+  ]);
+
+  return (comments.meta.changes ?? 0) + (flags.meta.changes ?? 0);
 }
 
 async function route(request: Request, env: Env): Promise<Response> {
@@ -1093,20 +1420,41 @@ async function route(request: Request, env: Env): Promise<Response> {
     if (PHOTO_KEY.test(key)) return getPhoto(key, env);
   }
 
-  if (path.startsWith('/v1/conditions/') && path.endsWith('/photo') && method === 'POST') {
-    const reportId = path.slice('/v1/conditions/'.length, -'/photo'.length);
-    if (REPORT_ID.test(reportId)) return postPhoto(reportId, request, env);
+  /*
+   * Content endpoints: /v1/conditions/:id/... and /v1/reviews/:id/...
+   *
+   * One pattern over both because a report and a review take the same three
+   * verbs -- flag it, reply to it, put a photo on it -- and the handlers are
+   * already one handler each. `/v1/conditions/` keeps the name it shipped
+   * under; `report` is what the tables and the flag kinds call the same thing.
+   */
+  const contentMatch = /^\/v1\/(conditions|reviews)\/([0-9a-f-]{36})\/(photo|flag|comments)$/.exec(path);
+  if (contentMatch) {
+    const [, where, contentId, verb] = contentMatch;
+    const kind = where === 'conditions' ? 'report' : 'review';
+    if (method !== 'POST') throw new HttpError(405, `${method} not allowed here`);
+    if (verb === 'photo') return postPhoto(kind, contentId, request, env);
+    if (verb === 'flag') return flagContent(kind, contentId, request, env);
+    return postComment(kind, contentId, request, env);
   }
-  const flagMatch = /^\/v1\/conditions\/([0-9a-f-]{36})\/flag$/.exec(path);
-  if (flagMatch && method === 'POST') return flagReport(flagMatch[1], request, env);
 
-  const rinkMatch = /^\/v1\/rinks\/([a-z0-9-]+)(\/conditions|\/rating)?$/.exec(path);
+  // A reply can be flagged but not replied to, and carries no photo -- which is
+  // why it is not in the pattern above. One level deep is a schema CHECK and a
+  // missing route, not a rule written down somewhere and hoped for.
+  const commentFlag = /^\/v1\/comments\/([0-9a-f-]{36})\/flag$/.exec(path);
+  if (commentFlag && method === 'POST') return flagContent('comment', commentFlag[1], request, env);
+
+  if (path === '/v1/checkins' && method === 'GET') return listCheckins(url, env);
+
+  const rinkMatch = /^\/v1\/rinks\/([a-z0-9-]+)(\/conditions|\/rating|\/reviews|\/checkin)?$/.exec(path);
   if (rinkMatch) {
     const [, id, sub] = rinkMatch;
     if (!sub && method === 'GET') return getRink(id, env);
     if (sub === '/conditions' && method === 'GET') return listConditions(id, url, env);
     if (sub === '/conditions' && method === 'POST') return postCondition(id, request, env);
     if (sub === '/rating' && method === 'POST') return putRating(id, request, env);
+    if (sub === '/reviews' && method === 'GET') return listReviews(id, url, env);
+    if (sub === '/checkin' && method === 'POST') return postCheckin(id, request, env);
     throw new HttpError(405, `${method} not allowed here`);
   }
 
@@ -1136,13 +1484,17 @@ export default {
   },
 
   /**
-   * Nightly housekeeping: drop spent write budgets, and delete photos whose
-   * report no longer exists. See `sweepOrphanedPhotos` for what counts as an
-   * orphan and why a hidden report keeps its photo.
+   * Nightly housekeeping: drop spent write budgets, clear rows whose target is
+   * gone, and delete photos whose owner no longer exists. See
+   * `sweepOrphanedPhotos` for what counts as an orphan photo and why hidden
+   * content keeps its own.
    */
   async scheduled(_event: ScheduledController, env: Env): Promise<void> {
     const cutoff = new Date(Date.now() - 48 * 3600 * 1000).toISOString().slice(0, 13);
     await env.DB.prepare('DELETE FROM write_budget WHERE bucket < ?').bind(cutoff).run();
+
+    const orphans = await sweepOrphanedRows(env);
+    if (orphans) console.log(`swept ${orphans} orphaned flag(s)/repl(ies)`);
 
     const swept = await sweepOrphanedPhotos(env);
     if (swept) console.log(`swept ${swept} orphaned photo(s)`);
