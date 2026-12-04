@@ -12,9 +12,11 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import sharp from 'sharp';
+import { NOT_A_RINK } from './photo-search.mjs';
 
 const UA = 'OpenIce-dataset/1.0 (+https://github.com/tspill29/openice; outdoor rink directory)';
 const OUT = 'photos';
+const STAGED = 'data/_photo-staged.json';
 const WIDTH = 1600;
 const QUALITY = 72;
 
@@ -96,8 +98,29 @@ export function byRink(candidates) {
  */
 const MAX_FETCH = 30 * 1024 * 1024;
 
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+/**
+ * One at a time, with a gap.
+ *
+ * These are full-resolution originals, several megabytes each, and the first
+ * run over the whole list fetched them back to back and was answered 429 for
+ * 27 of 39. Wikimedia asks automated clients to go serially; this obliges, and
+ * backs off when told to anyway.
+ */
+const GAP_MS = 1200;
+const ATTEMPTS = 4;
+
 async function fetchOne(candidate) {
-  const res = await fetch(candidate.file_url, { headers: { 'user-agent': UA } });
+  let res;
+  for (let attempt = 1; ; attempt += 1) {
+    res = await fetch(candidate.file_url, { headers: { 'user-agent': UA } });
+    if (res.status !== 429 || attempt === ATTEMPTS) break;
+    const after = Number(res.headers.get('retry-after'));
+    const wait = Number.isFinite(after) && after > 0 ? after * 1000 : 2000 * 2 ** (attempt - 1);
+    console.log(`  429, waiting ${Math.round(wait / 1000)}s`);
+    await sleep(wait);
+  }
   if (!res.ok) throw new Error(`${res.status} fetching ${candidate.title}`);
 
   // Commons holds gigapixel panoramas. One of those is not worth the download
@@ -112,8 +135,15 @@ async function fetchOne(candidate) {
 async function main() {
   const file = process.argv[2] ?? 'data/_photo-candidates.json';
   const rejected = loadRejected();
+  // The width floor is re-applied here as well as in the search, because a
+  // candidates file may predate a change to it -- the first full sweep was cut
+  // with the floor at 800 px, which is soft at the size the hero draws.
+  // NOT_A_RINK is re-applied here for the same reason as the width floor: a
+  // candidates file outlives the filter that produced it. The first sweep
+  // predates the terms that drop an "ICE OUT OF MN" banner, an ALS ice bucket
+  // challenge, a falling-ice hazard notice and a skate park statue.
   const candidates = JSON.parse(readFileSync(file, 'utf8')).filter(
-    (c) => !rejected.has(`${c.rink_id}|${c.title}`),
+    (c) => c.width >= 1200 && !NOT_A_RINK.test(c.title) && !rejected.has(`${c.rink_id}|${c.title}`),
   );
   const groups = byRink(candidates);
   if (rejected.size) console.log(`${rejected.size} candidate(s) already rejected by review`);
@@ -122,11 +152,24 @@ async function main() {
   console.log(`${candidates.length} candidates over ${groups.size} rinks\n`);
   const staged = [];
 
+  // What a previous run already fetched, so an interrupted sweep resumes
+  // instead of pulling every original again.
+  const already = new Map(
+    (existsSync(STAGED) ? JSON.parse(readFileSync(STAGED, 'utf8')) : []).map((e) => [e.rink_id, e]),
+  );
+
   for (const [rinkId, group] of groups) {
     const chosen = pick(group);
+    const path = join(OUT, `${rinkId}.jpg`);
+    const done = already.get(rinkId);
+    if (done && done.title === chosen.title && existsSync(path)) {
+      staged.push(done);
+      console.log(`${rinkId.padEnd(44)} already staged`);
+      continue;
+    }
     try {
+      await sleep(GAP_MS);
       const bytes = await fetchOne(chosen);
-      const path = join(OUT, `${rinkId}.jpg`);
       const info = await sharp(bytes)
         .resize({ width: WIDTH, withoutEnlargement: true })
         .jpeg({ quality: QUALITY })
@@ -153,9 +196,11 @@ async function main() {
     }
   }
 
-  writeFileSync('data/_photo-staged.json', `${JSON.stringify(staged, null, 2)}\n`);
+  writeFileSync(STAGED, `${JSON.stringify(staged, null, 2)}\n`);
   console.log(`\nstaged ${staged.length} photos in ${OUT}/, listed in data/_photo-staged.json`);
   console.log('next: node scripts/photo-sheet.mjs — look at them before any of this ships');
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) await main();
+// process.argv[1] is undefined when this module is imported by `node -e`,
+// and pathToFileURL throws on undefined rather than returning nothing.
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

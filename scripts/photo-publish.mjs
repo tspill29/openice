@@ -110,4 +110,6 @@ async function main() {
   console.log('next: npm run validate, then npm run snapshot, then commit');
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) await main();
+// process.argv[1] is undefined when this module is imported by `node -e`,
+// and pathToFileURL throws on undefined rather than returning nothing.
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

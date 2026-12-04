@@ -421,7 +421,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/ca-ab-calgary-bowness-park.jpg",
+          "credit": "John Johnston",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Family_skating_(2152488159).jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "ca-ab-calgary-carburn-park",
@@ -584,7 +594,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/ca-ab-calgary-princes-island-park.jpg",
+          "credit": "D. Mulligan",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Prince%27s_Island_lagoon_-_skating_-_panoramio.jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "ca-ab-calgary-thomson-family-park",
@@ -1214,7 +1234,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/ca-ab-edmonton-city-hall.jpg",
+          "credit": "IQRemix from Canada",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Sunday_Afternoon_Skating_at_Edmonton_City_Hall_(31962971303).jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "ca-ab-edmonton-jackie-parker-park",

@@ -1382,7 +1382,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-wi-milwaukee-red-arrow.jpg",
+          "credit": "Dori",
+          "license": "CC BY-SA 3.0 us",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Red_Arrow_Park_ice_rink_1292.jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "us-wi-rhinelander-pioneer-park",

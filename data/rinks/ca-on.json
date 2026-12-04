@@ -887,7 +887,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/ca-on-brampton-duggan-park.jpg",
+          "credit": "Sikander Iqbal",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Gage_Park_Ice_rink_-_20250101-184417147.jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "ca-on-brampton-flower-city-community-campus",
@@ -954,7 +964,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/ca-on-brampton-gage-park.jpg",
+          "credit": "Sikander Iqbal",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ice_skating_at_Gage_Park_-_20241208_220633212.MP.jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "ca-on-brampton-gore-meadows",
@@ -6257,7 +6277,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/ca-on-london-victoria-park.jpg",
+          "credit": "Loozrboy from Toronto, Canada",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ice_skating_London_Ontario_2010.jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "ca-on-london-westmount-lions-park",
@@ -6324,7 +6354,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/ca-on-markham-civic-centre.jpg",
+          "credit": "Benson Kua from Toronto, Canada",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ice_Skates_(6625045137).jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "ca-on-markham-huntington-park",
@@ -7549,7 +7589,17 @@
         }
       ],
       "status": "seasonal",
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-02",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/ca-on-ottawa-rideau-canal-skateway.jpg",
+          "credit": "Ahunt",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Rideau_Canal_-_Skaters_on_the_Rideau_Canal_2032.jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "ca-on-ottawa-rink-of-dreams",
@@ -7594,7 +7644,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/ca-on-ottawa-rink-of-dreams.jpg",
+          "credit": "Ahunt",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ottawa_City_Hall_Marion_Dewer_Plaza_Rink_of_Dreams_by_night_0445.jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "ca-on-peterborough-centennial-park-rink",
@@ -9578,7 +9638,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/ca-on-toronto-colonel-samuel-smith-park-skating-trail.jpg",
+          "credit": "The City of Toronto / Jose San Juan",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Toronto-_Colonel_Sam_Smith_Park_ice_trail_(16722634152).jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "ca-on-toronto-dieppe-park-rink",
@@ -10598,7 +10668,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/ca-on-toronto-regent-park-athletic-grounds-rink.jpg",
+          "credit": "Dm74tor",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Regent_Park_South_Ice_Rink_Sumach_St_Toronto.jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "ca-on-toronto-rennie-park-rink",
@@ -10637,7 +10717,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/ca-on-toronto-rennie-park-rink.jpg",
+          "credit": "Chicken4War",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Rennie_Park_Ice_Rink_and_Zamboni,_Toronto_2025.jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "ca-on-toronto-rivercrest-rink",

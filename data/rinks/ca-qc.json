@@ -14022,7 +14022,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/ca-qc-quebec-place-dyouville.jpg",
+          "credit": "Jeangagnon",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Patinoire_Place_D_Youville_56.jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "ca-qc-repentigny-parc-claudel",

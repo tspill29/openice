@@ -114,7 +114,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-ny-buffalo-rotary-rink.jpg",
+          "credit": "Fortunate4now",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Rotary_Rink_at_Fountain_Plaza.JPG",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "us-ny-lake-placid-speed-skating-oval",
@@ -150,7 +160,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-ny-lake-placid-speed-skating-oval.jpg",
+          "credit": "LunchboxLarry from Burlington, Vermont",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ice_Skating_Rink_Lake_Placid_(44626168120).jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "us-ny-new-york-bryant-park",
@@ -321,7 +341,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-ny-new-york-lefrak-lakeside.jpg",
+          "credit": "Jim.henderson",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Lefrak_ice_rink_2022_jeh.jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "us-ny-new-york-rockefeller-center",
@@ -511,7 +541,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-ny-syracuse-clinton-square.jpg",
+          "credit": "Kenneth C. Zirkel",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Clinton_Square_skating_rink,_Syracuse,_New_York.jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "us-ny-yonkers-tibbetts-brook-park",

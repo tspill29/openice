@@ -63,4 +63,6 @@ async function main() {
   console.log('next: npm run photos:prepare — it will take each rink’s next candidate');
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) await main();
+// process.argv[1] is undefined when this module is imported by `node -e`,
+// and pathToFileURL throws on undefined rather than returning nothing.
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

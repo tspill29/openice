@@ -45,7 +45,7 @@ const KEYWORDS = /\b(rinks?|skating|skaters?|skate|ice|hockey|arena|patinoire|ov
  * Words that mean the file is not a photograph of a rink however it matched.
  * A park sign has the park's name on it and is geotagged to the park.
  */
-const NOT_A_RINK = /\b(sign|signage|map|logo|plaque|diagram|poster|seal|flag|coat of arms)\b/i;
+export const NOT_A_RINK = /\b(sign|signage|map|logo|plaque|diagram|poster|seal|flag|coat of arms|statue|sculpture|hazard|bocce|bucket|immigration|protest|banner|rally|detention|memorial service)\b/i;
 
 function rinkFiles() {
   const dir = join('data', 'rinks');
@@ -294,4 +294,6 @@ async function main() {
 // pathToFileURL, not a hand-built file:// string: on Windows the drive letter
 // and the backslashes make the naive version never match, so the script runs
 // and silently does nothing.
-if (import.meta.url === pathToFileURL(process.argv[1]).href) await main();
+// process.argv[1] is undefined when this module is imported by `node -e`,
+// and pathToFileURL throws on undefined rather than returning nothing.
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

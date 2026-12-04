@@ -114,7 +114,17 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal"
+      "status": "seasonal",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-ma-cambridge-kendall-square.jpg",
+          "credit": "Tony Webster from Portland, Oregon",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Kendall_Square_Ice_Rink_Cambridge_(17489239872).jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ]
     },
     {
       "id": "us-ma-newton-auburndale-cove",
