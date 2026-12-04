@@ -21,6 +21,18 @@
       "pickup": true,
       "stick_and_puck": true,
       "hours_note": "Open ice except Sundays 2–4 p.m., which is recreational skating only (2026 season). The city posts conditions on its Winter Recreation page.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "14:00",
+            "close": "16:00",
+            "reason": "public_skate_only"
+          }
+        ]
+      },
       "maintainer": "city",
       "phone": "902-368-1025",
       "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
@@ -114,6 +126,38 @@
       "pickup": true,
       "stick_and_puck": true,
       "hours_note": "Open ice except 1–3 p.m. and 6–7 p.m. daily, which is recreational skating only (2026 season). The city posts conditions on its Winter Recreation page.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "18:00",
+            "close": "19:00",
+            "reason": "public_skate_only"
+          }
+        ]
+      },
       "maintainer": "city",
       "phone": "902-368-1025",
       "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
@@ -158,6 +202,38 @@
       "pickup": true,
       "stick_and_puck": true,
       "hours_note": "Open ice except 1–3 p.m. and 6–7 p.m. daily, which is recreational skating only (2026 season). The city posts conditions on its Winter Recreation page.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "18:00",
+            "close": "19:00",
+            "reason": "public_skate_only"
+          }
+        ]
+      },
       "maintainer": "city",
       "phone": "902-368-1025",
       "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
@@ -202,6 +278,38 @@
       "pickup": true,
       "stick_and_puck": true,
       "hours_note": "Open ice except 1–3 p.m. and 6–7 p.m. daily, which is recreational skating only (2026 season). The city posts conditions on its Winter Recreation page.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "18:00",
+            "close": "19:00",
+            "reason": "public_skate_only"
+          }
+        ]
+      },
       "maintainer": "city",
       "phone": "902-368-1025",
       "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
@@ -246,6 +354,38 @@
       "pickup": true,
       "stick_and_puck": true,
       "hours_note": "Open ice except 11 a.m.–1 p.m. and 7–9 p.m. daily, which is recreational skating only (2026 season). The city posts conditions on its Winter Recreation page.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "11:00",
+            "close": "13:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "19:00",
+            "close": "21:00",
+            "reason": "public_skate_only"
+          }
+        ]
+      },
       "maintainer": "city",
       "phone": "902-368-1025",
       "url": "https://www.charlottetown.ca/leisure___recreation/programs_and_activities/skating_and_skiing",
@@ -285,6 +425,24 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Daily 1–9 p.m. in the Winter 2025 guide; an older town page says 1–10 p.m., weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "902-566-2354",
       "url": "https://cornwallpe.ca/wp-content/uploads/2019/06/Program-Activity-Guide-WInter-2025.pdf",

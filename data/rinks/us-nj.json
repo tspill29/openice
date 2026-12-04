@@ -16,11 +16,78 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Adults $9, kids 4–12 $7, seniors and veterans $6, 3 and under free; skate rental $6, sharpening $6.50. The same page also carries an older price table (adults $7, rental $4); these are the prices listed beside the 2026-27 dates.",
+      "prices": [
+        {
+          "label": "Adults",
+          "amount": 9,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Kids",
+          "amount": 7,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "4-12"
+        },
+        {
+          "label": "Seniors and veterans",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Admission",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "3 and under"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "11-27",
         "closes": "02-21"
       },
       "hours_note": "Nov. 27, 2026 – Feb. 21, 2027. Thu 5–9 pm, Fri 5–10 pm, Sat noon–10 pm, Sun noon–9 pm; closed Mon–Wed. Christmas Eve noon–5 pm, closed Christmas Day; holiday week Dec. 26–30 noon–10 pm. Weather closures are posted on Facebook.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "thu"
+            ],
+            "open": "17:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "fri"
+            ],
+            "open": "17:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "private",
       "phone": "856-269-7133",
       "url": "https://www.camdencounty.com/service/parks/winterfest-ice-skating-cooper-river/",
@@ -185,6 +252,14 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Everyone entering during Winter Wonderland hours needs a ticket; during open-skate sessions only skaters do. Skating is in sessions of about 90 minutes. Skate rental $5. The site gives no 2026-27 ticket price.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "11-27"
       },

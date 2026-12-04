@@ -1070,6 +1070,10 @@
       "warming_house": true,
       "cost": "unknown",
       "hours_note": "Typically late December through Presidents’ Day weekend, weather permitting. Lit rinks 4:45–10 pm. Closed at −10°F at opening or −30 with wind chill, and not opened after 5+ inches of snow until plowed. Push-button lights stay on until 10 pm.",
+      "hours": {
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "763-493-8333",
       "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
@@ -1104,6 +1108,10 @@
       "warming_house": true,
       "cost": "unknown",
       "hours_note": "Typically late December through Presidents’ Day weekend, weather permitting. Lit rinks 4:45–10 pm. Closed at −10°F at opening or −30 with wind chill, and not opened after 5+ inches of snow until plowed. Push-button lights stay on until 10 pm.",
+      "hours": {
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "763-493-8333",
       "url": "https://www.brooklynpark.org/parks/outdoor-skating-rinks/",
@@ -2407,6 +2415,36 @@
         "opens": "12-19"
       },
       "hours_note": "Joint Hopkins–Minnetonka program: 2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "19:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "952-548-6379",
       "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
@@ -2449,6 +2487,36 @@
         "opens": "12-19"
       },
       "hours_note": "Joint Hopkins–Minnetonka program: 2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "19:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "952-548-6379",
       "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
@@ -2491,6 +2559,36 @@
         "opens": "12-19"
       },
       "hours_note": "Joint Hopkins–Minnetonka program: 2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "19:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "952-548-6379",
       "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
@@ -2533,6 +2631,36 @@
         "opens": "12-19"
       },
       "hours_note": "Joint Hopkins–Minnetonka program: 2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "19:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "952-548-6379",
       "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
@@ -2575,6 +2703,36 @@
         "opens": "12-19"
       },
       "hours_note": "Joint Hopkins–Minnetonka program: 2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "19:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "952-548-6379",
       "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
@@ -2617,6 +2775,36 @@
         "opens": "12-19"
       },
       "hours_note": "Joint Hopkins–Minnetonka program: 2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "19:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "952-548-6379",
       "url": "https://www.hopkinsmn.com/400/Ice-Skating-Rinks",
@@ -2859,6 +3047,14 @@
       "skate_rental": true,
       "cost": "unknown",
       "cost_note": "No reservations needed. Skate rental $9 a pair; sharpening $9 a pair.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 9,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "pickup": false,
       "season": {
         "opens": "11-27"
@@ -3074,6 +3270,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3107,6 +3306,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Pond hockey rather than a boarded rink — bring a stick, expect no boards to bank a pass off. Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3141,6 +3343,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3175,6 +3380,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3209,6 +3417,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3242,6 +3453,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Pond hockey rather than a boarded rink. Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3276,6 +3490,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3310,6 +3527,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "The Park Board flags this one for lake-ice safety and points at the Minnesota DNR thickness guidelines. Lake ice is nobody’s promise: check it yourself, and never go out alone.",
@@ -3344,6 +3564,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3377,6 +3600,9 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Lit daily 4:30–9 pm, and often to 10:15 pm because of the broomball rinks.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Two broomball rinks and general skating. The Park Board lists no hockey rink here. Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3411,6 +3637,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Lit daily 4:30–9 pm, and often to 10:15 pm because of the broomball rinks.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Broomball, hockey and general skating. Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3443,6 +3672,9 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Listed for general skating only — no hockey or broomball rink here. Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3477,6 +3709,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3511,6 +3746,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3545,6 +3783,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Lit daily 4:30–9 pm, and often to 10:15 pm because of the broomball rinks.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Broomball and hockey; no separate general-skating rink is listed. Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3579,6 +3820,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3613,6 +3857,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3645,6 +3892,9 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Listed for general skating only — no hockey rink here. Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3679,6 +3929,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Lit daily 4:30–9 pm, and often to 10:15 pm because of the broomball rinks.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Broomball, hockey and general skating. Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3711,6 +3964,9 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Listed for general skating only. Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3745,6 +4001,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Every Minneapolis rink is lit daily 4:30–9 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "district",
       "url": "https://www.minneapolisparks.org/activities-events/winter_activities/ice_rinks/",
       "notes": "Natural ice, not refrigerated, so a warm week takes it out. The Park Board updates a rink status map daily through the winter — check it before you drive.",
@@ -3781,6 +4040,36 @@
         "opens": "12-19"
       },
       "hours_note": "2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "19:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "952-939-8203",
       "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
@@ -3818,6 +4107,36 @@
         "opens": "12-19"
       },
       "hours_note": "2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "19:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "952-939-8203",
       "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
@@ -3855,6 +4174,36 @@
         "opens": "12-19"
       },
       "hours_note": "2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "19:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "952-939-8203",
       "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
@@ -3892,6 +4241,36 @@
         "opens": "12-19"
       },
       "hours_note": "2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "19:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "952-939-8203",
       "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
@@ -3929,6 +4308,36 @@
         "opens": "12-19"
       },
       "hours_note": "2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "19:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "952-939-8203",
       "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
@@ -3966,6 +4375,36 @@
         "opens": "12-19"
       },
       "hours_note": "2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "19:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "952-939-8203",
       "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
@@ -4003,6 +4442,36 @@
         "opens": "12-19"
       },
       "hours_note": "2026-27 season opens Dec. 19, weather permitting. Sun noon–7 pm, Mon–Fri 4:30–9 pm, Sat noon–9 pm. Winter break (Dec. 26–Jan. 2) weekdays noon–9 pm; Dec. 24 and 31 noon–5 pm; closed Dec. 25 and Jan. 1; MLK Day and Presidents Day noon–9 pm. Closed below −10°F or wind chill −25. Weather hotline 952-939-8355.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "19:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "952-939-8203",
       "url": "https://www.minnetonkamn.gov/our-city/recreation-facilities-and-amenities/outdoor-ice-rinks",
@@ -4636,6 +5105,26 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Public skating $9; 10-session punch card $70; skate rental $5; sharpening $6.",
+      "prices": [
+        {
+          "label": "Public skating",
+          "amount": 9,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "10-session punch card",
+          "amount": 70,
+          "currency": "USD",
+          "unit": "punch_card"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "11-14"
       },
@@ -4785,6 +5274,9 @@
       "warming_house": true,
       "cost": "unknown",
       "hours_note": "Lights off at 9 pm. Warming room M–F 9 am–8:30 pm, Sa–Su 9 am–6:30 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "city",
       "phone": "651-501-6347",
       "url": "https://www.stpaul.gov/departments/parks-and-recreation/activities-events/winter-activities-events/ice-rinks",
@@ -4859,6 +5351,9 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Lights off at 9 pm. Warming room M–Th 9 am–8:30 pm, Fr 9 am–5:30 pm.",
+      "hours": {
+        "lights_until": "21:00"
+      },
       "maintainer": "city",
       "phone": "651-695-3711",
       "url": "https://www.stpaul.gov/departments/parks-and-recreation/activities-events/winter-activities-events/ice-rinks",
@@ -5316,6 +5811,10 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "hours": {
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "320-257-5959",
       "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
@@ -5350,6 +5849,10 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "hours": {
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "320-257-5959",
       "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
@@ -5420,6 +5923,10 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "hours": {
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "320-257-5959",
       "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
@@ -5454,6 +5961,10 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "hours": {
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "320-257-5959",
       "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
@@ -5488,6 +5999,10 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "hours": {
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "320-257-5959",
       "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
@@ -5522,6 +6037,10 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "hours": {
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "320-257-5959",
       "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
@@ -5556,6 +6075,10 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "hours": {
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "320-257-5959",
       "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
@@ -5590,6 +6113,10 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "hours": {
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "320-257-5959",
       "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
@@ -5624,6 +6151,10 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "hours": {
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "320-257-5959",
       "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
@@ -5658,6 +6189,10 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Lit 4–10 pm when open. Rinks open seasonally once the ice allows. Park & Recreation 320-257-5959.",
+      "hours": {
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "320-257-5959",
       "url": "https://www.ci.stcloud.mn.us/781/Skating-Rinks-Sledding-Hills",
@@ -5847,6 +6382,30 @@
       "warming_house": true,
       "cost": "unknown",
       "hours_note": "Mon–Fri 5–8 pm, Sat–Sun noon–6 pm, non-school days noon–8 pm. Closed at wind chill −15 or colder.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "17:00",
+            "close": "20:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "18:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "district",
       "url": "https://communityed.isd624.org/facility-use/outdoor-ice-information",
       "notes": "A school-district rink with a warming house. The district page gives 551 McKnight Road; the school itself geocodes at 3551 McKnight Road North.",
@@ -5880,6 +6439,20 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Public skate and hockey $3; skate rental $2; sharpening $5/$10/$25.",
+      "prices": [
+        {
+          "label": "Public skate and hockey",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Scheduled by the Winona Area Youth Hockey Association; see the calendar at winonahockey.com.",
       "maintainer": "city",
       "phone": "507-457-8234",
@@ -6156,6 +6729,14 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Drop-in skating at no charge. Skate rental and sharpening $7 a pair.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 7,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Sun–Thu 9 am–4:30 pm, Fri–Sat 9 am–9 pm. Unavailable during private events and maintenance. Opens as conditions allow.",
       "maintainer": "city",
       "phone": "651-714-3740",

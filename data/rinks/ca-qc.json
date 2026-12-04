@@ -868,6 +868,37 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school holidays noon-5 pm and 6-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "17:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "18:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/patinoires-exterieures/",
       "notes": "A boarded rink, with a small second surface beside it. The city map lists a chalet.",
@@ -906,6 +937,37 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school holidays noon-5 pm and 6-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "17:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "18:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/patinoires-exterieures/",
       "notes": "A boarded rink, with a small second surface beside it. The city map lists a chalet.",
@@ -944,6 +1006,37 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school holidays noon-5 pm and 6-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "17:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "18:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/patinoires-exterieures/",
       "notes": "A boarded rink, with a small second surface beside it. The city map lists a chalet.",
@@ -1018,6 +1111,37 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school holidays noon-5 pm and 6-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "17:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "18:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/patinoires-exterieures/",
       "notes": "A boarded rink, with a small second surface beside it. The city map lists a chalet.",
@@ -1057,6 +1181,37 @@
       "cost": "unknown",
       "pickup": false,
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school holidays noon-5 pm and 6-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "17:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "18:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/patinoires-exterieures/",
       "notes": "A boarded rink, with a small second surface beside it. The city map lists a chalet. Boot hockey only (hockey bottine), per the city map.",
@@ -1095,6 +1250,35 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Mon-Fri 3-9 pm (Tue from 4:15 pm); Sat, Sun and school holidays 10 am-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "tue"
+            ],
+            "open": "16:15",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/patinoires-exterieures/",
       "notes": "A boarded rink. The city map lists a chalet. The map also shows a skating path.",
@@ -1133,6 +1317,37 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school holidays noon-5 pm and 6-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "17:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "18:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/patinoires-exterieures/",
       "notes": "A boarded rink. The city map lists no chalet.",
@@ -1170,6 +1385,29 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Mon-Fri 5-9 pm; Sat, Sun and school holidays 10 am-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "17:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/patinoires-exterieures/",
       "notes": "A boarded rink, with a small second surface beside it. The city map lists a chalet. At the corner of rue Principale and rue Chantal.",
@@ -1207,6 +1445,29 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Mon-Fri 4:15-9:15 pm; Sat and Sun 11 am-8 pm; school holidays noon-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:15",
+            "close": "21:15"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "11:00",
+            "close": "20:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/patinoires-exterieures/",
       "notes": "A boarded rink, with a small second surface beside it. The city map lists a chalet. At the corner of rue Michel-Houle and rue Tessier.",
@@ -1245,6 +1506,37 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school holidays noon-5 pm and 6-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "17:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "18:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/patinoires-exterieures/",
       "notes": "A boarded rink, with a small second surface beside it. The city map lists a chalet.",
@@ -1283,6 +1575,37 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school holidays noon-5 pm and 6-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "17:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "18:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/patinoires-exterieures/",
       "notes": "A boarded rink, with a small second surface beside it. The city map lists a chalet. The map also shows a skating path.",
@@ -1321,6 +1644,37 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school holidays noon-5 pm and 6-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "17:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "18:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/patinoires-exterieures/",
       "notes": "A boarded rink, with a small second surface beside it. The city map lists a chalet.",
@@ -1398,6 +1752,37 @@
       "cost": "unknown",
       "pickup": false,
       "hours_note": "Mon-Fri 4-9 pm; Sat and Sun noon-5 pm and 6-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "17:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "18:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/sentiers-glaces/",
       "notes": "An ice trail of about 550 m (1,800 ft). Free skating only. Skating aids lent.",
@@ -1439,6 +1824,29 @@
       "cost": "unknown",
       "pickup": false,
       "hours_note": "Mon-Fri noon-9 pm; Sat and Sun 9:30 am-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "09:30",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.drummondville.ca/culture-loisirs-et-sports/loisirs-et-sports/installations/arenas-patinoires/sentiers-glaces/",
       "notes": "An ice trail of two connected loops, about 200 m (660 ft). Free skating only. Skating aids lent.",
@@ -1476,6 +1884,24 @@
       "boards": "full",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "private",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A boarded rink. Looked after by the college.",
@@ -1550,6 +1976,24 @@
       "boards": "full",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A boarded rink. Looked after by the school.",
@@ -1587,6 +2031,24 @@
       "boards": "none",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A rink without boards. Looked after by the École du Vieux-Verger governing board. Free skating only.",
@@ -1625,6 +2087,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink and one without boards.",
@@ -1663,6 +2143,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink and one without boards. The lights are on a push button on the community centre wall.",
@@ -1701,6 +2199,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink. Looked after by the association du parc de la Montagne.",
@@ -1776,6 +2292,24 @@
       "boards": "none",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/anneaux_allees_glaces",
       "notes": "An ice ring, not a hockey rink.",
@@ -1814,6 +2348,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink and one without boards.",
@@ -1851,6 +2403,24 @@
       "boards": "none",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A rink without boards. Looked after by the Corporation d’aménagement de la rivière Blanche.",
@@ -1888,6 +2458,24 @@
       "boards": "none",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A rink without boards. Looked after by the Quartier du Ruisseau citizens’ association.",
@@ -1926,6 +2514,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink and one without boards.",
@@ -1964,7 +2570,32 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skate rental CA$8.25, free with an Accès Gatineau + card.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 8.25,
+          "currency": "CAD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Daily 9 am-9 pm. Listed open on Nov 23, 2026. (The city’s overview page says 10 pm.)",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "phone": "819 243-2345 ext. 4417",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_refrigerees",
@@ -2003,6 +2634,24 @@
       "boards": "none",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A rink without boards. Looked after by the Plateau residents’ association. Free skating only.",
@@ -2041,6 +2690,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink. Permanent boards. Looked after by the Hautes-Plaines residents’ association.",
@@ -2079,6 +2746,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink. The lights are on a push button on the pole at the rink entrance.",
@@ -2117,6 +2802,24 @@
       "warming_house": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A boarded rink and one without boards. Looked after by the Ligue des voisins du Manoir des Trembles. A heated room is open to skaters at hours set by the group that runs it.",
@@ -2155,6 +2858,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink and one without boards.",
@@ -2193,6 +2914,24 @@
       "warming_house": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A rink without boards. Looked after by the Association de la Fraternité du secteur Fournier. A heated room is open to skaters at hours set by the group that runs it.",
@@ -2231,6 +2970,24 @@
       "warming_house": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A boarded rink and one without boards. Looked after by Vision Multisports Outaouais. The boarded rink has permanent boards. A heated room is open to skaters.",
@@ -2269,6 +3026,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A rink without boards.",
@@ -2306,6 +3081,24 @@
       "boards": "none",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A rink without boards. Looked after by the École du Dôme governing board.",
@@ -2343,6 +3136,24 @@
       "boards": "none",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A rink without boards. Looked after by the Hautes-Plaines residents’ association.",
@@ -2380,6 +3191,24 @@
       "boards": "none",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A rink without boards. Looked after by the Plateau residents’ association. Free skating only.",
@@ -2418,6 +3247,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink and one without boards.",
@@ -2456,6 +3303,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink. The lights are on a push button on the light pole.",
@@ -2494,6 +3359,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink.",
@@ -2569,6 +3452,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink and one without boards. In 2025-26 the light button was out of reach behind a construction site.",
@@ -2607,6 +3508,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A rink without boards.",
@@ -2644,6 +3563,24 @@
       "boards": "none",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A rink without boards. Looked after by the parc Gérard-Marchand association.",
@@ -2718,6 +3655,24 @@
       "boards": "low",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A rink with small wooden boards. Looked after by the Carrefour de l’Hôpital residents’ association.",
@@ -2794,6 +3749,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink and one without boards.",
@@ -2831,6 +3804,24 @@
       "boards": "none",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A rink without boards. Looked after by La Maison de l’Amitié.",
@@ -2869,6 +3860,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink and one without boards.",
@@ -2907,6 +3916,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink. The lights are on a push button beside the chalet’s front door.",
@@ -2945,6 +3972,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink and one without boards. The boarded rink was closed for all of 2025-26.",
@@ -2983,6 +4028,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink. There are also ice rings and lanes. The lights are on a push button on the concrete shelter.",
@@ -3027,6 +4090,24 @@
       "warming_house": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink and one without boards. The lights are on a push button beside the chalet door. The unboarded rink is kept by the Terrasse Lakeview residents’ association. A heated room is open to skaters at hours set by the group that runs it.",
@@ -3070,6 +4151,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink and one without boards. Looked after by the Hautes-Plaines association. The unboarded rink was closed for 2025-26. The lights are on a push button on the concrete service building.",
@@ -3108,6 +4207,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A rink without boards.",
@@ -3146,6 +4263,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink. The lights are on a push button on the concrete service building.",
@@ -3184,6 +4319,24 @@
       "restrooms": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_grand_public",
       "notes": "A rink without boards. One of the city’s large public rinks, for free skating.",
@@ -3222,6 +4375,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink. Permanent boards. The lights are on a push button on the shelter by the ball park.",
@@ -3260,6 +4431,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink. Permanent boards.",
@@ -3297,6 +4486,24 @@
       "boards": "none",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A rink without boards. Looked after by the Val-Tétreau citizens’ association.",
@@ -3335,6 +4542,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink. Looked after by the Pointe-Gatineau citizens’ association. The lights are on a push button on the right side of the chalet.",
@@ -3373,6 +4598,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A rink without boards.",
@@ -3411,6 +4654,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink and one without boards. The lights are on a push button on the right side of the chalet.",
@@ -3449,6 +4710,24 @@
       "warming_house": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A boarded rink and one without boards. Looked after by La Saga, a youth centre. A heated room is open to skaters at hours set by the group that runs it.",
@@ -3486,6 +4765,24 @@
       "boards": "none",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A rink without boards. Looked after by the Quartier Connaught residents’ association.",
@@ -3523,6 +4820,24 @@
       "boards": "low",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A rink with small wooden boards. Looked after by the Bellevue-Nord residents’ association.",
@@ -3560,6 +4875,24 @@
       "boards": "none",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A rink without boards. Looked after by the Jardins Taché residents’ association.",
@@ -3636,6 +4969,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink.",
@@ -3674,6 +5025,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink. There is also a skating lane.",
@@ -3718,6 +5087,24 @@
       "warming_house": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink. A heated room is open to skaters at hours set by the group that runs it.",
@@ -3756,6 +5143,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A rink without boards.",
@@ -3794,6 +5199,24 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_avec_sans_bandes",
       "notes": "A boarded rink. Permanent boards. The lights are on a push button on the pole behind the rink.",
@@ -3831,6 +5254,24 @@
       "boards": "full",
       "cost": "free",
       "hours_note": "Daily 7 am-10 pm; closed during snowstorms.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.gatineau.ca/portail/default.aspx?p=activites_evenements_idees_sorties/activites_sport_loisir/activites_exterieures/patinage_glace/patinoires_proximite",
       "notes": "A boarded rink and one without boards. Looked after by Glace Wychwood. The boarded rink has permanent boards.",
@@ -3967,6 +5408,23 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Daily 9 am-9 pm; early-season hours may vary.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://granbymultisports.ca/activites-hivernales/",
       "notes": "A lit ice ring, an unlit ice ring and an unlit ice square on the ring.",
@@ -4098,6 +5556,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat and Sun 9 am-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://granbymultisports.ca/activites-hivernales/",
       "notes": "A covered outdoor rink (patinoire extérieure couverte) downtown.",
@@ -4161,6 +5642,23 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26). Chalet open and rink supervised Sat-Sun 9:30 am-6 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -4228,6 +5726,23 @@
       "skate_rental": true,
       "cost": "free",
       "hours_note": "Daily 11:30 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "11:30",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "notes": "NHL-sized (the city gives 61 x 26 m).",
@@ -4262,6 +5777,23 @@
       "skate_rental": true,
       "cost": "free",
       "hours_note": "Daily 9:30 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:30",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "notes": "Skating on the lake: 18,500 m² (about 4.5 acres) of ice, with music. Skaters change in the basement of the restaurant chalet. Rental at the centre’s shop; sledges for skaters with reduced mobility can be booked.",
@@ -4294,6 +5826,23 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26). Chalet open and rink supervised daily 9:30 am-5 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -4356,6 +5905,23 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -4419,6 +5985,23 @@
       "boards": "full",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26). Chalet open and rink supervised Sat-Sun 10 am-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -4482,6 +6065,23 @@
       "boards": "full",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "notes": "Marked closed (fermé), rather than closed for the season, when read on 2026-11-25; the city does not say why.",
@@ -4576,6 +6176,23 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26). Chalet open and rink supervised Sat-Sun 10 am-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "notes": "Formerly parc des Coccinelles.",
@@ -4608,6 +6225,23 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -4670,6 +6304,23 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -4701,6 +6352,23 @@
       "boards": "full",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26). Chalet open and rink supervised Sat-Sun 10 am-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "notes": "A boarded rink and a rink without boards.",
@@ -4764,6 +6432,23 @@
       "boards": "full",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -4888,6 +6573,23 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -4919,6 +6621,23 @@
       "boards": "full",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26). Chalet open and rink supervised Sat-Sun 10 am-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -4950,6 +6669,23 @@
       "boards": "full",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -5013,6 +6749,23 @@
       "boards": "low",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26). Chalet open and rinks supervised Sat-Sun 9 am-4 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "notes": "A rink without boards and a rink with low boards.",
@@ -5045,6 +6798,23 @@
       "boards": "low",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -5076,6 +6846,23 @@
       "boards": "low",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -5202,6 +6989,23 @@
       "boards": "full",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -5295,6 +7099,23 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -5357,6 +7178,23 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26). Chalet open and rink supervised Sat-Sun 10 am-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "notes": "The city’s entry is headed \"sans bandes\" but described as boarded, so boards are left unknown.",
@@ -5489,6 +7327,23 @@
       "boards": "full",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -5551,6 +7406,23 @@
       "boards": "full",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -5582,6 +7454,23 @@
       "boards": "full",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26). Chalet open and rink supervised Sat-Sun 10 am-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -5613,6 +7502,23 @@
       "boards": "full",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -5768,6 +7674,23 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -5799,6 +7722,23 @@
       "boards": "full",
       "cost": "unknown",
       "hours_note": "Daily 7 am-10 pm (2025-26). Chalet open and rink supervised Sat-Sun 10 am-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.laval.ca/sports-loisirs/sports/patinoires-arenas/patinoires-exterieures/",
       "sources": [
@@ -6045,6 +7985,29 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Weekdays 3:30-10 pm, weekends 9 am-10 pm, split into set hours for free skating and for hockey; also from 1 pm on weekdays in the holidays and school days off. No attendant.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:30",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://levis.ca/fr/trouver-un-lieu/patinoire-exterieure-parc-de-la-pruchiere",
       "notes": "A rink with low boards. In Saint-Nicolas.",
@@ -6303,6 +8266,29 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Weekdays 3:30-10 pm, weekends 9 am-10 pm, split into set hours for free skating and for hockey; also from 1 pm on weekdays in the holidays and school days off. No attendant.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:30",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://levis.ca/fr/trouver-un-lieu/patinoire-exterieure-parc-des-compositeurs",
       "notes": "A rink with low boards. In Lévis.",
@@ -6346,6 +8332,29 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Weekdays 3:30-10 pm, weekends 9 am-10 pm, split into set hours for free skating and for hockey; also from 1 pm on weekdays in the holidays and school days off. No attendant.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:30",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://levis.ca/fr/trouver-un-lieu/patinoire-exterieure-parc-des-opales",
       "notes": "A rink with low boards. In Lévis.",
@@ -6431,6 +8440,29 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Weekdays 3:30-10 pm, weekends 9 am-10 pm. No attendant.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:30",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://levis.ca/fr/trouver-un-lieu/patinoire-exterieure-parc-du-carrefour-2",
       "notes": "An ice ring (rond de glace) for skating. Reached from rue de la Mission.",
@@ -6560,6 +8592,29 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Weekdays 3:30-10 pm, weekends 9 am-10 pm, split into set hours for free skating and for hockey; also from 1 pm on weekdays in the holidays and school days off. No attendant.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:30",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://levis.ca/fr/trouver-un-lieu/patinoire-exterieure-parc-du-domaine-des-bois",
       "notes": "A rink with low boards. In Pintendre.",
@@ -6646,6 +8701,29 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Weekdays 3:30-10 pm, weekends 9 am-10 pm. No attendant.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:30",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://levis.ca/fr/trouver-un-lieu/patinoire-exterieure-parc-du-paysan",
       "notes": "Two rinks with low boards. In Saint-Romuald.",
@@ -7334,6 +9412,29 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Weekdays 3:30-10 pm, weekends 9 am-10 pm, split into set hours for free skating and for hockey; also from 1 pm on weekdays in the holidays and school days off. No attendant.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:30",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "phone": "418 833-4477",
       "url": "https://levis.ca/fr/trouver-un-lieu/patinoire-exterieure-patro-de-levis",
@@ -7455,6 +9556,23 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Daily 7 am-11 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "23:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://longueuil.quebec/fr/installations-sportives-exterieures-hiver",
       "notes": "A four-season rink with lights and boards, for hockey and free skating; no booking. The city also lists an ice pond (étang glacé).",
@@ -7678,6 +9796,23 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Daily 7 am-11 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "23:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://longueuil.quebec/fr/installations-sportives-exterieures-hiver",
       "notes": "A four-season rink with lights and boards, for hockey and free skating; no booking. The city also lists an ice pond (étang glacé).",
@@ -7756,6 +9891,23 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Daily 7 am-11 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "23:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://longueuil.quebec/fr/installations-sportives-exterieures-hiver",
       "notes": "A four-season rink with lights and boards, for hockey and free skating; no booking.",
@@ -7799,6 +9951,23 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Daily 7 am-11 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "23:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://longueuil.quebec/fr/installations-sportives-exterieures-hiver",
       "notes": "A four-season rink with lights and boards, for hockey and free skating; no booking.",
@@ -7842,6 +10011,23 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Daily 7 am-11 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "23:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://longueuil.quebec/fr/installations-sportives-exterieures-hiver",
       "notes": "A four-season rink with lights and boards, for hockey and free skating; no booking. The city also lists an ice pond (étang glacé).",
@@ -7885,6 +10071,23 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Daily 7 am-11 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "23:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://longueuil.quebec/fr/installations-sportives-exterieures-hiver",
       "notes": "A four-season rink with lights and boards, for hockey and free skating; no booking. The city also lists an ice pond (étang glacé).",
@@ -7928,6 +10131,23 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Daily 7 am-11 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "23:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://longueuil.quebec/fr/installations-sportives-exterieures-hiver",
       "notes": "A four-season rink with lights and boards, for hockey and free skating; no booking. The city also lists an ice pond (étang glacé). In Greenfield Park.",
@@ -8108,6 +10328,23 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Daily 7 am-11 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "23:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://longueuil.quebec/fr/installations-sportives-exterieures-hiver",
       "notes": "A four-season rink with lights and boards, for hockey and free skating; no booking. The city also lists an ice pond (étang glacé).",
@@ -8218,6 +10455,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 3:30-9 pm; Sat, Sun, holidays and school PD days 11 am-9 pm. Outside supervised hours the rink stays open at your own risk.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "11:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
       "sources": [
@@ -8253,6 +10513,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 3:30-9 pm; Sat, Sun, holidays and school PD days 11 am-9 pm. Outside supervised hours the rink stays open at your own risk.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "11:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
       "sources": [
@@ -8288,6 +10571,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 3:30-9 pm; Sat, Sun, holidays and school PD days 11 am-9 pm. Outside supervised hours the rink stays open at your own risk.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "11:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
       "sources": [
@@ -8323,6 +10629,23 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Daily 8 am-9:45 pm. Outside supervised hours the rink stays open at your own risk.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "21:45"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
       "sources": [
@@ -8358,6 +10681,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun, holidays and school PD days 11 am-9 pm. Outside supervised hours the rink stays open at your own risk.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "11:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
       "sources": [
@@ -8395,6 +10741,24 @@
       "warming_house": true,
       "cost": "free",
       "hours_note": "Daily 8 am-9:45 pm (lit in the evening), weather and ice permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "21:45"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.ville.magog.qc.ca/batiment/sentier-glace-patinoires-et-glissades/",
       "notes": "A lit lakeside ice trail in two loops, pointe Merry and pointe Cabana, reached from the pointe Merry and Cabana parking lots; a chalet at each end for putting on skates and warming up.",
@@ -8437,6 +10801,23 @@
       "pickup": false,
       "stick_and_puck": false,
       "hours_note": "Daily 10 am-9:30 pm; heated skate room 10 am-10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:30"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://vdmt.ca/activites-et-installations-culturelles-et-sportives/installations-sportives-et-activites-de-plein-air/arena-et-patinoires-exterieures",
       "notes": "A free-skating ring downtown; hockey sticks not allowed. Fire pit and evening lights.",
@@ -8509,6 +10890,23 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Daily 10 am-9:30 pm; heated skate room 10 am-10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:30"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://vdmt.ca/activites-et-installations-culturelles-et-sportives/installations-sportives-et-activites-de-plein-air/arena-et-patinoires-exterieures",
       "notes": "A covered rink in the Village sector, open to free hockey and free skating with hockey taking priority. Occasional supervision.",
@@ -8546,6 +10944,23 @@
       "pickup": false,
       "stick_and_puck": false,
       "hours_note": "Daily 10 am-9:30 pm; heated skate room 10 am-10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:30"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://vdmt.ca/activites-et-installations-culturelles-et-sportives/installations-sportives-et-activites-de-plein-air/arena-et-patinoires-exterieures",
       "notes": "Free skating only at all times; hockey sticks not allowed. Occasional supervision.",
@@ -8925,6 +11340,23 @@
         "opens": "12-19"
       },
       "hours_note": "Daily 10 am-11 pm from Dec 19, 2026. Ice work before 10 am, at noon and about 3 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "23:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "phone": "514 872-6120",
       "url": "https://www.parcjeandrapeau.com/fr/sentier-des-patineurs-patinoire-patin-glace-activite-hiver-montreal/",
@@ -9134,6 +11566,29 @@
       "boards": "none",
       "cost": "free",
       "hours_note": "Mon-Fri 4-10 pm, Sat-Sun 10 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://montreal.ca/articles/patiner-anjou-3937",
       "notes": "An ice ring rather than a hockey rink.",
@@ -9218,6 +11673,29 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Mon-Fri 4-10 pm, Sat-Sun 10 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://montreal.ca/articles/patiner-anjou-3937",
       "notes": "A boarded rink, with a skating trail. Free skating and pickup hockey, supervised while the chalet is open.",
@@ -9575,6 +12053,29 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Mon-Fri 4-10 pm, Sat-Sun 10 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://montreal.ca/articles/patiner-anjou-3937",
       "notes": "A boarded rink, with a 400 m (about 1,310 ft) ice ring. Free skating and pickup hockey, supervised while the chalet is open.",
@@ -9620,6 +12121,29 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Mon-Thu 3-10 pm, Fri-Sun 10 am-10 pm (Dec 14, 2025 to Mar 21, 2026).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu"
+            ],
+            "open": "15:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://montreal.ca/articles/ou-patiner-les-meilleures-patinoires-montreal-3299",
       "notes": "A very large ring for free skating, not a hockey rink, below the Olympic Stadium. Paid parking.",
@@ -9833,6 +12357,29 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Mon-Fri 4-10 pm, Sat-Sun 10 am-10 pm (2025-26).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://montreal.ca/articles/patiner-anjou-3937",
       "notes": "Free skating and pickup hockey, supervised while the chalet is open.",
@@ -10088,6 +12635,23 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "The square is open daily 6 am-11 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "06:00",
+            "close": "23:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://montreal.ca/lieux/place-du-village-0",
       "sources": [
@@ -10158,6 +12722,24 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
       "notes": "A refrigerated ice ring on avenue Cartier in the village; the city’s map link points to 263, chemin du Bord-du-Lac. The city’s table last showed it closed for the season on Mar. 31, 2026.",
@@ -10190,6 +12772,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
       "notes": "A large rink and a small one. An iced path can lead from the chalet to the rink. The city’s table last showed it closed for the season on Mar. 31, 2026.",
@@ -10222,6 +12822,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
       "notes": "A large rink and a small one. The city’s table last showed it closed for the season on Mar. 31, 2026.",
@@ -10254,6 +12872,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
       "notes": "A large rink and a small one. The city’s table last showed it closed for the season on Mar. 31, 2026.",
@@ -10285,6 +12921,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
       "notes": "A large rink and a small one, on avenue De Killarney Gardens. The city’s table last showed it closed for the season on Mar. 31, 2026.",
@@ -10317,6 +12971,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
       "notes": "A large rink and a small one. The city’s table last showed it closed for the season on Mar. 31, 2026.",
@@ -10349,6 +13021,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
       "notes": "A large rink and a small one. An iced path can lead from the chalet to the rink. The city’s table last showed it closed for the season on Mar. 31, 2026.",
@@ -10381,6 +13071,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
       "notes": "A large rink and a small one. The city’s table last showed it closed for the season on Mar. 31, 2026.",
@@ -10412,6 +13120,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
       "notes": "A large rink and a small one, on avenue Whitley (the table spells it Seignory). The city’s table last showed it closed for the season on Mar. 31, 2026.",
@@ -10443,6 +13169,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
       "notes": "The small rink beside the refrigerated one, on avenue Belmont. The city’s table last showed it closed for the season on Mar. 31, 2026.",
@@ -10475,6 +13219,24 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
       "notes": "The large refrigerated rink, on avenue Belmont. A pilot schedule for 2026-27 sets aside weekend mornings for family hockey (12 and under with an adult), free skating with no sticks or pucks, and family stick-and-puck or ringette practice; only city crews shovel this ice after a snowfall. The city’s table last showed it closed for the season on Mar. 31, 2026.",
@@ -10507,6 +13269,24 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Daily 9 am-10 pm, weather permitting. Crews keep the ice Mon-Thu 3-10 pm and Fri-Sun noon-10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.pointe-claire.ca/bibliotheque-culture-sports-et-loisirs/parcs-et-installations-exterieures/patinoires-exterieures",
       "notes": "An ice ring. The city’s table last showed it closed for the season on Mar. 31, 2026.",
@@ -11037,6 +13817,29 @@
       "boards": "unknown",
       "cost": "free",
       "hours_note": "Mid-December to mid-March. Mon-Thu 10 am-9:30 pm, Fri-Sat 10 am-10 pm, weather permitting; the list omits Sunday.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu"
+            ],
+            "open": "10:00",
+            "close": "21:30"
+          },
+          {
+            "days": [
+              "fri",
+              "sat"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "418 842-2963",
       "url": "https://www.ville.quebec.qc.ca/nous_joindre/311/banque-info/info.aspx?NoFiche=AC-000907",
@@ -15083,6 +17886,24 @@
       "warming_house": true,
       "cost": "unknown",
       "hours_note": "Daily 8 am-11 pm when open.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
       "notes": "With boards and a heated shelter.",
@@ -15115,6 +17936,24 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-11 pm when open.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
       "notes": "On rue Forbes, with a shelter.",
@@ -15147,6 +17986,24 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-11 pm when open.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
       "notes": "On the tennis court at the community centre, rue Yvette-Leblanc, with a shelter.",
@@ -15178,6 +18035,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Daily 10 am-11 pm when open.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
       "notes": "Two sheets and an ice ring on the lake off avenue du Lac, with a shelter. Opens only if the temperature allows.",
@@ -15210,6 +18085,24 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-11 pm when open.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
       "notes": "Avenue Régaudie at rue Marie-Victorin.",
@@ -15243,6 +18136,24 @@
       "warming_house": true,
       "cost": "unknown",
       "hours_note": "Daily 8 am-11 pm when open.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
       "notes": "Beside the school on rang du Berger, with boards and a heated shelter.",
@@ -15275,6 +18186,24 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-11 pm when open.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
       "notes": "On 15e Rue.",
@@ -15308,6 +18237,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-11 pm when open.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.rouyn-noranda.ca/loisirs-et-culture/sports-et-activites/arenas-et-patinoires",
       "notes": "Two sheets and an ice ring on avenue Dallaire, with a toilet block.",
@@ -17018,6 +19965,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 11 am-9 pm, weather permitting; closes 6 pm Dec. 24 and 31, closed Dec. 25 and Jan. 1. Conditions: 450 778-5855.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "11:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.st-hyacinthe.ca/loisirs-et-culture/installations-recreatives/patinoires",
       "notes": "An ice ring and a 250 m (820 ft) ice trail downtown, with music and lit trees. Changing room in a trailer, toilets under the Léon-Ringuet kiosk, an attendant on site.",
@@ -17090,6 +20055,22 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Used by the school Mon-Fri 8 am-5 pm.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "08:00",
+            "close": "17:00",
+            "reason": "booked"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.vsj.ca/installations-sportives/patinoires-exterieures/",
       "notes": "A hockey rink. No attendant.",
@@ -17125,6 +20106,22 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Used by the school Mon-Fri 8 am-5 pm.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "08:00",
+            "close": "17:00",
+            "reason": "booked"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.vsj.ca/installations-sportives/patinoires-exterieures/",
       "notes": "A hockey rink. No attendant.",
@@ -17810,6 +20807,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -17855,6 +20870,29 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Mon-Fri 8:30 am-9:30 pm, weekends and school holidays 9 am-9:30 pm; free skating and hockey at set times.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "08:30",
+            "close": "21:30"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "21:30"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
       "notes": "On rue Galt Ouest. Fixed boards, refrigerated; the city also lists an unboarded ice surface in the park. Skates, sticks and helmets lent free with ID (Mon-Fri 4:30-7:30 pm, Sat-Sun 10 am-7:30 pm).",
@@ -17898,6 +20936,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -17942,6 +20998,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -17981,6 +21055,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18025,6 +21117,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18069,6 +21179,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18113,6 +21241,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18157,6 +21303,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18235,6 +21399,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18279,6 +21461,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18323,6 +21523,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18362,6 +21580,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18406,6 +21642,29 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Mon-Fri 5-9 pm, Sat-Sun and holidays 10 am-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "17:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "volunteer",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18450,6 +21709,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18494,6 +21771,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18538,6 +21833,29 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Mon-Fri 5:30-9 pm, Sat-Sun and holidays 10 am-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "17:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "volunteer",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18582,6 +21900,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18626,6 +21962,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18670,6 +22024,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18714,6 +22086,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18758,6 +22148,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18802,6 +22210,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18841,6 +22267,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18885,6 +22329,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18929,6 +22391,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -18973,6 +22453,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -19017,6 +22515,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -19061,6 +22577,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -19105,6 +22639,29 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Mon-Fri 5-9 pm, Sat-Sun and holidays 10 am-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "17:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "volunteer",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -19149,6 +22706,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -19193,6 +22768,29 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Mon-Fri 4:30-9 pm, Sat-Sun and holidays 10 am-9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:30",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "volunteer",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -19237,6 +22835,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -19281,6 +22897,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 10 am-9 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "819 821-5858",
       "url": "https://www.sherbrooke.ca/fr/culture-sports-et-loisirs/sports-et-installations-sportives/arenas-et-patinoires/patinoires-exterieures",
@@ -19680,6 +23314,23 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Daily 9 am-9 pm in set blocks: free skating, family hockey (13 and under), youth hockey and open hockey; schools have the ice some weekday mornings. No booking needed.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "notes": "A refrigerated rink built to NHL dimensions by the Canadiens’ children’s foundation, in Parc du Cardinal-Roy.",
@@ -19711,6 +23362,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -19741,6 +23415,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -19771,6 +23468,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -19801,6 +23521,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -19831,6 +23574,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -19861,6 +23627,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -19891,6 +23680,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -19921,6 +23733,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -19951,6 +23786,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "notes": "At école Notre-Dame-du-Rosaire.",
@@ -19982,6 +23840,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -20012,6 +23893,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -20042,6 +23946,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -20072,6 +23999,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -20102,6 +24052,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -20132,6 +24105,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -20162,6 +24158,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -20192,6 +24211,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -20222,6 +24264,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -20252,6 +24317,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "sources": [
@@ -20282,6 +24370,29 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Mon-Fri 4-9 pm; Sat, Sun and school days off 1-9 pm. Ice state posted around 11 am on weekdays.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.v3r.net/activites-et-loisirs/installations-sportives-et-recreatives/patinoires-exterieures",
       "notes": "An ice trail (sentier glacé), for skating; no hockey.",
@@ -20950,6 +25061,35 @@
       "boards": "none",
       "cost": "free",
       "hours_note": "Vélogare Mon-Fri noon-9 pm, Sat and school holidays 10 am-9 pm, Sun 10 am-5 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "17:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://victoriaville.ca/lieux-sportifs-et-parcs/patinoires-et-sentiers-glaces",
       "notes": "An ice trail at Place Sainte-Victoire, by the Vélogare.",
@@ -21056,6 +25196,24 @@
       "boards": "unknown",
       "cost": "free",
       "hours_note": "Closed 10 pm-8 am. Can open from mid-December, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
       "notes": "Shared ice that cannot be booked. Warming stations vary by park.",
@@ -21087,6 +25245,24 @@
       "boards": "unknown",
       "cost": "free",
       "hours_note": "Closed 10 pm-8 am. Can open from mid-December, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
       "notes": "Shared ice that cannot be booked. Warming stations vary by park.",
@@ -21118,6 +25294,24 @@
       "boards": "unknown",
       "cost": "free",
       "hours_note": "Closed 10 pm-8 am. Can open from mid-December, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
       "notes": "Shared ice that cannot be booked. Warming stations vary by park.",
@@ -21149,6 +25343,24 @@
       "boards": "unknown",
       "cost": "free",
       "hours_note": "Closed 10 pm-8 am. Can open from mid-December, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
       "notes": "Shared ice that cannot be booked. Warming stations vary by park.",
@@ -21180,6 +25392,24 @@
       "boards": "unknown",
       "cost": "free",
       "hours_note": "Closed 10 pm-8 am. Can open from mid-December, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://westmount.org/fr/loisirs-et-communaute/activites-installations-sportives/patinoires-et-hockey",
       "notes": "Shared ice that cannot be booked. Warming stations vary by park.",

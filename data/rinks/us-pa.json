@@ -16,6 +16,51 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Public skate $8 youth (17 and under) and seniors (62+), $9 adults; skate rental $4. Season passes $70–$80 resident, $100–$110 non-resident. Stick time $12 a player, goalies free.",
+      "prices": [
+        {
+          "label": "Public skate, youth and seniors",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "17 and under, 62+"
+        },
+        {
+          "label": "Public skate, adults",
+          "amount": 9,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 4,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Season pass, resident, from",
+          "amount": 70,
+          "currency": "USD",
+          "unit": "season"
+        },
+        {
+          "label": "Season pass, non-resident, from",
+          "amount": 100,
+          "currency": "USD",
+          "unit": "season"
+        },
+        {
+          "label": "Stick time",
+          "amount": 12,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Stick time, goalies",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session"
+        }
+      ],
       "season": {
         "opens": "11-13",
         "closes": "03-15"
@@ -85,11 +130,80 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Admission $8 age 10 and under, $10 age 11 and older; skate rental $11. Groups of 10+ $16 a head with rental. College students $3 on Thursday College Nights.",
+      "prices": [
+        {
+          "label": "Admission",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "10 and under"
+        },
+        {
+          "label": "Admission",
+          "amount": 10,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "11+"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 11,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Groups of 10 or more, rental included",
+          "amount": 16,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "College students, Thursday",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "session"
+        }
+      ],
       "season": {
         "opens": "11-13",
         "closes": "02-21"
       },
       "hours_note": "Daily, Nov. 13, 2026 – Feb. 21, 2027. Mon–Thu noon–9 pm, Fri noon–11 pm, Sat 11:30 am–11 pm, Sun 11:30 am–9 pm. 90-minute sessions with a 30-minute break between.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "fri"
+            ],
+            "open": "12:00",
+            "close": "23:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "11:30",
+            "close": "23:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "11:30",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "private",
       "phone": "215-983-1291",
       "url": "https://centercityphila.org/explore/dilworth-park-winter/rink/",
@@ -124,6 +238,20 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Skating admission $5, skate rental $12. Entry to the Winterfest site is free.",
+      "prices": [
+        {
+          "label": "Skating admission",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 12,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "11-27",
         "closes": "02-28"
@@ -163,6 +291,32 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Adults $6, seniors and veterans $5, youth $3; skate rental $3. Online tickets add a $0.90 fee.",
+      "prices": [
+        {
+          "label": "Adults",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Seniors and veterans",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Youth",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "11-21",
         "closes": "03-31"

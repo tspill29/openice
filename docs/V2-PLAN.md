@@ -238,6 +238,8 @@ Riskiest first, so a dead end is cheap.
     4  Schema v2       Fields, validator, snapshot bump, API, app rendering,
                        then the backfill: prices on the ~120, hours on the 555
                        the parser is confident about, by hand where it is not.
+                       Done: prices on 109, hours on 450, and the 555 figure
+                       was the flag's claim, not the prose's — see below.
     5  Social          Check-ins, reviews, replies, share pages, corrections.
                        D1 migrations and the moderation surface.
     6  Submit          Screenshots, the product page, DEVICE-TEST, review
@@ -354,6 +356,66 @@ quotes about a third too high rather than too low.
 The estimator, the pack store, the map control and the Downloads screen all
 typecheck and the suite is green at 171 tests. Whether a downloaded area draws
 with the radio off is a device question: `docs/OFFLINE-TEST.md` is that pass.
+
+### What phase 4 actually cost, now that it is built
+
+Three of the five parts were already done. The schema had `prices` and `hours`
+shaped from the start of the phase; `scripts/validate.mjs` already had the rules
+JSON Schema cannot express; and the API needs no change at all, because D1
+stores the whole record in a `doc` column and the Worker serves the snapshot as
+bytes out of R2. The snapshot needed no format bump either — `scripts/snapshot.mjs`
+builds its column list off the data, so a new field packs itself. What was left
+was the backfill and the app.
+
+#### The parser proposed; a person decided
+
+`scripts/structure.mjs` reads the prose and writes `data/_structure-review.json`.
+Nothing in that file was promoted. Reading all 103 distinct cost notes and all
+189 confident hours notes turned up proposals that were wrong rather than rough:
+labels like "run", "or" and "but the Metropark gate takes"; "$2 single, $5
+family" split into a $2 rental and a $5 admission. So the reviewed answer lives
+in `scripts/decisions/`, written by hand against that review, and
+`scripts/promote.mjs` puts it on every rink whose note is byte-identical. One
+parks department page is the source for a dozen rinks, which is why 90 price
+decisions reach 109 rinks and 151 hours decisions reach 450.
+
+Matching on the note rather than on a list of ids is the point: edit the prose
+and the decision lapses instead of being carried forward against text nobody
+has re-read.
+
+#### The confidence flag was not sound
+
+The plan said "a bit over half the dataset can say 'closes at 10' without being
+asked to lie", on the strength of the parser's `hours_confident`. Measured
+against the prose, that flag fails in four ways, across roughly a hundred rinks:
+it loses the day scoping, it reads a lights notice as hours, it reads the
+building's hours as the ice's, and it inverts a closure into an opening. The
+worst were not wrong but incomplete — Minnetonka would have told a skater the
+rink was shut on Saturday and Sunday. 38 notes were declined for that reason.
+
+Where the prose described something real but not a timetable, the schema's own
+vocabulary took it: Saskatoon's and Charlottetown's skating-only windows are
+`closures` with `public_skate_only`, a school's weekday use is `closures` with
+`booked`, and a lights notice is `lights_until`.
+
+One validator rule loosened, with its reason in the file. "DCR lists skate
+rental at $5. It gives no admission price" is a rink whose cost really is
+unknown and whose rental really is five dollars; there are 16 of them, so the
+cost-enum rule now triggers on a charge to *skate*, not on any price at all.
+
+#### What landed
+
+Prices on 109 rinks, hours on 450, 1,901 rinks still valid, nothing left
+undecided among the groups that were reviewed. Pooling the two new fields in the
+snapshot took 42 KB back off the bundle (1,009 KB to 967 KB), because 450 rinks
+share 151 distinct hours objects. The app renders both beside the prose, which
+stays authoritative and is printed first — the rows are a reading of it, and a
+reading can be wrong. Nothing computes "open now": `conditions_permitting` is on
+the honest majority of these rinks, and a timetable for outdoor ice is the
+operator's intent, not a promise. Suite at 202 tests.
+
+Left for a later pass: the 449 rinks whose hours notes the parser is not
+confident about. The worklist prints every run of `scripts/promote.mjs`.
 
 ## What would make us turn back
 

@@ -16,11 +16,35 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Free skating, free skate rentals and free learn-to-skate classes.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "11-27",
         "closes": "01-03"
       },
       "hours_note": "Tuesdays through Sundays, 11 am – 8 pm. The 2026–27 run is November 27 to January 3.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "11:00",
+            "close": "20:00"
+          }
+        ]
+      },
       "maintainer": "private",
       "url": "https://www.winterfesthartford.com/",
       "notes": "A seasonal rink in Bushnell Park produced by the iQuilt Partnership, a nonprofit. Free street parking on Elm Street (Trinity Street to Pulaski Circle) and Jewell Street while it runs.",
@@ -158,6 +182,32 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Public skating $6 residents, $8 non-residents; skate rental $5, sharpening $5. Season passes from $55 (individual, resident). Rink rental from $310 an hour.",
+      "prices": [
+        {
+          "label": "Public skating, residents",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Public skating, non-residents",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Season pass, resident, from",
+          "amount": 55,
+          "currency": "USD",
+          "unit": "season"
+        }
+      ],
       "pickup": true,
       "hours_note": "Opened for the 2026–27 season on November 2. Public skating Monday–Friday 10 am–noon and Sunday 2:15–4:15 pm. Closed for public activities on November 11.",
       "maintainer": "city",

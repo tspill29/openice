@@ -106,8 +106,17 @@ for (const file of files) {
         problems.push(`${at}: prices[${i}].label starts with a currency symbol — the amount is its own field`);
       }
     }
-    if (rink.prices?.length && rink.cost === 'unknown') {
-      problems.push(`${at}: prices are listed, so cost is not 'unknown'`);
+    /*
+     * A price for skating settles the cost enum. A price for RENTAL does not:
+     * "DCR lists skate rental at $5. It gives no admission price" is a rink
+     * whose cost really is unknown and whose rental really is five dollars,
+     * and the backfill in scripts/decisions/prices.mjs has 16 of them.
+     */
+    const chargesToSkate = (rink.prices ?? []).some(
+      (price) => price.amount > 0 && !['rental', 'membership'].includes(price.unit ?? 'session'),
+    );
+    if (chargesToSkate && rink.cost === 'unknown') {
+      problems.push(`${at}: a price charges to skate, so cost is not 'unknown'`);
     }
 
     if (rink.hours) {

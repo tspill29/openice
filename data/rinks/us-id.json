@@ -16,6 +16,28 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "90-minute sessions: ages 3–12 $14, 13 and up $18, skate rental included; $2 off with your own skates. Walkers $6. Spectators free.",
+      "prices": [
+        {
+          "label": "90-minute session, rental included",
+          "amount": 14,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "3-12"
+        },
+        {
+          "label": "90-minute session, rental included",
+          "amount": 18,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "13+"
+        },
+        {
+          "label": "Skate walker",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "November 6, 2026 – January 18, 2027. Seven sessions a day starting 10, 11:45, 1:30, 3:15, 5, 6:45 and 8:30; sometimes closed for private events.",
       "maintainer": "private",
       "phone": "208-277-8069",

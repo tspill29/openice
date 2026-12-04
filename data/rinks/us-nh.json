@@ -210,8 +210,34 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "The city lists admission as free, or donate to Lebanon Recreation (603-448-5121). Loaner skates are free.",
+      "prices": [
+        {
+          "label": "Loaner skates",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "pickup": true,
       "hours_note": "When open, every day 8 am–10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "603-448-5121",
       "url": "https://lebanonnh.gov/IceRinks",
@@ -253,7 +279,33 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "The city lists admission as free, or donate to Lebanon Recreation (603-448-5121). Loaner skates are free.",
+      "prices": [
+        {
+          "label": "Loaner skates",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "When open, every day 8 am–10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "603-448-5121",
       "url": "https://lebanonnh.gov/IceRinks",
@@ -371,6 +423,23 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "11 am–10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "11:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "phone": "603-589-3370",
       "url": "https://www.nashuanh.gov/1464/Ice-Skating-Rink--Seasonal",
@@ -410,6 +479,23 @@
       "cost": "unknown",
       "pickup": false,
       "hours_note": "General skate 10 am–8 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "20:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "phone": "603-589-3370",
       "url": "https://www.nashuanh.gov/1464/Ice-Skating-Rink--Seasonal",
@@ -449,6 +535,41 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Public skating $16 for nonmembers 5 and up, $8 for members and active-duty military, under 5 free. Pick-up pond hockey $16 (16 and up, 20 players, 5-on-5). Skate rental $6. Tickets for the week go on sale Sundays at 5 pm.",
+      "prices": [
+        {
+          "label": "Public skating, non-members",
+          "amount": 16,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "5+"
+        },
+        {
+          "label": "Public skating, members and military",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Public skating",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "under 5"
+        },
+        {
+          "label": "Pick-up pond hockey",
+          "amount": 16,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "16+"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "pickup": true,
       "hours_note": "Public sessions run 1.5–2 hours on the weekly schedule. Target opening Nov. 27, 2026, weather permitting.",
       "maintainer": "private",

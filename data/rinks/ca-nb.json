@@ -92,6 +92,14 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skates and helmets are lent free.",
+      "prices": [
+        {
+          "label": "Loaner skates and helmets",
+          "amount": 0,
+          "currency": "CAD",
+          "unit": "rental"
+        }
+      ],
       "pickup": false,
       "stick_and_puck": false,
       "season": {
@@ -202,6 +210,37 @@
       "warming_house": true,
       "cost": "unknown",
       "hours_note": "2025-26 hours: daily 1–5 p.m. and 6–9 p.m., weather and ice permitting. Closed Dec. 24–26, Dec. 31 and Jan. 1.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "17:00"
+          },
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "18:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "506-737-6768",
       "url": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures",
@@ -246,6 +285,37 @@
       "warming_house": true,
       "cost": "unknown",
       "hours_note": "2025-26 hours: daily 1–5 p.m. and 6–9 p.m., weather and ice permitting. Closed Dec. 24–26, Dec. 31 and Jan. 1.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "17:00"
+          },
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "18:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "506-737-6768",
       "url": "https://edmundston.ca/news/ouverture-des-patinoires-exterieures",
@@ -473,6 +543,14 @@
       "skate_rental": true,
       "cost": "unknown",
       "cost_note": "Skate rentals are free. No admission price is given.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 0,
+          "currency": "CAD",
+          "unit": "rental"
+        }
+      ],
       "pickup": false,
       "stick_and_puck": false,
       "hours_note": "Skate rentals Thu–Fri 4:30–9:30 p.m., Sat–Sun 9:30 a.m.–9:30 p.m. Shelter and washrooms open until 9 p.m. Listed as closed on 2026-11-25.",

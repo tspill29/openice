@@ -191,8 +191,10 @@ export function rehydrate(raw: Snapshot): Rink[] {
     stick_and_puck: where('stick_and_puck'),
     cost: where('cost'),
     cost_note: where('cost_note'),
+    prices: where('prices'),
     season: where('season'),
     hours_note: where('hours_note'),
+    hours: where('hours'),
     maintainer: where('maintainer'),
     phone: where('phone'),
     url: where('url'),
@@ -249,8 +251,10 @@ export function rehydrate(raw: Snapshot): Rink[] {
       stick_and_puck: cell[at.stick_and_puck],
       cost: cell[at.cost],
       cost_note: cell[at.cost_note],
+      prices: cell[at.prices],
       season: cell[at.season],
       hours_note: cell[at.hours_note],
+      hours: cell[at.hours],
       maintainer: cell[at.maintainer],
       phone: cell[at.phone],
       url: cell[at.url],
@@ -282,9 +286,9 @@ export function rehydrate(raw: Snapshot): Rink[] {
 const FIELDS = [
   'id', 'name', 'kind', 'lat', 'lon', 'address', 'city', 'region', 'country', 'timezone',
   'elevation_ft', 'sheets', 'size_ft', 'boards', 'nets', 'lights', 'warming_house', 'restrooms',
-  'skate_rental', 'pickup', 'stick_and_puck', 'cost', 'cost_note', 'season', 'hours_note',
-  'maintainer', 'phone', 'url', 'notes', 'photos', 'provenance', 'contributed_at', 'sources',
-  'status', 'verified_at',
+  'skate_rental', 'pickup', 'stick_and_puck', 'cost', 'cost_note', 'prices', 'season',
+  'hours_note', 'hours', 'maintainer', 'phone', 'url', 'notes', 'photos', 'provenance',
+  'contributed_at', 'sources', 'status', 'verified_at',
 ] as const;
 
 const FIELD_SET: ReadonlySet<string> = new Set(FIELDS);

@@ -15,6 +15,14 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skating is free. Skate rental $5 with photo ID; lockers 25¢.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "12-04"
       },
@@ -54,6 +62,34 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Adults $8, ages 6–12 and military $5, 5 and under free, individual season pass $49. Prices are unchanged from last season.",
+      "prices": [
+        {
+          "label": "Adults",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Youth and military",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "6-12"
+        },
+        {
+          "label": "Admission",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "5 and under"
+        },
+        {
+          "label": "Season pass, individual",
+          "amount": 49,
+          "currency": "USD",
+          "unit": "season"
+        }
+      ],
       "season": {
         "opens": "11-20",
         "closes": "03-01"
@@ -95,6 +131,20 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skating is free. Skate rental $2 for children, $3 for adults.",
+      "prices": [
+        {
+          "label": "Skate rental, children",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, adults",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "12-05"
       },
@@ -141,6 +191,54 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Adults (20–64) $15; ages 7–19, 65+ and military $12; 6 and under free. Skate rental $10, skate assister $5, gear $5. Public-session season pass $50 (ages 7+), not sold Dec. 25–Jan. 4.",
+      "prices": [
+        {
+          "label": "Adults",
+          "amount": 15,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "20-64"
+        },
+        {
+          "label": "Youth, seniors and military",
+          "amount": 12,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "7-19, 65+"
+        },
+        {
+          "label": "Admission",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "6 and under"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 10,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate assister",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Gear rental",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Season pass, public sessions",
+          "amount": 50,
+          "currency": "USD",
+          "unit": "season",
+          "ages": "7+"
+        }
+      ],
       "season": {
         "opens": "11-27"
       },
@@ -187,10 +285,41 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Free if you bring your own skates; advance online booking is required for everyone. Skate rental $18.72–$60.32 depending on the date. Helmets free.",
+      "prices": [
+        {
+          "label": "Skate rental, from",
+          "amount": 18.72,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Helmet",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "10-28"
       },
       "hours_note": "Daily 8 am–10 pm; 8 am–midnight Nov. 19–Jan. 3.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "private",
       "phone": "917-438-5166",
       "url": "https://www.nycgovparks.org/facilities/iceskating/3",
@@ -240,11 +369,57 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Admission $15 for all ages; skate rental $7.",
+      "prices": [
+        {
+          "label": "Admission, all ages",
+          "amount": 15,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 7,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "11-07",
         "closes": "03-28"
       },
       "hours_note": "Fri 4–10 pm; Sat noon–4 and 6–10 pm; Sun noon–6 pm; also open on public-school holidays. Closed Dec. 24 and 25.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "16:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "18:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "18:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "phone": "718-720-1010",
       "url": "https://www.nycgovparks.org/facilities/iceskating/6",
@@ -368,6 +543,20 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Timed tickets: General Skate from $22, VIP Skate from $131. Every guest on the rink level needs a ticket, including non-skating chaperones. Skate rental on site; lockers are free.",
+      "prices": [
+        {
+          "label": "General Skate, from",
+          "amount": 22,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "VIP Skate, from",
+          "amount": 131,
+          "currency": "USD",
+          "unit": "session"
+        }
+      ],
       "season": {
         "opens": "10-10"
       },
@@ -416,6 +605,39 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "NYC Parks lists adults at $16 off-peak, $28 peak and $40 prime; seniors and ages 4–12 $11; skate rental $12; lockers $8. Season passes for 2026–27 are on sale.",
+      "prices": [
+        {
+          "label": "Adults, off-peak",
+          "amount": 16,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Adults, peak",
+          "amount": 28,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Adults, prime",
+          "amount": 40,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Seniors and children",
+          "amount": 11,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "4-12"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 12,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "10-28",
         "closes": "03-16"
@@ -476,6 +698,50 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Adults $5, youth $2, family $14 (2 adults, 4 youth), college students with ID $3, skate rental $3, season pass $60, value pass $20.",
+      "prices": [
+        {
+          "label": "Adults",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Youth",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Family, 2 adults and 4 youth",
+          "amount": 14,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "College students with ID",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Season pass",
+          "amount": 60,
+          "currency": "USD",
+          "unit": "season"
+        },
+        {
+          "label": "Value pass",
+          "amount": 20,
+          "currency": "USD",
+          "unit": "unknown"
+        }
+      ],
       "season": {
         "opens": "11-27"
       },
@@ -520,6 +786,34 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Adults $5, 12 and under $3, 55 and over $3, skate rental $5.",
+      "prices": [
+        {
+          "label": "Adults",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Admission",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "12 and under"
+        },
+        {
+          "label": "Admission",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "55+"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "maintainer": "city",
       "phone": "315-423-0129",
       "url": "https://www.syr.gov/Venues/Parks-Recreation-Community-Centers/Clinton-Square-Ice-Rink",

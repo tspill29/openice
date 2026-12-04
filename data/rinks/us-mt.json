@@ -47,6 +47,30 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon–Fri noon–10 pm, Sat–Sun 10 am–10 pm. Closed when the ice is soft.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "12:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "406-582-2300",
       "url": "https://www.bozemanmt.gov/departments/parks-and-recreation/parks/ice-rinks",
@@ -80,6 +104,30 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon–Fri noon–10 pm, Sat–Sun 10 am–10 pm. Closed when the ice is soft.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "12:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "406-582-2300",
       "url": "https://www.bozemanmt.gov/departments/parks-and-recreation/parks/ice-rinks",
@@ -114,6 +162,30 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Mon–Fri noon–10 pm, Sat–Sun 10 am–10 pm. Closed when the ice is soft.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "12:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "406-582-2300",
       "url": "https://www.bozemanmt.gov/departments/parks-and-recreation/parks/ice-rinks",
@@ -277,6 +349,29 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Daily admission, skate rental included: ages 0–3 free, 4–17 $2.00, 18+ $2.50.",
+      "prices": [
+        {
+          "label": "Daily admission, rental included",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "day",
+          "ages": "0-3"
+        },
+        {
+          "label": "Daily admission, rental included",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "day",
+          "ages": "4-17"
+        },
+        {
+          "label": "Daily admission, rental included",
+          "amount": 2.5,
+          "currency": "USD",
+          "unit": "day",
+          "ages": "18+"
+        }
+      ],
       "season": {
         "opens": "12-15",
         "closes": "02-28"

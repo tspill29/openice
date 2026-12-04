@@ -16,6 +16,49 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "General admission (4 and up), Nov. 20–Dec. 20 and Jan. 2–18: Mon–Tue $11, Wed–Thu $15, Fri–Sun $18. Winter break (Dec. 21–Jan. 1): $18 every day. Toddler with skates (3 and under) $6. Season pass $119. Admission includes 75 minutes of skating and skate rental.",
+      "prices": [
+        {
+          "label": "General admission, Mon and Tue",
+          "amount": 11,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "4+"
+        },
+        {
+          "label": "General admission, Wed and Thu",
+          "amount": 15,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "4+"
+        },
+        {
+          "label": "General admission, Fri to Sun",
+          "amount": 18,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "4+"
+        },
+        {
+          "label": "General admission, winter break",
+          "amount": 18,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "4+"
+        },
+        {
+          "label": "Toddler with skates",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "3 and under"
+        },
+        {
+          "label": "Season pass",
+          "amount": 119,
+          "currency": "USD",
+          "unit": "season"
+        }
+      ],
       "hours_note": "A seasonal pop-up: Nov. 20, 2026 to Jan. 18, 2027; closed Thanksgiving (Nov. 26). Skate times are on the Oly on Ice ticketing site. The first hour on Sundays and Mondays is a sensory-friendly skate (low lights, no music).",
       "maintainer": "private",
       "url": "https://www.experienceolympia.com/events/annual-events/oly-on-ice/",
@@ -84,6 +127,71 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Admission: adult (13+) $10.95, youth (3–12) $7.95, 2 and under free; skate rental $7.95; helmets free on request. Winter Value Pass (admission, rental, SkyRide, Looff Carrousel) adult $33.95, youth $27.95. Unlimited Ice Pass adult $39.95, youth $28.95, unlimited rental add-on $19.95. Prices exclude sales and admission tax. 10% off for seniors 65+ and military; 15% off groups of 10+.",
+      "prices": [
+        {
+          "label": "Adults",
+          "amount": 10.95,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "13+"
+        },
+        {
+          "label": "Youth",
+          "amount": 7.95,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "3-12"
+        },
+        {
+          "label": "Admission",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "2 and under"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 7.95,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Helmet",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Winter Value Pass, adult",
+          "amount": 33.95,
+          "currency": "USD",
+          "unit": "unknown"
+        },
+        {
+          "label": "Winter Value Pass, youth",
+          "amount": 27.95,
+          "currency": "USD",
+          "unit": "unknown"
+        },
+        {
+          "label": "Unlimited Ice Pass, adult",
+          "amount": 39.95,
+          "currency": "USD",
+          "unit": "season"
+        },
+        {
+          "label": "Unlimited Ice Pass, youth",
+          "amount": 28.95,
+          "currency": "USD",
+          "unit": "season"
+        },
+        {
+          "label": "Unlimited rental add-on",
+          "amount": 19.95,
+          "currency": "USD",
+          "unit": "season"
+        }
+      ],
       "pickup": false,
       "hours_note": "Ice season opening day scheduled for Sat., Nov. 21. Hours are on the Riverfront Visitor Information page. Regular ice scrapes several times a day (e.g. Sun–Thu 12:30–1, 2–2:30, 3:30–4, 5–5:30, 6:30–7 pm, Nov. 22–Dec. 20).",
       "maintainer": "city",

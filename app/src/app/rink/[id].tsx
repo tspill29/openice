@@ -19,11 +19,15 @@ import {
   COST_LABEL,
   CROWD_LABEL,
   elevation,
+  hoursCaveat,
+  hoursLines,
   ICE_LABEL,
   KIND_BLURB,
   KIND_LABEL,
   MAINTAINER_LABEL,
   playable,
+  priceCurrency,
+  priceRow,
   seasonRange,
   STATUS_LABEL,
   timeAgo,
@@ -116,6 +120,11 @@ export default function RinkScreen() {
   const latestIsFresh = latest ? Date.now() - parseStamp(latest.created_at) < 24 * 3600 * 1000 : false;
   const season = seasonRange(rink);
   const elev = elevation(rink.elevation_ft);
+  // `unposted` on its own is a source saying it publishes no hours, so there
+  // are no rows to draw and only the caveat has anything to say.
+  const hourRows = rink.hours ? hoursLines(rink.hours) : [];
+  const hours = hourRows.length ? hourRows : null;
+  const caveat = rink.hours ? hoursCaveat(rink.hours) : null;
 
   return (
     <ScreenScroll>
@@ -294,11 +303,43 @@ export default function RinkScreen() {
           <Fact label="Restrooms" value={yesNoUnknown(rink.restrooms)} />
         </Card>
 
+        {rink.prices?.length ? (
+          <Card style={styles.card}>
+            <Label>What it costs</Label>
+            {rink.prices.map((price, i) => {
+              const row = priceRow(price);
+              // The label and the age band do not make a key on their own: a
+              // rink can post the same tier at two units.
+              return <Fact key={`${row.label}-${row.amount}-${i}`} label={row.label} value={row.amount} />;
+            })}
+            <Small style={styles.priceFoot}>
+              {priceCurrency(rink.prices) === 'CAD' ? 'Canadian dollars' : 'US dollars'}. Rinks change
+              their rates; the official page is the last word.
+            </Small>
+          </Card>
+        ) : null}
+
+        {rink.hours_note || rink.hours ? (
+          <Card style={styles.card}>
+            <Label>Hours</Label>
+            {/* The prose first, because it is what the source actually wrote.
+                The rows below are a reading of it, and a reading can be wrong. */}
+            {rink.hours_note ? <Body>{rink.hours_note}</Body> : null}
+            {hours ? (
+              <View style={styles.hoursRows}>
+                {hours.map((line, i) => (
+                  <Fact key={`${line.days}-${line.when}-${i}`} label={line.days} value={line.when} />
+                ))}
+              </View>
+            ) : null}
+            {caveat ? <Small style={styles.priceFoot}>{caveat}</Small> : null}
+          </Card>
+        ) : null}
+
         {rink.notes ? (
           <Card style={styles.card}>
             <Label>Notes</Label>
             <Body>{rink.notes}</Body>
-            {rink.hours_note ? <Body>{rink.hours_note}</Body> : null}
           </Card>
         ) : null}
 
@@ -583,6 +624,16 @@ const styles = StyleSheet.create({
   actions: {
     flexDirection: 'row',
     gap: space.sm,
+  },
+  // A footnote under a list, not beside it: the rate list and the hours both
+  // end with a line about how far to trust them.
+  priceFoot: {
+    color: colors.textMuted,
+    marginTop: space.xs,
+  },
+  // The rows are a reading of the prose above them, so they sit apart from it.
+  hoursRows: {
+    marginTop: space.xs,
   },
   fact: {
     flexDirection: 'row',

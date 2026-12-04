@@ -477,6 +477,32 @@
       "boards": "none",
       "cost": "fee",
       "cost_note": "Day pass CA$5; 6-day punch pass CA$20; season pass CA$55, or CA$75 with club membership (2026/27).",
+      "prices": [
+        {
+          "label": "Day pass",
+          "amount": 5,
+          "currency": "CAD",
+          "unit": "day"
+        },
+        {
+          "label": "6-day punch pass",
+          "amount": 20,
+          "currency": "CAD",
+          "unit": "punch_card"
+        },
+        {
+          "label": "Season pass",
+          "amount": 55,
+          "currency": "CAD",
+          "unit": "season"
+        },
+        {
+          "label": "Season pass with club membership",
+          "amount": 75,
+          "currency": "CAD",
+          "unit": "season"
+        }
+      ],
       "hours_note": "Ice dependent; the club posts conditions on Facebook and Instagram. No 2026-27 opening date found.",
       "maintainer": "volunteer",
       "url": "https://www.tobycreeknordic.ca/lake-windermere-whiteway-and-lillian-lake-whiteway",
@@ -524,6 +550,30 @@
       "pickup": false,
       "stick_and_puck": false,
       "hours_note": "Opens Nov 27, 2026 at 10 am, weather permitting. Sun–Thu 10 am–9 pm, Fri–Sat 10 am–10 pm. Season is typically December through March.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "fri",
+              "sat"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.kamloops.ca/recreation-culture/parks-sports-fields/riverside-park-outdoor-skating-facility",
       "notes": "A refrigerated skating loop with a curbless edge rather than a rink. Leisure skating only: no sticks, pucks or rings. Unsupervised. Holds ice below about 8°C (46°F). Year-round washroom and change room building in the park.",
@@ -1203,6 +1253,38 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "CA$2 per person or CA$5 per family a visit. Membership CA$25 per person, CA$60 per family. Skate rental CA$5 for two hours.",
+      "prices": [
+        {
+          "label": "Admission",
+          "amount": 2,
+          "currency": "CAD",
+          "unit": "session"
+        },
+        {
+          "label": "Admission, family",
+          "amount": 5,
+          "currency": "CAD",
+          "unit": "session"
+        },
+        {
+          "label": "Membership",
+          "amount": 25,
+          "currency": "CAD",
+          "unit": "membership"
+        },
+        {
+          "label": "Membership, family",
+          "amount": 60,
+          "currency": "CAD",
+          "unit": "membership"
+        },
+        {
+          "label": "Skate rental, two hours",
+          "amount": 5,
+          "currency": "CAD",
+          "unit": "rental"
+        }
+      ],
       "pickup": false,
       "stick_and_puck": false,
       "hours_note": "Open or closed for weather is posted on the oval’s home page. Rentals noon–4 pm weekends, volunteers permitting.",
@@ -1833,6 +1915,14 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Free with your own skates; rentals CA$5 including helmet (2024-25 prices, the latest found).",
+      "prices": [
+        {
+          "label": "Skate rental, helmet included",
+          "amount": 5,
+          "currency": "CAD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Reopening planned for December 2026; dates not posted on 2026-11-25. In 2025-26 it ran daily 9 am–9 pm from Nov 28 to Feb 28, weather permitting.",
       "maintainer": "district",
       "phone": "604-646-3554",
@@ -1931,6 +2021,54 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Ages 3 and under free, 4–12 CA$3.75, 13–18 CA$5.25, 19+ CA$6.25, family CA$13.75. Skate rental CA$7.25; helmets and skate aids free.",
+      "prices": [
+        {
+          "label": "Admission",
+          "amount": 0,
+          "currency": "CAD",
+          "unit": "session",
+          "ages": "3 and under"
+        },
+        {
+          "label": "Admission",
+          "amount": 3.75,
+          "currency": "CAD",
+          "unit": "session",
+          "ages": "4-12"
+        },
+        {
+          "label": "Admission",
+          "amount": 5.25,
+          "currency": "CAD",
+          "unit": "session",
+          "ages": "13-18"
+        },
+        {
+          "label": "Admission",
+          "amount": 6.25,
+          "currency": "CAD",
+          "unit": "session",
+          "ages": "19+"
+        },
+        {
+          "label": "Admission, family",
+          "amount": 13.75,
+          "currency": "CAD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 7.25,
+          "currency": "CAD",
+          "unit": "rental"
+        },
+        {
+          "label": "Helmet or skate aid",
+          "amount": 0,
+          "currency": "CAD",
+          "unit": "rental"
+        }
+      ],
       "pickup": false,
       "stick_and_puck": true,
       "hours_note": "Opens Nov 26, 2026, typically to mid-March. 11 am–1:30 pm, 2:30–5 pm and 6–8:30 pm; holiday hours differ. Closed Dec 2 from 5:45 pm.",

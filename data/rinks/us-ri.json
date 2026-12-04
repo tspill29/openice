@@ -16,7 +16,83 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Admission (3 hours from purchase): adults $9, children 12 and under $6, seniors 65+ $6. Walk-up specials: military $7 adult daily; $7 college night Wed. 6-10 pm; $7 adult weekday lunch (12-2 pm) and after work (4-6 pm), not on school vacations or holidays. Skate rental $8.41, locker $3.27, helmet $2 (plus tax). Season passes: adult $90, child or senior $50, family 4-pack $250.",
+      "prices": [
+        {
+          "label": "Admission, three hours, adults",
+          "amount": 9,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Admission, three hours, children",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "12 and under"
+        },
+        {
+          "label": "Admission, three hours, seniors",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "65+"
+        },
+        {
+          "label": "Walk-up special, military or college night",
+          "amount": 7,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 8.41,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Helmet",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Season pass, adult",
+          "amount": 90,
+          "currency": "USD",
+          "unit": "season"
+        },
+        {
+          "label": "Season pass, child or senior",
+          "amount": 50,
+          "currency": "USD",
+          "unit": "season"
+        },
+        {
+          "label": "Season pass, family of four",
+          "amount": 250,
+          "currency": "USD",
+          "unit": "season"
+        }
+      ],
       "hours_note": "Winter 2026-2027 season late November to early March, weather permitting. Public skating daily 10 am-10 pm, with special hours for holidays and events. Ice bumper cars on weekends. Weather closures are posted on the rink site and its social accounts.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "401-680-7390",
       "url": "https://theprovidencerink.com/",

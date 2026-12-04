@@ -1,7 +1,21 @@
 // Display strings. Every "unknown" here reads as unknown, never as a no — the
 // dataset omits a flag when nobody has confirmed it, and the UI must not quietly
 // turn that into a claim.
-import type { Boards, Cost, Crowd, Ice, Maintainer, Rink, RinkKind, RinkStatus } from '@/data/types';
+import type {
+  Boards,
+  Closure,
+  Cost,
+  Crowd,
+  Hours,
+  Ice,
+  Maintainer,
+  Price,
+  PriceUnit,
+  Rink,
+  RinkKind,
+  RinkStatus,
+  Weekday,
+} from '@/data/types';
 
 export const KIND_LABEL: Record<RinkKind, string> = {
   refrigerated: 'Refrigerated',
@@ -136,4 +150,122 @@ export function amenityLine(rink: Rink): string {
 /** True when this rink is somewhere you can bring a stick, as far as we know. */
 export function playable(rink: Rink): boolean {
   return rink.pickup === true || rink.stick_and_puck === true;
+}
+
+// ---------------------------------------------------------------- prices
+
+/**
+ * A price list's currency, named once rather than on every row.
+ *
+ * Every row on a rink carries the same currency, and $6.25 CAD on each of
+ * eight lines is noise. The app says it once above the list and then prints
+ * bare amounts, which is how the rink's own page writes it.
+ */
+export function priceCurrency(prices: Price[]): 'USD' | 'CAD' {
+  return prices[0]?.currency ?? 'USD';
+}
+
+/** "$5.25", "$6", "Free". Whole dollars lose the cents, as a sign does. */
+export function money(amount: number): string {
+  if (amount === 0) return 'Free';
+  const whole = Number.isInteger(amount);
+  return `$${amount.toFixed(whole ? 0 : 2)}`;
+}
+
+const PER: Partial<Record<PriceUnit, string>> = {
+  hour: ' / hour',
+  day: ' / day',
+  season: ' / season',
+};
+
+/**
+ * One row of the price list, as label and amount.
+ *
+ * `ages` is a qualifier on the label, not a column: "Admission" repeated four
+ * times down the left with 4-12, 13-18, 19+ beside it reads as a tier list,
+ * which is what it is. A per-hour or per-day rate says so beside the number,
+ * because the same $20 means very different things.
+ */
+export function priceRow(price: Price): { label: string; amount: string } {
+  return {
+    label: price.ages ? `${price.label} (${price.ages})` : price.label,
+    amount: money(price.amount) + (PER[price.unit ?? 'session'] ?? ''),
+  };
+}
+
+// ---------------------------------------------------------------- hours
+
+const DAY_LABEL: Record<Weekday, string> = {
+  mon: 'Mon',
+  tue: 'Tue',
+  wed: 'Wed',
+  thu: 'Thu',
+  fri: 'Fri',
+  sat: 'Sat',
+  sun: 'Sun',
+};
+const WEEK: readonly Weekday[] = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];
+
+/** "Daily", "Mon–Fri", "Sat & Sun", "Mon, Wed & Fri". */
+export function dayList(days: Weekday[]): string {
+  if (days.length === 7) return 'Daily';
+  const order = days.map((day) => WEEK.indexOf(day)).sort((a, b) => a - b);
+  const names = order.map((i) => DAY_LABEL[WEEK[i]]);
+  // A run of three or more is a range; two is an ampersand, because "Sat–Sun"
+  // reads as a span of time and these are two separate days.
+  const run = order.every((n, i) => i === 0 || n === order[i - 1] + 1);
+  if (run && days.length > 2) return `${names[0]}–${names[names.length - 1]}`;
+  if (names.length === 1) return names[0];
+  return `${names.slice(0, -1).join(', ')} & ${names[names.length - 1]}`;
+}
+
+/** "4 pm", "4:30 pm", "midnight", "noon". */
+export function clock(hhmm: string): string {
+  const [h, m] = hhmm.split(':').map(Number);
+  if (m === 0 && h === 0) return 'midnight';
+  if (m === 0 && h === 12) return 'noon';
+  const hour = h % 12 === 0 ? 12 : h % 12;
+  const suffix = h < 12 ? 'am' : 'pm';
+  return m === 0 ? `${hour} ${suffix}` : `${hour}:${String(m).padStart(2, '0')} ${suffix}`;
+}
+
+const CLOSURE_REASON: Record<NonNullable<Closure['reason']>, string> = {
+  maintenance: 'resurfacing',
+  booked: 'booked',
+  lessons: 'lessons',
+  public_skate_only: 'public skating only',
+  other: 'closed',
+};
+
+/**
+ * The posted hours as lines to print, each a day spread and a time.
+ *
+ * Deliberately not a verdict. The windows say when the gate is unlocked, and
+ * outdoor ice is a separate question from the timetable, so nothing here
+ * computes "open now" — see `Hours` in ../data/types.ts. A window that closes
+ * before it opens runs past midnight and is written that way.
+ */
+export function hoursLines(hours: Hours): { days: string; when: string }[] {
+  const lines: { days: string; when: string }[] = [];
+  for (const w of hours.regular ?? []) {
+    lines.push({ days: dayList(w.days), when: `${clock(w.open)} – ${clock(w.close)}` });
+  }
+  for (const c of hours.closures ?? []) {
+    const what = c.reason ? CLOSURE_REASON[c.reason] : 'closed';
+    lines.push({ days: dayList(c.days), when: `${clock(c.open)} – ${clock(c.close)} ${what}` });
+  }
+  if (hours.lights_until) lines.push({ days: 'Lights', when: `until ${clock(hours.lights_until)}` });
+  return lines;
+}
+
+/**
+ * The caveat that belongs under the hours, if any.
+ *
+ * `conditions_permitting` is the whole reason the app never says "open now":
+ * the hours are the operator's intent, and the weather has the last word.
+ */
+export function hoursCaveat(hours: Hours): string | null {
+  if (hours.unposted) return 'Nothing is posted — these are the only hours anyone publishes.';
+  if (hours.conditions_permitting) return 'Weather permitting. The hours are the plan, not a promise of ice.';
+  return null;
 }

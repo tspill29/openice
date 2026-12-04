@@ -16,6 +16,9 @@
       "nets": true,
       "cost": "unknown",
       "hours_note": "Daily 9 am–10 pm when it opened in December 2024; the city’s page gives no hours now.",
+      "hours": {
+        "unposted": true
+      },
       "maintainer": "city",
       "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
       "notes": "On the track infield, with boards, netting and hockey nets. Unsupervised; no body contact.",
@@ -362,6 +365,27 @@
       "restrooms": true,
       "cost": "fee",
       "cost_note": "Drop-in CA$5 a skate; members skate free, and kids 5 and under are free.",
+      "prices": [
+        {
+          "label": "Drop-in",
+          "amount": 5,
+          "currency": "CAD",
+          "unit": "session"
+        },
+        {
+          "label": "Members",
+          "amount": 0,
+          "currency": "CAD",
+          "unit": "membership"
+        },
+        {
+          "label": "Admission",
+          "amount": 0,
+          "currency": "CAD",
+          "unit": "session",
+          "ages": "5 and under"
+        }
+      ],
       "pickup": true,
       "stick_and_puck": true,
       "season": {
@@ -369,6 +393,31 @@
         "closes": "03-31"
       },
       "hours_note": "November–March, weather dependent. Mon–Fri 5–9 pm, Sat–Sun 1–9 pm, split between public skating, sticks and pucks, and shared ice. Outside those hours skate at your own risk; lights off at 10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "17:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "21:00"
+          }
+        ],
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kokoplatzrecclub.com/hours-of-operation",
       "notes": "New rink, volunteer-run, reopened winter 2025 after a 2021 fire. Washrooms and a change room during open hours. The city’s 2026 guide gives different weekend hours.",
@@ -1475,6 +1524,24 @@
       "boards": "unknown",
       "cost": "free",
       "hours_note": "Open daily 9 am–9 pm when the ice is ready. Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
       "notes": "Listed with the skating ponds, but the city says the surface has moved to the southwest parking lot because the pond’s water level fluctuates. No organized hockey.",
@@ -1601,6 +1668,24 @@
       "boards": "unknown",
       "cost": "free",
       "hours_note": "Open daily 8 am–9:30 pm when the ice is ready. Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "21:30"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
       "notes": "A park skating pond. The map pin is the middle of the park; the city does not say where in it the ice is. No organized hockey.",
@@ -2315,6 +2400,24 @@
       "boards": "unknown",
       "cost": "free",
       "hours_note": "Open daily 9 am–9 pm when the ice is ready. Whether it is open is posted rink by rink on the city’s winter skating page.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://legacy.winnipeg.ca/publicworks/parksOpenSpace/ThingsToDo/PleasureRinks.stm",
       "notes": "A park skating pond; the city lists change facilities. No organized hockey.",
@@ -2442,6 +2545,20 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skate rental CA$8 adults, CA$4 children and seniors.",
+      "prices": [
+        {
+          "label": "Skate rental, adults",
+          "amount": 8,
+          "currency": "CAD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, children and seniors",
+          "amount": 4,
+          "currency": "CAD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Open or closed is posted on the Skating Trail & Park Conditions page. Skate rental daily 10 am–10 pm, weather permitting.",
       "maintainer": "private",
       "url": "https://www.theforks.com/attractions/the-forks-market-plaza",

@@ -100,6 +100,14 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Public skates and equipment rentals are free. ID is needed to borrow equipment.",
+      "prices": [
+        {
+          "label": "Skate and equipment rental",
+          "amount": 0,
+          "currency": "CAD",
+          "unit": "rental"
+        }
+      ],
       "pickup": false,
       "stick_and_puck": false,
       "hours_note": "Session times are posted on the city’s Emera Oval page each winter.",

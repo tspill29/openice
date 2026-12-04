@@ -113,6 +113,14 @@
       "skate_rental": true,
       "cost": "unknown",
       "cost_note": "No admission price published. Skate rental at The Goaltender is $3, cash only, limited sizes.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Main rink open park hours 5 am–11 pm. Family Skate (no hockey) Fri 5:30–8:30 pm, Sat–Sun 11 am–2 pm. The Goaltender warming house Mon–Fri 5:30–8:30 pm, Sat–Sun 11 am–7 pm. Season opens around Dec 26, weather permitting.",
       "maintainer": "city",
       "phone": "920-832-5905",
@@ -350,6 +358,10 @@
       "skate_rental": false,
       "cost": "free",
       "hours_note": "Rink power 4:00–9:30 pm: press the ON button at the rink. Weather-dependent; the ice takes 5–7 days to build.",
+      "hours": {
+        "lights_until": "21:30",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "920-448-3365",
       "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
@@ -395,6 +407,10 @@
       "skate_rental": false,
       "cost": "free",
       "hours_note": "Rink power 4:00–9:30 pm: press the ON button at the rink. Weather-dependent; the ice takes 5–7 days to build.",
+      "hours": {
+        "lights_until": "21:30",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "920-448-3365",
       "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
@@ -440,6 +456,10 @@
       "skate_rental": false,
       "cost": "free",
       "hours_note": "Rink power 4:00–9:30 pm: press the ON button at the rink. Weather-dependent; the ice takes 5–7 days to build.",
+      "hours": {
+        "lights_until": "21:30",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "920-448-3365",
       "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
@@ -485,6 +505,10 @@
       "skate_rental": false,
       "cost": "free",
       "hours_note": "Rink power 4:00–9:30 pm: press the ON button at the rink. Weather-dependent; the ice takes 5–7 days to build.",
+      "hours": {
+        "lights_until": "21:30",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "920-448-3365",
       "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
@@ -575,6 +599,10 @@
       "skate_rental": false,
       "cost": "free",
       "hours_note": "Rink power 4:00–9:30 pm: press the ON button at the rink. Weather-dependent; the ice takes 5–7 days to build.",
+      "hours": {
+        "lights_until": "21:30",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "920-448-3365",
       "url": "https://www.greenbaywi.gov/333/Hockey-Ice-Skating",
@@ -652,7 +680,33 @@
       "skate_rental": true,
       "cost": "unknown",
       "cost_note": "Rotary Lights says skate rental is free. No rink admission price published.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Open with the Rotary Lights display (Nov 27–Dec 31, 2026, 5–10 pm) when the weather allows; the city points to Rotary Lights for rink hours.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "17:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "608-784-9993",
       "url": "https://www.cityoflacrosse.org/Your-Government/Departments/Parks-Recreation-Forestry/Recreation/Outdoor-Ice-Skating-Rinks",
@@ -692,6 +746,32 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "prices": [
+        {
+          "label": "Skate rental, adults, first hour",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, 15 and under, first hour",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, each extra hour",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Hockey stick rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "maintainer": "city",
       "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
       "notes": "A general skating rink. Madison Parks says hockey may be played on other rinks only if no other skaters are present — general rinks are meant for skating.",
@@ -726,6 +806,32 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "prices": [
+        {
+          "label": "Skate rental, adults, first hour",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, 15 and under, first hour",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, each extra hour",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Hockey stick rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "pickup": true,
       "maintainer": "city",
       "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
@@ -886,6 +992,32 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "prices": [
+        {
+          "label": "Skate rental, adults, first hour",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, 15 and under, first hour",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, each extra hour",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Hockey stick rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "pickup": true,
       "maintainer": "city",
       "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
@@ -920,6 +1052,32 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "prices": [
+        {
+          "label": "Skate rental, adults, first hour",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, 15 and under, first hour",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, each extra hour",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Hockey stick rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "maintainer": "city",
       "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
       "notes": "A general skating rink. Madison Parks says hockey may be played on other rinks only if no other skaters are present — general rinks are meant for skating. Free loaner skates from inside the warming shelter.",
@@ -985,6 +1143,32 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "prices": [
+        {
+          "label": "Skate rental, adults, first hour",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, 15 and under, first hour",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, each extra hour",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Hockey stick rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "pickup": true,
       "maintainer": "city",
       "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
@@ -1020,6 +1204,32 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "prices": [
+        {
+          "label": "Skate rental, adults, first hour",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, 15 and under, first hour",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, each extra hour",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Hockey stick rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "pickup": true,
       "maintainer": "city",
       "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
@@ -1054,6 +1264,32 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "prices": [
+        {
+          "label": "Skate rental, adults, first hour",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, 15 and under, first hour",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, each extra hour",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Hockey stick rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "maintainer": "city",
       "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
       "notes": "A designated skating lagoon rather than a rink, with free loaner skates in the shelter. Lagoon ice is only skateable when the city says it is — check the status first.",
@@ -1088,6 +1324,32 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "prices": [
+        {
+          "label": "Skate rental, adults, first hour",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, 15 and under, first hour",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, each extra hour",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Hockey stick rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "pickup": true,
       "maintainer": "city",
       "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
@@ -1154,6 +1416,9 @@
       "skate_rental": false,
       "cost": "unknown",
       "hours_note": "Park hours 5 am–10 pm. No rink hours or season dates published.",
+      "hours": {
+        "unposted": true
+      },
       "maintainer": "city",
       "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
       "notes": "Flooded and cleared by the city as the weather permits. No restrooms and no skate rental at any Middleton rink. Nothing published on boards, hockey, a warming house or price.",
@@ -1189,6 +1454,9 @@
       "skate_rental": false,
       "cost": "unknown",
       "hours_note": "Park hours 5 am–10 pm. No rink hours or season dates published.",
+      "hours": {
+        "unposted": true
+      },
       "maintainer": "city",
       "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
       "notes": "Flooded and cleared by the city as the weather permits. No restrooms and no skate rental at any Middleton rink. Nothing published on boards, hockey, a warming house or price.",
@@ -1224,6 +1492,9 @@
       "skate_rental": false,
       "cost": "unknown",
       "hours_note": "Park hours 5 am–10 pm. No rink hours or season dates published.",
+      "hours": {
+        "unposted": true
+      },
       "maintainer": "city",
       "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
       "notes": "Flooded and cleared by the city as the weather permits. No restrooms and no skate rental at any Middleton rink. Nothing published on boards, hockey, a warming house or price.",
@@ -1259,6 +1530,9 @@
       "skate_rental": false,
       "cost": "unknown",
       "hours_note": "Park hours 5 am–10 pm. No rink hours or season dates published.",
+      "hours": {
+        "unposted": true
+      },
       "maintainer": "city",
       "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
       "notes": "Flooded and cleared by the city as the weather permits. No restrooms and no skate rental at any Middleton rink. Nothing published on boards, hockey, a warming house or price.",
@@ -1294,6 +1568,9 @@
       "skate_rental": false,
       "cost": "unknown",
       "hours_note": "Park hours 5 am–10 pm. No rink hours or season dates published.",
+      "hours": {
+        "unposted": true
+      },
       "maintainer": "city",
       "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
       "notes": "Flooded and cleared by the city as the weather permits. No restrooms and no skate rental at any Middleton rink. Nothing published on boards, hockey, a warming house or price.",
@@ -1329,6 +1606,9 @@
       "skate_rental": false,
       "cost": "unknown",
       "hours_note": "Park hours 5 am–10 pm. No rink hours or season dates published.",
+      "hours": {
+        "unposted": true
+      },
       "maintainer": "city",
       "url": "https://cityofmiddleton.us/734/Parks-Facilities-Trails",
       "notes": "Flooded and cleared by the city as the weather permits. No restrooms and no skate rental at any Middleton rink. Nothing published on boards, hockey, a warming house or price.",
@@ -1517,6 +1797,25 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Weather permitting, 10 am–9 pm; lights on until 9 pm. Conditions and closures are posted on the department’s Facebook page and Statusfy.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ],
+        "lights_until": "21:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "608-837-3449",
       "url": "https://rec.cityofsunprairie.com/1893/Winter-Recreation",
@@ -1637,6 +1936,14 @@
       "skate_rental": true,
       "cost": "unknown",
       "cost_note": "No skating price published. Donated hockey and figure skates are lent free at every rink; call the warming shed for sizes.",
+      "prices": [
+        {
+          "label": "Loaner skates",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Warming sheds staffed Mon–Fri 4–9 pm, Sat–Sun noon–8 pm once the season opens. The rinks may be used outside those hours, but stay off during flood days and posted closures. Closed at a wind chill of -25°F.",
       "maintainer": "city",
       "phone": "218-391-8694",
@@ -1674,6 +1981,14 @@
       "skate_rental": true,
       "cost": "unknown",
       "cost_note": "No skating price published. Donated hockey and figure skates are lent free at every rink; call the warming shed for sizes.",
+      "prices": [
+        {
+          "label": "Loaner skates",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Warming sheds staffed Mon–Fri 4–9 pm, Sat–Sun noon–8 pm once the season opens. The rinks may be used outside those hours, but stay off during flood days and posted closures. Closed at a wind chill of -25°F.",
       "maintainer": "city",
       "phone": "218-391-6979",
@@ -1711,6 +2026,14 @@
       "skate_rental": true,
       "cost": "unknown",
       "cost_note": "No skating price published. Donated hockey and figure skates are lent free at every rink; call the warming shed for sizes.",
+      "prices": [
+        {
+          "label": "Loaner skates",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Warming sheds staffed Mon–Fri 4–9 pm, Sat–Sun noon–8 pm once the season opens. The rinks may be used outside those hours, but stay off during flood days and posted closures. Closed at a wind chill of -25°F.",
       "maintainer": "city",
       "phone": "218-391-2210",
@@ -1748,6 +2071,14 @@
       "skate_rental": true,
       "cost": "unknown",
       "cost_note": "No skating price published. Donated hockey and figure skates are lent free at every rink; call the warming shed for sizes.",
+      "prices": [
+        {
+          "label": "Loaner skates",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Warming sheds staffed Mon–Fri 4–9 pm, Sat–Sun noon–8 pm once the season opens. The rinks may be used outside those hours, but stay off during flood days and posted closures. Closed at a wind chill of -25°F.",
       "maintainer": "city",
       "phone": "218-390-2368",
@@ -1785,6 +2116,14 @@
       "skate_rental": true,
       "cost": "unknown",
       "cost_note": "No skating price published. Donated hockey and figure skates are lent free at every rink; call the warming shed for sizes.",
+      "prices": [
+        {
+          "label": "Loaner skates",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Warming sheds staffed Mon–Fri 4–9 pm, Sat–Sun noon–8 pm once the season opens. The rinks may be used outside those hours, but stay off during flood days and posted closures. Closed at a wind chill of -25°F.",
       "maintainer": "city",
       "phone": "218-390-2365",
@@ -1822,6 +2161,14 @@
       "skate_rental": true,
       "cost": "unknown",
       "cost_note": "No skating price published. Donated hockey and figure skates are lent free at every rink; call the warming shed for sizes.",
+      "prices": [
+        {
+          "label": "Loaner skates",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Warming sheds staffed Mon–Fri 4–9 pm, Sat–Sun noon–8 pm once the season opens. The rinks may be used outside those hours, but stay off during flood days and posted closures. Closed at a wind chill of -25°F.",
       "maintainer": "city",
       "phone": "218-390-2371",
@@ -1859,6 +2206,14 @@
       "skate_rental": true,
       "cost": "unknown",
       "cost_note": "No skating price published. Donated hockey and figure skates are lent free at every rink; call the warming shed for sizes.",
+      "prices": [
+        {
+          "label": "Loaner skates",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Warming sheds staffed Mon–Fri 4–9 pm, Sat–Sun noon–8 pm once the season opens. The rinks may be used outside those hours, but stay off during flood days and posted closures. Closed at a wind chill of -25°F.",
       "maintainer": "city",
       "phone": "218-391-6978",
@@ -1893,6 +2248,24 @@
       "skate_rental": false,
       "cost": "unknown",
       "hours_note": "Park hours 6 am–10 pm. Weather closures on 262-522-9356.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "262-522-9356",
       "url": "https://www.waukesha-wi.gov/government/departments/ice-skating-rinks.php",
@@ -1932,6 +2305,24 @@
       "skate_rental": false,
       "cost": "unknown",
       "hours_note": "Park hours 6 am–10 pm. Weather closures on 262-522-9356.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "262-522-9356",
       "url": "https://www.waukesha-wi.gov/government/departments/ice-skating-rinks.php",

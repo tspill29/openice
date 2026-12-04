@@ -117,6 +117,24 @@
       "cost": "unknown",
       "pickup": false,
       "hours_note": "10 am–10 pm daily, weather permitting; cleared by staff each morning.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/circle-centre-ice-rink",
       "notes": "Artificial (chiller) rink at City Hall, maintained by city staff. Pleasure skating only, no hockey. Parking and washrooms; no change rooms. Skate rental CA$15 adult / CA$10 child for two hours; sharpening CA$10.",
@@ -671,6 +689,24 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Open for hockey 10 am–10 pm daily, weather permitting; cleared by staff each morning.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.barrie.ca/community-recreation-environment/sports-fields-courts-rinks/will-dwyer-park-community-ice-rink",
       "notes": "Artificial (chiller) rink for shinny hockey only; a basketball court in summer. No staff on site, so shovels are left for users. Heated washrooms in the Centennial Park building.",
@@ -741,6 +777,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "9 am–10 pm in season, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
       "sources": [
@@ -995,6 +1049,23 @@
       "pickup": true,
       "stick_and_puck": true,
       "hours_note": "Within 8 am–10 pm, on a weekly schedule of public skate, shinny by age group and weekend parent-and-child shoot-around (Nov 16–Dec 20, 2026).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/outdoor-skating-Gore-Meadows-Covered-Outdoor-Skating-Rink.aspx",
       "notes": "A covered outdoor rink. The city’s page of Nov 18, 2026 already had it open for the season.",
@@ -1099,6 +1170,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "10 am–10 pm in season, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.brampton.ca/EN/residents/Recreation/Programs-Activities/Pages/Outdoor-Skating.aspx",
       "sources": [
@@ -1166,6 +1255,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "10 am–10 pm in season, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "905-846-2370",
       "url": "https://www.brampton.ca/EN/residents/Recreation/Community-Centres/Pages/Sandalwood-Park-Outdoor-Ice-Rinks.aspx",
@@ -3224,6 +3331,30 @@
         "closes": "03-15"
       },
       "hours_note": "Mon–Fri 4–10 pm, Sat–Sun noon–10 pm; hours change with the temperature.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/queens-athletic-skating-oval/",
       "notes": "A skating oval built on the granular track with a Zamboni once it stays below −5 °C; historically opens mid-December to early January and closes in March. No hockey, ringette or shinny. Parking is limited; GOVA routes 25 and 104 stop nearby.",
@@ -3258,6 +3389,35 @@
       "pickup": false,
       "stick_and_puck": false,
       "hours_note": "Mon–Fri 4–8 pm, Sat noon–8 pm, Sun noon–6 pm, with the Ramsey Lake Skate Patrol on duty.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "20:00"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "20:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "18:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.greatersudbury.ca/play/recreational-facilities/outdoor-rinks/ramsey-lake-skating-path/",
       "notes": "About 1.5 km (4,900 ft) of plowed and flooded lake ice from the Sudbury Canoe Club to Science North, with an extension to the Northern Water Sports Centre. Opens only once the ice is 18–24 in thick, historically mid-January to early February. Skating only: no hockey, ringette or shinny.",
@@ -4450,6 +4610,24 @@
       "restrooms": false,
       "cost": "unknown",
       "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
       "notes": "City-operated, unstaffed; no change room or washroom.",
@@ -4488,6 +4666,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
       "notes": "City-operated and staffed, with a change room and washroom.",
@@ -4526,6 +4722,24 @@
       "restrooms": false,
       "cost": "unknown",
       "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
       "notes": "A community rink on city land run by volunteers, who prepare and keep the ice; the city puts up the boards. No change room or washroom.",
@@ -4564,6 +4778,24 @@
       "restrooms": false,
       "cost": "unknown",
       "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
       "notes": "City-operated, unstaffed; no change room or washroom.",
@@ -4602,6 +4834,24 @@
       "restrooms": false,
       "cost": "unknown",
       "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
       "notes": "City-operated, unstaffed; no change room or washroom.",
@@ -4640,6 +4890,24 @@
       "restrooms": false,
       "cost": "unknown",
       "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
       "notes": "City-operated, unstaffed; no change room or washroom.",
@@ -4678,6 +4946,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
       "notes": "City-operated and staffed, with a change room and washroom.",
@@ -4716,6 +5002,24 @@
       "restrooms": false,
       "cost": "unknown",
       "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
       "notes": "A community rink on city land run by volunteers, who prepare and keep the ice; the city puts up the boards. No change room or washroom.",
@@ -4754,6 +5058,24 @@
       "restrooms": false,
       "cost": "unknown",
       "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
       "notes": "City-operated, unstaffed; no change room or washroom.",
@@ -4792,6 +5114,24 @@
       "restrooms": false,
       "cost": "unknown",
       "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
       "notes": "A community rink on city land run by volunteers, who prepare and keep the ice; the city puts up the boards. No change room or washroom.",
@@ -4830,6 +5170,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
       "notes": "City-operated and staffed, with a change room and washroom.",
@@ -4868,6 +5226,24 @@
       "restrooms": false,
       "cost": "unknown",
       "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
       "notes": "City-operated, unstaffed; no change room or washroom.",
@@ -4906,6 +5282,23 @@
       "restrooms": true,
       "cost": "free",
       "hours_note": "Daily 8 am–10 pm in season; opens earlier than the other rinks because it is refrigerated.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.cityofkingston.ca/activities-and-recreation/skating/skating-in-the-square/",
       "notes": "Free skating at City Hall, monitored by arena operators. Accessible washrooms in the lower Market Wing of City Hall; the rink page says there are no changing rooms.",
@@ -4949,6 +5342,24 @@
       "restrooms": false,
       "cost": "unknown",
       "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
       "notes": "City-operated, unstaffed; no change room or washroom.",
@@ -4987,6 +5398,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
       "notes": "City-operated and staffed, with a change room and washroom.",
@@ -5025,6 +5454,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "7 am–9 pm in season. No set opening date; depends on a run of very cold days.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.cityofkingston.ca/activities-and-recreation/facilities/arenas-and-rinks/outdoor-rinks-map-and-status/",
       "notes": "City-operated and staffed, with a change room and washroom.",
@@ -5062,6 +5509,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5094,6 +5559,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5126,6 +5609,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5158,6 +5659,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5190,6 +5709,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5222,6 +5759,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5254,6 +5809,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5286,6 +5859,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Daily 9 am–10 pm, weather dependent.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.kitchener.ca/skating",
       "notes": "In Carl Zehr Square, which has changerooms 9 am–10 pm. Kitchener Public Library lends hockey skates from Central Library, 85 Queen St N.",
@@ -5318,6 +5909,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5350,6 +5959,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5382,6 +6009,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5414,6 +6059,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5446,6 +6109,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5478,6 +6159,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5510,6 +6209,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5542,6 +6259,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5574,6 +6309,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5606,6 +6359,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5638,6 +6409,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5670,6 +6459,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5702,6 +6509,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5734,6 +6559,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5766,6 +6609,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5798,6 +6659,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5830,6 +6709,24 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Daily 8 am–11 pm, weather dependent.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.kitchener.ca/skating",
       "notes": "Public washroom next to the rink at 40 Jubilee Drive.",
@@ -5862,6 +6759,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -5894,6 +6809,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "9 am–10 pm, December to March, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.kitchener.ca/outdoorrinks",
       "notes": "A neighbourhood rink built and run by volunteers with city staff.",
@@ -6218,6 +7151,14 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "CA$5 adults, CA$4 for 17 and under, free under 24 months. Skate rental CA$7. The city’s December 2025 notice put it at CA$5.25 and CA$4.25 from January 2026.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 7,
+          "currency": "CAD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Daily, weather permitting; sessions can be booked ahead, with drop-in as space allows. Closed for 2025-26 on Mar 4.",
       "maintainer": "city",
       "url": "https://london.ca/living-london/recreation/skating/outdoor-skating-rinks",
@@ -6256,7 +7197,33 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skating is free. Skate rental CA$8 at the Kiwanis Memorial Bandshell concession.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 8,
+          "currency": "CAD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Daily 10 am–10 pm, weather permitting. In 2025-26 it opened Dec 12 and ran into March. The phone line gives rink status.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "519-661-5768",
       "url": "https://london.ca/living-london/recreation/skating/outdoor-skating-rinks",
@@ -6543,6 +7510,26 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skating is free. Two-hour skate rental CA$15, CA$10 for 12 and under; helmet CA$5; sharpening CA$10.",
+      "prices": [
+        {
+          "label": "Skate rental, two hours",
+          "amount": 15,
+          "currency": "CAD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, two hours, 12 and under",
+          "amount": 10,
+          "currency": "CAD",
+          "unit": "rental"
+        },
+        {
+          "label": "Helmet",
+          "amount": 5,
+          "currency": "CAD",
+          "unit": "rental"
+        }
+      ],
       "maintainer": "city",
       "phone": "905-615-3200 ext. 7465",
       "url": "https://www.mississauga.ca/arts-and-culture/locations/celebration-square/venue-info/",
@@ -7459,6 +8446,24 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Daily 8 am–10 pm, weather permitting. Scheduled Dec 1, 2026–Mar 31, 2027: public skating, hockey by age group and ringette in separate sessions; reserve a spot on ottawa.ca.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "613-580-3600",
       "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-tubman-chevrolet-rink",
@@ -8033,6 +9038,24 @@
       "cost": "free",
       "pickup": false,
       "hours_note": "10 am–10 pm daily, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.richmondhill.ca/en/things-to-do/Outdoor-Skating.aspx",
       "notes": "Outside Bayview Hill Community Centre. Free, no registration, unsupervised. No hockey or shinny.",
@@ -8131,6 +9154,24 @@
       "cost": "free",
       "pickup": false,
       "hours_note": "10 am–10 pm daily, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.richmondhill.ca/en/things-to-do/Outdoor-Skating.aspx",
       "notes": "A 250 m (820 ft) looped skate trail next to Tom Graham Arena, lit for evening skating. Free, no registration, unsupervised. No hockey or shinny. Helmets mandatory for children 5 and under.",
@@ -8163,6 +9204,30 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon–Fri 3–10 pm, Sat–Sun 10 am–10 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://saultstemarie.ca/play/arenas-rinks/outdoor-skating-rinks/",
       "notes": "One of the city’s three community outdoor rinks.",
@@ -8200,6 +9265,29 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon–Fri noon–10 pm, Sat–Sun 10 am–10 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "12:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://saultstemarie.ca/play/arenas-rinks/outdoor-skating-rinks/",
       "notes": "A skating trail in Clergue Park on the waterfront.",
@@ -8238,6 +9326,29 @@
       "restrooms": true,
       "cost": "unknown",
       "hours_note": "Mon–Fri noon–9 pm, Sat–Sun 10 am–9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://saultstemarie.ca/play/arenas-rinks/outdoor-skating-rinks/",
       "notes": "Public washrooms open during skating hours. A cantina runs Saturday mornings and during Hounds viewing parties.",
@@ -8275,6 +9386,30 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon–Fri 3–10 pm, Sat–Sun 10 am–10 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://saultstemarie.ca/play/arenas-rinks/outdoor-skating-rinks/",
       "notes": "One of the city’s three community outdoor rinks.",
@@ -8312,6 +9447,30 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Mon–Fri 3–10 pm, Sat–Sun 10 am–10 pm, weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:00",
+            "close": "22:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://saultstemarie.ca/play/arenas-rinks/outdoor-skating-rinks/",
       "notes": "One of the city’s three community outdoor rinks.",
@@ -12123,6 +13282,24 @@
       "cost": "unknown",
       "pickup": false,
       "hours_note": "Daily 9 am–10 pm in winter, weather permitting. The phone line says whether it is open.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "519-886-1177",
       "url": "https://www.waterloo.ca/parks-and-trails/explore-our-parks/find-an-outdoor-skating-rink/",
@@ -12348,6 +13525,24 @@
       "boards": "unknown",
       "cost": "free",
       "hours_note": "Free, unsupervised public skating about December 13 to March 1, daily 7:30 am–10:30 pm, weather permitting. The city was targeting a Nov. 28, 2026 opening.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "07:30",
+            "close": "22:30"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://citywindsor.ca/residents/recreation/arenas/rinks/city-hall-square-ice-rink",
       "notes": "Set up by city staff, who switch on refrigeration once the matting is down. Replaced the Charles Clark Square rink.",
@@ -12385,6 +13580,25 @@
       "boards": "unknown",
       "cost": "free",
       "hours_note": "Free public skating about December 1 to March 1: Mondays 5–7 pm and Sundays 12–2 pm, weather permitting. The city was targeting a Nov. 30, 2026 opening.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon"
+            ],
+            "open": "17:00",
+            "close": "19:00"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "14:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://citywindsor.ca/residents/recreation/arenas/rinks/lions-outdoor-rink",
       "notes": "Run by city staff; the city says ice depends heavily on the weather. Ice rentals through 519-253-2300 ext. 2714.",

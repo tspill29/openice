@@ -197,6 +197,28 @@
       "lights": true,
       "cost": "unknown",
       "hours_note": "Dawn to 10 pm when open. The town posts each rink’s status on its Winter Activities page. Midcoast Youth Hockey practices Tue and Thu 6–9 pm and Sat 6–10 am.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "tue",
+              "thu"
+            ],
+            "open": "18:00",
+            "close": "21:00",
+            "reason": "booked"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "06:00",
+            "close": "10:00",
+            "reason": "booked"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "207-725-6656",
       "url": "https://brunswickme.gov/Facilities/Facility/Details/-46",
@@ -237,6 +259,32 @@
       "cost": "unknown",
       "stick_and_puck": true,
       "hours_note": "Dawn to 10 pm when open. The town posts each rink’s status on its Winter Activities page. No hockey Mon–Fri 3–6 pm or Sat–Sun 10 am–5 pm.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:00",
+            "close": "18:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "17:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "207-725-6656",
       "url": "https://brunswickme.gov/Facilities/Facility/Details/-47",

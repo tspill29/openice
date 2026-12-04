@@ -16,6 +16,51 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "$5 per person; $3 for 60+, military, students and 3 and under. 10-punch pass $50 (walk-up only, includes rental). Skate rental $3; trainers/walkers $3; helmet $1. Monday Family Night $3 with free skate rental. No refunds.",
+      "prices": [
+        {
+          "label": "Admission",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Seniors, military, students and toddlers",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "60+, 3 and under"
+        },
+        {
+          "label": "10-punch pass, rental included",
+          "amount": 50,
+          "currency": "USD",
+          "unit": "punch_card"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Trainer or walker",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Helmet",
+          "amount": 1,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Monday Family Night, rental included",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "session"
+        }
+      ],
       "hours_note": "Open the weekend before Thanksgiving through Presidents’ Day (opening weekend Nov. 21, 2026). 90-minute sessions, 90 skaters each: Mon 4, 6 and 8 pm; Tue–Fri 6 and 8 pm; Sat 12, 2, 4, 6 and 8 pm; Sun 12 and 2 pm. Register and pay in advance at loganutah.activityreg.com.",
       "maintainer": "city",
       "phone": "435-716-9255",
@@ -93,6 +138,20 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Skating with rental $25; bring your own skates $15. An all-day pass add-on lets you leave and return. Free skate walkers for kids.",
+      "prices": [
+        {
+          "label": "Admission, rental included",
+          "amount": 25,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Admission, own skates",
+          "amount": 15,
+          "currency": "USD",
+          "unit": "session"
+        }
+      ],
       "hours_note": "Reopened Nov. 19, 2026; tickets on sale through March 21, 2027. Open daily with no session times.",
       "maintainer": "private",
       "phone": "435-615-8165",
@@ -172,6 +231,40 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Adults $15, children 4–12 $11, 3 and under $5, seniors and military $14 — skates included. Bring your own skates $10. Party area $300 for 2 hours; private rink rentals from $2,000; broomball $500/hour weekday mornings.",
+      "prices": [
+        {
+          "label": "Adults, rental included",
+          "amount": 15,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Children, rental included",
+          "amount": 11,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "4-12"
+        },
+        {
+          "label": "Admission, rental included",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "3 and under"
+        },
+        {
+          "label": "Seniors and military, rental included",
+          "amount": 14,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Admission, own skates",
+          "amount": 10,
+          "currency": "USD",
+          "unit": "session"
+        }
+      ],
       "hours_note": "Opened Nov. 17, 2026 (5 pm opening the first week). Sun 12–10 pm, Mon–Thu 4–10 pm, Fri–Sat 12 pm–12 am; Dec. 15–30 Sun–Thu 12–10 pm. Holiday hours posted; last public skate listed as Sunday, March 8. No reservations needed.",
       "maintainer": "private",
       "phone": "801-535-6117",

@@ -49,6 +49,14 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Free admission; skate rental $3. Open hockey $3 a day or $30 for the season. Private rental $150/hour.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "pickup": true,
       "hours_note": "Daily 6–9 pm, weekends 1–9 pm. Open hockey Wednesdays 4–5:30 pm and weekends 9 am–noon. A waiver is required. Closes for rain, warm or humid weather, equipment trouble and severe cold.",
       "maintainer": "city",
@@ -90,6 +98,50 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "$8 admission; skate rental $3, pusher $5, sharpening $5. Season pass $150 (skate rental included); 5-visit punch card $35. Drop-in hockey $10, or $100 for the season. Private ice $150/hour.",
+      "prices": [
+        {
+          "label": "Admission",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate pusher",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Season pass, rental included",
+          "amount": 150,
+          "currency": "USD",
+          "unit": "season"
+        },
+        {
+          "label": "5-visit punch card",
+          "amount": 35,
+          "currency": "USD",
+          "unit": "punch_card"
+        },
+        {
+          "label": "Drop-in hockey",
+          "amount": 10,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Drop-in hockey, season",
+          "amount": 100,
+          "currency": "USD",
+          "unit": "season"
+        }
+      ],
       "pickup": true,
       "hours_note": "No 2026-27 schedule was posted when read; the events calendar still showed 2025-26 sessions. Learn to Skate runs Saturdays; adult drop-in hockey is weekly in the mornings.",
       "maintainer": "private",
@@ -135,6 +187,14 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skating, skate rentals and skating aids are free; reservations are required.",
+      "prices": [
+        {
+          "label": "Skate rental or skating aid",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Sessions are listed on the Heartwood events calendar through Jan. 1, 2027.",
       "maintainer": "private",
       "url": "https://heartwoodomaha.com/events/43991-winterland-ice-skating-Saturday-2026",
@@ -170,6 +230,20 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Free with your own skates. Rentals $5 adults, $4 for 12 and under.",
+      "prices": [
+        {
+          "label": "Skate rental, adults",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, 12 and under",
+          "amount": 4,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Reservations are required for ice skating Fridays through Sundays. A waiver is required for every skater; check in at the Skate Kiosk first.",
       "maintainer": "private",
       "phone": "402-599-6760",
@@ -206,6 +280,20 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "$5 for the general public, skate rental included. Free for UNMC, UNO, UNL, UNK, Clarkson College and Nebraska Medicine staff and students and their families.",
+      "prices": [
+        {
+          "label": "General public, rental included",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Campus staff, students and families",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session"
+        }
+      ],
       "stick_and_puck": false,
       "hours_note": "Closes when it is too cold or too warm; the rink posts closures on its Facebook page, The Ice at the UNMC, or call 402-559-0697. A waiver is required for every skater.",
       "maintainer": "private",

@@ -102,7 +102,7 @@ const snapshot = {
  * source OBJECT helps whenever they share even one, which at 399 rinks is 911
  * citations drawn from 269 distinct pages.
  */
-const POOLED = ['notes', 'url', 'hours_note', 'cost_note', 'timezone'];
+const POOLED = ['notes', 'url', 'hours_note', 'cost_note', 'timezone', 'hours', 'prices'];
 
 /**
  * Pack for the app: intern the repeated values, then drop the key names by

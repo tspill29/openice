@@ -52,6 +52,14 @@
       "skate_rental": true,
       "cost": "unknown",
       "cost_note": "DCR lists skate rental at $5 for everyone (Mon–Fri 3–7 pm, Sat 1–7 pm, Sun noon–7 pm). It gives no admission price.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "12/12/2026 to 3/14/2027, weather permitting. Sun–Fri noon–7:30 pm, Sat 1–7:30 pm. Closed Christmas Day; Christmas Eve 10 am–2:50 pm; New Year’s Day 10 am–3:50 pm.",
       "maintainer": "district",
       "phone": "617-727-7000",
@@ -92,6 +100,46 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Adults $7, students and seniors $5, children 13 and under $3. Skate rental $12 adults, $7 children under 13. Season passes from $30. Free all day during the holiday ice show, Dec. 12–13, 2026.",
+      "prices": [
+        {
+          "label": "Adults",
+          "amount": 7,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Students and seniors",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Children",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "13 and under"
+        },
+        {
+          "label": "Skate rental, adults",
+          "amount": 12,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, children",
+          "amount": 7,
+          "currency": "USD",
+          "unit": "rental",
+          "ages": "under 13"
+        },
+        {
+          "label": "Season pass, from",
+          "amount": 30,
+          "currency": "USD",
+          "unit": "season"
+        }
+      ],
       "hours_note": "Mid-December to mid-March, weather permitting. Mon noon–5, Tue–Thu noon–8, Fri noon–9, Sat 11–9, Sun 11–6.",
       "maintainer": "private",
       "phone": "617-492-0941",
@@ -141,6 +189,30 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "When the city calls the ice safe: Sat and Sun 9 am–4:30 pm, Mon–Fri 2–4:30 pm. Call the ice-status line daily; the page gives no season dates.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "14:00",
+            "close": "16:30"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "16:30"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "617-796-1536",
       "url": "https://www.newtonma.gov/government/parks-recreation-culture/recreation-programs/public-outdoor-skating",
@@ -242,7 +314,53 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Admission $6, children 5 and under free; groups of 10 or more $5, booked ahead on 508-929-0162. Skate rental $6. Free skate events Dec. 4 and 18, Jan. 18 and Jan. 22–24.",
+      "prices": [
+        {
+          "label": "Admission",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Admission",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "5 and under"
+        },
+        {
+          "label": "Admission, groups of 10 or more",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Opens Dec. 4, 2026 with the Festival of Lights; last day Feb. 21, 2027. Fri 5–9 pm, Sat and Sun 1–6 pm, longer in school vacations. Weather hotline 508-929-0777.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "fri"
+            ],
+            "open": "17:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "18:00"
+          }
+        ]
+      },
       "maintainer": "private",
       "phone": "508-929-0777",
       "url": "https://www.worcesterma.gov/worcester-common-oval/ice-skating",

@@ -16,6 +16,28 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "$11 a 90-minute session for 11 and over, $9 for 10 and under; skate rental $4.",
+      "prices": [
+        {
+          "label": "90-minute session",
+          "amount": 11,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "11+"
+        },
+        {
+          "label": "90-minute session",
+          "amount": 9,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "10 and under"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 4,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "11-21",
         "closes": "01-31"
@@ -61,6 +83,47 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Youth 3–12 $8, adults 13+ $10, non-skaters $5, 2 and under free. $5 Skate Thursdays (not over winter break). Skate rental free; sharpening $10.",
+      "prices": [
+        {
+          "label": "Youth",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "3-12"
+        },
+        {
+          "label": "Adults",
+          "amount": 10,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "13+"
+        },
+        {
+          "label": "Non-skaters",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Admission",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "2 and under"
+        },
+        {
+          "label": "Skate Thursdays",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Winter season runs from the first Saturday of December to early March, weather permitting. Thu 5–9 pm, Fri 5–10 pm, Sat 1–5 and 6–10 pm, Sun 1–5 pm; daily with longer hours over winter break (Dec. 21 – Jan. 1). May close for bad weather or extreme cold. The city page reads \"Opening Saturday, December 5, 2027\", which looks like a typo for 2026; not confirmed.",
       "maintainer": "city",
       "phone": "574-970-7490",
@@ -96,11 +159,66 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "$7 for age 3 and older, free for 2 and under; skate rental $4; 10-punch pass $60. $1 admission and rental on Dr. John Crawford Days Thursdays in late Jan–Feb.",
+      "prices": [
+        {
+          "label": "Admission",
+          "amount": 7,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "3+"
+        },
+        {
+          "label": "Admission",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "2 and under"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 4,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "10-punch pass",
+          "amount": 60,
+          "currency": "USD",
+          "unit": "punch_card"
+        },
+        {
+          "label": "Crawford Days Thursday, rental included",
+          "amount": 1,
+          "currency": "USD",
+          "unit": "session"
+        }
+      ],
       "season": {
         "opens": "11-22",
         "closes": "02-22"
       },
       "hours_note": "Wed–Fri 4–9 pm, Sat–Sun noon–9 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "16:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "21:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "phone": "260-427-6000",
       "url": "https://riverfrontfw.org/event/47079/",
@@ -136,6 +254,26 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "$15 admission with no time limit; skate rental $4; skating aids $10 for 30 minutes.",
+      "prices": [
+        {
+          "label": "Admission, no time limit",
+          "amount": 15,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 4,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skating aid, 30 minutes",
+          "amount": 10,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "11-18",
         "closes": "01-24"
@@ -175,6 +313,27 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "$14 a session with skate rental included; children 4 and under skate free. Skate aids rent for $14.",
+      "prices": [
+        {
+          "label": "Session, rental included",
+          "amount": 14,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Admission",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "4 and under"
+        },
+        {
+          "label": "Skate aid",
+          "amount": 14,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "11-27",
         "closes": "03-01"
@@ -219,6 +378,34 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Admission with skate rental: $8 ages 3–17, $11 ages 18+, $4 Skate-it-Forward. Tuesday $5 Skate Night (not Dec. 19 – Jan. 2).",
+      "prices": [
+        {
+          "label": "Admission, rental included",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "3-17"
+        },
+        {
+          "label": "Admission, rental included",
+          "amount": 11,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "18+"
+        },
+        {
+          "label": "Skate-it-Forward",
+          "amount": 4,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Tuesday Skate Night",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session"
+        }
+      ],
       "hours_note": "Season Nov. 27, 2026 to March 2027. 80-minute sessions: Mon–Thu 4 and 6 pm; Fri 4, 6 and 8 pm; Sat every two hours 10 am–8 pm; Sun noon–6 pm. Reserve online; walk-ups only if a session is not sold out.",
       "maintainer": "city",
       "phone": "574-299-4765",
@@ -260,6 +447,44 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "$8 admission, $12 with skate rental, $10 each for groups of 10 or more. 5-admission booklet with rental $60; 10-admission punch card $72; season pass $150 (passes other than the booklet exclude rental). Pay at the counter on the day; no advance sales.",
+      "prices": [
+        {
+          "label": "Admission",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Admission with skate rental",
+          "amount": 12,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Admission, groups of 10 or more",
+          "amount": 10,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "5-admission booklet with rental",
+          "amount": 60,
+          "currency": "USD",
+          "unit": "punch_card"
+        },
+        {
+          "label": "10-admission punch card",
+          "amount": 72,
+          "currency": "USD",
+          "unit": "punch_card"
+        },
+        {
+          "label": "Season pass",
+          "amount": 150,
+          "currency": "USD",
+          "unit": "season"
+        }
+      ],
       "season": {
         "opens": "11-20",
         "closes": "02-28"

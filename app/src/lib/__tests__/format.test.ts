@@ -1,4 +1,20 @@
-import { amenityLine, COST_LABEL, KIND_BLURB, KIND_LABEL, miles, playable, seasonRange, timeAgo } from '../format';
+import {
+  amenityLine,
+  clock,
+  COST_LABEL,
+  dayList,
+  hoursCaveat,
+  hoursLines,
+  KIND_BLURB,
+  KIND_LABEL,
+  miles,
+  money,
+  playable,
+  priceCurrency,
+  priceRow,
+  seasonRange,
+  timeAgo,
+} from '../format';
 import { distanceMiles } from '../geo';
 import type { Rink } from '@/data/types';
 
@@ -151,5 +167,116 @@ describe('distanceMiles', () => {
     const b = { lat: 40.1, lon: -106.2 };
     expect(distanceMiles(a, a)).toBe(0);
     expect(distanceMiles(a, b)).toBeCloseTo(distanceMiles(b, a), 6);
+  });
+});
+
+describe('money', () => {
+  it('drops the cents on a whole amount, keeps them otherwise', () => {
+    expect(money(6)).toBe('$6');
+    expect(money(3.75)).toBe('$3.75');
+    expect(money(5.5)).toBe('$5.50');
+  });
+
+  it('calls nothing free rather than printing $0', () => {
+    // A $0 tier is how a source writes "under 4 skates free", and it is a row
+    // on the list rather than an absence.
+    expect(money(0)).toBe('Free');
+  });
+});
+
+describe('priceRow', () => {
+  it('folds the age band into the label', () => {
+    expect(priceRow({ label: 'Admission', amount: 3.75, currency: 'CAD', ages: '4-12' })).toEqual({
+      label: 'Admission (4-12)',
+      amount: '$3.75',
+    });
+  });
+
+  it('says the unit only where it changes the number', () => {
+    const per = (unit: 'session' | 'hour' | 'day' | 'rental' | 'season') =>
+      priceRow({ label: 'x', amount: 20, currency: 'USD', unit }).amount;
+    expect(per('hour')).toBe('$20 / hour');
+    expect(per('day')).toBe('$20 / day');
+    expect(per('season')).toBe('$20 / season');
+    // A session is the default reading of a price, and a rental says so in its
+    // own label, so neither earns a suffix.
+    expect(per('session')).toBe('$20');
+    expect(per('rental')).toBe('$20');
+  });
+
+  it('reads the currency off the list, not off each row', () => {
+    expect(priceCurrency([{ label: 'x', amount: 1, currency: 'CAD' }])).toBe('CAD');
+  });
+});
+
+describe('dayList', () => {
+  it('names a full week and a weekday run', () => {
+    expect(dayList(['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'])).toBe('Daily');
+    expect(dayList(['mon', 'tue', 'wed', 'thu', 'fri'])).toBe('Mon–Fri');
+  });
+
+  it('keeps two days apart rather than spanning them', () => {
+    // "Sat-Sun" reads as a stretch of time; it is two separate afternoons.
+    expect(dayList(['sat', 'sun'])).toBe('Sat & Sun');
+  });
+
+  it('lists a broken run', () => {
+    expect(dayList(['mon', 'wed', 'fri'])).toBe('Mon, Wed & Fri');
+    expect(dayList(['thu'])).toBe('Thu');
+  });
+
+  it('sorts into week order whatever order it is given', () => {
+    expect(dayList(['sun', 'fri', 'sat'])).toBe('Fri–Sun');
+  });
+});
+
+describe('clock', () => {
+  it('writes the hour the way a sign does', () => {
+    expect(clock('16:00')).toBe('4 pm');
+    expect(clock('16:30')).toBe('4:30 pm');
+    expect(clock('09:00')).toBe('9 am');
+    expect(clock('00:00')).toBe('midnight');
+    expect(clock('12:00')).toBe('noon');
+    expect(clock('12:30')).toBe('12:30 pm');
+    expect(clock('23:59')).toBe('11:59 pm');
+  });
+});
+
+describe('hoursLines', () => {
+  it('lays out the regular windows', () => {
+    expect(
+      hoursLines({
+        regular: [
+          { days: ['mon', 'tue', 'wed', 'thu', 'fri'], open: '16:30', close: '21:00' },
+          { days: ['sat', 'sun'], open: '12:00', close: '21:00' },
+        ],
+      }),
+    ).toEqual([
+      { days: 'Mon–Fri', when: '4:30 pm – 9 pm' },
+      { days: 'Sat & Sun', when: 'noon – 9 pm' },
+    ]);
+  });
+
+  it('says why a closure is a closure', () => {
+    expect(
+      hoursLines({ closures: [{ days: ['thu'], open: '18:00', close: '20:00', reason: 'public_skate_only' }] }),
+    ).toEqual([{ days: 'Thu', when: '6 pm – 8 pm public skating only' }]);
+  });
+
+  it('puts the lights on their own line', () => {
+    expect(hoursLines({ lights_until: '21:00' })).toEqual([{ days: 'Lights', when: 'until 9 pm' }]);
+  });
+
+  it('has no rows for hours that are only a flag', () => {
+    // A source that publishes no hours has nothing to tabulate; the caveat
+    // carries the whole message.
+    expect(hoursLines({ unposted: true })).toEqual([]);
+    expect(hoursCaveat({ unposted: true })).toContain('Nothing is posted');
+  });
+
+  it('never turns a timetable into a promise of ice', () => {
+    const caveat = hoursCaveat({ regular: [{ days: ['sat'], open: '10:00', close: '20:00' }], conditions_permitting: true });
+    expect(caveat).toContain('not a promise');
+    expect(hoursCaveat({ regular: [{ days: ['sat'], open: '10:00', close: '20:00' }] })).toBeNull();
   });
 });

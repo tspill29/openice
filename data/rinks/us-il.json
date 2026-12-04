@@ -266,6 +266,26 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Admission $8, skate rental $16. Residents of 60613, 60614, 60640 and 60657 pay $4 on Monday and Tuesday.",
+      "prices": [
+        {
+          "label": "Admission",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 16,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Admission, local residents, Mon and Tue",
+          "amount": 4,
+          "currency": "USD",
+          "unit": "session"
+        }
+      ],
       "season": {
         "opens": "11-20",
         "closes": "12-31"
@@ -304,6 +324,26 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "With your own skates: free at the 11 am weekday session or the 8 am weekend session, $5 any other time. Rentals $17–$23 depending on the day.",
+      "prices": [
+        {
+          "label": "Own skates, early session",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Own skates, any other time",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental, from",
+          "amount": 17,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "11-13",
         "closes": "03-07"
@@ -348,6 +388,14 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Admission is free. Skate rental is $7, any age.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 7,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "11-27",
         "closes": "02-15"
@@ -391,6 +439,14 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Admission is free. Skate rental is $7, any age.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 7,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "pickup": true,
       "stick_and_puck": true,
       "season": {
@@ -437,6 +493,14 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Admission is free. Skate rental is $7, any age.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 7,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "11-27",
         "closes": "02-15"
@@ -480,6 +544,14 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Admission is free. Skate rental is $7, any age.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 7,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "pickup": true,
       "season": {
         "opens": "11-27",
@@ -525,6 +597,14 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Admission is free. Skate rental is $7, any age.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 7,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "11-27",
         "closes": "02-15"
@@ -601,6 +681,26 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "$12 a day for Glencoe residents, $24 for everyone else; rentals $5. Weekends need a season pass or a 10-visit punch pass.",
+      "prices": [
+        {
+          "label": "Day pass, residents",
+          "amount": 12,
+          "currency": "USD",
+          "unit": "day"
+        },
+        {
+          "label": "Day pass, non-residents",
+          "amount": 24,
+          "currency": "USD",
+          "unit": "day"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "11-27",
         "closes": "02-28"
@@ -639,6 +739,24 @@
       "skate_rental": false,
       "cost": "free",
       "hours_note": "9 am–9 pm daily, lit by the park lights. Flooding starts after five days averaging 20°F or colder with 5–6 inches of ground frost, then takes four days. May close for snow removal or unsafe ice.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "21:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "district",
       "url": "https://pdhp.org/?p=2149",
       "notes": "Free open skating, unsupervised, no skate rental. Nothing published about hockey.",
@@ -929,9 +1047,35 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Skating and hockey are free. Skate rental is $5 inside the conservatory, Tuesday–Sunday daytime only.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "pickup": true,
       "stick_and_puck": true,
       "hours_note": "Daily 9 am–10 pm once the ice is 4–5 inches thick; staff check it every day. Status: 815-987-8858 (press 9 after hours).",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "district",
       "phone": "815-987-8858",
       "url": "https://nicholasconservatory.com/lagoon",
@@ -966,6 +1110,14 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Admission is free. Skate rental $8.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "season": {
         "opens": "11-29",
         "closes": "01-31"
@@ -1002,6 +1154,30 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Sun.–Thu. 7 am–9 pm, Fri.–Sat. 7 am–11 pm when open. Skate only on a green flag, never a red one; the district posts each rink's status online.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "fri",
+              "sat"
+            ],
+            "open": "07:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "district",
       "url": "https://parkfun.com/parks/ice-skating",
       "notes": "Two rinks the Park District builds when the weather allows, with bleachers for spectators. Parking at Dirksen School and the north-side lot. Nothing published about hockey.",
@@ -1034,6 +1210,30 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Sun.–Thu. 7 am–9 pm, Fri.–Sat. 7 am–11 pm when open. Skate only on a green flag, never a red one; the district posts each rink's status online.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "sun"
+            ],
+            "open": "07:00",
+            "close": "21:00"
+          },
+          {
+            "days": [
+              "fri",
+              "sat"
+            ],
+            "open": "07:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "district",
       "url": "https://parkfun.com/parks/ice-skating",
       "notes": "Skating on the lake once the Park District has inspected the ice. Unsupervised; the warming shelter was closed when the page was last updated.",

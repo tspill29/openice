@@ -16,6 +16,55 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Recreational skating: ages 0–5 free, 6–13 $4, 14 and up $5; skate rental $3. Hockey sessions: 0–5 free, 6–15 $5, 16 and up $9. Cheap Skate sessions have $1 rentals; Free Figure Skating and Free Stick & Puck sessions are free with your own skates. 10-admission multipasses sold online. A 3% fee is added to card payments.",
+      "prices": [
+        {
+          "label": "Recreational skating",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "0-5"
+        },
+        {
+          "label": "Recreational skating",
+          "amount": 4,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "6-13"
+        },
+        {
+          "label": "Recreational skating",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "14+"
+        },
+        {
+          "label": "Hockey session",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "6-15"
+        },
+        {
+          "label": "Hockey session",
+          "amount": 9,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "16+"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, Cheap Skate sessions",
+          "amount": 1,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "pickup": true,
       "hours_note": "The 2026-27 season opened Nov. 20, 2026; session times are on the city’s monthly schedule. The rink may close for bad weather.",
       "maintainer": "city",
@@ -58,6 +107,48 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Drop-in public skate: adult (19–64) $10, older adult (65–79) $9, youth (3–18) and 80+ $8, 3 and under free; skate rental $4. Out-of-district residents pay 20% more. Family Skate, Cheap Skate and With A Child Skate sessions are $8 including rentals.",
+      "prices": [
+        {
+          "label": "Drop-in public skate, adults",
+          "amount": 10,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "19-64"
+        },
+        {
+          "label": "Drop-in public skate, older adults",
+          "amount": 9,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "65-79"
+        },
+        {
+          "label": "Drop-in public skate, youth and 80+",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "3-18, 80+"
+        },
+        {
+          "label": "Drop-in public skate",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "3 and under"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 4,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Family or Cheap Skate session, rental included",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "session"
+        }
+      ],
       "pickup": true,
       "hours_note": "Ice season Oct. 21 to early April (opening tentative); session times vary, check the schedule. Closed Nov. 26 and Dec. 25; closes 5:30 pm Dec. 24; Dec. 31 8 am–4 pm; Jan. 1 10 am–8 pm.",
       "maintainer": "district",
@@ -98,6 +189,67 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Per session: 13 and up $18, 5–12 $14, 4 and under free with a paying adult; skate assist $8. Thanksgiving and winter break: $20 / $15 / free, skate assist $10. $4 off with your own skates. Season pass $200 for the first skater, $100 for each additional.",
+      "prices": [
+        {
+          "label": "Session",
+          "amount": 18,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "13+"
+        },
+        {
+          "label": "Session",
+          "amount": 14,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "5-12"
+        },
+        {
+          "label": "Session with a paying adult",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "4 and under"
+        },
+        {
+          "label": "Skate assist",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Holiday session",
+          "amount": 20,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "13+"
+        },
+        {
+          "label": "Holiday session",
+          "amount": 15,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "5-12"
+        },
+        {
+          "label": "Skate assist, holidays",
+          "amount": 10,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Season pass, first skater",
+          "amount": 200,
+          "currency": "USD",
+          "unit": "season"
+        },
+        {
+          "label": "Season pass, each additional skater",
+          "amount": 100,
+          "currency": "USD",
+          "unit": "season"
+        }
+      ],
       "hours_note": "Season runs from the weekend before Thanksgiving to the second weekend in April, weather permitting. Regular sessions: Sun 10 am–1 pm and 2–5 pm; Mon–Thu 3–8 pm; Fri–Sat 10 am–1 pm, 2–5 pm and 6–9 pm. Longer hours on school holidays.",
       "maintainer": "private",
       "url": "https://www.sunrivervillagefun.com/sunriver-ice-skating/",

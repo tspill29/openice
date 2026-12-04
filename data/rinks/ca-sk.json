@@ -122,6 +122,10 @@
       "warming_house": true,
       "cost": "unknown",
       "hours_note": "Lights 5–10 pm daily once the ice is ready. The city aims to open for Christmas. Heated shack hours are weather permitting.",
+      "hours": {
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
       "notes": "A boarded rink. A Priority 1 rink: the city floods and scrapes it twice a week.",
@@ -166,6 +170,10 @@
       "warming_house": true,
       "cost": "unknown",
       "hours_note": "Lights 5–10 pm daily once the ice is ready. The city aims to open for Christmas. Heated shack hours are weather permitting.",
+      "hours": {
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
       "notes": "A boarded rink. A Priority 1 rink: the city floods and scrapes it twice a week.",
@@ -210,6 +218,10 @@
       "warming_house": true,
       "cost": "unknown",
       "hours_note": "Lights 5–10 pm daily once the ice is ready. The city aims to open for Christmas. Heated shack hours are weather permitting.",
+      "hours": {
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://moosejaw.ca/parks-recreation-culture/outdoor-rinks-crokicurl/",
       "notes": "A boarded rink. A Priority 1 rink: the city floods and scrapes it twice a week. The 2026 plan would hand it to the community once the new South Hill rink is built.",
@@ -2040,6 +2052,19 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Sat 1–3 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "13:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Queen Elizabeth / Exhibition community association volunteers. Open to hockey and shinny outside the skating-only times. The map pin is the middle of the park; the city does not say where in it the ice is.",
@@ -2106,6 +2131,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Thu 6–8 pm, Sat & Sun 1–3 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "thu"
+            ],
+            "open": "18:00",
+            "close": "20:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Massey Place community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the address the city gives, which is the school beside the park.",
@@ -2172,6 +2219,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 6–8 pm, Sun 2–4 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "tue",
+              "thu"
+            ],
+            "open": "18:00",
+            "close": "20:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "14:00",
+            "close": "16:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Wildwood community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -2205,6 +2274,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Thu 6–8 pm, Sat & Sun 1–3 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "thu"
+            ],
+            "open": "18:00",
+            "close": "20:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Confederation Park community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -2238,6 +2329,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Fri 6–8 pm, Sat & Sun 1–3 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "fri"
+            ],
+            "open": "18:00",
+            "close": "20:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Brevoort Park community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -2271,6 +2384,27 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue 6:30–9:30 pm, Sun 4–7 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "tue"
+            ],
+            "open": "18:30",
+            "close": "21:30",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "16:00",
+            "close": "19:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Briarwood community association volunteers. Open to hockey and shinny outside the skating-only times. The map pin is the middle of the park; the city does not say where in it the ice is.",
@@ -2304,6 +2438,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 6–8 pm, Sat 12–2 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "tue",
+              "thu"
+            ],
+            "open": "18:00",
+            "close": "20:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "14:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Varsity View community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -2403,6 +2559,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 7–9 pm, Sun 2–4 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "tue",
+              "thu"
+            ],
+            "open": "19:00",
+            "close": "21:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "14:00",
+            "close": "16:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Caswell Hill community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -2469,6 +2647,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Mon & Wed 4–6 pm, Sat 10 am–12 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "mon",
+              "wed"
+            ],
+            "open": "16:00",
+            "close": "18:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "10:00",
+            "close": "12:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Erindale / Arbor Creek community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -2502,6 +2702,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Wed & Fri 7–9 pm, Sun 2–4 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "wed",
+              "fri"
+            ],
+            "open": "19:00",
+            "close": "21:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "14:00",
+            "close": "16:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Dundonald community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the address the city gives, which is the school beside the park.",
@@ -2535,6 +2757,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Wed 4–6 pm, Sat & Sun 10 am–12 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "wed"
+            ],
+            "open": "16:00",
+            "close": "18:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "12:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by South Nutana Park community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the address.",
@@ -2568,6 +2812,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Mon & Wed 6:30–8:30 pm, Sat 12–3 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "mon",
+              "wed"
+            ],
+            "open": "18:30",
+            "close": "20:30",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by River Heights community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -2667,6 +2933,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Thu 6–8 pm, Sat & Sun 10 am–12 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "thu"
+            ],
+            "open": "18:00",
+            "close": "20:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "12:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Evergreen / Aspen Ridge community association volunteers. Open to hockey and shinny outside the skating-only times. The map pin is the middle of the park; the city does not say where in it the ice is.",
@@ -2700,6 +2988,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 6–8 pm, Sun 1–3 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "tue",
+              "thu"
+            ],
+            "open": "18:00",
+            "close": "20:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Greystone Heights community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -2733,6 +3043,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Wed 7–9 pm, Sat & Sun 1–3 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "wed"
+            ],
+            "open": "19:00",
+            "close": "21:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Hudson Bay Park / Mayfair community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -2766,6 +3098,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 6–8 pm, Sat 12–2 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "tue",
+              "thu"
+            ],
+            "open": "18:00",
+            "close": "20:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "12:00",
+            "close": "14:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Holliston community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -2832,6 +3186,27 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Thu 7–9 pm, Fri 3:30–5 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "thu"
+            ],
+            "open": "19:00",
+            "close": "21:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "fri"
+            ],
+            "open": "15:30",
+            "close": "17:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Adelaide Park / Churchill community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -2865,6 +3240,29 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Mon, Wed & Fri 6–8 pm, Sun 1–3 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "mon",
+              "wed",
+              "fri"
+            ],
+            "open": "18:00",
+            "close": "20:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Avalon community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -2931,6 +3329,27 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Sat 11:30 am–2:30 pm, Sun 12–3 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "11:30",
+            "close": "14:30",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Lakeview community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the address the city gives, which is the school beside the park.",
@@ -2964,6 +3383,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 7–9 pm, Sun 2–4 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "tue",
+              "thu"
+            ],
+            "open": "19:00",
+            "close": "21:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "14:00",
+            "close": "16:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Pacific Heights community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -2997,6 +3438,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 6–8 pm, Sun 1–4 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "tue",
+              "thu"
+            ],
+            "open": "18:00",
+            "close": "20:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "16:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Meadowgreen community association volunteers. Open to hockey and shinny outside the skating-only times. The map pin is the middle of the park; the city does not say where in it the ice is.",
@@ -3072,6 +3535,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Fri 6–9 pm, Sat & Sun 1–4 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "fri"
+            ],
+            "open": "18:00",
+            "close": "21:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "16:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Montgomery Place community association volunteers. Open to hockey and shinny outside the skating-only times. The map pin is the middle of the park; the city does not say where in it the ice is.",
@@ -3105,6 +3590,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 6–8 pm, Sat 1–3 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "tue",
+              "thu"
+            ],
+            "open": "18:00",
+            "close": "20:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "13:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by North Park / Richmond Heights community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -3138,6 +3645,19 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Sat 1–3 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "13:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Queen Elizabeth / Exhibition community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -3171,6 +3691,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Thu 6–8 pm, Sat & Sun 1–3 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "thu"
+            ],
+            "open": "18:00",
+            "close": "20:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Westview Heights community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the address the city gives, which is the school beside the park.",
@@ -3204,6 +3746,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Wed 7–9 pm, Sat & Sun 2–4 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "wed"
+            ],
+            "open": "19:00",
+            "close": "21:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "14:00",
+            "close": "16:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Silverspring community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -3336,6 +3900,30 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Mon, Wed & Fri 6:30–8:30 pm, Sat & Sun 1–3 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "mon",
+              "wed",
+              "fri"
+            ],
+            "open": "18:30",
+            "close": "20:30",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by East College Park community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -3435,6 +4023,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Wed 7–9 pm, Sat & Sun 1–3 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "wed"
+            ],
+            "open": "19:00",
+            "close": "21:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "13:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Lakeridge community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -3468,6 +4078,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Mon & Wed 7–9 pm, Sun 2–4 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "mon",
+              "wed"
+            ],
+            "open": "19:00",
+            "close": "21:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "14:00",
+            "close": "16:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Parkridge community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -3501,6 +4133,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Wed & Fri 7–9 pm, Sun 2–4 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "wed",
+              "fri"
+            ],
+            "open": "19:00",
+            "close": "21:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sun"
+            ],
+            "open": "14:00",
+            "close": "16:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Adelaide Park / Churchill community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -3600,6 +4254,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Wed 6–8 pm, Sat & Sun 2–4 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "wed"
+            ],
+            "open": "18:00",
+            "close": "20:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "14:00",
+            "close": "16:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Nutana community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -3666,6 +4342,28 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Skating only, no sticks or pucks (2025-26 times): Tue & Thu 4–6 pm, Sat 2–4 pm. Closing time is posted at the rink.",
+      "hours": {
+        "closures": [
+          {
+            "days": [
+              "tue",
+              "thu"
+            ],
+            "open": "16:00",
+            "close": "18:00",
+            "reason": "public_skate_only"
+          },
+          {
+            "days": [
+              "sat"
+            ],
+            "open": "14:00",
+            "close": "16:00",
+            "reason": "public_skate_only"
+          }
+        ],
+        "unposted": true
+      },
       "maintainer": "volunteer",
       "url": "https://www.saskatoon.ca/parks-recreation-attractions/recreational-facilities-sport-fields/skating-rinks/outdoor-rinks",
       "notes": "Run by Westmount community association volunteers. Open to hockey and shinny outside the skating-only times. Placed at the school; the city does not say where on the grounds the ice is.",
@@ -3805,6 +4503,39 @@
       "cost": "unknown",
       "pickup": true,
       "hours_note": "Mid-December to mid-February. Public skating 10 am–3 pm; open ice with sticks and pucks 3–10 pm. The 2026-27 schedule was still to be announced.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ],
+        "closures": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "15:00",
+            "reason": "public_skate_only"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://weyburn.ca/arenas/",
       "notes": "A multi-use concrete pad with dasher boards and benches, run by the Parks and Leisure Department. The Credit Union Spark Centre has change rooms with access to the rink in winter. The map pin is the middle of Jubilee Park; the city does not say where in it the rink is.",

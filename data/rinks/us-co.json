@@ -197,6 +197,15 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Admission includes skate rental, discounted for service members and first responders; under-5s skate free with a paying adult. Tickets sold on site only.",
+      "prices": [
+        {
+          "label": "Admission with a paying adult",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "under 5"
+        }
+      ],
       "stick_and_puck": false,
       "season": {
         "opens": "11-14",
@@ -483,6 +492,25 @@
       "skate_rental": false,
       "cost": "free",
       "hours_note": "8 am–10 pm daily while conditions allow; lit 4–10 pm. Snow clearing waits on the roads after a storm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:00",
+            "close": "22:00"
+          }
+        ],
+        "lights_until": "22:00",
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.townoffrisco.com/discover/blog/meadow-creek-pond-open-for-ice-skating-2025/",
       "notes": "Natural pond ice behind Walmart, cleared by Frisco Public Works. Ice measured 4–8 inches in Dec. 2025; ropes mark thin ice at the inflow and outflow. No fishing on the skating area. Bring your own skates.",

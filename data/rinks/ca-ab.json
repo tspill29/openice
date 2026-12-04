@@ -396,6 +396,24 @@
       "pickup": false,
       "stick_and_puck": false,
       "hours_note": "Ice trail daily 10 am–11 pm, mid-November to mid-March, weather dependent. Whether it is open is posted by park on the city’s rinks page.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
       "notes": "A rink and a 1.6 km (about 1 mile) ice trail beside the Bow River. Skating only: no hockey sticks or nets. Skate rentals by the University of Calgary Outdoor Centre.",
@@ -489,6 +507,24 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "Ice trail daily 11 am–10 pm, mid-November to mid-March, weather dependent. Whether it is open is posted by park on the city’s rinks page.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "11:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
       "notes": "The one city rink listed as a shinny hockey rink, though the same page’s general rule bans sticks and nets. Its 730-metre (about 2,395 ft) connected ice trail is skating only.",
@@ -574,6 +610,24 @@
       "pickup": false,
       "stick_and_puck": false,
       "hours_note": "5 am–11 pm when open. Whether it is open is posted by park on the city’s rinks page.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
       "notes": "Natural ice on the park lagoon, downtown. Skating only: no hockey sticks or nets. Year-round washroom under River Café.",
@@ -663,6 +717,24 @@
       "pickup": false,
       "stick_and_puck": false,
       "hours_note": "9 am–10 pm daily in winter, weather dependent; the city says most years its rinks open near the last week of December. Whether it is open is posted by park on the city’s rinks page.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "22:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.calgary.ca/parks/activities/outdoor-skating-rinks.html",
       "notes": "Northeast corner of the park, between the tennis courts and the baseball field. Seasonal lighting until 10 pm, fire pits and two geo-domes. Skating only: no hockey sticks or nets. Washrooms are seasonal.",
@@ -936,6 +1008,9 @@
       "lights": true,
       "cost": "free",
       "hours_note": "Lights on 4:30–10:30 pm every night.",
+      "hours": {
+        "lights_until": "22:30"
+      },
       "maintainer": "city",
       "phone": "780-672-9195",
       "url": "https://www.camrose.ca/recreation-culture/skating-and-shinny/outdoor-rinks/",
@@ -1300,6 +1375,23 @@
       "cost": "free",
       "pickup": true,
       "hours_note": "IceWay and ice surface 10 am–10 pm; Rundle Family Centre 9 am–10 pm. Check the city’s ice status first.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "10:00",
+            "close": "22:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks",
       "notes": "Shinny is allowed only on the ice surface at the end of the IceWay trail, reached by skating in; no sticks or pucks on the IceWay. Skate change, warming station and rentals on site.",
@@ -1373,6 +1465,23 @@
       "restrooms": true,
       "cost": "free",
       "hours_note": "Ice 8:30 am–10:30 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "08:30",
+            "close": "22:30"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.edmonton.ca/activities_parks_recreation/outdoor-ice-rinks",
       "notes": "Leisure ice with skate change rooms next to it and indoor washrooms. The city allows sticks and pucks only in shinny and hockey areas.",
@@ -1445,6 +1554,24 @@
       "boards": "full",
       "cost": "unknown",
       "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "06:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
       "notes": "A boarded rink and a leisure ice area. Casual use only: no organized team activities. Public change rooms. The rink building is closed for repairs and its lights do not work; no reopening date. A portable toilet is on site.",
@@ -1483,6 +1610,24 @@
       "lights": false,
       "cost": "unknown",
       "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "06:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
       "notes": "A snowbank rink for unsupervised public skating. No lights, so daylight skating only. In the historic precinct corral behind Fort Heritage Precinct, by the city’s winter ice slide.",
@@ -1521,6 +1666,24 @@
       "lights": false,
       "cost": "unknown",
       "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "06:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
       "notes": "A snowbank rink for unsupervised public skating. No lights, so daylight skating only.",
@@ -1559,6 +1722,24 @@
       "lights": false,
       "cost": "unknown",
       "hours_note": "Open 6 am–11 pm daily. Closed while staff maintain the ice in the morning, and when it is too warm or below -23°C.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "06:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.fortsask.ca/en/things-to-do/arenas-and-outdoor-rinks.aspx",
       "notes": "A snowbank rink for unsupervised public skating. No lights, so daylight skating only. The city’s 2024 map puts it at Sienna Gate and Senora Crescent.",
@@ -1912,6 +2093,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "5 am–11 pm when weather and ice allow. The city posts open or closed by surface on its page.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "780-980-7133",
       "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
@@ -1949,6 +2148,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "5 am–11 pm when weather and ice allow. The city posts open or closed by surface on its page.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "780-980-7133",
       "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
@@ -1986,6 +2203,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "5 am–11 pm when weather and ice allow. The city posts open or closed by surface on its page.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "780-980-7133",
       "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
@@ -2025,6 +2260,24 @@
       "pickup": true,
       "stick_and_puck": true,
       "hours_note": "5 am–11 pm when weather and ice allow. The city posts open or closed by surface on its page.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "780-980-7133",
       "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
@@ -2064,6 +2317,24 @@
       "pickup": true,
       "stick_and_puck": true,
       "hours_note": "5 am–11 pm when weather and ice allow. The city posts open or closed by surface on its page.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "780-980-7133",
       "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
@@ -2103,6 +2374,24 @@
       "pickup": true,
       "stick_and_puck": true,
       "hours_note": "5 am–11 pm when weather and ice allow. The city posts open or closed by surface on its page.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "780-980-7133",
       "url": "https://www.leduc.ca/community/parks-recreation/outdoor-facilities/outdoor-ice-surfaces",
@@ -2574,6 +2863,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
       "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
@@ -2611,6 +2918,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
       "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
@@ -2648,6 +2973,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
       "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
@@ -2685,6 +3028,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
       "notes": "At St. John Paul II Collegiate. Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
@@ -2722,6 +3083,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
       "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
@@ -2759,6 +3138,24 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
       "notes": "A skating trail, not a rink, at the Lions campground in Sheep River Park. Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand.",
@@ -2796,6 +3193,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
       "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
@@ -2833,6 +3248,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
       "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
@@ -2870,6 +3303,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
       "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
@@ -2907,6 +3358,24 @@
       "boards": "unknown",
       "cost": "unknown",
       "hours_note": "Open daily 5 am–11 pm when the ice is in. The town marks each rink open, closed or in progress on its status map.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "05:00",
+            "close": "23:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "url": "https://www.okotoks.ca/your-community/amenities/outdoor-facilities/outdoor-rinks-toboggan-hills",
       "notes": "Unsupervised. CSA-approved helmets must be worn when hockey sticks are in hand. The town says rink locations may change from year to year.",
@@ -4100,6 +4569,30 @@
       "pickup": false,
       "stick_and_puck": false,
       "hours_note": "Drop-in typically Mon–Thu and Sat–Sun 11 am–4 pm; check the city’s drop-in schedule, as bookings and weather change it.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu"
+            ],
+            "open": "11:00",
+            "close": "16:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "11:00",
+            "close": "16:00"
+          }
+        ],
+        "conditions_permitting": true,
+        "unposted": true
+      },
       "maintainer": "city",
       "phone": "403-309-8411",
       "url": "https://www.reddeer.ca/recreation-and-culture/recreation/recreation-facilities/setters-place-at-great-chief-park/",

@@ -55,6 +55,21 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "$12 a person including skate rental; children 5 and under free with a paid adult. Card or mobile payment. A waiver must be signed before skating.",
+      "prices": [
+        {
+          "label": "Admission, rental included",
+          "amount": 12,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Admission with a paid adult",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "5 and under"
+        }
+      ],
       "hours_note": "Nov. 7 – Feb. 21. Most weeks Mon–Wed 3–8 pm, Thu–Fri 3–10 pm, Sat 9 am–11 pm, Sun 9 am–8 pm; Thanksgiving week from noon; Dec. 18 – Jan. 3 daily 9 am–11 pm. Admission and rentals end an hour before close.",
       "maintainer": "private",
       "url": "https://elmstreetplazacincy.com/ice-rink/",
@@ -93,6 +108,20 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "$15 including skate rental, or a 10-pack for $130. Card only, sold at the skate-rental kiosk during rink hours; sales end 30 minutes before close.",
+      "prices": [
+        {
+          "label": "Admission, rental included",
+          "amount": 15,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "10-pack",
+          "amount": 130,
+          "currency": "USD",
+          "unit": "punch_card"
+        }
+      ],
       "hours_note": "Opens Fri. Nov. 27, 5–10 pm. Through Dec. 20: Tue–Fri 5–10 pm, Sat 12–10 pm, Sun 12–8 pm, closed Mon. Dec. 21–31 daily 12–10 pm (shorter Dec. 24, 25 and 31). January and February: Wed–Fri 5–10 pm, Sat 12–10 pm, Sun 12–8 pm, closed Mon–Tue except MLK Day and Presidents Day 12–6 pm. Closes for weather or ice; closures posted on social media.",
       "maintainer": "private",
       "url": "https://winterlandcle.com/skating",
@@ -127,6 +156,14 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Admission free for everyone. Skate rental $5 (youth 1 to adult 13). Card only (Visa, MasterCard, Discover) — no cash in 2026/27. No skate sharpening.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "stick_and_puck": false,
       "season": {
         "opens": "11-28",
@@ -167,6 +204,27 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Admission $7; skate rental $3 more. Age 3 and under free with a paying adult. Season passes available.",
+      "prices": [
+        {
+          "label": "Admission",
+          "amount": 7,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Admission with a paying adult",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "3 and under"
+        }
+      ],
       "hours_note": "Opens each year on the Friday after Thanksgiving and stays open daily through February, with extended holiday hours in December.",
       "maintainer": "district",
       "url": "https://www.metroparks.org/things-to-do/ice-skating/",

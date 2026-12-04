@@ -17,6 +17,20 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "No charge for the outdoor rinks. Skate rental $2 single, $5 family; a limited number of skates.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, family",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Opens late December, weather permitting. Warming houses weekdays 4–9 pm, weekends 1–9 pm. Closed at 15 below, at 5 below with 10 mph wind, or with fewer than 5 skaters between 0 and 15 below. A green flag on the hockey rink means open, a red flag closed.",
       "maintainer": "city",
       "phone": "605-626-7009",
@@ -53,6 +67,20 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "No charge for the outdoor rinks. Skate rental $2 single, $5 family; a limited number of skates.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Skate rental, family",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Opens late December, weather permitting. Warming houses weekdays 4–9 pm, weekends 1–9 pm. Closed at 15 below, at 5 below with 10 mph wind, or with fewer than 5 skaters between 0 and 15 below. A green flag on the hockey rink means open, a red flag closed.",
       "maintainer": "city",
       "phone": "605-626-3589",
@@ -152,6 +180,33 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Day pass $10, free for 5 and under with an adult. Skate rental $5. Family pass (4 skaters, 4 rentals) $50. $1 off for military, first responders, seniors and students.",
+      "prices": [
+        {
+          "label": "Day pass",
+          "amount": 10,
+          "currency": "USD",
+          "unit": "day"
+        },
+        {
+          "label": "Day pass with an adult",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "day",
+          "ages": "5 and under"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Family pass, 4 skaters with rental",
+          "amount": 50,
+          "currency": "USD",
+          "unit": "day"
+        }
+      ],
       "hours_note": "Opens Nov. 28, noon–8 pm daily, subject to weather and events. Closes below 10°F or below −10°F wind chill.",
       "maintainer": "private",
       "phone": "605-716-7979",

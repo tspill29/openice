@@ -48,6 +48,41 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Adult (13+) $12, youth (5–12) $10, age 4 and under $8; skate rental $3. Helmets are required on youth and toddler tickets and are lent free, as are skate aids. Thursdays are buy-one-get-one.",
+      "prices": [
+        {
+          "label": "Adults",
+          "amount": 12,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "13+"
+        },
+        {
+          "label": "Youth",
+          "amount": 10,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "5-12"
+        },
+        {
+          "label": "Admission",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "4 and under"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Helmet or skate aid",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Thu 5–8:30 pm, Fri 5–8:30 pm, Sat 1–8:30 pm, Sun 1–6 pm. Winter break (Dec. 20 – Jan. 3): Sun–Wed 1–6 pm, Thu–Sun 1–8:30 pm. Closed Dec. 24 and 25.",
       "maintainer": "private",
       "phone": "307-235-6710",

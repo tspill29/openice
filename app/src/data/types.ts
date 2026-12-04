@@ -32,6 +32,55 @@ export type Photo = {
   caption?: string;
 };
 
+export type Weekday = 'mon' | 'tue' | 'wed' | 'thu' | 'fri' | 'sat' | 'sun';
+export type PriceUnit =
+  | 'session'
+  | 'hour'
+  | 'day'
+  | 'season'
+  | 'rental'
+  | 'punch_card'
+  | 'membership'
+  | 'unknown';
+
+/**
+ * One line of a rink's price list.
+ *
+ * `currency` is required and never defaulted: a Canadian rink's $5 and an
+ * American rink's $5 are different numbers, and the dataset covers both.
+ * An absent `unit` means a session — one skate, one admission.
+ */
+export type Price = {
+  label: string;
+  amount: number;
+  currency: 'USD' | 'CAD';
+  unit?: PriceUnit;
+  ages?: string;
+};
+
+/** A stretch of a week. A `close` before its `open` runs past midnight. */
+export type HoursWindow = { days: Weekday[]; open: string; close: string };
+export type Closure = HoursWindow & {
+  reason?: 'maintenance' | 'booked' | 'lessons' | 'public_skate_only' | 'other';
+};
+
+/**
+ * A rink's posted hours, as far as anyone has posted them.
+ *
+ * `conditions_permitting` is the honesty flag: an outdoor sheet's timetable is
+ * when the gate is unlocked, not when there is ice, so nothing in the app may
+ * say "open now" on the strength of these windows alone. `unposted` records a
+ * source that explicitly declined to give hours, which is a different thing
+ * from nobody having looked.
+ */
+export type Hours = {
+  regular?: HoursWindow[];
+  closures?: Closure[];
+  lights_until?: string;
+  conditions_permitting?: boolean;
+  unposted?: boolean;
+};
+
 export type Rink = {
   id: string;
   name: string;
@@ -57,8 +106,10 @@ export type Rink = {
   stick_and_puck?: boolean;
   cost: Cost;
   cost_note?: string;
+  prices?: Price[];
   season?: { opens?: string; closes?: string };
   hours_note?: string;
+  hours?: Hours;
   maintainer: Maintainer;
   phone?: string;
   url?: string;

@@ -16,6 +16,24 @@
       "skate_rental": false,
       "cost": "unknown",
       "hours_note": "Park hours 6 am – 10:30 pm daily; the rink is open weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "06:00",
+            "close": "22:30"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "515-239-5350",
       "url": "https://www.cityofames.org/My-Government/Departments/Parks-and-Recreation/Parks/River-Valley-Park",
@@ -50,6 +68,24 @@
       "skate_rental": false,
       "cost": "unknown",
       "hours_note": "Park hours 6 am – 10:30 pm daily; the rink is open weather permitting.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "06:00",
+            "close": "22:30"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "515-239-5350",
       "url": "https://www.cityofames.org/My-Government/Departments/Parks-and-Recreation/Parks/River-Valley-Park",
@@ -116,6 +152,35 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Adults (13+) $12, children 6–12 and seniors 60+ $8, 5 and under $3; skate rental $6 a pair. Des Moines residents get a discount with proof of address.",
+      "prices": [
+        {
+          "label": "Adults",
+          "amount": 12,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "13+"
+        },
+        {
+          "label": "Children and seniors",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "6-12, 60+"
+        },
+        {
+          "label": "Admission",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "5 and under"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Open November to March. Closed for the day at 60–65°F, and when the forecast is under 5°F or wind chill below 0°F for most of the open hours; opens at sundown at 55–59°F.",
       "maintainer": "city",
       "url": "https://www.dsm.city/departments/parks_recreation/brenton_skating_plaza/index.php",
@@ -195,6 +260,24 @@
       "restrooms": false,
       "cost": "unknown",
       "hours_note": "Daily 9 am – 9:30 pm. Lights 4–9:30 pm; the switch is on a gray utility box along Nowata Street.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "09:00",
+            "close": "21:30"
+          }
+        ],
+        "lights_until": "21:30"
+      },
       "maintainer": "city",
       "url": "https://cityofdubuque.org/2143/Winter-Outdoor-Opportunities",
       "notes": "Dubuque’s lighted outdoor rink, unsupervised and first come first served. Two goals for hockey; also used for open skating. No restrooms.",
@@ -294,6 +377,22 @@
       "skate_rental": true,
       "cost": "unknown",
       "cost_note": "The page prices skate rental only: $8 a pair for ages 5 and up, free for 4 and under. It gives no price for skating itself.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "rental",
+          "ages": "5+"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental",
+          "ages": "4 and under"
+        }
+      ],
       "hours_note": "Season Nov. 28, 2026 to February 2027. Open daily for skating, ice permitting. The Skate Shack (rentals, warming house) is staffed Wed–Thu 5–8 pm, Fri 5–9 pm, Sat noon–9 pm and Sun noon–6 pm, and is closed Mon–Tue. Closes at 60–65°F, and when it is under 5°F or the wind chill is below 0°F; opens at sundown at 55–59°F. Weather hotline 319-200-1274.",
       "maintainer": "city",
       "phone": "319-447-3590",
@@ -359,6 +458,23 @@
       "boards": "none",
       "cost": "unknown",
       "hours_note": "Park hours 6 am – 11 pm.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri",
+              "sat",
+              "sun"
+            ],
+            "open": "06:00",
+            "close": "23:00"
+          }
+        ]
+      },
       "maintainer": "city",
       "url": "https://www.masoncity.net/48681/ray-rorick-park",
       "notes": "The city lists Ray Rorick Park under hockey and ice skating, and the park page says it has a skating rink. It says nothing more about the rink.",

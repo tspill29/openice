@@ -16,6 +16,51 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Open skate: adults $6, seniors and youth $5, 3 and under free; rental $3. Sticks & Pucks and drop-in hockey $8 adult, $7 senior or youth, goalies free.",
+      "prices": [
+        {
+          "label": "Open skate, adults",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Open skate, seniors and youth",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Open skate",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "3 and under"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Stick and puck or drop-in hockey, adults",
+          "amount": 8,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Stick and puck or drop-in hockey, seniors and youth",
+          "amount": 7,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Stick and puck or drop-in hockey, goalies",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session"
+        }
+      ],
       "pickup": true,
       "stick_and_puck": true,
       "hours_note": "Scheduled to open Sunday, Nov. 15, 2026, weather permitting. Open skate most days at midday; check the city schedule.",
@@ -133,6 +178,27 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Adults $6, under-18s $3, skate rental included. A 10-punch card is $22 (a youth visit is one punch, an adult two). Sharpening $6.",
+      "prices": [
+        {
+          "label": "Adults, rental included",
+          "amount": 6,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Youth, rental included",
+          "amount": 3,
+          "currency": "USD",
+          "unit": "session",
+          "ages": "under 18"
+        },
+        {
+          "label": "10-punch card",
+          "amount": 22,
+          "currency": "USD",
+          "unit": "punch_card"
+        }
+      ],
       "hours_note": "Opens Friday, Dec. 4, 2026, weather permitting. 90-minute sessions from 11 am (10 am Fri–Sat) to 8:30 pm (9:30 pm Fri–Sat). Closure hotline 616-456-3699.",
       "maintainer": "city",
       "phone": "616-456-3696",
@@ -169,6 +235,14 @@
       "restrooms": true,
       "cost": "fee",
       "cost_note": "No separate charge to skate, but the Metropark gate takes $10 a day per vehicle — an annual pass is cheaper if you go more than a few times.",
+      "prices": [
+        {
+          "label": "Metropark vehicle entry",
+          "amount": 10,
+          "currency": "USD",
+          "unit": "day"
+        }
+      ],
       "pickup": true,
       "hours_note": "Hours depend entirely on the weather; check conditions before setting off.",
       "maintainer": "district",
@@ -274,6 +348,14 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "No charge to enter the park. Skate rental $5 for 2 hours when the Chalet is open.",
+      "prices": [
+        {
+          "label": "Skate rental, two hours",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Lighted 8 am to 10 pm daily, weather permitting. Conditions on the Rainout Line, 989-399-0506.",
       "maintainer": "city",
       "phone": "989-837-6930",
@@ -351,6 +433,30 @@
       "cost": "free",
       "cost_note": "Free admission.",
       "hours_note": "Weather permitting: Mon–Fri 3–8 pm, Sat–Sun noon–8 pm, and noon–8 pm on Petoskey school snow days and days off. Typically opens late December and closes mid-March.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:00",
+            "close": "20:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "20:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "231-347-1252",
       "url": "https://www.petoskey.us/services/parks___recreation/parks/winter_sports_park.php",
@@ -387,7 +493,45 @@
       "skate_rental": true,
       "cost": "free",
       "cost_note": "Free admission. Skate rental $7; free ice \"scooters\" for learners; skate sharpening on site.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 7,
+          "currency": "USD",
+          "unit": "rental"
+        },
+        {
+          "label": "Ice scooter",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Weather permitting: Mon–Fri 3–8 pm, Sat–Sun noon–8 pm, and noon–8 pm on Petoskey school snow days and days off. Typically opens late December and closes mid-March.",
+      "hours": {
+        "regular": [
+          {
+            "days": [
+              "mon",
+              "tue",
+              "wed",
+              "thu",
+              "fri"
+            ],
+            "open": "15:00",
+            "close": "20:00"
+          },
+          {
+            "days": [
+              "sat",
+              "sun"
+            ],
+            "open": "12:00",
+            "close": "20:00"
+          }
+        ],
+        "conditions_permitting": true
+      },
       "maintainer": "city",
       "phone": "231-347-1252",
       "url": "https://www.petoskey.us/services/parks___recreation/parks/winter_sports_park.php",
@@ -487,6 +631,14 @@
       "skate_rental": true,
       "cost": "unknown",
       "cost_note": "Skate rental $2 last season. The county page gives no admission price.",
+      "prices": [
+        {
+          "label": "Skate rental",
+          "amount": 2,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "hours_note": "Last season (2026) ran Saturday sessions from Jan. 17 to Feb. 21, mostly noon to 4 pm, with a night skate and a pond hockey tournament. No 2026–27 schedule yet.",
       "maintainer": "volunteer",
       "notes": "The Friends of Hoyt Park make a skating surface the size of three hockey rinks, with sledding hills and a warming house serving hot chocolate during skate times.",
@@ -520,6 +672,26 @@
       "skate_rental": true,
       "cost": "fee",
       "cost_note": "Free for Sterling Heights residents with ID, $5 for everyone else. Rentals $4, sharpening $5. Prices are from last season’s listing.",
+      "prices": [
+        {
+          "label": "Admission, residents with ID",
+          "amount": 0,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Admission, non-residents",
+          "amount": 5,
+          "currency": "USD",
+          "unit": "session"
+        },
+        {
+          "label": "Skate rental",
+          "amount": 4,
+          "currency": "USD",
+          "unit": "rental"
+        }
+      ],
       "maintainer": "city",
       "notes": "A community rink with long open-skate hours and Sensory Friendly Sundays — dimmed lights, no music — on the second Sunday of the month. Free lot on site.",
       "sources": [
