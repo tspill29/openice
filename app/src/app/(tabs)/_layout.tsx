@@ -4,9 +4,11 @@ import { colors, fonts } from '@/theme';
 
 /**
  * Three tabs. Conditions are not one of them — ice conditions belong to a rink,
- * so they live on the rink's page. Neither is the map: it is a way of looking at
- * the same search as the list, so it lives behind a toggle on Rinks rather than
- * as a separate place with its own, separate state.
+ * so they live on the rink's page.
+ *
+ * The first tab was Rinks, a list with the map behind a toggle. Since 2.0 the
+ * map IS that screen and the list is the sheet on it, so the tab is Map: there
+ * is one search, one filter and one place they apply.
  *
  * Icons are glyphs rather than an icon font — nothing to load, nothing to license,
  * and they stay legible at the small size a tab bar gives them.
@@ -27,9 +29,9 @@ export default function TabsLayout() {
       <Tabs.Screen
         name="index"
         options={{
-          title: 'Rinks',
+          title: 'Map',
           headerShown: false,
-          tabBarIcon: ({ color }) => <TabGlyph glyph="◻" color={color} />,
+          tabBarIcon: ({ color }) => <TabGlyph glyph="◉" color={color} />,
         }}
       />
       <Tabs.Screen

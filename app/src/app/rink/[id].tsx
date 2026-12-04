@@ -1,7 +1,7 @@
 // One rink. Everything here but the reports and the outlook comes from the
 // bundled dataset, so this page renders in full with no signal.
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { Alert, Linking, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Alert, Linking, Pressable, StyleSheet, Text, View } from 'react-native';
 import { useLocalSearchParams, useNavigation } from 'expo-router';
 import * as WebBrowser from 'expo-web-browser';
 import * as Haptics from 'expo-haptics';
@@ -12,6 +12,7 @@ import { ReportSheet } from '@/components/ReportSheet';
 import { useDataset } from '@/data/dataset';
 import { fetchRinkLive, flagCondition, photoUrl } from '@/lib/api';
 import { fetchOutlook, type Outlook } from '@/lib/outlook';
+import { openDirections, shareRink } from '@/lib/links';
 import { useSaved } from '@/lib/saved';
 import {
   BOARDS_LABEL,
@@ -174,6 +175,28 @@ export default function RinkScreen() {
       </View>
 
       <View style={styles.body}>
+        {/*
+          The two things somebody does with a rink they have decided on. They
+          were a row buried in "Getting there" and a thing the app could not do
+          at all; map-first put a Directions button on the peek card, and it
+          would be odd for the rink's own page to make you hunt for it.
+        */}
+        <View style={styles.actions}>
+          <Button
+            title="Directions"
+            accessibilityLabel={`Directions to ${rink.name}`}
+            onPress={() => openDirections(rink)}
+            style={styles.grow}
+          />
+          <Button
+            title="Share"
+            variant="quiet"
+            accessibilityLabel={`Share ${rink.name}`}
+            onPress={() => shareRink(rink)}
+            style={styles.grow}
+          />
+        </View>
+
         {rink.status === 'unverified' ? (
           <Card style={[styles.card, styles.warnCard]}>
             <Label>Unconfirmed</Label>
@@ -285,7 +308,6 @@ export default function RinkScreen() {
           <Small style={styles.coords}>
             {rink.lat.toFixed(5)}, {rink.lon.toFixed(5)}
           </Small>
-          <Row label="Open in Maps" onPress={() => openDirections(rink.lat, rink.lon, rink.name)} />
           {rink.phone ? <Row label={`Call ${rink.phone}`} onPress={() => void Linking.openURL(`tel:${rink.phone}`)} /> : null}
           {rink.url ? <Row label="Official page" onPress={() => void WebBrowser.openBrowserAsync(rink.url!)} /> : null}
         </Card>
@@ -447,19 +469,10 @@ function parseStamp(iso: string): number {
   return Number.isNaN(t) ? 0 : t;
 }
 
-function openDirections(lat: number, lon: number, label: string) {
-  // Apple Maps on iOS, a geo: intent elsewhere. Both accept a label so the pin
-  // is named rather than just a coordinate.
-  const url =
-    Platform.OS === 'ios'
-      ? `maps://?daddr=${lat},${lon}&q=${encodeURIComponent(label)}`
-      : `geo:${lat},${lon}?q=${lat},${lon}(${encodeURIComponent(label)})`;
-  void Linking.openURL(url).catch(() =>
-    WebBrowser.openBrowserAsync(`https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=16/${lat}/${lon}`),
-  );
-}
-
 const styles = StyleSheet.create({
+  grow: {
+    flex: 1,
+  },
   heroPhoto: {
     width: '100%',
     aspectRatio: 3 / 2,

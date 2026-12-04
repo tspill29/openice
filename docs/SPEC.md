@@ -21,11 +21,17 @@ lacing up?*
 | Submit a rink / propose a correction              | Android                        |
 | Saved rinks, offline snapshot                     |                                |
 
-The three tabs: **Rinks**, **Saved**, **More**.
+The three tabs: **Map**, **Saved**, **More**.
 
-Rinks is the browse screen and carries a **List / Map toggle**. The map is not a
-tab of its own: it is a second way of looking at the same search, and while it
-was a separate tab a filter set in one place did nothing in the other.
+Map is the opening screen. The map fills it and a bottom sheet over it lists
+whatever is in frame, closest first; the search box and the filter chips float
+on the map and drive both at once.
+
+This was Rinks until 2.0 — a list with the map behind a List / Map toggle. The
+toggle existed because the two were separate tabs for a while and a filter set
+in one did nothing in the other; making the list the sheet on the map solves
+that the same way and stops the app opening on a column of names. See
+docs/V2-PLAN.md.
 
 Cards are shaped the way the trail apps shape theirs — artwork, name, place,
 then one row of the numbers that decide whether you get in the car. No rink has

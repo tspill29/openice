@@ -270,6 +270,35 @@ minting an R2 access key and keeping that secret somewhere or giving the Worker
 a secret-gated multipart endpoint of its own. The Worker won: its R2 binding
 does multipart natively, and the only new credential can write one bucket.
 
+### What phase 2 actually cost, now that it is built
+
+The swap itself was small. Two things were bigger than the plan allowed for and
+both were worth the time:
+
+  * Clustering is what lets the old pin cap go away. The react-native-maps map
+    rendered at most 250 of the rinks in frame as native marker views and told
+    you to zoom in for the rest. MapLibre draws them as circles in one GL
+    layer, so the count stops mattering: every rink in frame is on screen and
+    the "zoom in for more" hint is gone with the toggle.
+  * The camera reaches 180° the moment you zoom out over the Pacific, even
+    though no rink in the dataset is west of -152°. So `src/lib/bounds.ts` is a
+    pure module with 23 tests rather than four lines in the component, and
+    `withinBounds` compares a wrapped offset rather than two longitudes.
+    "Is this rink on screen" is the one question the whole sheet rests on.
+
+`openDirections` moved out of the rink page into `src/lib/links.ts` with
+`shareRink`, because the peek card needs both and a URL scheme that is subtly
+wrong looks exactly like a tap that did not register. Eight tests on the URLs.
+
+Share ships now with a maps.apple.com pin rather than waiting for phase 5 to
+give each rink a page of its own. Trey asked for share, and a link that opens
+the right place on any phone is the thing being asked for; phase 5 replaces the
+URL and not the text around it.
+
+Still unverified on hardware: this all typechecks and the suite is green at 149
+tests, but nothing has drawn on a phone since build 7. docs/BASEMAP-TEST.md is
+the phase 1 gate and it is still open.
+
 ## What would make us turn back
 
 If the MapLibre config plugin will not build on EAS, phase 1 ends and the

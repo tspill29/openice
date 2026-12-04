@@ -1,41 +1,58 @@
-// Browse. The app's main job, so it does it with no network: the list, the
-// search, the filters and the map pins all run against the bundled dataset.
+// The map. Since 2.0 this is the app's first screen.
 //
-// List and map are one screen behind a toggle rather than two tabs. They are
-// two views of the same search, and splitting them meant a filter set in one
-// place did nothing in the other.
-import { useCallback, useEffect, useMemo, useState } from 'react';
-import { FlatList, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
-import { Empty, Screen, Small } from '@/components/ui';
+// It used to be a list with the map behind a toggle, which meant the app opened
+// on a column of names when the question is almost always "what is near me".
+// Now the map owns the screen, the sheet over it lists whatever is in frame, and
+// the search and filters float on the map so they apply to both at once —
+// there is no second place for a filter to be set and not take effect.
+//
+// Still no network on this screen: pins, search, filters and the sheet all run
+// against the bundled dataset. Only the base tiles come from a server.
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { StyleSheet, Text, View } from 'react-native';
+import BottomSheet, { BottomSheetFlatList, BottomSheetView } from '@gorhom/bottom-sheet';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { Empty, Small } from '@/components/ui';
 import { RinkCard } from '@/components/RinkCard';
 import { RinkMap } from '@/components/RinkMap';
+import { RinkPeek } from '@/components/RinkPeek';
+import { MapSearch } from '@/components/MapSearch';
 import { useDataset } from '@/data/dataset';
 import { prepare, search, type Filter, type Searchable } from '@/lib/browse';
+import { inBounds, type Bounds } from '@/lib/bounds';
 import { currentLocation, type Coords } from '@/lib/geo';
 import { useSaved } from '@/lib/saved';
-import { colors, HIT, radius, space, type } from '@/theme';
+import { colors, space, type } from '@/theme';
+import type { Rink } from '@/data/types';
 
-const FILTERS: { key: Filter; label: string }[] = [
-  { key: 'all', label: 'All' },
-  { key: 'hockey', label: 'Hockey' },
-  { key: 'free', label: 'Free' },
-  { key: 'lights', label: 'Lights' },
-];
+/**
+ * How much of the screen the sheet takes at each rest.
+ *
+ * The collapsed stop is a fixed height rather than a percentage so the map
+ * knows exactly how much of its bottom is covered — the attribution and the
+ * peek card both sit on that number, and a percentage of an unknown screen
+ * would put them a few points off on every device.
+ */
+const COLLAPSED = 112;
+const SNAP_POINTS: (string | number)[] = [COLLAPSED, '48%', '92%'];
 
-type View_ = 'list' | 'map';
-
-export default function BrowseScreen() {
+export default function MapScreen() {
   // The dataset is live: a snapshot fetched since launch replaces the bundled
   // one under us, and this screen re-renders with it.
   const { rinks: allRinks } = useDataset();
+  const insets = useSafeAreaInsets();
+  const sheet = useRef<BottomSheet>(null);
+
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<Filter>('all');
-  const [view, setView] = useState<View_>('list');
   const [here, setHere] = useState<Coords | null>(null);
   const [locationNote, setLocationNote] = useState<string | null>(null);
+  const [bounds, setBounds] = useState<Bounds | null>(null);
+  const [selected, setSelected] = useState<Rink | null>(null);
   const { saved, toggle } = useSaved();
 
-  // Ask once, on mount. A refusal is fine — the list just stays name-sorted.
+  // Ask once, on mount. A refusal is fine — the map just opens on the country
+  // and the sheet stays name-sorted.
   useEffect(() => {
     let alive = true;
     currentLocation().then((result) => {
@@ -56,27 +73,35 @@ export default function BrowseScreen() {
   }, []);
 
   /**
-   * Everything that does not change while you type, done once.
-   *
-   * The screen used to measure the distance to every rink and re-sort on every
-   * keystroke. Neither depends on the query: the distances are fixed once we
-   * know where you are, and filtering a sorted list leaves it sorted. Lowering
-   * the case of every name and town on each keystroke was the other half.
-   *
-   * Measured on the bundled dataset grown to the size the builder is heading
-   * for: 18 ms a keystroke at 20,000 rinks became 1.7 ms, for one 29 ms pass
-   * when your location arrives — and that is desktop V8, so the saving on a
-   * phone is larger.
-   */
-  /**
    * Everything that does not change while you type, done once. See
    * src/lib/browse.ts — the per-keystroke path is a single filter over an
    * already-sorted array, which is 11x cheaper at the size this is heading for.
    */
   const prepared = useMemo(() => prepare(allRinks, here), [allRinks, here]);
-  const rinks = useMemo(() => search(prepared, query, filter), [prepared, query, filter]);
+
+  /** What the search and the filter leave. These are the pins. */
+  const matching = useMemo(() => search(prepared, query, filter), [prepared, query, filter]);
+
+  /**
+   * What the sheet lists: the ones actually in frame, in the order `prepare`
+   * left them, so the top of the list is the closest rink on screen.
+   *
+   * Before the first camera report there are no bounds, so the sheet lists
+   * everything the search left rather than nothing — a blank sheet for the
+   * first frame would look like a filter that matched nothing.
+   */
+  const visible = useMemo(() => (bounds ? inBounds(matching, bounds) : matching), [matching, bounds]);
 
   const savedSet = useMemo(() => new Set(saved), [saved]);
+
+  // A tap on a pin brings the sheet down to its collapsed stop, because the
+  // peek card sits on top of it and a sheet at 92% would hide it.
+  const handleSelect = useCallback((rink: Rink | null) => {
+    setSelected(rink);
+    if (rink) sheet.current?.snapToIndex(0);
+  }, []);
+
+  const clearSelection = useCallback(() => setSelected(null), []);
 
   const renderItem = useCallback(
     ({ item }: { item: Searchable }) => (
@@ -90,206 +115,124 @@ export default function BrowseScreen() {
     [savedSet, toggle],
   );
 
+  const selectedDistance = selected
+    ? (matching.find((rink) => rink.id === selected.id)?.distance_mi ?? undefined)
+    : undefined;
+
   return (
-    <Screen>
-      <View style={styles.header}>
-        <View style={styles.titleRow}>
-          <View style={styles.titleText}>
-            <Text style={styles.heading}>Open Ice</Text>
-            <Small style={styles.subhead}>
-              {rinks.length === allRinks.length
-                ? `${allRinks.length} outdoor rinks`
-                : `${rinks.length} of ${allRinks.length} rinks`}
-              {here ? ', closest first' : ', by name'}
-            </Small>
-          </View>
+    <View style={styles.fill}>
+      <RinkMap
+        rinks={matching}
+        here={here}
+        selectedId={selected?.id ?? null}
+        onSelect={handleSelect}
+        onBoundsChange={setBounds}
+        bottomInset={COLLAPSED}
+      />
 
-          <View style={styles.toggle}>
-            {(['list', 'map'] as const).map((key) => (
-              <Pressable
-                key={key}
-                accessibilityRole="button"
-                accessibilityState={{ selected: view === key }}
-                accessibilityLabel={key === 'list' ? 'Show the list' : 'Show the map'}
-                onPress={() => setView(key)}
-                style={[styles.toggleItem, view === key && styles.toggleItemOn]}
-              >
-                <Text style={[styles.toggleText, view === key && styles.toggleTextOn]}>
-                  {key === 'list' ? 'List' : 'Map'}
-                </Text>
-              </Pressable>
-            ))}
-          </View>
-        </View>
-
-        <TextInput
-          value={query}
-          onChangeText={setQuery}
-          placeholder="Search a rink or a town"
-          placeholderTextColor={colors.textFaint}
-          style={styles.search}
-          autoCorrect={false}
-          autoCapitalize="none"
-          clearButtonMode="while-editing"
-          returnKeyType="search"
-          accessibilityLabel="Search rinks"
-        />
-
-        <View style={styles.filters}>
-          {FILTERS.map(({ key, label }) => {
-            const active = filter === key;
-            return (
-              <Pressable
-                key={key}
-                accessibilityRole="button"
-                accessibilityState={{ selected: active }}
-                onPress={() => setFilter(key)}
-                style={({ pressed }) => [
-                  styles.filter,
-                  active && styles.filterActive,
-                  pressed && styles.filterPressed,
-                ]}
-              >
-                <Text style={[styles.filterText, active && styles.filterTextActive]}>{label}</Text>
-              </Pressable>
-            );
-          })}
-        </View>
+      <View style={[styles.chrome, { top: insets.top + space.sm }]} pointerEvents="box-none">
+        <MapSearch query={query} onQuery={setQuery} filter={filter} onFilter={setFilter} />
       </View>
 
-      {view === 'map' ? (
-        <RinkMap rinks={rinks} here={here} />
-      ) : (
-        <FlatList
-          data={rinks}
+      {selected ? (
+        <View style={styles.peek} pointerEvents="box-none">
+          <RinkPeek
+            rink={selected}
+            distanceMi={selectedDistance}
+            saved={savedSet.has(selected.id)}
+            onToggleSave={toggle}
+            onClose={clearSelection}
+          />
+        </View>
+      ) : null}
+
+      <BottomSheet
+        ref={sheet}
+        index={1}
+        snapPoints={SNAP_POINTS}
+        enableDynamicSizing={false}
+        backgroundStyle={styles.sheet}
+        handleIndicatorStyle={styles.handle}
+      >
+        <BottomSheetView style={styles.sheetHeader}>
+          <Text style={styles.count}>
+            {visible.length === allRinks.length
+              ? `${allRinks.length} outdoor rinks`
+              : `${visible.length} ${visible.length === 1 ? 'rink' : 'rinks'} in view`}
+            {here ? ', closest first' : ', by name'}
+          </Text>
+          {locationNote ? <Small style={styles.note}>{locationNote}</Small> : null}
+          {filter === 'hockey' ? (
+            <Small style={styles.note}>
+              Only rinks somebody has confirmed you can bring a stick to. Plenty more allow it and
+              nobody has told us yet.
+            </Small>
+          ) : null}
+        </BottomSheetView>
+
+        <BottomSheetFlatList
+          data={visible}
           keyExtractor={(rink) => rink.id}
           renderItem={renderItem}
           contentContainerStyle={styles.list}
           keyboardDismissMode="on-drag"
-          ListHeaderComponent={
-            <View style={styles.notes}>
-              {locationNote ? <Small style={styles.note}>{locationNote}</Small> : null}
-              {filter === 'hockey' ? (
-                <Small style={styles.note}>
-                  Only rinks somebody has confirmed you can bring a stick to. Plenty more allow it and
-                  nobody has told us yet.
-                </Small>
-              ) : null}
-            </View>
-          }
           ListEmptyComponent={
             <Empty
-              title="Nothing matches"
+              title={query || filter !== 'all' ? 'Nothing matches' : 'No rinks in view'}
               body={
                 query
                   ? `No rink or town called “${query.trim()}” in the dataset yet. If you know one, add it from the More tab.`
-                  : 'No rinks match that filter.'
+                  : filter !== 'all'
+                    ? 'No rinks match that filter. Clear it, or move the map.'
+                    : 'Zoom out or move the map to find some.'
               }
             />
           }
         />
-      )}
-    </Screen>
+      </BottomSheet>
+    </View>
   );
 }
 
 const styles = StyleSheet.create({
-  header: {
-    paddingHorizontal: space.lg,
-    paddingTop: space.lg,
-    paddingBottom: space.md,
-    gap: space.sm,
-    backgroundColor: colors.bg,
-    borderBottomWidth: 1,
-    borderBottomColor: colors.border,
-  },
-  titleRow: {
-    flexDirection: 'row',
-    alignItems: 'flex-start',
-    justifyContent: 'space-between',
-    gap: space.md,
-  },
-  titleText: {
+  fill: {
     flex: 1,
+    backgroundColor: colors.bg,
   },
-  heading: {
-    ...type.hero,
+  chrome: {
+    position: 'absolute',
+    left: space.lg,
+    right: space.lg,
   },
-  subhead: {
-    marginTop: -space.xs,
+  peek: {
+    position: 'absolute',
+    left: space.lg,
+    right: space.lg,
+    bottom: COLLAPSED + space.sm,
   },
-  toggle: {
-    flexDirection: 'row',
-    marginTop: space.sm,
-    borderRadius: radius.pill,
-    borderWidth: 1,
-    borderColor: colors.borderStrong,
-    backgroundColor: colors.surface,
-    overflow: 'hidden',
-  },
-  toggleItem: {
-    minHeight: 34,
-    justifyContent: 'center',
-    paddingHorizontal: space.md,
-  },
-  toggleItemOn: {
-    backgroundColor: colors.accent,
-  },
-  toggleText: {
-    ...type.smallStrong,
-    color: colors.textMuted,
-  },
-  toggleTextOn: {
-    color: colors.onAccent,
-  },
-  search: {
-    ...type.body,
-    color: colors.text,
-    minHeight: HIT,
-    paddingHorizontal: space.md,
-    borderRadius: radius.md,
-    borderWidth: 1,
-    borderColor: colors.borderStrong,
+  sheet: {
     backgroundColor: colors.surface,
   },
-  filters: {
-    flexDirection: 'row',
-    gap: space.sm,
+  handle: {
+    backgroundColor: colors.borderStrong,
   },
-  filter: {
-    minHeight: 36,
-    justifyContent: 'center',
-    paddingHorizontal: space.md,
-    borderRadius: radius.pill,
-    borderWidth: 1,
-    borderColor: colors.border,
-    backgroundColor: colors.surface,
-  },
-  filterActive: {
-    borderColor: colors.accent,
-    backgroundColor: colors.surfaceAlt,
-  },
-  filterPressed: {
-    backgroundColor: colors.surfaceSunk,
-  },
-  filterText: {
-    ...type.smallStrong,
-  },
-  filterTextActive: {
-    color: colors.accent,
-  },
-  list: {
+  sheetHeader: {
     paddingHorizontal: space.lg,
-    paddingBottom: space.xxxl,
-    gap: space.md,
+    paddingBottom: space.sm,
+    gap: space.xs,
   },
-  notes: {
-    gap: space.sm,
-    paddingTop: space.md,
+  count: {
+    ...type.smallStrong,
+    color: colors.text,
   },
   note: {
     color: colors.textFaint,
     fontSize: 12,
     lineHeight: 17,
+  },
+  list: {
+    paddingHorizontal: space.lg,
+    paddingBottom: space.xxxl,
+    gap: space.md,
   },
 });

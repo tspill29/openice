@@ -12,6 +12,7 @@ import {
   Inter_700Bold,
 } from '@expo-google-fonts/inter';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { startDataset } from '@/data/dataset';
 import { colors, fonts } from '@/theme';
 
@@ -43,22 +44,26 @@ export default function RootLayout() {
 
   if (!fontsReady && !fontError) return null;
 
+  // The bottom sheet on the map screen is a gesture handler, and on iOS it
+  // needs this at the root or the drag does nothing at all.
   return (
-    <SafeAreaProvider>
-      <StatusBar style="dark" />
-      <Stack
-        screenOptions={{
-          headerStyle: { backgroundColor: colors.bg },
-          headerShadowVisible: false,
-          headerTintColor: colors.accent,
-          headerTitleStyle: { fontFamily: fonts.display, fontSize: 18, color: colors.text },
-          contentStyle: { backgroundColor: colors.bg },
-        }}
-      >
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="rink/[id]" options={{ title: '', headerBackTitle: 'Rinks' }} />
-        <Stack.Screen name="submit" options={{ title: 'Add a rink', presentation: 'modal' }} />
-      </Stack>
-    </SafeAreaProvider>
+    <GestureHandlerRootView style={{ flex: 1 }}>
+      <SafeAreaProvider>
+        <StatusBar style="dark" />
+        <Stack
+          screenOptions={{
+            headerStyle: { backgroundColor: colors.bg },
+            headerShadowVisible: false,
+            headerTintColor: colors.accent,
+            headerTitleStyle: { fontFamily: fonts.display, fontSize: 18, color: colors.text },
+            contentStyle: { backgroundColor: colors.bg },
+          }}
+        >
+          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+          <Stack.Screen name="rink/[id]" options={{ title: '', headerBackTitle: 'Map' }} />
+          <Stack.Screen name="submit" options={{ title: 'Add a rink', presentation: 'modal' }} />
+        </Stack>
+      </SafeAreaProvider>
+    </GestureHandlerRootView>
   );
 }

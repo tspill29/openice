@@ -188,5 +188,20 @@ export const card = {
   borderColor: colors.border,
 } satisfies ViewStyle;
 
+/**
+ * Anything floating over the map: the search plate, the peek card, the sheet.
+ *
+ * Map-first put chrome on top of moving tiles for the first time, and a card
+ * with only a border on it reads as part of the map underneath. The shadow is
+ * what separates the two, so it is a token rather than three near-copies.
+ */
+export const lift = {
+  shadowColor: colors.black,
+  shadowOpacity: 0.18,
+  shadowRadius: 12,
+  shadowOffset: { width: 0, height: 4 },
+  elevation: 6,
+} satisfies ViewStyle;
+
 /** Minimum tappable height. Gloves on, standing on ice — do not go below this. */
 export const HIT = 48;

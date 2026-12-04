@@ -47,6 +47,20 @@ export const config = {
   /** Open-Meteo needs no key and asks for no identity. */
   weatherBase: 'https://api.open-meteo.com/v1/forecast',
 
+  /**
+   * The basemap style, served by our own tile Worker — see basemap/README.md.
+   *
+   * Live on its custom domain since 2026-12-03. This is a MapLibre style
+   * document that points back at the same host for tiles, glyphs and sprites,
+   * so this one URL is the whole map: there is no key and no third-party
+   * request. The tileset is OpenStreetMap under ODbL and the map carries the
+   * attribution for it.
+   *
+   * Changing this to anything that is not serving our own archive will also
+   * break the offline downloader, which walks the tile URLs this style names.
+   */
+  basemapStyle: 'https://tiles.fjallout.com/style.json',
+
   /** How long a cached API response stays good before we ask again. */
   staleAfterMs: 5 * 60 * 1000,
 
