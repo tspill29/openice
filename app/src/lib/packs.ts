@@ -29,15 +29,32 @@ import type { Bounds } from './bounds';
 /**
  * A hard stop under the app's own check, enforced natively.
  *
- * `estimateArea().tooBig` is what somebody actually sees, and this is what
- * happens if a download starts anyway — a bad bounds from the camera, or a
- * future caller that forgets to look. Set once, at module load, because it is
- * global to the manager rather than per-pack.
+ * `estimateArea().tooBig` is what somebody actually sees; this is what happens
+ * if a download starts anyway — a bad bounds off the camera, or a future caller
+ * that forgets to look. Both settings are global to the manager rather than
+ * per-pack, so they are applied once.
+ *
+ * Once, but not at module load. This module is imported by the map screen,
+ * which is the app's first screen, so module-scope work here runs during
+ * startup — and a native call that throws there is a white screen on launch
+ * rather than a broken download. Guarded and deferred to the first time the
+ * hook actually mounts.
  */
-OfflineManager.setTileCountLimit(TILE_LIMIT);
+let configured = false;
 
-/** Half a second is the default; this is the same, said out loud. */
-OfflineManager.setProgressEventThrottle(500);
+function configureOnce(): void {
+  if (configured) return;
+  configured = true;
+  try {
+    OfflineManager.setTileCountLimit(TILE_LIMIT);
+    // Half a second is the default; said out loud because the progress UI is
+    // built around how often it ticks.
+    OfflineManager.setProgressEventThrottle(500);
+  } catch {
+    // Worth nothing and worth no noise: the limit is a backstop under a check
+    // the app does itself, and the throttle has a working default.
+  }
+}
 
 export type DownloadedArea = {
   id: string;
@@ -126,6 +143,7 @@ export function useDownloadedAreas() {
   const alive = useRef(true);
 
   useEffect(() => {
+    configureOnce();
     alive.current = true;
     return () => {
       alive.current = false;
@@ -135,6 +153,7 @@ export function useDownloadedAreas() {
 
   const refresh = useCallback(async () => {
     try {
+      configureOnce();
       const packs = await OfflineManager.getPacks();
       const described = await Promise.all(packs.map(describe));
       if (!alive.current) return;
