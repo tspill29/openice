@@ -102,6 +102,16 @@
       "phone": "716-854-7465",
       "url": "https://www.buffaloplace.com/play/our-events/",
       "notes": "Run by Buffalo Place with the City of Buffalo. The season opens with the Downtown Christmas Tree Lighting on Saturday, Dec. 5, 2026 (skating from 5 pm). The rink is weather dependent: if the air reaches 45°F, call (716) 854-RINK or (716) 856-3150 before going.",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-ny-buffalo-rotary-rink.jpg",
+          "credit": "Fortunate4now",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Rotary_Rink_at_Fountain_Plaza.JPG",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ],
       "sources": [
         {
           "name": "Buffalo Place — Our Events (2026-27 free ice-skating season, Rotary Rink)",
@@ -114,17 +124,7 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal",
-      "photos": [
-        {
-          "url": "/v1/rink-photos/us-ny-buffalo-rotary-rink.jpg",
-          "credit": "Fortunate4now",
-          "license": "CC BY-SA 3.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Rotary_Rink_at_Fountain_Plaza.JPG",
-          "modified": "Resized to 1600 px and re-encoded."
-        }
-      ]
+      "status": "seasonal"
     },
     {
       "id": "us-ny-lake-placid-speed-skating-oval",
@@ -148,6 +148,16 @@
       "maintainer": "district",
       "url": "https://lakeplacidolympiccenter.com/skating/",
       "notes": "The outdoor oval beside the Olympic Center where Eric Heiden won five golds in 1980, run by the Olympic Regional Development Authority. Its refrigeration system was recently updated for a longer, steadier season. The schedule read starts Friday, Nov. 27.",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-ny-lake-placid-speed-skating-oval.jpg",
+          "credit": "LunchboxLarry from Burlington, Vermont",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ice_Skating_Rink_Lake_Placid_(44626168120).jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ],
       "sources": [
         {
           "name": "Lake Placid Olympic Center — Skate at the Olympic Center (Outdoor Public Skating)",
@@ -160,17 +170,7 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal",
-      "photos": [
-        {
-          "url": "/v1/rink-photos/us-ny-lake-placid-speed-skating-oval.jpg",
-          "credit": "LunchboxLarry from Burlington, Vermont",
-          "license": "CC BY 2.0",
-          "license_url": "https://creativecommons.org/licenses/by/2.0",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Ice_Skating_Rink_Lake_Placid_(44626168120).jpg",
-          "modified": "Resized to 1600 px and re-encoded."
-        }
-      ]
+      "status": "seasonal"
     },
     {
       "id": "us-ny-new-york-bryant-park",
@@ -195,6 +195,17 @@
       "phone": "917-438-5166",
       "url": "https://www.nycgovparks.org/facilities/iceskating/3",
       "notes": "Between 40th and 42nd Streets, open rain or shine. NYC Parks gives the closing date as \"February 28, 2026\", which cannot be right for a season opening Oct. 28, 2026, so no closing date is recorded.",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-ny-new-york-bryant-park.jpg",
+          "credit": "VillageHero",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Bryant_Park_Ice_Skating_Rink_(New_York)_(45240083561).jpg",
+          "modified": "Resized to 1600 px and re-encoded.",
+          "caption": "The rink with the library behind it."
+        }
+      ],
       "sources": [
         {
           "name": "NYC Parks — Ice Skating Rinks: The Rink at Bryant Park",
@@ -212,18 +223,7 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal",
-      "photos": [
-        {
-          "url": "/v1/rink-photos/us-ny-new-york-bryant-park.jpg",
-          "credit": "VillageHero",
-          "license": "CC BY-SA 2.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Bryant_Park_Ice_Skating_Rink_(New_York)_(45240083561).jpg",
-          "modified": "Resized to 1600 px and re-encoded.",
-          "caption": "The rink with the library behind it."
-        }
-      ]
+      "status": "seasonal"
     },
     {
       "id": "us-ny-new-york-clove-lakes",
@@ -329,6 +329,16 @@
       "phone": "718-340-3312",
       "url": "https://www.nycgovparks.org/facilities/iceskating/2",
       "notes": "In Prospect Park, Brooklyn, near Lincoln Road and Parkside/Ocean Avenue. Two rinks: the covered one opened Oct. 31, 2026, and the outdoor one starts on Veterans Day, Nov. 11, weather permitting. Skating is in reserved 90-minute sessions; rates are on prospectpark.org/lakeside, which was not read.",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-ny-new-york-lefrak-lakeside.jpg",
+          "credit": "Jim.henderson",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Lefrak_ice_rink_2022_jeh.jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ],
       "sources": [
         {
           "name": "NYC Parks — Ice Skating Rinks: LeFrak Center at Lakeside",
@@ -341,17 +351,7 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal",
-      "photos": [
-        {
-          "url": "/v1/rink-photos/us-ny-new-york-lefrak-lakeside.jpg",
-          "credit": "Jim.henderson",
-          "license": "CC BY 4.0",
-          "license_url": "https://creativecommons.org/licenses/by/4.0",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Lefrak_ice_rink_2022_jeh.jpg",
-          "modified": "Resized to 1600 px and re-encoded."
-        }
-      ]
+      "status": "seasonal"
     },
     {
       "id": "us-ny-new-york-rockefeller-center",
@@ -376,6 +376,17 @@
       "phone": "877-692-7625",
       "url": "https://www.rockefellercenter.com/tickets/the-rink-at-rockefeller-center/",
       "notes": "The sunken plaza rink below 30 Rock, skated since 1936. The 2026–27 season opened Oct. 10, 2026. Enter on the rink level via 49th Street between Fifth and Sixth Avenues. The operator says the rink runs outdoors in most weather; severe weather can delay or cancel sessions. Under-6s must skate with an adult and ages 7–13 must be supervised.",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-ny-new-york-rockefeller-center.jpg",
+          "credit": "Oleg Yunakov",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Rockefeller_Center_Ice_Rink_filled_with_winter_skaters.jpg",
+          "modified": "Resized to 1600 px and re-encoded.",
+          "caption": "The plaza rink below the tree."
+        }
+      ],
       "sources": [
         {
           "name": "Rockefeller Center — The Rink at Rockefeller Center (tickets, hours, FAQs)",
@@ -388,18 +399,7 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal",
-      "photos": [
-        {
-          "url": "/v1/rink-photos/us-ny-new-york-rockefeller-center.jpg",
-          "credit": "Oleg Yunakov",
-          "license": "CC BY-SA 4.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Rockefeller_Center_Ice_Rink_filled_with_winter_skaters.jpg",
-          "modified": "Resized to 1600 px and re-encoded.",
-          "caption": "The plaza rink below the tree."
-        }
-      ]
+      "status": "seasonal"
     },
     {
       "id": "us-ny-new-york-wollman-rink",
@@ -424,6 +424,17 @@
       "phone": "833-615-3500",
       "url": "https://wollmanrinknyc.com/plan/",
       "notes": "In Central Park at 63rd Street, open daily Oct. 28, 2026 through March 16, 2027. Tickets are priced by day (off-peak, peak, prime), with community days on Veterans Day, MLK Day, Presidents’ Day and the last weekend. Unsafe weather can cancel sessions.",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-ny-new-york-wollman-rink.jpg",
+          "credit": "Tomas Fano",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Central_Park_Wollman_Rink.jpg",
+          "modified": "Resized to 1600 px and re-encoded.",
+          "caption": "Skaters below the Central Park South skyline."
+        }
+      ],
       "sources": [
         {
           "name": "Wollman Rink NYC — Plan Your Visit",
@@ -446,18 +457,7 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal",
-      "photos": [
-        {
-          "url": "/v1/rink-photos/us-ny-new-york-wollman-rink.jpg",
-          "credit": "Tomas Fano",
-          "license": "CC BY-SA 2.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Central_Park_Wollman_Rink.jpg",
-          "modified": "Resized to 1600 px and re-encoded.",
-          "caption": "Skaters below the Central Park South skyline."
-        }
-      ]
+      "status": "seasonal"
     },
     {
       "id": "us-ny-rochester-mlk-park",
@@ -524,6 +524,16 @@
       "phone": "315-423-0129",
       "url": "https://www.syr.gov/Venues/Parks-Recreation-Community-Centers/Clinton-Square-Ice-Rink",
       "notes": "An open-air rink downtown, opened in 2001. The season starts after the tree lighting the day after Thanksgiving; the city’s two pages disagree on the last day (March 1 or March 2). Open weather permitting — call ahead. Under-12s need a parent or guardian, under-18s after dark, and photo ID is required.",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-ny-syracuse-clinton-square.jpg",
+          "credit": "Kenneth C. Zirkel",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Clinton_Square_skating_rink,_Syracuse,_New_York.jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ],
       "sources": [
         {
           "name": "City of Syracuse — Clinton Square Ice Rink",
@@ -541,17 +551,7 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal",
-      "photos": [
-        {
-          "url": "/v1/rink-photos/us-ny-syracuse-clinton-square.jpg",
-          "credit": "Kenneth C. Zirkel",
-          "license": "CC BY-SA 4.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Clinton_Square_skating_rink,_Syracuse,_New_York.jpg",
-          "modified": "Resized to 1600 px and re-encoded."
-        }
-      ]
+      "status": "seasonal"
     },
     {
       "id": "us-ny-yonkers-tibbetts-brook-park",

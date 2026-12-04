@@ -14,10 +14,10 @@
       "sheets": 1,
       "boards": "full",
       "skate_rental": true,
-      "pickup": true,
-      "stick_and_puck": true,
       "cost": "fee",
       "cost_note": "Open skate: adults $6, seniors and youth $5, 3 and under free; rental $3. Sticks & Pucks and drop-in hockey $8 adult, $7 senior or youth, goalies free.",
+      "pickup": true,
+      "stick_and_puck": true,
       "hours_note": "Scheduled to open Sunday, Nov. 15, 2026, weather permitting. Open skate most days at midday; check the city schedule.",
       "maintainer": "city",
       "phone": "734-794-6234",
@@ -58,6 +58,16 @@
       "maintainer": "private",
       "url": "https://downtowndetroit.org/experience-downtown/things-to-do/the-rink/",
       "notes": "Detroit’s downtown rink, on Woodward beside the Christmas tree, run by the Downtown Detroit Partnership. Chalet 313 is a heated two-storey lounge looking over the ice. A show rink rather than a hockey rink.",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-mi-detroit-campus-martius.jpg",
+          "credit": "Michael Barera",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Detroit_December_2021_63_(Campus_Martius_Park_skating_rink).jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ],
       "sources": [
         {
           "name": "Downtown Detroit Partnership — The Rink at Campus Martius Park",
@@ -70,17 +80,7 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal",
-      "photos": [
-        {
-          "url": "/v1/rink-photos/us-mi-detroit-campus-martius.jpg",
-          "credit": "Michael Barera",
-          "license": "CC BY-SA 4.0",
-          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Detroit_December_2021_63_(Campus_Martius_Park_skating_rink).jpg",
-          "modified": "Resized to 1600 px and re-encoded."
-        }
-      ]
+      "status": "seasonal"
     },
     {
       "id": "us-mi-farmington-riley-park",
@@ -167,9 +167,9 @@
       "boards": "full",
       "warming_house": true,
       "restrooms": true,
-      "pickup": true,
       "cost": "fee",
       "cost_note": "No separate charge to skate, but the Metropark gate takes $10 a day per vehicle — an annual pass is cheaper if you go more than a few times.",
+      "pickup": true,
       "hours_note": "Hours depend entirely on the weather; check conditions before setting off.",
       "maintainer": "district",
       "notes": "A skating rink and a separate hockey rink at West Playfield, with picnic tables and a warming station by the car park. One of the few outdoor hockey rinks in metro Detroit.",

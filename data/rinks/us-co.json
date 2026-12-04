@@ -195,9 +195,9 @@
       "boards": "none",
       "lights": true,
       "skate_rental": true,
-      "stick_and_puck": false,
       "cost": "fee",
       "cost_note": "Admission includes skate rental, discounted for service members and first responders; under-5s skate free with a paying adult. Tickets sold on site only.",
+      "stick_and_puck": false,
       "season": {
         "opens": "11-14",
         "closes": "01-31"
@@ -245,9 +245,9 @@
       "lights": true,
       "warming_house": true,
       "skate_rental": true,
+      "cost": "fee",
       "pickup": true,
       "stick_and_puck": true,
-      "cost": "fee",
       "maintainer": "city",
       "phone": "970-349-5338",
       "url": "https://cbnordic.org/ice-skating",
@@ -284,9 +284,9 @@
       "lights": true,
       "restrooms": true,
       "skate_rental": true,
-      "stick_and_puck": false,
       "cost": "free",
       "cost_note": "Free if you bring your own skates; rentals cost extra, and My Denver Card holders rent at no charge.",
+      "stick_and_puck": false,
       "season": {
         "opens": "11-21",
         "closes": "02-14"
@@ -328,9 +328,9 @@
       "elevation_ft": 9020,
       "sheets": 1,
       "boards": "none",
+      "cost": "free",
       "pickup": true,
       "stick_and_puck": true,
-      "cost": "free",
       "maintainer": "none",
       "notes": "Host of the Colorado Pond Hockey Tournament in good years. The ice is not managed and has failed before, moving the tournament elsewhere — judge the ice yourself, and do not go out alone.",
       "sources": [
@@ -400,10 +400,10 @@
       "warming_house": true,
       "restrooms": true,
       "skate_rental": true,
-      "pickup": true,
-      "stick_and_puck": true,
       "cost": "fee",
       "cost_note": "Admission and rentals at the Lake House; walking the shore is free.",
+      "pickup": true,
+      "stick_and_puck": true,
       "season": {
         "opens": "12-20",
         "closes": "03-01"
@@ -522,10 +522,10 @@
       "lights": true,
       "restrooms": true,
       "skate_rental": true,
-      "pickup": true,
-      "stick_and_puck": true,
       "cost": "fee",
       "cost_note": "Resident, non-resident and member rates differ. Skate sharpening on site during rink hours.",
+      "pickup": true,
+      "stick_and_puck": true,
       "season": {
         "opens": "11-01",
         "closes": "03-15"
@@ -741,9 +741,9 @@
       "nets": true,
       "warming_house": true,
       "skate_rental": true,
+      "cost": "fee",
       "pickup": true,
       "stick_and_puck": true,
-      "cost": "fee",
       "season": {
         "opens": "12-15",
         "closes": "03-15"
@@ -902,9 +902,9 @@
       "lights": true,
       "restrooms": true,
       "skate_rental": true,
+      "cost": "fee",
       "pickup": true,
       "stick_and_puck": true,
-      "cost": "fee",
       "season": {
         "opens": "11-15",
         "closes": "03-01"
@@ -1063,9 +1063,9 @@
       "boards": "full",
       "nets": true,
       "skate_rental": true,
+      "cost": "fee",
       "pickup": true,
       "stick_and_puck": true,
-      "cost": "fee",
       "season": {
         "opens": "12-01",
         "closes": "02-28"
@@ -1134,8 +1134,8 @@
       "boards": "none",
       "lights": true,
       "skate_rental": true,
-      "stick_and_puck": false,
       "cost": "fee",
+      "stick_and_puck": false,
       "maintainer": "city",
       "phone": "303-805-0766",
       "url": "https://www.parkerrec.com/1954/Parker-Ice-Trail",
@@ -1168,9 +1168,9 @@
       "elevation_ft": 8730,
       "sheets": 1,
       "boards": "none",
+      "cost": "free",
       "pickup": true,
       "stick_and_puck": true,
-      "cost": "free",
       "season": {
         "opens": "12-28",
         "closes": "03-01"
@@ -1438,9 +1438,9 @@
       "sheets": 1,
       "boards": "full",
       "skate_rental": false,
+      "cost": "free",
       "pickup": true,
       "stick_and_puck": true,
-      "cost": "free",
       "maintainer": "city",
       "notes": "A short drive up Ute Pass from Colorado Springs and the nearest outdoor pickup hockey to the city. No rentals on site — bring your own skates.",
       "sources": [

@@ -125,9 +125,9 @@
       "sheets": 1,
       "boards": "unknown",
       "skate_rental": true,
-      "stick_and_puck": false,
       "cost": "free",
       "cost_note": "Admission free for everyone. Skate rental $5 (youth 1 to adult 13). Card only (Visa, MasterCard, Discover) — no cash in 2026/27. No skate sharpening.",
+      "stick_and_puck": false,
       "season": {
         "opens": "11-28",
         "closes": "02-15"
@@ -199,9 +199,9 @@
       "sheets": 1,
       "boards": "unknown",
       "skate_rental": true,
-      "pickup": true,
       "cost": "fee",
       "cost_note": "Public skating admission is sold online through the rink’s booking calendar. The pages read give no price.",
+      "pickup": true,
       "hours_note": "Sessions are scheduled on the online facility calendar; the pages read list no fixed hours. 2026-27 programming starts in December (adult league Mondays from Dec. 7).",
       "maintainer": "private",
       "phone": "419-885-1167",

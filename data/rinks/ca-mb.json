@@ -114,8 +114,8 @@
       "timezone": "America/Winnipeg",
       "sheets": 2,
       "boards": "full",
-      "pickup": true,
       "cost": "unknown",
+      "pickup": true,
       "hours_note": "Run by the community centre; hours vary.",
       "maintainer": "volunteer",
       "url": "https://www.brandon.ca/parks-recreation/recreation-and-sports/outdoor-ice-rinks/",
@@ -213,8 +213,8 @@
       "timezone": "America/Winnipeg",
       "sheets": 1,
       "boards": "unknown",
-      "pickup": true,
       "cost": "unknown",
+      "pickup": true,
       "maintainer": "city",
       "url": "https://cityofflinflon.ca/seasonal-facilities",
       "notes": "Flooded every winter by the city; skaters usually clear the snow themselves after a snowfall. The city gives no address, only a Street View link.",
@@ -249,8 +249,8 @@
       "timezone": "America/Winnipeg",
       "sheets": 1,
       "boards": "unknown",
-      "pickup": true,
       "cost": "unknown",
+      "pickup": true,
       "maintainer": "city",
       "url": "https://cityofflinflon.ca/seasonal-facilities",
       "notes": "Flooded every winter by the city; skaters usually clear the snow themselves after a snowfall. The city gives no address, only a Street View link.",
@@ -285,8 +285,8 @@
       "timezone": "America/Winnipeg",
       "sheets": 1,
       "boards": "unknown",
-      "pickup": true,
       "cost": "unknown",
+      "pickup": true,
       "maintainer": "city",
       "url": "https://cityofflinflon.ca/seasonal-facilities",
       "notes": "Flooded every winter by the city; skaters usually clear the snow themselves after a snowfall. The city gives no address, only a Street View link.",
@@ -321,8 +321,8 @@
       "timezone": "America/Winnipeg",
       "sheets": 1,
       "boards": "unknown",
-      "pickup": true,
       "cost": "unknown",
+      "pickup": true,
       "maintainer": "city",
       "url": "https://cityofflinflon.ca/seasonal-facilities",
       "notes": "Flooded every winter by the city; skaters usually clear the snow themselves after a snowfall. The city gives no address, only a Street View link.",
@@ -360,10 +360,10 @@
       "boards": "unknown",
       "lights": true,
       "restrooms": true,
-      "pickup": true,
-      "stick_and_puck": true,
       "cost": "fee",
       "cost_note": "Drop-in CA$5 a skate; members skate free, and kids 5 and under are free.",
+      "pickup": true,
+      "stick_and_puck": true,
       "season": {
         "opens": "11-01",
         "closes": "03-31"
@@ -478,9 +478,9 @@
       "boards": "unknown",
       "lights": true,
       "warming_house": true,
+      "cost": "free",
       "pickup": false,
       "stick_and_puck": false,
-      "cost": "free",
       "maintainer": "city",
       "url": "https://storymaps.arcgis.com/stories/6f1f463582c946ddb5ce76e606fae0db",
       "notes": "Pleasure skating only, beside the library. Bordered by bales, with lights for evening skating and a warming hut. Weather permitting.",
@@ -511,8 +511,8 @@
       "timezone": "America/Winnipeg",
       "sheets": 1,
       "boards": "unknown",
-      "pickup": true,
       "cost": "free",
+      "pickup": true,
       "maintainer": "city",
       "url": "https://storymaps.arcgis.com/stories/6f1f463582c946ddb5ce76e606fae0db",
       "notes": "For both skating and shinny, at Elmdale St and Barkman Ave; beach volleyball courts in summer. Weather permitting. Placed at the T.G. Smith Centre, which the event centre adjoins.",
@@ -662,8 +662,8 @@
       "sheets": 1,
       "boards": "unknown",
       "warming_house": true,
-      "pickup": true,
       "cost": "unknown",
+      "pickup": true,
       "hours_note": "Warming shack daily 10 am–10 pm in season.",
       "maintainer": "city",
       "url": "https://playwinkler.ca/outdoor-rinks",
@@ -694,8 +694,8 @@
       "timezone": "America/Winnipeg",
       "sheets": 1,
       "boards": "unknown",
-      "pickup": true,
       "cost": "unknown",
+      "pickup": true,
       "hours_note": "Open throughout the season.",
       "maintainer": "city",
       "url": "https://playwinkler.ca/outdoor-rinks",
@@ -727,8 +727,8 @@
       "timezone": "America/Winnipeg",
       "sheets": 1,
       "boards": "unknown",
-      "pickup": true,
       "cost": "unknown",
+      "pickup": true,
       "hours_note": "Open throughout the season.",
       "maintainer": "city",
       "url": "https://playwinkler.ca/outdoor-rinks",
@@ -2446,6 +2446,17 @@
       "maintainer": "private",
       "url": "https://www.theforks.com/attractions/the-forks-market-plaza",
       "notes": "An artificially cooled rink under the canopy near The Forks Market; The Forks calls it perfect for beginners. Over a kilometre of groomed skating trail leads on to the CN Stage rink. Placed at the market.",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/ca-mb-winnipeg-the-forks-canopy.jpg",
+          "credit": "Ccyyrree",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ice_skating_under_the_canopy_at_The_Forks,_in_Winnipeg_Manitoba.JPG",
+          "modified": "Resized to 1600 px and re-encoded.",
+          "caption": "Skaters under the canopy at night."
+        }
+      ],
       "sources": [
         {
           "name": "The Forks — The Canopy",
@@ -2473,18 +2484,7 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal",
-      "photos": [
-        {
-          "url": "/v1/rink-photos/ca-mb-winnipeg-the-forks-canopy.jpg",
-          "credit": "Ccyyrree",
-          "license": "CC0 1.0",
-          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Ice_skating_under_the_canopy_at_The_Forks,_in_Winnipeg_Manitoba.JPG",
-          "modified": "Resized to 1600 px and re-encoded.",
-          "caption": "Skaters under the canopy at night."
-        }
-      ]
+      "status": "seasonal"
     },
     {
       "id": "ca-mb-winnipeg-tikinagaan-park",

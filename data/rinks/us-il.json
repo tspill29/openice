@@ -13,8 +13,8 @@
       "sheets": 1,
       "boards": "none",
       "lights": true,
-      "stick_and_puck": true,
       "cost": "unknown",
+      "stick_and_puck": true,
       "season": {
         "opens": "12-15",
         "closes": "02-15"
@@ -50,8 +50,8 @@
       "sheets": 2,
       "boards": "full",
       "lights": true,
-      "stick_and_puck": true,
       "cost": "unknown",
+      "stick_and_puck": true,
       "season": {
         "opens": "12-15",
         "closes": "02-15"
@@ -87,8 +87,8 @@
       "sheets": 1,
       "boards": "none",
       "lights": true,
-      "stick_and_puck": true,
       "cost": "unknown",
+      "stick_and_puck": true,
       "season": {
         "opens": "12-15",
         "closes": "02-15"
@@ -123,8 +123,8 @@
       "timezone": "America/Chicago",
       "sheets": 1,
       "boards": "none",
-      "stick_and_puck": false,
       "cost": "unknown",
+      "stick_and_puck": false,
       "season": {
         "opens": "12-15",
         "closes": "02-15"
@@ -160,8 +160,8 @@
       "sheets": 1,
       "boards": "none",
       "lights": true,
-      "stick_and_puck": false,
       "cost": "unknown",
+      "stick_and_puck": false,
       "season": {
         "opens": "12-15",
         "closes": "02-15"
@@ -389,10 +389,10 @@
       "sheets": 1,
       "boards": "none",
       "skate_rental": true,
-      "pickup": true,
-      "stick_and_puck": true,
       "cost": "free",
       "cost_note": "Admission is free. Skate rental is $7, any age.",
+      "pickup": true,
+      "stick_and_puck": true,
       "season": {
         "opens": "11-27",
         "closes": "02-15"
@@ -478,9 +478,9 @@
       "sheets": 1,
       "boards": "none",
       "skate_rental": true,
-      "pickup": true,
       "cost": "free",
       "cost_note": "Admission is free. Skate rental is $7, any age.",
+      "pickup": true,
       "season": {
         "opens": "11-27",
         "closes": "02-15"
@@ -670,8 +670,8 @@
       "sheets": 2,
       "boards": "full",
       "lights": true,
-      "stick_and_puck": true,
       "cost": "unknown",
+      "stick_and_puck": true,
       "season": {
         "opens": "12-15",
         "closes": "02-15"
@@ -708,8 +708,8 @@
       "sheets": 1,
       "boards": "none",
       "lights": true,
-      "stick_and_puck": false,
       "cost": "unknown",
+      "stick_and_puck": false,
       "season": {
         "opens": "12-15",
         "closes": "02-15"
@@ -746,8 +746,8 @@
       "sheets": 1,
       "boards": "none",
       "lights": false,
-      "stick_and_puck": false,
       "cost": "unknown",
+      "stick_and_puck": false,
       "season": {
         "opens": "12-15",
         "closes": "02-15"
@@ -784,8 +784,8 @@
       "sheets": 1,
       "boards": "none",
       "lights": true,
-      "stick_and_puck": false,
       "cost": "unknown",
+      "stick_and_puck": false,
       "season": {
         "opens": "12-15",
         "closes": "02-15"
@@ -822,8 +822,8 @@
       "sheets": 1,
       "boards": "none",
       "lights": true,
-      "stick_and_puck": false,
       "cost": "unknown",
+      "stick_and_puck": false,
       "season": {
         "opens": "12-15",
         "closes": "02-15"
@@ -927,10 +927,10 @@
       "nets": true,
       "restrooms": true,
       "skate_rental": true,
-      "pickup": true,
-      "stick_and_puck": true,
       "cost": "free",
       "cost_note": "Skating and hockey are free. Skate rental is $5 inside the conservatory, Tuesday–Sunday daytime only.",
+      "pickup": true,
+      "stick_and_puck": true,
       "hours_note": "Daily 9 am–10 pm once the ice is 4–5 inches thick; staff check it every day. Status: 815-987-8858 (press 9 after hours).",
       "maintainer": "district",
       "phone": "815-987-8858",
@@ -1157,8 +1157,8 @@
       "sheets": 1,
       "boards": "none",
       "lights": true,
-      "stick_and_puck": false,
       "cost": "unknown",
+      "stick_and_puck": false,
       "hours_note": "Lights on Mon.–Thu. sunset–8 pm, Fri.–Sun. sunset–9:30 pm. Ice-making needs ground frozen six inches deep and a week in the low teens, then takes up to a week. Work stops after Feb. 1 once the forecast says the ice cannot be kept.",
       "maintainer": "district",
       "url": "https://wilmettepark.org/ice-skating-and-hockey/outdoor-ice-rinks/",
@@ -1190,8 +1190,8 @@
       "sheets": 1,
       "boards": "none",
       "lights": true,
-      "stick_and_puck": true,
       "cost": "unknown",
+      "stick_and_puck": true,
       "hours_note": "Lights on Sun.–Thu. sunset–7:30 pm, Fri.–Sat. sunset–9 pm. Ice-making needs ground frozen six inches deep and a week in the low teens, then takes up to a week. Work stops after Feb. 1 once the forecast says the ice cannot be kept.",
       "maintainer": "district",
       "url": "https://wilmettepark.org/ice-skating-and-hockey/outdoor-ice-rinks/",

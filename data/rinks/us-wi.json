@@ -724,9 +724,9 @@
       "nets": true,
       "warming_house": true,
       "skate_rental": true,
-      "pickup": true,
       "cost": "free",
       "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "pickup": true,
       "maintainer": "city",
       "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
       "notes": "A groomed hockey rink with boards plus a general rink, a staffed warming shelter and hockey sticks for rent. Madison closes a rink as soon as meltwater shows, to keep the ice from being wrecked for the rest of the week. Check the status before you drive.",
@@ -884,9 +884,9 @@
       "lights": true,
       "warming_house": true,
       "skate_rental": true,
-      "pickup": true,
       "cost": "free",
       "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "pickup": true,
       "maintainer": "city",
       "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
       "notes": "Boards, nets and lights until 10 pm — the best bet in Madison for a late skate. Free loaner skates inside the shelter. Madison closes a rink as soon as meltwater shows, to keep the ice from being wrecked for the rest of the week. Check the status before you drive.",
@@ -983,9 +983,9 @@
       "nets": true,
       "warming_house": true,
       "skate_rental": true,
-      "pickup": true,
       "cost": "free",
       "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "pickup": true,
       "maintainer": "city",
       "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
       "notes": "A groomed hockey rink with boards, plus the frozen lagoon beside it. Staffed warming shelter and stick rental. Madison closes a rink as soon as meltwater shows, to keep the ice from being wrecked for the rest of the week. Check the status before you drive.",
@@ -1018,9 +1018,9 @@
       "nets": true,
       "warming_house": true,
       "skate_rental": true,
-      "pickup": true,
       "cost": "free",
       "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "pickup": true,
       "maintainer": "city",
       "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
       "notes": "Three surfaces: a boarded hockey rink, a general rink and the frozen lagoon. Staffed warming shelter and stick rental. Madison closes a rink as soon as meltwater shows, to keep the ice from being wrecked for the rest of the week. Check the status before you drive.",
@@ -1086,9 +1086,9 @@
       "nets": true,
       "warming_house": true,
       "skate_rental": true,
-      "pickup": true,
       "cost": "free",
       "cost_note": "Skating is free. Rentals, where they are staffed, run $6 an hour for adults, $3 for 15 and under, $2 each extra hour, $3 for a hockey stick.",
+      "pickup": true,
       "maintainer": "city",
       "url": "https://www.cityofmadison.com/parks/find-a-park/winter/ice-skating",
       "notes": "A groomed hockey rink with boards and a general rink. Free loaner skates from inside the warming shelter. Madison closes a rink as soon as meltwater shows, to keep the ice from being wrecked for the rest of the week. Check the status before you drive.",
@@ -1365,6 +1365,16 @@
       "maintainer": "county",
       "url": "https://county.milwaukee.gov/EN/Parks/Explore/Slice-of-Ice",
       "notes": "Milwaukee County’s downtown rink, in the plaza beside the Starbucks on Water Street. It is a public-skate rink, not a hockey rink: nothing published says whether sticks are allowed.",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-wi-milwaukee-red-arrow.jpg",
+          "credit": "Dori",
+          "license": "CC BY-SA 3.0 us",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Red_Arrow_Park_ice_rink_1292.jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ],
       "sources": [
         {
           "name": "Milwaukee County Parks — Slice of Ice at Red Arrow Park",
@@ -1382,17 +1392,7 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal",
-      "photos": [
-        {
-          "url": "/v1/rink-photos/us-wi-milwaukee-red-arrow.jpg",
-          "credit": "Dori",
-          "license": "CC BY-SA 3.0 us",
-          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Red_Arrow_Park_ice_rink_1292.jpg",
-          "modified": "Resized to 1600 px and re-encoded."
-        }
-      ]
+      "status": "seasonal"
     },
     {
       "id": "us-wi-rhinelander-pioneer-park",

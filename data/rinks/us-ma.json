@@ -97,6 +97,16 @@
       "phone": "617-492-0941",
       "url": "https://www.skatekendall.com/",
       "notes": "A seasonal outdoor rink in a landscaped plaza off 3rd Street in Kendall Square, with a heated pavilion. Rents figure and hockey skates; lessons and private rentals. Waiver required.",
+      "photos": [
+        {
+          "url": "/v1/rink-photos/us-ma-cambridge-kendall-square.jpg",
+          "credit": "Tony Webster from Portland, Oregon",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Kendall_Square_Ice_Rink_Cambridge_(17489239872).jpg",
+          "modified": "Resized to 1600 px and re-encoded."
+        }
+      ],
       "sources": [
         {
           "name": "Skate @ Canal District Kendall",
@@ -114,17 +124,7 @@
           "retrieved": "2026-11-20"
         }
       ],
-      "status": "seasonal",
-      "photos": [
-        {
-          "url": "/v1/rink-photos/us-ma-cambridge-kendall-square.jpg",
-          "credit": "Tony Webster from Portland, Oregon",
-          "license": "CC BY 2.0",
-          "license_url": "https://creativecommons.org/licenses/by/2.0",
-          "source_url": "https://commons.wikimedia.org/wiki/File:Kendall_Square_Ice_Rink_Cambridge_(17489239872).jpg",
-          "modified": "Resized to 1600 px and re-encoded."
-        }
-      ]
+      "status": "seasonal"
     },
     {
       "id": "us-ma-newton-auburndale-cove",
