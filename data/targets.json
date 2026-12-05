@@ -2,8 +2,8 @@
   "summary": {
     "places": 567,
     "done": 212,
-    "partial": 232,
-    "closed": 123,
+    "partial": 231,
+    "closed": 124,
     "todo": 0,
     "rinks": 1901
   },
@@ -2525,8 +2525,8 @@
       "region": "RI",
       "place": "Newport",
       "rinks": 0,
-      "status": "partial",
-      "note": "No rink added. Newport Harbor Island Resort (1 Goat Island, formerly Gurneys Newport) says only \"skating on a charming ice rink\" on its home page; the site has no rink page, address, season or price, and the recent rink dates found are in local news. The downtown Newport Skating Center domain (newportskatingcenter.com) is parked. Retry the resort site in December. Checked 2026-11-21; rechecked the same day: the resort site refused the connection, and newportri.gov has no skating page. Retry in December."
+      "status": "closed",
+      "note": "Checked 2026-11-21 and 2026-12-05. Newport had two outdoor rinks and neither is running. Discover Newport, the city's visitors bureau, says the Newport Harbor Island Resort rink (1 Goat Island, formerly Gurney's) is \"taking a hiatus this winter season\" and marks it \"Current status: hibernating\" (discovernewport.org/blog/post/ice-skating-rink, read 2026-12-05; the post is undated but live beside the current December guides). The resort's own site refused the connection on both dates. The downtown Newport Skating Center domain (newportskatingcenter.com) is parked, and newportri.gov has no skating page. Reopen this place if the resort announces a season."
     },
     {
       "key": "RI/Woonsocket",
@@ -2534,7 +2534,7 @@
       "place": "Woonsocket",
       "rinks": 0,
       "status": "partial",
-      "note": "No rink added. The River Island Park rink (Bernon St.) appears only in undated directory and news listings, one saying it failed inspection and closed for a season; a woonsocketri.gov site search for \"skating\" returns only council minutes, and the old parks URL 404s. Bernon Park pond flooding is in 2018 news. Retry by calling Parks and Recreation. Checked 2026-11-21; rechecked the same day: the city’s Parks & Recreation Division, City Parks, Recreation Destinations and River Island Art Park pages list no rink (the park page names a \"Winter Wonderland\" event, not skating)."
+      "note": "No rink added. The River Island Park rink (Bernon St.) appears only in undated directory and news listings, one saying it failed inspection and closed for a season; a woonsocketri.gov site search for \"skating\" returns only council minutes, and the old parks URL 404s. Bernon Park pond flooding is in 2018 news. Retry by calling Parks and Recreation. Checked 2026-11-21; rechecked the same day: the city’s Parks & Recreation Division, City Parks, Recreation Destinations and River Island Art Park pages list no rink (the park page names a \"Winter Wonderland\" event, not skating). Rechecked 2026-12-05: woonsocketri.gov site searches for \"skating\" and \"ice rink\" return nothing, /parks-recreation is a 404, and web searches find only the undated Patch and 2018 Bernon Park items. Needs a phone call to Parks and Recreation, not another web pass."
     },
     {
       "key": "RI/South Kingstown",
