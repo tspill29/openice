@@ -82,6 +82,13 @@ const WRITE_LIMITS: Record<string, number> = {
   // nothing and a day of outdoor rink-hopping is a real thing.
   checkin: 8,
   comment: 6,
+  // A claim is read by a person before it means anything, so the number here is
+  // about queue noise rather than abuse: two is enough to send a better-worded
+  // one after the first.
+  claim: 2,
+  // The keeper's state, which moves when the rink does -- flooded tonight, open
+  // in the morning, shut for a storm. Six is a busy day with a hose.
+  keeper: 6,
 };
 
 /**
@@ -255,7 +262,7 @@ async function checkChargeWrite(
   device: string,
   action: keyof typeof WRITE_LIMITS,
   required: Gate,
-  missing: string,
+  missing: string | { status: number; message: string },
   writes: (gate: Gate) => D1PreparedStatement[],
   read?: (results: D1Result[]) => void,
 ): Promise<void> {
@@ -267,7 +274,13 @@ async function checkChargeWrite(
     ...writes(gate),
   ]);
 
-  if (!(found.results?.[0] as { ok: number } | undefined)?.ok) throw new HttpError(404, missing);
+  if (!(found.results?.[0] as { ok: number } | undefined)?.ok) {
+    // A missing thing is a 404 for every caller but one. A keeper post is gated
+    // on an approved claim rather than on a row existing, and "you are not the
+    // keeper here" is not a statement about whether the rink is there.
+    if (typeof missing === 'string') throw new HttpError(404, missing);
+    throw new HttpError(missing.status, missing.message);
+  }
   refuseIfSpent(charged);
   read?.(written);
 }
@@ -358,6 +371,17 @@ function oneOf<T extends string>(value: unknown, allowed: readonly T[], field: s
 
 const ICE = ['great', 'good', 'fair', 'rough', 'unskateable', 'no_ice'] as const;
 const CROWD = ['empty', 'light', 'busy', 'packed'] as const;
+
+/** How somebody says they are involved with a rink. See migration 0010. */
+const ROLES = ['builder', 'keeper', 'volunteer', 'staff'] as const;
+
+/**
+ * The whole vocabulary a keeper has, and deliberately a short closed list: a
+ * keeper post carries no free text, so there is nothing in it to moderate.
+ * `flooding` is the one that is not about whether you can skate but about
+ * whether you should be on it at all.
+ */
+const KEEPER_STATES = ['open', 'flooding', 'not_ready', 'closed', 'season_over'] as const;
 
 // ---------------------------------------------------------------- routes
 
@@ -615,12 +639,22 @@ function weekAgo(): string {
 }
 
 async function getRink(id: string, env: Env): Promise<Response> {
-  const [rink, reports, rating, reviews, replies, checkins] = await env.DB.batch<Record<string, unknown>>([
+  const [rink, reports, rating, reviews, replies, checkins, keeper, kept] =
+    await env.DB.batch<Record<string, unknown>>([
     env.DB.prepare('SELECT doc FROM rink WHERE id = ?').bind(id),
+    // `from_keeper` is a join, not a column: a report carries a device id and
+    // the app must never see one, so the comparison happens here and what goes
+    // out is a boolean. It is the whole mechanism by which a keeper's words
+    // arrive with authority -- the post itself has no text (migration 0010), so
+    // anything a keeper writes goes through the content machinery that is
+    // already flaggable, already moderated, already allowed a photo.
     env.DB.prepare(
-      `SELECT id, ice, crowd, cleared, note, photo_url, created_at
-         FROM condition_report WHERE rink_id = ? AND hidden = 0
-        ORDER BY created_at DESC LIMIT 10`,
+      `SELECT c.id, c.ice, c.crowd, c.cleared, c.note, c.photo_url, c.created_at,
+              EXISTS (SELECT 1 FROM rink_claim k
+                       WHERE k.rink_id = c.rink_id AND k.device_id = c.device_id
+                         AND k.status = 'approved') AS from_keeper
+         FROM condition_report c WHERE c.rink_id = ? AND c.hidden = 0
+        ORDER BY c.created_at DESC LIMIT 10`,
     ).bind(id),
     env.DB.prepare(
       'SELECT COUNT(*) AS n, ROUND(AVG(stars), 2) AS avg FROM rating WHERE rink_id = ? AND hidden = 0',
@@ -637,6 +671,15 @@ async function getRink(id: string, env: Env): Promise<Response> {
            FROM checkin WHERE rink_id = ? AND day >= ?`,
       )
       .bind(id, weekAgo()),
+    // The keeper's word, and whether there is a keeper at all. Two statements
+    // because they answer different questions: a rink can be looked after by
+    // somebody who has not posted this season, and that is still worth saying.
+    env.DB
+      .prepare('SELECT state, created_at FROM keeper_post WHERE rink_id = ? ORDER BY created_at DESC LIMIT 1')
+      .bind(id),
+    env.DB
+      .prepare("SELECT COUNT(*) AS n FROM rink_claim WHERE rink_id = ? AND status = 'approved'")
+      .bind(id),
   ]);
 
   const doc = (rink.results?.[0] as { doc?: string } | undefined)?.doc;
@@ -652,7 +695,30 @@ async function getRink(id: string, env: Env): Promise<Response> {
     reviews: reviews.results ?? [],
     replies: replies.results ?? [],
     checkins: { week: week.n ?? 0, skated: week.skated ?? 0 },
+    keeper: keeperBlock(keeper, kept),
   });
+}
+
+/**
+ * What the rink page says about the person who looks after the rink.
+ *
+ * `kept` without a `state` is the normal case for most of a year: somebody is
+ * approved here and has not needed to say anything since the season ended. The
+ * app shows that as a badge and not as a status, which is why the two are
+ * separate fields rather than one nullable one.
+ *
+ * No staleness judgement is made here. How old a keeper's word has to be before
+ * it stops being today's news is a presentation question -- it depends on what
+ * else the screen is showing next to it -- and the client has the timestamp.
+ */
+function keeperBlock(keeper: D1Result, kept: D1Result) {
+  const post = keeper.results?.[0] as { state?: string; created_at?: string } | undefined;
+  const approved = (kept.results?.[0] as { n?: number } | undefined)?.n ?? 0;
+  return {
+    kept: approved > 0,
+    state: post?.state ?? null,
+    state_at: post?.created_at ?? null,
+  };
 }
 
 /**
@@ -697,9 +763,15 @@ async function listCheckins(url: URL, env: Env): Promise<Response> {
 async function listConditions(id: string, url: URL, env: Env): Promise<Response> {
   const limit = Math.min(Number(url.searchParams.get('limit') ?? 25) || 25, 100);
   const { results } = await env.DB.prepare(
-    `SELECT id, ice, crowd, cleared, note, photo_url, created_at
-       FROM condition_report WHERE rink_id = ? AND hidden = 0
-      ORDER BY created_at DESC LIMIT ?`,
+    // Same shape as `getRink`'s, `from_keeper` included: this is the "see all"
+    // behind the first ten, and a badge that appeared on a report in one list
+    // and not the other would read as a bug in the badge.
+    `SELECT c.id, c.ice, c.crowd, c.cleared, c.note, c.photo_url, c.created_at,
+            EXISTS (SELECT 1 FROM rink_claim k
+                     WHERE k.rink_id = c.rink_id AND k.device_id = c.device_id
+                       AND k.status = 'approved') AS from_keeper
+       FROM condition_report c WHERE c.rink_id = ? AND c.hidden = 0
+      ORDER BY c.created_at DESC LIMIT ?`,
   )
     .bind(id, limit)
     .all();
@@ -928,6 +1000,137 @@ async function postComment(
   return json({ ok: true, id: commentId }, { status: 201 });
 }
 
+/**
+ * What a claim's own state means, said once, because three places answer with it.
+ */
+const CLAIM_MESSAGE: Record<string, string> = {
+  pending: 'Thanks — a person reads every claim before a rink has a keeper. Nothing changes until then.',
+  approved: 'This phone already looks after this rink.',
+  declined: 'A person has already looked at a claim from this phone for this rink. Get in touch if that was wrong.',
+};
+
+/**
+ * "I look after this rink." A request, and nothing more than a request.
+ *
+ * This endpoint grants nothing. The row lands as pending and a person decides,
+ * which is the only honest design available: the sole identity this app holds is
+ * a random id for a phone, and no amount of code can tell the volunteer who
+ * floods the rink at 6 am from somebody who would enjoy marking it closed.
+ *
+ * A PENDING claim can be sent again and overwrites itself. The first go at
+ * describing how you are involved is usually the worst one, and a reviewer
+ * reading two versions of the same claim learns nothing from the earlier. A
+ * DECIDED claim does not move: the `WHERE` on the upsert is what stops an
+ * approval being quietly re-edited into a different claim afterwards, and stops
+ * a decline being retried until somebody gives in.
+ *
+ * The SELECT rides in the same batch, after the write, so what comes back is
+ * the row as it now stands. That is how a phone finds out its claim was already
+ * approved -- or already declined -- without asking a second time.
+ */
+async function postClaim(rinkId: string, request: Request, env: Env): Promise<Response> {
+  const device = deviceId(request);
+  const body = await readJson<Record<string, unknown>>(request);
+  const role = oneOf(body.role, ROLES, 'role', true)!;
+  const claim = str(body.claim, 'claim', { max: 600, required: true })!;
+
+  const id = crypto.randomUUID();
+  let status = 'pending';
+
+  await checkChargeWrite(
+    env,
+    device,
+    'claim',
+    present('rink WHERE id = ?', rinkId),
+    'No such rink to claim',
+    (gate) => [
+      env.DB
+        .prepare(
+          `INSERT INTO rink_claim (id, rink_id, device_id, role, claim)
+           SELECT ?, ?, ?, ?, ? WHERE ${gate.sql}
+           ON CONFLICT (rink_id, device_id) DO UPDATE SET
+             role = excluded.role,
+             claim = excluded.claim,
+             created_at = datetime('now')
+           WHERE rink_claim.status = 'pending'`,
+        )
+        .bind(id, rinkId, device, role, claim, ...gate.binds),
+      env.DB
+        .prepare('SELECT status FROM rink_claim WHERE rink_id = ? AND device_id = ?')
+        .bind(rinkId, device),
+    ],
+    (results) => {
+      const row = results[1]?.results?.[0] as { status?: string } | undefined;
+      status = row?.status ?? 'pending';
+    },
+  );
+
+  return json(
+    { ok: true, status, message: CLAIM_MESSAGE[status] ?? CLAIM_MESSAGE.pending },
+    { status: status === 'pending' ? 201 : 200 },
+  );
+}
+
+/**
+ * Where this phone stands with this rink.
+ *
+ * `no-store` and not a short cache: this is the one read in the API whose answer
+ * depends on who is asking, and a cached copy served to the next phone would
+ * hand it somebody else's claim.
+ */
+async function getClaim(rinkId: string, request: Request, env: Env): Promise<Response> {
+  const device = deviceId(request);
+  const { results } = await env.DB
+    .prepare('SELECT status, role, created_at FROM rink_claim WHERE rink_id = ? AND device_id = ?')
+    .bind(rinkId, device)
+    .all<{ status: string; role: string; created_at: string }>();
+
+  const row = results?.[0];
+  return json(
+    row ? { ...row, message: CLAIM_MESSAGE[row.status] ?? null } : { status: 'none' },
+    { headers: { 'cache-control': 'no-store' } },
+  );
+}
+
+/**
+ * The keeper's word on the rink right now.
+ *
+ * Gated on an approved claim rather than on the rink existing, and refused with
+ * a 403 rather than a 404 for that reason: the rink is plainly there, what is
+ * missing is the authority to speak for it. A claim can only exist against a
+ * real rink, so the gate covers both.
+ *
+ * Append-only. "Open, open, flooding, open" across a week is how a rink reads
+ * as looked-after, and a single mutable row would throw that away.
+ */
+async function postKeeperState(rinkId: string, request: Request, env: Env): Promise<Response> {
+  const device = deviceId(request);
+  const body = await readJson<Record<string, unknown>>(request);
+  const state = oneOf(body.state, KEEPER_STATES, 'state', true)!;
+  const id = crypto.randomUUID();
+
+  await checkChargeWrite(
+    env,
+    device,
+    'keeper',
+    present("rink_claim WHERE rink_id = ? AND device_id = ? AND status = 'approved'", rinkId, device),
+    {
+      status: 403,
+      message: 'Only a keeper a person has approved can post this rink’s status.',
+    },
+    (gate) => [
+      env.DB
+        .prepare(
+          `INSERT INTO keeper_post (id, rink_id, device_id, state)
+           SELECT ?, ?, ?, ? WHERE ${gate.sql}`,
+        )
+        .bind(id, rinkId, device, state, ...gate.binds),
+    ],
+  );
+
+  return json({ ok: true, id, state }, { status: 201 });
+}
+
 async function postSubmission(request: Request, env: Env): Promise<Response> {
   const device = deviceId(request);
   const body = await readJson<Record<string, unknown>>(request);
@@ -945,6 +1148,25 @@ async function postSubmission(request: Request, env: Env): Promise<Response> {
   // No grant, no submission. The client shows the terms and sends back the
   // version it showed; anything else means we would be holding content we have
   // no right to publish.
+  /*
+   * "I built this one."
+   *
+   * A rink that does not exist yet has no id to claim, so the claim arrives with
+   * the submission and names it instead; a reviewer who promotes the submission
+   * fills in the rink id and approves the claim in the same sitting (migration
+   * 0010). The two have to land together or not at all -- a claim naming a
+   * submission that was never written is a claim on nothing, and a built rink
+   * whose claim was dropped would make the builder file it again against an id
+   * they have no way to learn. One batch, one gate, so there is no third case.
+   */
+  const claim =
+    body.claim && typeof body.claim === 'object' ? (body.claim as Record<string, unknown>) : null;
+  if (claim && kind !== 'new') {
+    throw new HttpError(400, 'A claim belongs with a new rink, not with a correction');
+  }
+  const claimRole = claim ? oneOf(claim.role, ROLES, 'claim.role', true)! : null;
+  const claimText = claim ? str(claim.claim, 'claim.claim', { max: 600, required: true })! : null;
+
   const terms = str(body.terms_version, 'terms_version', { max: 8, required: true });
   if (terms !== TERMS_VERSION) {
     throw new HttpError(
@@ -954,6 +1176,7 @@ async function postSubmission(request: Request, env: Env): Promise<Response> {
   }
 
   const id = crypto.randomUUID();
+  const claimId = crypto.randomUUID();
 
   // A new rink names nothing that has to exist yet -- that is the point of it --
   // so only a correction has something to check.
@@ -970,6 +1193,16 @@ async function postSubmission(request: Request, env: Env): Promise<Response> {
            SELECT ?, ?, ?, ?, ?, ?, ? WHERE ${gate.sql}`,
         )
         .bind(id, kind, rinkId, payload, device, note, terms, ...gate.binds),
+      ...(claim
+        ? [
+            env.DB
+              .prepare(
+                `INSERT INTO rink_claim (id, submission_id, device_id, role, claim)
+                 SELECT ?, ?, ?, ?, ? WHERE ${gate.sql}`,
+              )
+              .bind(claimId, id, device, claimRole, claimText, ...gate.binds),
+          ]
+        : []),
     ],
   );
 
@@ -977,7 +1210,15 @@ async function postSubmission(request: Request, env: Env): Promise<Response> {
   // When it does go live it is marked as contributed, not passed off as a
   // parks department's word — see data/CONTRIBUTOR-TERMS.md.
   return json(
-    { ok: true, id, status: 'pending', message: 'Thanks — a person reviews every submission before it reaches the map.' },
+    {
+      ok: true,
+      id,
+      status: 'pending',
+      claim: claim ? 'pending' : null,
+      message: claim
+        ? 'Thanks — a person reviews every rink before it reaches the map. Your claim on it goes in the same queue: if the rink goes in, you go in as its keeper.'
+        : 'Thanks — a person reviews every submission before it reaches the map.',
+    },
     { status: 201 },
   );
 }
@@ -1515,7 +1756,8 @@ async function route(request: Request, env: Env): Promise<Response> {
 
   if (path === '/v1/checkins' && method === 'GET') return listCheckins(url, env);
 
-  const rinkMatch = /^\/v1\/rinks\/([a-z0-9-]+)(\/conditions|\/rating|\/reviews|\/checkin)?$/.exec(path);
+  const rinkMatch =
+    /^\/v1\/rinks\/([a-z0-9-]+)(\/conditions|\/rating|\/reviews|\/checkin|\/claim|\/keeper)?$/.exec(path);
   if (rinkMatch) {
     const [, id, sub] = rinkMatch;
     if (!sub && method === 'GET') return getRink(id, env);
@@ -1524,6 +1766,11 @@ async function route(request: Request, env: Env): Promise<Response> {
     if (sub === '/rating' && method === 'POST') return putRating(id, request, env);
     if (sub === '/reviews' && method === 'GET') return listReviews(id, url, env);
     if (sub === '/checkin' && method === 'POST') return postCheckin(id, request, env);
+    // The only GET in the API whose answer depends on which phone asked, which
+    // is why it is a route of its own rather than a field on the rink.
+    if (sub === '/claim' && method === 'GET') return getClaim(id, request, env);
+    if (sub === '/claim' && method === 'POST') return postClaim(id, request, env);
+    if (sub === '/keeper' && method === 'POST') return postKeeperState(id, request, env);
     throw new HttpError(405, `${method} not allowed here`);
   }
 

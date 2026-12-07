@@ -5,10 +5,18 @@ list-first app with one kind of user content; almost none of it describes what
 ships now. Every step says what the expected result is and what a failure
 means, so a no is as informative as a yes.
 
-Run this against **2.0.0 (14)**, which is in TestFlight as of 2026-12-07 and is
-the first build carrying `ios.associatedDomains`. The entitlement is compiled
-in, so the universal link in section 11 is guaranteed to fail on build 12 or
-anything older, and there is no point testing it there.
+Run this against **2.0.0 (15)** once it is built. Build 14 is the one in
+TestFlight as of 2026-12-07; everything here but sections 18 and 19 can be run
+against it, and those two are the keeper feature and the rebuilt buttons, which
+14 does not have.
+
+Build 14 is also the first build carrying `ios.associatedDomains`. The
+entitlement is compiled in, so the universal link in section 11 is guaranteed
+to fail on build 12 or anything older and there is no point testing it there.
+
+Sections 18 and 19 need the Worker deployed with migration 0010 applied. Until
+that has happened the app degrades to "no keeper" — which is the correct
+failure, and is not a pass.
 
 One gate has its own file and is not repeated here:
 
@@ -107,8 +115,8 @@ See docs/OFFLINE-TEST.md. Come back here afterwards.
 
 One check-in per rink per phone per day, keyed on the phone's own local day.
 
-- [ ] A rink, then **I was here**. It becomes **Checked in ✓** and a tally
-      appears: "1 skater this week".
+- [ ] A rink, then **I was here**. It becomes **Checked in** with a tick, goes
+      dark like a switch that is on, and a tally appears: "1 skater this week".
 - [ ] Tap it again. Nothing duplicates — the API upserts the day, so the tally
       stays at 1. The button stays tappable on purpose.
 - [ ] Force quit, reopen the rink. Still checked in, still 1.
@@ -247,3 +255,80 @@ app, no prices, no unverifiable claims, all audiences. Here that mostly means
 not making the ice look safe.
 
 The five shots, in order, are listed under "Screenshots" in docs/APP-STORE.md.
+
+## 18. The keeper: claiming a rink, and speaking for one
+
+New in build 15, and the half of it that matters cannot be tested from one
+phone alone — approving a claim is a person's job, done with wrangler. So this
+section is in two halves, and the second needs you to approve your own claim.
+
+**What a stranger sees.** On a rink nobody keeps:
+
+- [ ] Under the outlook there is one quiet line: **Do you look after this
+      rink?** Not a card, not a panel.
+- [ ] Tap it. The claim form opens as a modal, naming the rink.
+- [ ] It says, in the first card, that a claim is a request and not a switch.
+- [ ] It has four roles and no email field. The card where an email would be
+      says nobody can write back.
+- [ ] **File the claim** is dead until a role is picked and the words are typed.
+- [ ] File it. It becomes "Claim filed", and says nothing has changed.
+- [ ] Close it and reopen the rink. The quiet line is gone and the card now says
+      your claim is filed. That is `useFocusEffect` doing its job — if the line
+      still offers to claim it, the screen is not refreshing on focus and the
+      claim will look lost to everybody who files one.
+- [ ] Open the claim form again. It opens on "Claim filed", not on the form.
+- [ ] Nothing about the rink says you are the keeper. It must not.
+
+**Then approve it yourself:**
+
+    npx wrangler d1 execute openice --remote --command       "UPDATE rink_claim SET status='approved', decided_at=datetime('now') WHERE rink_id='<the rink>'"
+
+- [ ] Reopen the rink. The card now says **You look after this rink**, with five
+      state buttons under it.
+- [ ] Tap **Open**. It spins, then the card's chip reads Open with a timestamp,
+      and the button is dark and on. The other four grey out while it posts.
+- [ ] Force quit, reopen. Still Open, still from the server.
+- [ ] Tap **Being flooded**. The chip and the sentence both change — the sentence
+      is the one that has to say stay off it, because that is the whole point of
+      that state.
+- [ ] Post a condition report. It appears with a second chip: **The keeper**.
+- [ ] Airplane mode, tap a state. The alert says it needs a connection and
+      nothing changes.
+- [ ] On another rink, there are no keeper controls. Approval is per rink.
+
+**What it must never do.** Read the payload from a rink you keep and check your
+device id is not in it:
+
+    curl -s https://rinks.fjallout.com/v1/rinks/<the rink> | grep -i <your device id>
+
+- [ ] No match. The keeper badge is a boolean the Worker computes; a device id in
+      that response would publish the only identifier this app holds.
+
+**A rink you built.** More > **Add a rink you built**:
+
+- [ ] The form asks who's welcome, and will not send without it.
+- [ ] No "where can we check it" field — you are the source.
+- [ ] Send it. The sent card says your claim went in with the rink.
+- [ ] Nothing appears in the directory: a person reads it first.
+
+## 19. The buttons
+
+Worth ten minutes on a real phone, because none of it is visible in a
+screenshot.
+
+- [ ] Every button in the app presses in — it scales down under the finger and
+      springs back. Press one and drag off it: it springs back without firing.
+- [ ] The primary button (Directions, Send it in) is raised, and the shadow
+      flattens while it is held. One per screen: if two buttons on one screen
+      both look raised, the hierarchy is gone.
+- [ ] **Save** and **I was here** go dark when on, with a tick or a filled star,
+      and the knock for turning one ON is heavier than for turning it off.
+- [ ] Post a report with no connection: the button shows a spinner rather than
+      the word "Sending…", and refuses a second tap while it spins.
+- [ ] **Send it in** on the add-a-rink form is dim until the required fields and
+      the licence box are done, and a dim one does not respond at all — this was
+      the bug: it used to look dead and still work.
+- [ ] A reply's **Send** and **Cancel** are the same buttons as everywhere else,
+      small and inside the card. Nothing in the app should have a pressed state
+      that looks like a different app.
+- [ ] VoiceOver on a Save button says it is selected when it is on.

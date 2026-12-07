@@ -25,6 +25,23 @@ export const palette = {
   poor: '#b23a26',
 
   black: '#000000',
+
+  /**
+   * Tinted fills: a chip or a button that carries a colour without shouting it.
+   *
+   * These lived as raw hex inside components/ui.tsx, which the first line of
+   * this file says they may not. They are here because a tinted button variant
+   * needs the same four pairs the chips already used, and two copies of a
+   * colour are how a palette stops being one.
+   */
+  tintAccent: '#e6f1f8',
+  tintAccentEdge: '#bcd8e9',
+  tintGood: '#e8f3ed',
+  tintGoodEdge: '#bcdccc',
+  tintFair: '#fbf2dd',
+  tintFairEdge: '#e6d3a6',
+  tintPoor: '#fbeae6',
+  tintPoorEdge: '#eac4b9',
 } as const;
 
 export const colors = {
@@ -205,3 +222,32 @@ export const lift = {
 
 /** Minimum tappable height. Gloves on, standing on ice — do not go below this. */
 export const HIT = 48;
+
+/**
+ * A button's three heights.
+ *
+ * `lg` is the one a screen is asking you to press. `md` is the pair of actions
+ * inside a card. `sm` is for a control that sits in a row of text and would
+ * look like a mistake at any other size — and it is still 40, because HIT is
+ * about gloves and the smallest button in the app is the one most likely to be
+ * pressed on ice.
+ */
+export const control = {
+  lg: { height: 52, padding: space.xl, gap: space.sm },
+  md: { height: HIT, padding: space.lg, gap: space.sm },
+  sm: { height: 40, padding: space.md, gap: space.xs },
+} as const;
+
+/**
+ * Pressed feedback, in one place because it is the thing that makes a button
+ * feel like an object rather than a coloured rectangle.
+ *
+ * The scale is deliberately small. At 0.9 a button looks like it is being
+ * dragged away from the finger; at 0.97 it reads as taking the weight, which is
+ * what a physical key does.
+ */
+export const press = {
+  scale: 0.97,
+  /** Matches the spring an iOS control settles with: quick, barely any bounce. */
+  spring: { damping: 18, stiffness: 320, mass: 0.6 },
+} as const;

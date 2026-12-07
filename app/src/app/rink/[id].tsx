@@ -4,9 +4,20 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Alert, Linking, Pressable, StyleSheet, Text, View } from 'react-native';
 import { useLocalSearchParams, useNavigation, useRouter } from 'expo-router';
 import * as WebBrowser from 'expo-web-browser';
-import * as Haptics from 'expo-haptics';
 import { Image } from 'expo-image';
-import { Body, Button, Card, Chip, Empty, Label, ScreenScroll, Small } from '@/components/ui';
+import {
+  Body,
+  Button,
+  ButtonRow,
+  Card,
+  Chip,
+  Empty,
+  glyph,
+  Label,
+  ScreenScroll,
+  Small,
+} from '@/components/ui';
+import { KeeperCard } from '@/components/KeeperCard';
 import { OutlookPanel } from '@/components/OutlookPanel';
 import { ReportSheet } from '@/components/ReportSheet';
 import { ReviewSheet } from '@/components/ReviewSheet';
@@ -41,6 +52,7 @@ import type {
   CheckinTally,
   ConditionReport,
   Ice,
+  Keeper,
   RatingSummary,
   Reply,
   Review,
@@ -79,6 +91,10 @@ export default function RinkScreen() {
   const [reviews, setReviews] = useState<Review[]>([]);
   const [replies, setReplies] = useState<Reply[]>([]);
   const [checkins, setCheckins] = useState<CheckinTally>({ week: 0, skated: 0 });
+  // No keeper until the API says so. The default has to be the one that claims
+  // nothing: a rink drawn from the bundle with no connection must not look like
+  // a rink nobody looks after, and it must not look like one that is open.
+  const [keeper, setKeeper] = useState<Keeper>({ kept: false, state: null, state_at: null });
   const [liveFailed, setLiveFailed] = useState(false);
   const [outlook, setOutlook] = useState<OutlookState>({ status: 'loading' });
   const [reporting, setReporting] = useState(false);
@@ -100,6 +116,7 @@ export default function RinkScreen() {
       setReviews(result.data.reviews ?? []);
       setReplies(result.data.replies ?? []);
       setCheckins(result.data.checkins ?? { week: 0, skated: 0 });
+      setKeeper(result.data.keeper ?? { kept: false, state: null, state_at: null });
       setLiveFailed(false);
     } else {
       setLiveFailed(true);
@@ -165,7 +182,6 @@ export default function RinkScreen() {
   const reviewReplies = replies.filter((reply) => reply.target_kind === 'review');
 
   async function checkIn() {
-    void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
     setCheckedIn(true);
     const result = await postCheckin(rinkId, true);
     if (result.ok) {
@@ -249,21 +265,23 @@ export default function RinkScreen() {
           at all; map-first put a Directions button on the peek card, and it
           would be odd for the rink's own page to make you hunt for it.
         */}
-        <View style={styles.actions}>
+        <ButtonRow>
           <Button
             title="Directions"
+            icon={glyph.directions}
+            grow
             accessibilityLabel={`Directions to ${rink.name}`}
             onPress={() => openDirections(rink)}
-            style={styles.grow}
           />
           <Button
             title="Share"
+            icon={glyph.share}
             variant="quiet"
+            grow
             accessibilityLabel={`Share ${rink.name}`}
             onPress={() => shareRink(rink)}
-            style={styles.grow}
           />
-        </View>
+        </ButtonRow>
 
         {rink.status === 'unverified' ? (
           <Card style={[styles.card, styles.warnCard]}>
@@ -276,13 +294,23 @@ export default function RinkScreen() {
           </Card>
         ) : null}
 
+        {/* The keeper outranks the skater, who outranks the model. So this sits
+            above the reports, which sit above the outlook. */}
+        <KeeperCard rinkId={rinkId} keeper={keeper} onPosted={() => void loadLive()} />
+
         {/* A person who was there outranks the model, and sits above it. */}
         <Card style={styles.card}>
           <Label>Last report</Label>
           {latest ? (
             <>
               <View style={styles.reportHead}>
-                <Chip label={ICE_LABEL[latest.ice]} tone={ICE_TONE[latest.ice]} />
+                <View style={styles.reportTags}>
+                  <Chip label={ICE_LABEL[latest.ice]} tone={ICE_TONE[latest.ice]} />
+                  {/* Whoever looks after the rink, writing about the rink. The
+                      API works this out from the report's device id and sends a
+                      boolean, so no phone ever learns another's id. */}
+                  {latest.from_keeper ? <Chip label="The keeper" tone="accent" /> : null}
+                </View>
                 <Text style={styles.reportWhen}>{timeAgo(latest.created_at)}</Text>
               </View>
               <Body>
@@ -333,28 +361,38 @@ export default function RinkScreen() {
 
         <OutlookPanel state={outlook} hasRecentReport={latestIsFresh} />
 
-        <View style={styles.actions}>
-          <Button title="Report the ice" onPress={() => setReporting(true)} />
+        <ButtonRow>
           <Button
-            title={isSaved ? 'Saved ★' : 'Save ☆'}
-            variant="quiet"
-            onPress={() => {
-              void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
-              toggle(rink.id);
-            }}
+            title="Report the ice"
+            icon={glyph.write}
+            variant="secondary"
+            grow
+            onPress={() => setReporting(true)}
           />
-        </View>
+          {/* `selected` is what makes this a switch rather than two buttons
+              wearing each other's labels: it carries the look and the heavier
+              haptic, so the screen no longer fires one of its own. */}
+          <Button
+            title={isSaved ? 'Saved' : 'Save'}
+            icon={isSaved ? glyph.saved : glyph.save}
+            variant="quiet"
+            selected={isSaved}
+            grow
+            accessibilityLabel={isSaved ? `Remove ${rink.name} from saved` : `Save ${rink.name}`}
+            onPress={() => toggle(rink.id)}
+          />
+        </ButtonRow>
 
         {/* A check-in is one tap and says nothing about the ice -- that is what
             the report above is for. It exists so a quiet rink and a busy one
             look different before you drive out. */}
-        <View style={styles.actions}>
-          <Button
-            title={checkedIn ? 'Checked in ✓' : 'I was here'}
-            variant="quiet"
-            onPress={() => void checkIn()}
-          />
-        </View>
+        <Button
+          title={checkedIn ? 'Checked in' : 'I was here'}
+          icon={checkedIn ? glyph.here : undefined}
+          variant="quiet"
+          selected={checkedIn}
+          onPress={() => void checkIn()}
+        />
         {checkins.week > 0 || checkedIn ? (
           <Small style={styles.tally}>{tallyLine(checkins, checkedIn)}</Small>
         ) : null}
@@ -469,7 +507,8 @@ export default function RinkScreen() {
 
           <Button
             title={mine ? 'Edit your review' : 'Write a review'}
-            variant="quiet"
+            icon={glyph.write}
+            variant="secondary"
             onPress={() => setReviewing(true)}
           />
         </Card>
@@ -480,7 +519,10 @@ export default function RinkScreen() {
             {reports.slice(1).map((report, index) => (
               <View key={`${report.created_at}-${index}`} style={styles.oldReport}>
                 <View style={styles.reportHead}>
-                  <Chip label={ICE_LABEL[report.ice]} tone={ICE_TONE[report.ice]} />
+                  <View style={styles.reportTags}>
+                    <Chip label={ICE_LABEL[report.ice]} tone={ICE_TONE[report.ice]} />
+                    {report.from_keeper ? <Chip label="The keeper" tone="accent" /> : null}
+                  </View>
                   <Text style={styles.reportWhen}>{timeAgo(report.created_at)}</Text>
                 </View>
                 {report.note ? <Small style={styles.oldNote}>“{report.note}”</Small> : null}
@@ -619,9 +661,6 @@ function parseStamp(iso: string): number {
 }
 
 const styles = StyleSheet.create({
-  grow: {
-    flex: 1,
-  },
   heroPhoto: {
     width: '100%',
     aspectRatio: 3 / 2,
@@ -683,6 +722,12 @@ const styles = StyleSheet.create({
     backgroundColor: '#fbf2dd',
     borderColor: '#e6d3a6',
   },
+  reportTags: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: space.xs,
+    flexShrink: 1,
+  },
   reportHead: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -728,10 +773,6 @@ const styles = StyleSheet.create({
     ...type.small,
     color: colors.textMuted,
     textDecorationLine: 'underline',
-  },
-  actions: {
-    flexDirection: 'row',
-    gap: space.sm,
   },
   stars: {
     ...type.bodyStrong,

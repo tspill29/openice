@@ -7,10 +7,15 @@ import { config } from './config';
 import { deviceId } from './device';
 import type {
   CheckinTally,
+  ClaimRole,
+  ClaimStatus,
   ConditionReport,
   Crowd,
   FlagKind,
   Ice,
+  Keeper,
+  KeeperState,
+  MyClaim,
   RatingSummary,
   Reply,
   Review,
@@ -170,7 +175,52 @@ export function fetchRinkLive(id: string) {
     reviews: Review[];
     replies: Reply[];
     checkins: CheckinTally;
+    keeper: Keeper;
   }>(`/v1/rinks/${id}`);
+}
+
+/**
+ * "I look after this rink." A request that a person reads, and nothing more.
+ *
+ * Sending it again while it is still pending replaces it rather than queueing a
+ * second one, so a badly-worded first go is not permanent. Once a person has
+ * decided, the answer comes back with their decision and the claim does not
+ * move -- see `postClaim` in the Worker.
+ */
+export function postClaim(rinkId: string, claim: { role: ClaimRole; claim: string }) {
+  return request<{ ok: true; status: Exclude<ClaimStatus, 'none'>; message: string }>(
+    `/v1/rinks/${rinkId}/claim`,
+    {
+      method: 'POST',
+      withDevice: true,
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(claim),
+    },
+  );
+}
+
+/**
+ * Where this phone stands with this rink.
+ *
+ * The one read in the API whose answer depends on who is asking, which is why
+ * it is a request of its own rather than a field on the rink: everything else
+ * about a rink is the same for every phone and is cached as such.
+ */
+export function fetchMyClaim(rinkId: string) {
+  return request<MyClaim>(`/v1/rinks/${rinkId}/claim`, { withDevice: true });
+}
+
+/**
+ * The keeper's word on the rink right now. Refused with a 403 unless a person
+ * has approved this phone's claim, which is the only way one is approved.
+ */
+export function postKeeperState(rinkId: string, state: KeeperState) {
+  return request<{ ok: true; id: string; state: KeeperState }>(`/v1/rinks/${rinkId}/keeper`, {
+    method: 'POST',
+    withDevice: true,
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ state }),
+  });
 }
 
 export function fetchConditions(id: string, limit = 25) {
@@ -319,17 +369,31 @@ export function flagContent(
  * refuses a submission without it, because the terms are what grant the licence
  * to publish the contribution at all.
  */
-export function postSubmission(payload: Record<string, unknown>, note?: string, rinkId?: string) {
-  return request<{ ok: true; id: string; status: string; message: string }>('/v1/submissions', {
-    method: 'POST',
-    withDevice: true,
-    headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({
-      kind: rinkId ? 'edit' : 'new',
-      rink_id: rinkId,
-      payload,
-      note,
-      terms_version: config.contributorTermsVersion,
-    }),
-  });
+export function postSubmission(
+  payload: Record<string, unknown>,
+  note?: string,
+  rinkId?: string,
+  /**
+   * For a rink the sender built or keeps. The rink has no id yet, so the claim
+   * travels with the submission and names it instead; the Worker writes both or
+   * neither, and a reviewer who promotes the rink approves the claim with it.
+   */
+  claim?: { role: ClaimRole; claim: string },
+) {
+  return request<{ ok: true; id: string; status: string; claim: string | null; message: string }>(
+    '/v1/submissions',
+    {
+      method: 'POST',
+      withDevice: true,
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({
+        kind: rinkId ? 'edit' : 'new',
+        rink_id: rinkId,
+        payload,
+        note,
+        claim,
+        terms_version: config.contributorTermsVersion,
+      }),
+    },
+  );
 }

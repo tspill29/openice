@@ -10,9 +10,9 @@
 // look exactly like two replies from two phones, and the app does not pretend
 // otherwise.
 import { useState } from 'react';
-import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { StyleSheet, Text, TextInput, View } from 'react-native';
 import * as Haptics from 'expo-haptics';
-import { Body, Small } from './ui';
+import { Body, Button, ButtonRow, Small } from './ui';
 import { FlagButton } from './Flag';
 import { postReply } from '@/lib/api';
 import { timeAgo } from '@/lib/format';
@@ -91,52 +91,43 @@ export function Replies({
             maxLength={MAX_REPLY}
           />
           {error ? <Small style={styles.error}>{error}</Small> : null}
-          <View style={styles.composerFoot}>
-            <Action
-              label="Cancel"
+          {/*
+            These were a local text-button component with its own pressed and
+            faded styles, written before the shared Button had a size small
+            enough or a weight light enough to sit inside a card. It does now,
+            and two button implementations in one app is how a pressed state
+            ends up meaning two different things.
+          */}
+          <ButtonRow style={styles.composerFoot}>
+            <Button
+              title="Cancel"
+              variant="ghost"
+              size="sm"
               onPress={() => {
                 setOpen(false);
                 setText('');
                 setError(null);
               }}
             />
-            <Action
-              label={sending ? 'Sending…' : 'Send'}
-              strong
-              disabled={sending || !text.trim()}
+            <Button
+              title="Send"
+              variant="secondary"
+              size="sm"
+              busy={sending}
+              disabled={!text.trim()}
               onPress={() => void send()}
             />
-          </View>
+          </ButtonRow>
         </View>
       ) : (
-        <Action label={mine.length ? 'Add a reply' : 'Reply'} onPress={() => setOpen(true)} />
+        <Button
+          title={mine.length ? 'Add a reply' : 'Reply'}
+          variant="ghost"
+          size="sm"
+          onPress={() => setOpen(true)}
+        />
       )}
     </View>
-  );
-}
-
-function Action({
-  label,
-  onPress,
-  strong,
-  disabled,
-}: {
-  label: string;
-  onPress: () => void;
-  strong?: boolean;
-  disabled?: boolean;
-}) {
-  return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityState={{ disabled: !!disabled }}
-      disabled={disabled}
-      hitSlop={8}
-      onPress={onPress}
-      style={({ pressed }) => [styles.action, pressed && styles.pressed, disabled && styles.faded]}
-    >
-      <Text style={[styles.actionText, strong && styles.actionStrong]}>{label}</Text>
-    </Pressable>
   );
 }
 
@@ -183,29 +174,7 @@ const styles = StyleSheet.create({
     backgroundColor: colors.surface,
   },
   composerFoot: {
-    flexDirection: 'row',
     justifyContent: 'flex-end',
-    gap: space.md,
-  },
-  action: {
-    minHeight: 32,
-    justifyContent: 'center',
-    alignSelf: 'flex-start',
-    paddingHorizontal: space.sm,
-  },
-  pressed: {
-    backgroundColor: colors.surfaceSunk,
-  },
-  faded: {
-    opacity: 0.45,
-  },
-  actionText: {
-    ...type.small,
-    color: colors.textMuted,
-  },
-  actionStrong: {
-    ...type.smallStrong,
-    color: colors.accent,
   },
   error: {
     color: colors.poor,

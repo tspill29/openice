@@ -60,6 +60,30 @@ export default function MoreScreen() {
           </Link>
         </Card>
 
+        {/*
+          Its own card, and not a second row under "add a rink", because it is a
+          different kind of contribution: not a rink you found, a rink you made.
+          Nobody scanning a list of links reads "add a rink" and thinks of the
+          sheet in their own back field.
+        */}
+        <Card style={styles.card}>
+          <Label>Built your own?</Label>
+          <Body>
+            A rink you flood yourself counts — a backyard sheet, a flooded pasture, a pond you keep
+            cleared. There is no parks page to check and there doesn't need to be: you are the
+            source, and the form asks who's welcome before anyone else sees it.
+          </Body>
+          <Body>
+            It goes in with your claim on it, so once a person has read that, you can post its
+            status from the rink's own page: open, being flooded, shut for the week.
+          </Body>
+          <Link href={{ pathname: '/submit', params: { built: '1' } }} asChild>
+            <Pressable accessibilityRole="link" style={({ pressed }) => [styles.action, pressed && styles.actionPressed]}>
+              <Text style={styles.actionText}>Add a rink you built ›</Text>
+            </Pressable>
+          </Link>
+        </Card>
+
         <Card style={styles.card}>
           <Label>What's in here</Label>
           <Body>

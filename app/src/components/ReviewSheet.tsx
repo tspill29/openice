@@ -242,9 +242,10 @@ export function ReviewSheet({ visible, rinkId, rinkName, mine, onClose, onPosted
             <Button title="Done" onPress={finish} />
           ) : (
             <Button
-              title={sending ? 'Sending…' : mine ? 'Save changes' : 'Post review'}
-              disabled={!stars || sending}
-              style={!stars || sending ? styles.disabled : undefined}
+              title={mine ? 'Save changes' : 'Post review'}
+              size="lg"
+              busy={sending}
+              disabled={!stars}
               onPress={() => void submit()}
             />
           )}
@@ -395,9 +396,6 @@ const styles = StyleSheet.create({
     paddingBottom: space.lg,
     paddingTop: space.md,
     gap: space.md,
-  },
-  disabled: {
-    opacity: 0.45,
   },
   privacy: {
     color: colors.textFaint,

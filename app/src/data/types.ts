@@ -176,6 +176,50 @@ export type ConditionReport = {
   note?: string | null;
   photo_url?: string | null;
   created_at: string;
+  /**
+   * 1 when the phone that wrote this report belongs to a keeper a person has
+   * approved for this rink. The API computes it by joining the report's device
+   * id against the approved claims and sends a boolean, because the device id
+   * itself must never reach another phone.
+   */
+  from_keeper?: boolean | number | null;
+};
+
+/**
+ * The vocabulary a rink's keeper has, and all of it. A keeper post carries no
+ * text at all -- see the header of api/migrations/0010_stewardship.sql for why
+ * -- so this list is the entire message.
+ */
+export type KeeperState = 'open' | 'flooding' | 'not_ready' | 'closed' | 'season_over';
+
+/**
+ * What the rink page knows about whoever looks after the rink.
+ *
+ * `kept` without a `state` is the ordinary case for most of the year: somebody
+ * is approved here and has had nothing to say since the thaw. The app says that
+ * as a badge rather than as a status, which is why they are two fields.
+ */
+export type Keeper = {
+  kept: boolean;
+  state: KeeperState | null;
+  state_at: string | null;
+};
+
+/** How somebody says they are involved with a rink, when they claim it. */
+export type ClaimRole = 'builder' | 'keeper' | 'volunteer' | 'staff';
+
+/**
+ * Where this phone stands with one rink. `none` is the answer for every phone
+ * and every rink until somebody files a claim, and `pending` grants nothing:
+ * a person decides, and until they have, the app must not call anybody a keeper.
+ */
+export type ClaimStatus = 'none' | 'pending' | 'approved' | 'declined';
+
+export type MyClaim = {
+  status: ClaimStatus;
+  role?: ClaimRole;
+  created_at?: string;
+  message?: string | null;
 };
 
 export type RatingSummary = { count: number; average: number | null };
@@ -217,6 +261,7 @@ export type RinkDetail = {
   reviews: Review[];
   replies: Reply[];
   checkins: CheckinTally;
+  keeper: Keeper;
 };
 
 /** What a flag can be aimed at. The API has one endpoint shape for each. */

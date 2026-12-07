@@ -5,6 +5,8 @@ import {
   dayList,
   hoursCaveat,
   hoursLines,
+  KEEPER_CURRENT_HOURS,
+  keeperIsCurrent,
   KIND_BLURB,
   KIND_LABEL,
   miles,
@@ -278,5 +280,38 @@ describe('hoursLines', () => {
     const caveat = hoursCaveat({ regular: [{ days: ['sat'], open: '10:00', close: '20:00' }], conditions_permitting: true });
     expect(caveat).toContain('not a promise');
     expect(hoursCaveat({ regular: [{ days: ['sat'], open: '10:00', close: '20:00' }] })).toBeNull();
+  });
+});
+
+describe("the keeper's word, and when it stops being today's", () => {
+  const NOW = Date.parse('2026-12-07T18:00:00Z');
+  // D1 hands timestamps back as "YYYY-MM-DD HH:MM:SS" in UTC with no zone
+  // marker, which is the format that actually arrives here -- a test written
+  // with a Z on the end would pass while the real thing was read as local time
+  // and came out hours wrong.
+  const ago = (hours: number) =>
+    new Date(NOW - hours * 3600 * 1000).toISOString().replace('T', ' ').slice(0, 19);
+
+  it('counts a fresh post as current', () => {
+    expect(keeperIsCurrent(ago(1), NOW)).toBe(true);
+    expect(keeperIsCurrent(ago(KEEPER_CURRENT_HOURS - 1), NOW)).toBe(true);
+  });
+
+  it('stops at the cutoff', () => {
+    expect(keeperIsCurrent(ago(KEEPER_CURRENT_HOURS + 1), NOW)).toBe(false);
+    expect(keeperIsCurrent(ago(24 * 9), NOW)).toBe(false);
+  });
+
+  // Every one of these is "no keeper has said anything", and the card must not
+  // read an absence as an open rink.
+  it('treats nothing, and nonsense, as not current', () => {
+    expect(keeperIsCurrent(null, NOW)).toBe(false);
+    expect(keeperIsCurrent(undefined, NOW)).toBe(false);
+    expect(keeperIsCurrent('', NOW)).toBe(false);
+    expect(keeperIsCurrent('last tuesday', NOW)).toBe(false);
+  });
+
+  it('reads an ISO stamp with a zone on it too', () => {
+    expect(keeperIsCurrent(new Date(NOW - 3600 * 1000).toISOString(), NOW)).toBe(true);
   });
 });

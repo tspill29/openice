@@ -9,7 +9,7 @@ import { memo } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { router } from 'expo-router';
 import * as Haptics from 'expo-haptics';
-import { Button } from './ui';
+import { Button, ButtonRow, glyph } from './ui';
 import { COST_LABEL, miles } from '@/lib/format';
 import { openDirections, shareRink } from '@/lib/links';
 import { card, colors, HIT, lift, space, type } from '@/theme';
@@ -74,21 +74,23 @@ export const RinkPeek = memo(function RinkPeek({ rink, distanceMi, saved, onTogg
         </Pressable>
       </Pressable>
 
-      <View style={styles.actions}>
+      <ButtonRow>
         <Button
           title="Directions"
+          icon={glyph.directions}
+          grow
           accessibilityLabel={`Directions to ${rink.name}`}
           onPress={() => openDirections(rink)}
-          style={styles.grow}
         />
         <Button
           title="Share"
+          icon={glyph.share}
           variant="quiet"
+          grow
           accessibilityLabel={`Share ${rink.name}`}
           onPress={() => shareRink(rink)}
-          style={styles.grow}
         />
-      </View>
+      </ButtonRow>
 
       <Pressable
         accessibilityRole="button"
@@ -147,13 +149,6 @@ const styles = StyleSheet.create({
   },
   saveMarkOn: {
     color: colors.accent,
-  },
-  actions: {
-    flexDirection: 'row',
-    gap: space.sm,
-  },
-  grow: {
-    flex: 1,
   },
   close: {
     position: 'absolute',

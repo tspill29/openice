@@ -67,6 +67,9 @@ export default function RootLayout() {
           {/* Also the correction form, when opened with a `rink` parameter; the
               screen sets its own title for that. See submit.tsx. */}
           <Stack.Screen name="submit" options={{ title: 'Add a rink', presentation: 'modal' }} />
+          {/* A claim on a rink: a request a person reads, never a grant. The
+              keeper's own controls are on the rink page, not here. */}
+          <Stack.Screen name="claim" options={{ title: 'Claim this rink', presentation: 'modal' }} />
           <Stack.Screen name="downloads" options={{ title: 'Downloads', headerBackTitle: 'More' }} />
         </Stack>
       </SafeAreaProvider>

@@ -246,9 +246,10 @@ export function ReportSheet({ visible, rinkId, rinkName, onClose, onPosted }: Pr
             />
           ) : (
             <Button
-              title={sending ? 'Sending…' : 'Post report'}
-              disabled={!ice || sending}
-              style={!ice || sending ? styles.disabled : undefined}
+              title="Post report"
+              size="lg"
+              busy={sending}
+              disabled={!ice}
               onPress={() => void submit()}
             />
           )}
@@ -385,9 +386,6 @@ const styles = StyleSheet.create({
     paddingBottom: space.lg,
     paddingTop: space.xl,
     gap: space.md,
-  },
-  disabled: {
-    opacity: 0.45,
   },
   privacy: {
     color: colors.textFaint,

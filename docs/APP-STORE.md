@@ -160,6 +160,10 @@ The question that matters is user-generated content, and the answer is yes. In
   alongside that: a Report control on every report, every review and every
   reply, two reports auto-hide an item pending review, and a published contact
   (openice@fjallout.com) in the app under More and on the support page.
+  A keeper's status post is deliberately not a fifth kind: it is a choice from
+  five fixed states with no text, so there is nothing in it to report, and the
+  words a keeper writes go in a condition report or a reply like anybody
+  else's — with the same Report control on them.
 - Unrestricted web access: **No.** Outbound links go to the dataset, the terms,
   the privacy and support pages and a rink's official page, in a web view.
   There is no browser.
@@ -186,7 +190,27 @@ cross-app or cross-site tracking.
 - **User Content > Photos or Videos.** Purpose: App Functionality. The optional
   photo on a condition report or a review.
 - **User Content > Other User Content.** Purpose: App Functionality. Report
-  text, review text, replies, flag reasons, rink submissions and corrections.
+  text, review text, replies, flag reasons, rink submissions and corrections,
+  and the text of a claim on a rink.
+
+**Why the keeper feature did not change this label, which was not an accident.**
+Phase 7 lets somebody claim a rink and, once a person has approved the claim,
+post the rink's status. Two decisions kept it inside the categories above:
+
+- A keeper post carries no text. It is one of five states — open, being flooded,
+  not ready, closed, season over — so there is nothing in it to declare and
+  nothing to moderate.
+- There is **no contact field**, anywhere. A reviewer reading a claim would
+  obviously like to be able to ask a question, and a field labelled contact or
+  email is Contact Info under these labels, which this page and the privacy page
+  both say is not collected. It is not there, the claim screen says in so many
+  words that nobody can write back, and declining an unclear claim is the
+  intended outcome. If that is ever revisited, Contact Info goes on this label
+  and on the privacy page in the same change.
+
+The claim's own text is never published to anybody — it goes to the reviewer —
+but it is still typed by a person and held by us, so it belongs under Other User
+Content above rather than nowhere.
 
 **Location: do not declare it.** The app asks for When In Use, and the
 coordinates are used on the device to sort rinks and draw the map. They are not
@@ -205,12 +229,13 @@ profiling, and we neither log nor retain it. So: not on the label, said plainly
 on the privacy page, and a downloaded area stops the asking altogether. If
 Review raises it, that page is the answer.
 
-**The privacy page has to be updated before submission.** It is written for
-1.0: it lists reports, ratings, flags and submissions as the things that carry
-the device id, and it does not mention check-ins, reviews, replies,
-corrections, offline packs or the tile server at all. A label that is right
-against a page that is incomplete is the mismatch 3.2(e) is about. The page is
-`public/openice/privacy.html` in the Website repo.
+**The privacy page is current, and has to stay that way.** It was rewritten for
+2.0 on 2026-12-07 and again for phase 7 the same day: it now names check-ins,
+reviews, replies, corrections, offline packs, the tile server, a claim on a rink
+and a keeper's status post, and it says that no email is asked for anywhere. A
+label that is right against a page that is incomplete is the mismatch 3.2(e) is
+about, so anything that adds a write to the API adds a line there in the same
+change. The page is `public/openice/privacy.html` in the Website repo.
 
 ## Review notes
 
@@ -241,11 +266,23 @@ Guideline 2.3.1(a) rejects generic notes. This is specific.
     has reviewed it. The published contact for complaints is
     openice@fjallout.com, shown in the app under More and on the support page.
 
-    Contributions. More > Add a rink sends in a new rink, and "Something wrong?
-    Tell us" on a rink sends a correction to one. Neither is published
-    automatically; a person checks the sources first. The contributor terms
-    linked from those screens are at
+    Contributions. More > Add a rink sends in a new rink, More > Add a rink you
+    built sends in one the user made themselves, and "Something wrong? Tell us"
+    on a rink sends a correction to one. None of the three is published
+    automatically; a person checks them first. The contributor terms linked from
+    those screens are at
     https://github.com/tspill29/openice/blob/main/data/CONTRIBUTOR-TERMS.md
+
+    Rink keepers. Somebody who looks after a rink can claim it: on a rink page,
+    "Do you look after this rink?" opens a form that files a request. A claim
+    grants nothing and nothing in the app changes while it is pending — we
+    approve claims by hand, and the app says so on that screen. Once a claim is
+    approved, that device can post the rink's status from the rink page, which is
+    a choice from five fixed states (open, being flooded, not ready, closed,
+    season over) with no free text in it, and that device's condition reports
+    are labelled as the keeper's. No account is created and no contact details
+    are asked for or stored at any point in this; a claim is tied to the same
+    random per-device id as every other write.
 
     Sharing. The Share button on a rink hands out
     https://rinks.fjallout.com/r/<rink id>. That is a public web page for the

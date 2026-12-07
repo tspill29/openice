@@ -1,14 +1,20 @@
-// Add a rink, or correct one. Nothing here goes live: it lands in the
-// submissions table and a person promotes it into the dataset by pull request.
-// The form says so, because a contributor deserves to know what happens to
-// their work.
+// Add a rink, build one, or correct one. Nothing here goes live: it lands in
+// the submissions table and a person promotes it into the dataset by pull
+// request. The form says so, because a contributor deserves to know what
+// happens to their work.
 //
-// Both jobs are this one screen, reached with or without a `rink` parameter.
-// They share everything that is hard to get right -- the licence grant and its
-// checkbox, the sent state, what a failure says -- and differ only in which
-// fields they ask for. What they do NOT share is the field list: making
-// somebody retype a rink's name, town and province to tell us its lights have
-// gone is the quickest way to be told nothing at all.
+// Three jobs, one screen, told apart by its parameters: `rink` means a
+// correction, `built` means a rink the sender made themselves, neither means
+// somebody else's rink they found. They share everything that is hard to get
+// right -- the licence grant and its checkbox, the sent state, what a failure
+// says -- and differ only in which fields they ask for. What they do NOT share
+// is the field list: making somebody retype a rink's name, town and province to
+// tell us its lights have gone is the quickest way to be told nothing at all.
+//
+// A built rink is the one that is not only a different field list. It carries a
+// claim with it, because a rink that does not exist yet has no id to claim --
+// so the submission and the claim travel together and a reviewer approves both
+// at once. See `postSubmission` in the Worker.
 import { useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { useLocalSearchParams, useNavigation, useRouter } from 'expo-router';
@@ -22,6 +28,49 @@ import { useDataset } from '@/data/dataset';
 import { colors, radius, space, type } from '@/theme';
 
 type Field = { key: string; label: string; hint?: string; required?: boolean; lines?: number };
+
+/**
+ * A rink you built, which is a different interview from a rink you found.
+ *
+ * Nobody is asked for a source: there isn't one, and asking implies the rink
+ * does not count without a parks department's blessing. What IS asked, and
+ * required, is who may turn up -- because this is the one kind of rink in the
+ * dataset where the answer might be "nobody, it's my garden", and publishing it
+ * without that would send strangers down somebody's drive.
+ */
+const BUILT_FIELDS: Field[] = [
+  {
+    key: 'name',
+    label: 'What do you call it?',
+    hint: 'Whatever you and your neighbours call it. It does not need a sign.',
+    required: true,
+  },
+  { key: 'city', label: 'Nearest town', required: true },
+  { key: 'region', label: 'State or province', hint: 'Two letters, like CO or ON.', required: true },
+  {
+    key: 'access',
+    label: "Who's welcome?",
+    hint: 'Anyone, ask first, invite only, neighbours — say it plainly. We publish this, and people read it and turn up.',
+    required: true,
+    lines: 2,
+  },
+  { key: 'kind', label: 'Kind of ice', hint: 'Flooded, natural, a cleared pond — whatever you made.' },
+  { key: 'hockey', label: 'Can you bring a stick?', hint: 'Pickup, stick and puck, skating only.' },
+  {
+    key: 'built',
+    label: 'Tell us about it',
+    hint: 'How long you have kept it, roughly how big, how you flood it. This is also your claim on it, which is what would let you post its status. Nobody can write back to ask, so say enough.',
+    required: true,
+    lines: 4,
+  },
+];
+
+/**
+ * Fields that belong to the claim rather than to the rink. The rink's own
+ * record is published under CC BY; this one is not published at all, so it must
+ * not end up in the payload with everything else.
+ */
+const CLAIM_KEYS = new Set(['built']);
 
 const NEW_FIELDS: Field[] = [
   { key: 'name', label: 'Rink name', hint: 'As it is signed at the rink.', required: true },
@@ -60,11 +109,17 @@ export default function SubmitScreen() {
   const router = useRouter();
   // Present when this screen was opened from a rink. Absent means a new rink,
   // which is how the More tab opens it.
-  const { rink: rinkId } = useLocalSearchParams<{ rink?: string }>();
+  const { rink: rinkId, built: builtParam } = useLocalSearchParams<{
+    rink?: string;
+    built?: string;
+  }>();
   const { byId } = useDataset();
   const subject = rinkId ? byId.get(rinkId) : undefined;
   const fixing = Boolean(rinkId);
-  const FIELDS = fixing ? FIX_FIELDS : NEW_FIELDS;
+  // A correction wins if both arrive: a rink that already exists cannot be one
+  // somebody is adding, however the screen was opened.
+  const built = !fixing && builtParam === '1';
+  const FIELDS = fixing ? FIX_FIELDS : built ? BUILT_FIELDS : NEW_FIELDS;
 
   const [values, setValues] = useState<Record<string, string>>({});
   const [coords, setCoords] = useState<string | null>(null);
@@ -78,8 +133,10 @@ export default function SubmitScreen() {
   // pointing at one component.
   const navigation = useNavigation();
   useEffect(() => {
-    navigation.setOptions({ title: fixing ? 'Correct a rink' : 'Add a rink' });
-  }, [navigation, fixing]);
+    navigation.setOptions({
+      title: fixing ? 'Correct a rink' : built ? 'A rink you built' : 'Add a rink',
+    });
+  }, [navigation, fixing, built]);
 
   const missing = FIELDS.filter((f) => f.required && !values[f.key]?.trim()).map((f) => f.label);
 
@@ -99,6 +156,7 @@ export default function SubmitScreen() {
 
     const payload: Record<string, unknown> = {};
     for (const field of FIELDS) {
+      if (built && CLAIM_KEYS.has(field.key)) continue;
       const value = values[field.key]?.trim();
       if (value) payload[field.key] = value;
     }
@@ -108,6 +166,11 @@ export default function SubmitScreen() {
       payload,
       (fixing ? values.correction : values.notes)?.trim() || undefined,
       rinkId,
+      // The role is not asked for: this form IS the "I built it" one, and a
+      // picker whose answer is already in the screen's title is a question
+      // nobody should have to answer twice. Somebody who keeps a rink they did
+      // not build claims it from the rink's own page instead.
+      built ? { role: 'builder', claim: values.built?.trim() ?? '' } : undefined,
     );
 
     if (result.ok) {
@@ -136,6 +199,12 @@ export default function SubmitScreen() {
               ? 'If it checks out the dataset is corrected, and the change is public like the rest of it.'
               : 'If it checks out it joins the open dataset, where anyone can see it and correct it.'}
           </Body>
+          {built ? (
+            <Body>
+              Your claim is in the same queue. If the rink goes in and the claim holds up, you can
+              post its status from its own page — open, being flooded, shut for the week.
+            </Body>
+          ) : null}
           <Button title="Done" onPress={() => router.back()} />
         </Card>
       </View>
@@ -145,8 +214,21 @@ export default function SubmitScreen() {
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.body} keyboardDismissMode="on-drag">
       <Card style={styles.card}>
-        <Label>{fixing ? 'Correcting' : 'Before you start'}</Label>
-        {fixing ? (
+        <Label>{fixing ? 'Correcting' : built ? 'Your own ice' : 'Before you start'}</Label>
+        {built ? (
+          <>
+            <Body>
+              A rink you made yourself belongs in here as much as a city's does — a flooded
+              pasture, a backyard sheet, a pond somebody keeps cleared. There is no page for us to
+              check, and that is fine: you are the source.
+            </Body>
+            <Body>
+              It goes in marked as added by a skater, and your claim on it goes in with it. Be
+              honest about who may turn up: whatever you write under "who's welcome" is published,
+              and people read it.
+            </Body>
+          </>
+        ) : fixing ? (
           <>
             <Body>{subject ? `${subject.name} — ${subject.city}, ${subject.region}` : rinkId}</Body>
             <Body>
@@ -193,8 +275,9 @@ export default function SubmitScreen() {
       ))}
 
       {/* Placing the ice rather than the parking lot is a problem a new rink
-          has. A rink we already hold has coordinates, and a correction to them
-          belongs in the words above. */}
+          has -- and a rink in a field has no address at all, so for a built one
+          this is the only thing that will place it. A rink we already hold has
+          coordinates, and a correction to them belongs in the words above. */}
       {fixing ? null : (
       <Card style={styles.card}>
         <Label>Standing at it?</Label>
@@ -205,7 +288,7 @@ export default function SubmitScreen() {
         {coords ? <Small style={styles.coords}>Attached: {coords}</Small> : null}
         <Button
           title={coords ? 'Replace coordinates' : 'Attach my coordinates'}
-          variant="quiet"
+          variant="secondary"
           onPress={() => void attachLocation()}
         />
       </Card>
@@ -251,16 +334,23 @@ export default function SubmitScreen() {
         <Small style={styles.missing}>Still needed: {missing.join(', ')}.</Small>
       ) : null}
 
+      {/* `busy` and `disabled` are the button's to draw. This screen used to
+          dim itself with an opacity style and swap the title to "Sending...",
+          and the dimming and the disabling were set from conditions that did
+          not quite match -- so there was a state where it looked dead and was
+          still pressable. */}
       <Button
-        title={sending ? 'Sending…' : 'Send it in'}
-        disabled={missing.length > 0 || sending || !agreed}
-        style={missing.length > 0 || sending ? styles.disabled : undefined}
+        title="Send it in"
+        size="lg"
+        busy={sending}
+        disabled={missing.length > 0 || !agreed}
         onPress={() => void submit()}
       />
 
       <Small style={styles.privacy}>
-        Sent anonymously: what you typed, plus a random id for this phone so we can throttle abuse.
-        No name, no email.
+        {built
+          ? 'Sent with a random id for this phone, so we can throttle abuse and know the claim is yours. No name, no email — which is also why nobody can write back to ask about it.'
+          : 'Sent anonymously: what you typed, plus a random id for this phone so we can throttle abuse. No name, no email.'}
       </Small>
     </ScrollView>
   );
@@ -349,9 +439,6 @@ const styles = StyleSheet.create({
   },
   missing: {
     color: colors.textFaint,
-  },
-  disabled: {
-    opacity: 0.45,
   },
   privacy: {
     color: colors.textFaint,

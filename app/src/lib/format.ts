@@ -6,8 +6,10 @@ import type {
   Closure,
   Cost,
   Crowd,
+  ClaimRole,
   Hours,
   Ice,
+  KeeperState,
   Maintainer,
   Price,
   PriceUnit,
@@ -134,6 +136,78 @@ export function timeAgo(iso: string, now = Date.now()): string {
 
   return new Date(then).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
 }
+
+/**
+ * The keeper's five states.
+ *
+ * Three strings each, and they are not three ways of saying one thing. The
+ * chip has to fit next to a timestamp; the sentence has to be the only thing
+ * somebody reads before driving out; the tone is the ice scale and nothing
+ * else, which is why `flooding` is fair rather than poor -- the ice is fine, it
+ * is tonight that is the problem.
+ */
+export const KEEPER_LABEL: Record<KeeperState, string> = {
+  open: 'Open',
+  flooding: 'Being flooded',
+  not_ready: 'Not ready yet',
+  closed: 'Closed',
+  season_over: 'Season over',
+};
+
+export const KEEPER_LINE: Record<KeeperState, string> = {
+  open: 'The ice is in, and the keeper says you can skate on it.',
+  flooding: 'Water is going down. Stay off it until it sets.',
+  not_ready: 'Not frozen hard enough to skate on yet.',
+  closed: 'Shut today.',
+  season_over: 'Done for the season.',
+};
+
+export const KEEPER_TONE: Record<KeeperState, 'good' | 'fair' | 'poor'> = {
+  open: 'good',
+  flooding: 'fair',
+  not_ready: 'fair',
+  closed: 'poor',
+  season_over: 'poor',
+};
+
+/**
+ * How old the keeper's word may be and still be about today.
+ *
+ * Two days, which is longer than it sounds and shorter than it looks. A keeper
+ * says "open" and then goes to work: nothing has changed, and a status that
+ * expired overnight would make the whole feature read as broken. But "open"
+ * from last week, with a thaw in between, is a lie the app would be telling on
+ * somebody else's behalf -- so past this it is shown with its date and stops
+ * being the headline.
+ */
+export const KEEPER_CURRENT_HOURS = 48;
+
+export function keeperIsCurrent(iso: string | null | undefined, now = Date.now()): boolean {
+  if (!iso) return false;
+  // Same normalisation as timeAgo: D1 hands back UTC with no zone marker.
+  const then = Date.parse(iso.includes('T') ? iso : `${iso.replace(' ', 'T')}Z`);
+  if (Number.isNaN(then)) return false;
+  return now - then < KEEPER_CURRENT_HOURS * 3600 * 1000;
+}
+
+/**
+ * The four ways of being involved with a rink, and what each one asks of the
+ * person reading the claim. `staff` is the only one that is a job; the other
+ * three are people with a shovel.
+ */
+export const ROLE_LABEL: Record<ClaimRole, string> = {
+  builder: 'I built it',
+  keeper: 'I flood and look after it',
+  volunteer: "I'm one of the crew",
+  staff: 'City, parks or club staff',
+};
+
+export const ROLE_HINT: Record<ClaimRole, string> = {
+  builder: 'Your own ice — a backyard sheet, a flooded pasture, a pond you cleared.',
+  keeper: 'You are the one with the hose, the shovel and the thermometer.',
+  volunteer: 'You help look after it, but somebody else makes the calls.',
+  staff: 'You look after it as part of your work.',
+};
 
 /** Short amenity list for a card. Only what the dataset actually asserts. */
 export function amenityLine(rink: Rink): string {

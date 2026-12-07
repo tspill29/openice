@@ -623,6 +623,118 @@ clause cannot render from this client. The column is right — a check-in that
 found no ice is a real thing to record — but until something sends `false` that
 half of the sentence is unreachable. Not a submission blocker.
 
+### Phase 7, which was not in the plan: the people who look after the ice
+
+Asked for after build 14 went up, in two parts: a way for somebody to build or
+claim a rink and manage it, and a button interface worth looking at.
+
+#### Two tables, and the split between them is the design
+
+Everything the app held before this was a visitor's word. A report is "I skated
+here an hour ago"; a review is "I come here every winter". What the directory
+could not carry was the one sentence somebody actually wants before driving out
+— the person with the hose says it is open — because that person had no way to
+say anything.
+
+`rink_claim` is a request, read by a person and never published. `keeper_post`
+is what an approved claim lets somebody do, and it is published as the keeper's
+word. Migration 0010.
+
+A claim is tied to the device id, like every other write here, which is weak on
+purpose: it is exactly why a person approves it and not code. Pending grants
+nothing and the app says so on every screen that can show a pending claim. A
+pending claim can be rewritten and overwrites itself; a decided one cannot, and
+the `WHERE rink_claim.status = 'pending'` on the upsert is the whole mechanism —
+without it an approval could be quietly re-edited into a different claim
+afterwards, and a decline could be retried until somebody gave in.
+
+#### A keeper post carries no words, and that is the feature
+
+The obvious shape was a status plus a note, and it is wrong. A keeper's free
+text would be the fourth kind of user content in the app and the only one
+carrying authority, which breaks the moderation model rather than reusing it:
+two flags from two phones auto-hide a report, and that rule is exactly backwards
+for a keeper posting "closed, the ice is unsafe". The posts most worth hiding by
+accident are the ones that matter most.
+
+So a keeper post is one of five states and nothing else — open, being flooded,
+not ready, closed, season over. Nothing to moderate, nothing to flag, no new
+moderation model, which is the thing phase 5 learned the hard way.
+
+The keeper who needs a sentence already has two places for one, both already
+moderated: a condition report and a reply. So the Worker badges a report written
+from an approved keeper's device, and those words arrive with the same authority
+through machinery that exists. The badge is a join computed server-side and sent
+as a boolean — a report carries a device id and no phone may ever see one.
+
+#### No contact field, which cost something real
+
+A reviewer would obviously like to ask "which rink, exactly?" before handing a
+stranger a public rink's status. A field labelled contact or email is Contact
+Info under Apple's App Privacy labels, and `openice/privacy.html` says, in those
+words: no name, no account, no email. One optional address would make that
+sentence false, change the declared label, and need the page and APP-STORE.md
+rewritten with it.
+
+It is not there. A claim stands on what it says and on the rink it names, and a
+reviewer who cannot tell declines it — cheap, and reversible. The claim screen
+says plainly that nobody can write back. The alternative is still available and
+is a deliberate decision rather than an oversight: declare Contact Info, update
+the privacy page, add the field.
+
+Nothing else here touches the App Privacy label. The claim text is never
+published, the keeper post has no text, so the published user content is the
+same four kinds 2.0 already declared.
+
+#### What a built rink needed that a found rink did not
+
+A rink that does not exist yet has no id to claim, so the claim travels with the
+submission and names it instead; a reviewer who promotes the submission fills in
+the rink id and approves the claim in the same sitting. The two land in one batch
+under one gate, because a claim naming a submission that was never written is a
+claim on nothing, and a built rink whose claim was dropped would make the builder
+file it again against an id they have no way to learn.
+
+The built form asks a question the other two do not, and it is required: who is
+welcome. It is the one kind of rink in the dataset where the answer might be
+"nobody, it's my garden", and publishing it without that would send strangers
+down somebody's drive. It asks for no source, because there isn't one and asking
+implies the rink does not count without a parks department's blessing.
+
+#### The buttons
+
+One component, four weights, three sizes, and a switch state. What changed that
+is not decoration:
+
+The press scales it, 3% on the native driver and sprung back. A flat rectangle
+that only changes colour reads as a label that happened to be tappable.
+
+`busy` and `disabled` became the button's job. Every caller had been dimming its
+own button with a local `opacity: 0.45` style and swapping the title to
+"Sending…", and in `submit.tsx` the dimming and the disabling were set from
+conditions that did not quite match — there was a state where it looked dead and
+was still pressable. Four copies of that style are gone.
+
+`selected` makes a button a switch, which is what Save and "I was here" always
+were: they had been two buttons wearing each other's labels with a glyph
+appended, each firing its own haptic from the screen. Now the look, the heavier
+knock for turning one ON, and the accessibility state come from the one place.
+
+`Replies` had a second button implementation — a local `Action` with its own
+pressed and faded styles, written before the shared button had a size small
+enough to sit inside a card. It does now, so there is one implementation again.
+
+The tinted chip colours were raw hex inside `components/ui.tsx`, which the first
+line of `theme/index.ts` says they may not be. The tinted button variant needed
+the same four pairs, so they are tokens now.
+
+#### Not yet done
+
+The Worker needs migration 0010 applied and a deploy before any of this works
+on a phone; the app degrades to "no keeper" until then, which is the right
+failure but is still a failure. No build has been cut: this is 2.0.0 (15) when
+one is.
+
 ## What would make us turn back
 
 If the MapLibre config plugin will not build on EAS, phase 1 ends and the
