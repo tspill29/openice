@@ -728,12 +728,34 @@ The tinted chip colours were raw hex inside `components/ui.tsx`, which the first
 line of `theme/index.ts` says they may not be. The tinted button variant needed
 the same four pairs, so they are tokens now.
 
+#### Deployed, and checked against production
+
+Migration 0010 applied to the production D1 on 2026-12-07 (nine statements) and
+the Worker deployed as version b12e6af9. `wrangler deploy` on its own rather
+than `npm run deploy`, which would also have republished the dataset snapshot
+to R2 — a different change, and not one that was asked for. `/v1/health` still
+answers 1,901 rinks at etag 781cb449802395ab, which is how we know the dataset
+was not touched.
+
+Every refusal checked against the live API, none of which writes a row: a
+keeper post with no approved claim is 403 and names the reason, a claim on a
+rink that does not exist is 404, an unknown role is 400, and
+`GET /v1/rinks/:id/claim` answers `{"status":"none"}` under `cache-control:
+no-store`.
+
+Then the one path the tests cannot prove, because it is about the deployed
+index rather than the code: a claim filed, rewritten with a different role,
+approved by hand, a `flooding` state posted, and the rink page read back as a
+stranger sees it — one row, rewritten, `{"kept": true, "state": "flooding"}`.
+All of it then deleted, and the counts read back at zero. Both review queues
+read without error.
+
 #### Not yet done
 
-The Worker needs migration 0010 applied and a deploy before any of this works
-on a phone; the app degrades to "no keeper" until then, which is the right
-failure but is still a failure. No build has been cut: this is 2.0.0 (15) when
-one is.
+No build has been cut: this is 2.0.0 (15) when one is. The privacy and support
+pages are PR #40 on the website repo rather than on main — that checkout sits
+on a branch whose own work is already on main as a squash, so nothing there
+fast-forwards.
 
 ## What would make us turn back
 
