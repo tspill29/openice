@@ -246,6 +246,10 @@ Riskiest first, so a dead end is cheap.
                        rebuilt rather than reused — see below.
     6  Submit          Screenshots, the product page, DEVICE-TEST, review
                        notes rewritten for offline maps and the new UGC.
+                       Done on this side: the copy, the pass, and three
+                       app-side blockers nobody had noticed — see below.
+                       The screenshots and the ASC fields need the phone and
+                       Trey's account.
 
 Phases 4 and 5 do not depend on 1 through 3 and can move up if the map stalls.
 
@@ -498,9 +502,77 @@ already states the order became it. It is plain text until some rink in view has
 a check-in, which is also the no-signal case: with the radio off there are no
 counts, and an order that reorders nothing reads as broken.
 
-API suite at 196 tests, app at 213. Migration 0009 is applied to the local D1
-only — the remote migration and the Worker deploy have not been run, so none of
-this is live yet.
+API suite at 197 tests, app at 213. Migration 0009 is applied to the remote D1
+and the Worker is deployed. The share page, the association file, robots and a
+1,901-rink sitemap all answer from production, and the whitespace 500 now
+answers 400 there. The live page is also where the one bug the tests had not
+caught turned up: a rink whose only notable fact is being free described itself
+as “Flooded outdoor rink in Alamosa, CO. free.”, which is the string Messages
+previews and a search result shows. Capitalised, regression-tested, redeployed.
+
+### What phase 6 actually cost, now that it is written
+
+Phase 6 is the only phase that cannot be finished from here. Screenshots need a
+6.7" iPhone and there is no simulator on Windows; the app name, the version
+string, the EU deselection and the questionnaire are fields in Trey's ASC
+account. So what this pass could do was write the paste-ready copy, write the
+test pass, and find what in the app itself would have failed review or been
+untrue on the product page.
+
+#### Three things in the app that the 1.0 copy had quietly outgrown
+
+The photo permission strings said the library and camera were for "an ice
+report". Reviews have carried photos since phase 5, from both sources. Apple
+reads that string as the stated reason for the permission, so a review photo was
+being taken under a string that did not cover it. Both strings now name the
+review.
+
+More's UGC card said condition reports are unchecked and carry a Report control.
+True, and no longer the whole list: reviews and replies are unchecked too, and
+all three carry the control. That card is the in-app disclosure Guideline 1.2
+looks for, so naming one of three was the weakest version of a thing we actually
+do well.
+
+The privacy card said the device id goes with "a report or a rating". It now
+goes with a check-in, a review and a reply as well, and the map fetches tiles as
+you pan — which is a server learning which town somebody looked at. That is
+disclosed on the card now, along with the fact that downloading an area stops
+it. It is the one genuinely new privacy fact in 2.0 and it was nowhere.
+
+#### The version number
+
+`app.json` carried 1.0.0 through twelve TestFlight builds. It now says 2.0.0.
+Nothing has ever been released publicly, so no user is counting from 1; the
+testers are the only people with a before and after, and they are who the number
+is for. `eas.json` has `appVersionSource: remote`, so EAS owns the build number
+and this field is still read from the config — worth a glance on the next
+build that the binary says 2.0.0.
+
+#### What the store copy changed, and why
+
+The subtitle spent four of its thirty characters on "ice", which the name
+already carries, and Apple indexes name, subtitle and keywords as one pool. It
+is now "Pond hockey, skating, offline": four tokens, none repeated, and the
+recovered room goes to the feature no other rink app has.
+
+`backyard` left the keyword list. Of 1,901 rinks, 51 are privately maintained
+and they are clubs and resorts — a backyard-rink search was a match we cannot
+serve. `map` took its place, because the app is now a map, and `odr` as well:
+that is what an outdoor rink is called in Canada, and 1,380 of the 1,901 are
+Canadian. The description now leads with Canada for the same reason.
+
+#### Two blockers that are not in this repo
+
+The privacy page at `public/openice/privacy.html` in the Website repo is written
+for 1.0. It does not mention check-ins, reviews, replies, corrections, offline
+packs or the tile server. The App Privacy label has to agree with that page
+under Agreement 3.2(e), and the label is right, so the page is the half that is
+wrong.
+
+`app/src/app/maplibre-check.tsx` is a hidden route at
+`openice:///maplibre-check`. The review notes say there are no undocumented
+screens. It stays until Trey has run BASEMAP-TEST.md on a current build, and
+then it has to go before submission, or that sentence is false.
 
 ## What would make us turn back
 

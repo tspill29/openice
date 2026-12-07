@@ -1,49 +1,60 @@
-# Open Ice 1.0.0 (4) — on-device test pass
+# Open Ice 2.0.0 — the pass before submission
 
-Build 4 is the first artifact that has ever run on hardware. Everything below
-either needs a real device or has only ever been exercised by a test double.
-Written 2026-12-02 from the code, with the expected result for each step and
-what a failure looks like, so a no is as informative as a yes.
+Rewritten 2026-12-07 from the code. The 1.0 version of this file tested a
+list-first app with one kind of user content; almost none of it describes what
+ships now. Every step says what the expected result is and what a failure
+means, so a no is as informative as a yes.
 
-Install from the TestFlight invite, then work down in order: the offline check
-has to come first, because once the app has talked to the Worker it cannot be
-undone without reinstalling.
+Run this against a build that carries `ios.associatedDomains`. Build 12 does
+not — the entitlement is compiled in, so the universal link in section 11 is
+guaranteed to fail on anything older and there is no point testing it there.
 
-## 1. Cold launch with no signal — the bundled directory
+Two gates have their own files and are not repeated here:
 
-The whole directory ships inside the binary, which is the promise the listing
-makes. This is the only test of it that means anything.
+    docs/BASEMAP-TEST.md   Does the basemap draw on hardware. Phase 1.
+    docs/OFFLINE-TEST.md   Does the map draw with the radio off, the size
+                           estimate, the Downloads screen, the cluster counts
+                           under a filter. Phase 3.
+
+Do BASEMAP-TEST first if it has not been run — if the basemap is broken,
+everything below it is noise. Then this file, then OFFLINE-TEST, which needs a
+download and is easier with the app already set up.
+
+## 1. Cold launch with no signal
+
+The whole directory ships inside the binary. This is the only test of that
+promise that means anything, and it has to be first: once the app has talked to
+the Worker it cannot be undone without reinstalling.
 
 - [ ] Turn on airplane mode BEFORE the first launch.
-- [ ] Launch. The rink list fills: 1,899 rinks, no spinner that never ends, no
-      empty state.
-- [ ] Open any rink. Name, region, what is published about it, and its source
-      all render.
+- [ ] Launch. The map opens with pins on it and the sheet over it lists rinks.
+      The sheet's first line reads **1,901 outdoor rinks** (or fewer, if it has
+      already decided what is in view).
+- [ ] **The ground under the pins is blank or flat grey. That is correct.** The
+      directory is in the binary; the base map is not. Nothing says otherwise
+      and nothing should spin forever.
+- [ ] Open any rink from the sheet. Name, town, what is published about it and
+      its source all render.
+- [ ] The order line does not offer "busiest this week" — with no signal there
+      are no check-in counts, and an order that reorders nothing reads as
+      broken.
 
-Failure looks like an empty list or an error card. That would mean the bundled
-asset is not being read and the app has been relying on the network all along.
+Failure looks like an empty sheet, no pins, or an error card. That would mean
+the bundled asset is not being read and the app has been relying on the network
+all along.
 
-## 2. Dataset refresh — and the one thing this pass cannot prove
+## 2. Dataset refresh
 
-Turn signal back on, force quit, relaunch.
+Signal back on, force quit, relaunch.
 
-- [ ] No visible change, no error.
-
-This one changed on 2026-12-02 and is now worth running properly.
-
-Until the photo release, production served the same etag the bundle was built
-from, a refresh got a 304, and the cache write could never run. Production is
-now ahead: etag 84f71d77dbaf2ec7 against the bundle inside build 4. So the app
-should fetch the packed snapshot and write it into the Caches directory, which
-is the path `src/data/cache.ts` describes and which no device has ever taken.
-
-- [ ] Online relaunch, then force quit and relaunch once more with signal.
-      Still 1,899 rinks, still no error. The second launch is reading the
-      cached copy rather than the bundle.
+- [ ] No visible change, no error, same rink count.
+- [ ] Force quit and relaunch once more. Still right. This launch is reading
+      the copy written into the Caches directory rather than the bundle.
 - [ ] Airplane mode, relaunch. The directory is still there.
 
-Build 4 has no photo rendering in it, so the five photos will not appear --
-that is build 5. The data arriving is the point here, not the pictures.
+Production and the bundle are both at 1,901 rinks today, so a successful
+refresh is invisible by design. The thing being tested is that it does not
+break anything, not that the number moves.
 
 ## 3. Location — When In Use
 
@@ -53,88 +64,178 @@ and to show where you are on the map. Your location is not sent anywhere."
 
 - [ ] The prompt appears on first use, with that wording, and asks for When In
       Use only — never Always.
-- [ ] Allow. Distances appear on the cards and the list sorts nearest first.
+- [ ] Allow. The map moves to where you are, your position shows, and the sheet
+      says "closest first".
 - [ ] Settings > Open Ice > Location > Never, relaunch. The app still works:
-      no distances, no sort by distance, no crash, no nagging.
+      the map opens on the country, the sheet says "by name", no crash and no
+      nagging.
 - [ ] Turn it back on.
 
 The claim that location is not transmitted is the one on the privacy page and
 the reason Location is deliberately absent from the App Privacy label. If you
-ever see a network request carrying your coordinates, that label is wrong and
-has to change before review.
+ever see a request carrying your coordinates, that label is wrong and has to
+change before review.
 
-## 4. Map
+## 4. The map, which is now the app
 
-- [ ] Pins render, pan and zoom are smooth, your position shows when location
-      is allowed.
-- [ ] Apply filters (boards, lights, cost, pond or maintained). The pins thin
-      out to match the list.
-- [ ] Tap a pin, land on that rink.
+- [ ] Pan and zoom are smooth. Labels are on the map (street and place names) —
+      no labels means the glyph fetch is failing.
+- [ ] Zoom out until pins group into numbered bubbles; zoom in until they
+      separate again.
+- [ ] Tap a pin. A peek card rises with the rink's name, distance, Directions
+      and Share, and the sheet drops to its bottom stop so the card is not
+      covered.
+- [ ] Tap the card. The full rink page pushes.
+- [ ] Type a town into the search box. Pins and the sheet narrow together.
+- [ ] Clear it. Everything comes back.
+- [ ] Tap the filter chips (boards, lights, free, pond, maintained). Pins thin
+      out and the sheet's count drops to match.
+- [ ] Drag the sheet through its three stops. Nothing jumps and the map's
+      attribution stays visible above it.
+- [ ] Tap the order line once some rink in view has a check-in (section 6).
+      It switches to "busiest this week" and back.
 
-## 5. Camera and photo library on a report
+## 5. Offline maps
 
-A rink, then the report control. Ice condition is the only required field.
+See docs/OFFLINE-TEST.md. Come back here afterwards.
 
-- [ ] Post a report with no photo. It saves.
+## 6. Check in
+
+One check-in per rink per phone per day, keyed on the phone's own local day.
+
+- [ ] A rink, then **I was here**. It becomes **Checked in ✓** and a tally
+      appears: "1 skater this week".
+- [ ] Tap it again. Nothing duplicates — the API upserts the day, so the tally
+      stays at 1. The button stays tappable on purpose.
+- [ ] Force quit, reopen the rink. Still checked in, still 1.
+- [ ] Airplane mode, a different rink, tap it. The alert says a check-in needs
+      a connection, and the button goes back to "I was here" because nothing
+      was recorded.
+
+## 7. Write a review
+
+A review is about the rink; a report is about today.
+
+- [ ] Open a rink, scroll to the reviews, **Write a review**.
+- [ ] Stars alone, no text. It saves and appears.
+- [ ] **Edit your review** — the button changes to that once you have one.
+      Change the stars and the text. One review per rink per phone, edited
+      rather than added to.
 - [ ] Add a photo from the library. The prompt wording is the library string
-      from `app.json`; decline it once and check the alert says a report works
-      fine without a photo, and that the report still posts.
+      from `app.json`, which now says "an ice report or a review" — check that
+      it does, because it was wrong for reviews until today. Decline it once:
+      the alert should say a review works fine without a photo, and the review
+      should still post.
 - [ ] Add a photo from the camera. Same again with the camera string.
-- [ ] A posted photo appears on the rink.
+- [ ] The photo appears on the review.
 
-The photo is resized to 1600 px and re-encoded as JPEG at q0.7 on the phone,
-about 300 KB. The re-encode is also what drops the EXIF block, which is how the
-camera GPS fix and timestamp are prevented from travelling with the picture.
-That claim is in the permission string Apple reads, so it is worth proving
-rather than assuming: post one photo and say so, and the uploaded object can be
-pulled from R2 and checked for an EXIF block directly.
+The photo is resized to 1600 px and re-encoded as JPEG q0.7 on the phone, about
+300 KB. The re-encode is also what drops the EXIF block, which is how the
+camera's GPS fix and timestamp are kept from travelling with the picture. That
+claim is in the permission string Apple reads, so post one and say so — the
+uploaded object can be pulled from R2 and checked for an EXIF block directly.
 
-## 6. Flagging, and what one phone cannot test
+## 8. Report the ice
 
-Two flags hide a report pending review (`FLAG_THRESHOLD = 2` in the Worker).
+- [ ] **Report the ice** on a rink. Ice condition is the only required field.
+      It saves with nothing else filled in.
+- [ ] Post one with a crowd, the cleared flag, a note and a photo. All of it
+      renders on the rink.
+- [ ] The newest report sits above the ice outlook's reading of the weather.
 
-- [ ] The Report control exists on every report, which is what Apple looks for
-      under Guideline 1.2.
-- [ ] Flag one. It is accepted.
+## 9. Replies
+
+One level, on a report or a review, never on a reply.
+
+- [ ] **Reply** under a report. It posts and appears under that report.
+- [ ] **Reply** under a review. Same.
+- [ ] There is no Reply control under a reply itself.
+
+## 10. Flagging
+
+Two flags hide an item pending review (`FLAG_THRESHOLD = 2` in the Worker).
+
+- [ ] There is a Report control beside every report, every review and every
+      reply. This is what Apple looks for under Guideline 1.2 and it has to be
+      on all three, not just the reports it was on in 1.0.
+- [ ] Flag one of each. Each is accepted.
 
 Whether the second flag from a DIFFERENT device hides it cannot be tested from
-one phone. The row can be read straight out of D1 instead once you have flagged
-one, which settles it without a second tester.
+one phone. The row can be read out of D1 instead once you have flagged one,
+which settles it without a second tester.
 
-## 7. Add a rink
+## 11. Share, and the universal link
 
-- [ ] More > Add a rink. Fill it in and send.
+This is the section that needs the new build.
+
+- [ ] Share from a rink (peek card or rink page). The sheet offers the rink's
+      name, its town and a `rinks.fjallout.com/r/...` link.
+- [ ] Send it to yourself in Messages. The bubble previews with the rink's name
+      and a picture, not as a bare URL.
+- [ ] **Tap it. It opens in Open Ice, on that rink** — not in Safari.
+- [ ] Open the same link in Safari deliberately (long-press > Open in Safari).
+      The web page renders: the rink, its facts, a map link and an App Store
+      banner.
+
+If the tap opens Safari instead of the app, the entitlement is the first
+suspect: iOS fetches the association file when the app is installed or updated,
+so a build without `associatedDomains`, or an install that predates the file
+going live, behaves exactly like this. The file itself is live and was checked
+on 2026-12-07 — `curl https://rinks.fjallout.com/.well-known/apple-app-site-association`
+answers 200 as JSON with no redirect.
+
+## 12. Tell us what is wrong
+
+- [ ] On a rink, **Something wrong? Tell us**. The form opens already knowing
+      which rink it is — you are not retyping its name and town.
+- [ ] Send a correction. The sent state says a person reads it.
+- [ ] Nothing changes in the app's copy of the rink. Corrections are reviewed,
+      not applied. The queued row can be confirmed in D1.
+
+## 13. Add a rink
+
+- [ ] More > Add a rink. Two fields and a dropped pin, not the eight-field form
+      1.0 had.
 - [ ] The contributor terms link opens and loads. Those terms are what a
-      contributor grants CC BY under, and all three GitHub links were 404 until
-      yesterday, so this one is worth a real tap.
+      contributor grants CC BY under.
 - [ ] Nothing appears in the public directory: a person checks submissions
-      first. The queued row can be confirmed in D1.
+      first.
 
-## 8. Expect to be throttled
+## 14. Expect to be throttled
 
-Per device, per hour, enforced by the Worker: 6 condition reports, 4 ratings,
-3 submissions, 10 flags, 6 photos. Repeated testing will hit these and the app
-will refuse the write. That is the rate limiter working, not a bug.
+Per device, per hour, enforced by the Worker: 6 condition reports, 4 ratings or
+reviews, 3 submissions, 10 flags, 6 photos, 8 check-ins, 6 replies. Working
+through section 6 to 13 twice will hit some of these and the app will refuse
+the write with a plain message. That is the rate limiter, not a bug.
 
-## 9. Things only a device shows
+## 15. Things only a device shows
 
 - [ ] The ice outlook renders on a rink, and says in the app that it reads the
       weather rather than inspecting the ice.
 - [ ] Open a rink with no signal. The outlook degrades without taking the
-      screen down with it.
+      screen down with it, and so do the reviews, replies and the tally.
 - [ ] Icon and splash look right at real density.
 - [ ] The app is pinned to light mode (`userInterfaceStyle: light`). On a phone
       set to dark, check nothing renders unreadable.
 - [ ] Saved tab keeps a rink across a force quit.
-- [ ] Every link under More opens: dataset, contribute, privacy, support, and
-      the contact row.
+- [ ] Every link under More opens: dataset, how to add or fix, Downloads,
+      privacy, support, and the contact row.
+- [ ] More's "What other skaters post" card names reports, reviews and replies
+      — the in-app UGC disclosure has to cover all three.
 
-## 10. While you are in there: screenshots
+## 16. Before the build goes to review
 
-The 6.7 inch iPhone set is required and there is no simulator on Windows, so
-this device is the only way to get them. Guideline 2.3.14 governs the art: it
-has to be about the app, with no prices and no unverifiable claims. Here that
-mostly means not making the ice look safe.
+- [ ] `openice:///maplibre-check` no longer resolves, because
+      `app/src/app/maplibre-check.tsx` has been deleted. Keep it until
+      BASEMAP-TEST.md has been run on this build; delete it after, and before
+      submitting. The review notes in APP-STORE.md state there are no
+      undocumented screens, and that route is one.
 
-Worth capturing: the list with distances, a rink with its outlook and a
-condition report, the map with filters applied, and the offline state.
+## 17. While you are in there: screenshots
+
+6.7" iPhone is the required set and this device is the only way to get them —
+there is no simulator on Windows. Guideline 2.3.14 governs the art: about the
+app, no prices, no unverifiable claims, all audiences. Here that mostly means
+not making the ice look safe.
+
+The five shots, in order, are listed under "Screenshots" in docs/APP-STORE.md.

@@ -2,7 +2,7 @@
   "expo": {
     "name": "Open Ice",
     "slug": "openice",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "orientation": "portrait",
     "scheme": "openice",
     "userInterfaceStyle": "light",
@@ -66,8 +66,8 @@
       [
         "expo-image-picker",
         {
-          "photosPermission": "Open Ice needs your photo library only when you pick a picture to attach to an ice report. It never reads your library otherwise.",
-          "cameraPermission": "Open Ice uses the camera so you can photograph the ice you are reporting on. Photos are resized on this phone and stripped of location before they are sent."
+          "photosPermission": "Open Ice needs your photo library only when you pick a picture to attach to an ice report or a review. It never reads your library otherwise.",
+          "cameraPermission": "Open Ice uses the camera so you can photograph the ice you are reporting on or the rink you are reviewing. Photos are resized on this phone and stripped of location before they are sent."
         }
       ],
       [

@@ -101,11 +101,16 @@ export default function MoreScreen() {
         </Card>
 
         <Card style={styles.card}>
-          <Label>Reports from other skaters</Label>
+          <Label>What other skaters post</Label>
+          {/* The disclosure Apple looks for under Guideline 1.2, and it has to
+              name everything a stranger can write, not just the reports it named
+              in 1.0: phase 5 added reviews and replies, and all three carry a
+              Report control for the same reason. */}
           <Body>
-            Condition reports are written by whoever was at the rink. We don't check them before
-            they appear, so some will be wrong and the odd one will be worse than wrong. Tap Report
-            on anything that shouldn't be there — two reports hide it until a person has looked.
+            Condition reports, reviews and replies are written by whoever turned up. We don't check
+            them before they appear, so some will be wrong and the odd one will be worse than wrong.
+            Tap Report on anything that shouldn't be there — two reports hide it until a person
+            has looked.
           </Body>
           <Row
             label={`Email us: ${config.contactEmail}`}
@@ -116,10 +121,12 @@ export default function MoreScreen() {
         <Card style={styles.card}>
           <Label>Privacy</Label>
           <Body>
-            There are no accounts. The app sends a random id for this phone when you post a report or
-            a rating — that's how one person gets one rating per rink. No name, no email, no
-            tracking. Your location, if you share it, is used on the phone to sort the list and is
-            never sent anywhere. Saved rinks stay on the phone.
+            There are no accounts. The app sends a random id for this phone when you check in or
+            post a report, a review, a reply or a rating — that's how one person gets one rating
+            per rink. No name, no email, no tracking. Your location, if you share it, is used on the
+            phone to sort the list and show where you are, and is never sent anywhere. The map tiles
+            are fetched as you pan, so the server that serves them sees which areas you looked at;
+            download an area and it stops asking. Saved rinks stay on the phone.
           </Body>
         </Card>
 
