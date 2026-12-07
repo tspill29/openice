@@ -569,10 +569,15 @@ packs or the tile server. The App Privacy label has to agree with that page
 under Agreement 3.2(e), and the label is right, so the page is the half that is
 wrong.
 
-`app/src/app/maplibre-check.tsx` is a hidden route at
-`openice:///maplibre-check`. The review notes say there are no undocumented
-screens. It stays until Trey has run BASEMAP-TEST.md on a current build, and
-then it has to go before submission, or that sentence is false.
+`app/src/app/maplibre-check.tsx` was a hidden route at
+`openice:///maplibre-check`, and the review notes say there are no undocumented
+screens. The plan was to keep it until Trey had run BASEMAP-TEST.md on a current
+build. That turned out to cost a build cycle for no information: every step in
+BASEMAP-TEST is now reachable from the shipping app — labels and drawing on
+the map screen, the download, the offline read-back and the pack deletion on the
+Downloads screen — and those screens are the ones that matter. So it is deleted,
+BASEMAP-TEST is marked superseded with a table pointing at what replaced each of
+its steps, and build 13 can be the submission candidate rather than a dry run.
 
 ## What would make us turn back
 

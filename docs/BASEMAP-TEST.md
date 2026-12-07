@@ -1,4 +1,23 @@
-# Phase 1 gate: does the basemap work on a phone?
+# Phase 1 gate: does the basemap work on a phone? — SUPERSEDED
+
+**Do not run this. Kept as the record of what phase 1 had to prove.**
+
+The screen it drives, `app/src/app/maplibre-check.tsx`, was deleted on
+2026-12-07 so that build 13 could be the submission candidate: the review
+notes promise the app has no undocumented screens, and that route was one.
+
+Everything below is now reachable from the shipping app, which is the better
+test anyway — it exercises the screen people actually use:
+
+    Does it draw, with labels      DEVICE-TEST.md section 4
+    Does an area download          OFFLINE-TEST.md sections 1 and 2
+    Does it read back offline      OFFLINE-TEST.md section 3
+    Deleting a pack                OFFLINE-TEST.md section 4
+
+The one thing the spike had that the app does not is a raw log of the
+`OfflineManager` calls. If a pack ever misbehaves in a way the Downloads
+screen cannot explain, the screen is in git history at the commit before this
+line was written.
 
 Everything in `basemap/` is verified from this desk — 20 automated checks, and
 tiles at 40 of 1,901 rinks across every region file. None of that proves the one

@@ -216,11 +216,6 @@ against a page that is incomplete is the mismatch 3.2(e) is about. The page is
 
 Guideline 2.3.1(a) rejects generic notes. This is specific.
 
-**Do not paste this while `maplibre-check.tsx` is still in the app.** The last
-paragraph says there are no undocumented screens, and that route — reachable at
-`openice:///maplibre-check` — is one. It exists for Trey's BASEMAP-TEST pass;
-delete it once that pass is done, then the paragraph is true.
-
     Open Ice is a directory of outdoor hockey rinks and skating ice in Canada
     and the US. There is no account and no login — nothing is behind a sign-in,
     so no demo credentials are needed.

@@ -223,13 +223,17 @@ the write with a plain message. That is the rate limiter, not a bug.
 - [ ] More's "What other skaters post" card names reports, reviews and replies
       — the in-app UGC disclosure has to cover all three.
 
-## 16. Before the build goes to review
+## 16. The screen that is no longer there
 
-- [ ] `openice:///maplibre-check` no longer resolves, because
-      `app/src/app/maplibre-check.tsx` has been deleted. Keep it until
-      BASEMAP-TEST.md has been run on this build; delete it after, and before
-      submitting. The review notes in APP-STORE.md state there are no
-      undocumented screens, and that route is one.
+`app/src/app/maplibre-check.tsx` was the phase 1 spike, reachable at
+`openice:///maplibre-check` and linked from nowhere. It was deleted before this
+build, because the review notes state the app has no undocumented screens and
+that route was one. Section 4 above and OFFLINE-TEST cover what it used to
+prove, from the screens people actually use.
+
+- [ ] Type `openice:///maplibre-check` into Safari. The app opens on the map, or
+      on its not-found screen — not on a panel of pack logs. Either is fine;
+      a working diagnostic panel means the wrong binary is installed.
 
 ## 17. While you are in there: screenshots
 
