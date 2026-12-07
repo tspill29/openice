@@ -579,6 +579,40 @@ Downloads screen — and those screens are the ones that matter. So it is delete
 BASEMAP-TEST is marked superseded with a table pointing at what replaced each of
 its steps, and build 13 can be the submission candidate rather than a dry run.
 
+#### Build 13 failed on the entitlement, in 101 seconds
+
+Queued from `ea3bb30` as 2.0.0 (13) and errored at the fastlane step:
+
+    Provisioning profile "*[expo] com.fjallout.openice AppStore
+    2026-11-21T03:41:05.369Z" doesn't include the Associated Domains
+    capability.
+
+Which is the predictable cost of adding `ios.associatedDomains` and not touching
+Apple. The entitlement is compiled into the binary; the profile has to be
+allowed to carry it, and that profile was cut on 2026-11-21, before the share
+work existed. The Bakery app hit the same wall on build 16 on 2026-11-01 with
+`applinks:fjallout.com`, so this is the second time and it is worth writing down
+properly: adding an associated domain is two changes, one in the app config and
+one in Apple's portal, and the second one cannot be done from a build machine.
+
+The fix is a checkbox: Certificates, Identifiers & Profiles > Identifiers >
+com.fjallout.openice > Associated Domains > Save. Enabling a capability marks
+the existing profiles invalid, and EAS holds an App Store Connect API key — the
+build log says it used one — so the next build should regenerate the profile
+itself rather than needing an interactive Apple login. If it does not,
+`eas credentials` does it, and that one is interactive.
+
+The build itself cost one of the month's iOS builds for no artifact. Worth
+checking the entitlement side of the portal before the next config change that
+touches capabilities, rather than after.
+
+#### A nit, noticed and not fixed
+
+`postCheckin` always sends `skated: true`, so the tally's "N of them on the ice"
+clause cannot render from this client. The column is right — a check-in that
+found no ice is a real thing to record — but until something sends `false` that
+half of the sentence is unreachable. Not a submission blocker.
+
 ## What would make us turn back
 
 If the MapLibre config plugin will not build on EAS, phase 1 ends and the
