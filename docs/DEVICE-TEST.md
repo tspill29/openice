@@ -9,16 +9,19 @@ Run this against a build that carries `ios.associatedDomains`. Build 12 does
 not — the entitlement is compiled in, so the universal link in section 11 is
 guaranteed to fail on anything older and there is no point testing it there.
 
-Two gates have their own files and are not repeated here:
+One gate has its own file and is not repeated here:
 
-    docs/BASEMAP-TEST.md   Does the basemap draw on hardware. Phase 1.
     docs/OFFLINE-TEST.md   Does the map draw with the radio off, the size
                            estimate, the Downloads screen, the cluster counts
                            under a filter. Phase 3.
 
-Do BASEMAP-TEST first if it has not been run — if the basemap is broken,
-everything below it is noise. Then this file, then OFFLINE-TEST, which needs a
-download and is easier with the app already set up.
+Run this file first, then OFFLINE-TEST, which needs a download and is easier
+with the app already set up. Section 4 below is where the basemap gets its first
+look: if it does not draw at all, stop there rather than working down a list
+whose answers would all be about the same thing.
+
+docs/BASEMAP-TEST.md is superseded and should not be run — the screen it drove
+is gone, and that file says which section replaced each of its steps.
 
 ## 1. Cold launch with no signal
 
