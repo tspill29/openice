@@ -5,9 +5,10 @@ list-first app with one kind of user content; almost none of it describes what
 ships now. Every step says what the expected result is and what a failure
 means, so a no is as informative as a yes.
 
-Run this against a build that carries `ios.associatedDomains`. Build 12 does
-not — the entitlement is compiled in, so the universal link in section 11 is
-guaranteed to fail on anything older and there is no point testing it there.
+Run this against **2.0.0 (14)**, which is in TestFlight as of 2026-12-07 and is
+the first build carrying `ios.associatedDomains`. The entitlement is compiled
+in, so the universal link in section 11 is guaranteed to fail on build 12 or
+anything older, and there is no point testing it there.
 
 One gate has its own file and is not repeated here:
 

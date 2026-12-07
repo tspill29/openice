@@ -606,6 +606,16 @@ The build itself cost one of the month's iOS builds for no artifact. Worth
 checking the entitlement side of the portal before the next config change that
 touches capabilities, rather than after.
 
+#### Build 14, with the capability on
+
+Ticking Associated Domains on the App ID in Apple's portal was the whole fix.
+Apple warns that it invalidates every profile holding that App ID, which is the
+mechanism rather than a side effect: the next `eas build` found the old profile
+invalid and cut a new one (portal ID WTRCZ8M583) from the App Store Connect API
+key EAS already holds, so the interactive Apple login the Bakery note predicted
+was never needed. 2.0.0 (14) built in 6m52s and is uploaded to App Store
+Connect. Two of December's iOS builds spent, one of them on the entitlement.
+
 #### A nit, noticed and not fixed
 
 `postCheckin` always sends `skated: true`, so the tally's "N of them on the ice"
