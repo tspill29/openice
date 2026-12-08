@@ -758,8 +758,10 @@ plan's **15 iOS builds a month belong to the account, not to this app**, and
 December's were gone. Open Ice had used three of them (12, 13, 14) — the rest
 went to Anchor, Black Sky and Elk Glade, which build from the same `tspill29`
 account. Nothing was consumed and no build number was burned; build 14 is still
-the newest. The allowance resets 2027-01-01, or Starter is $19/month with $45 of
-build credit, which is Trey's call to make.
+the newest. The allowance resets 2027-01-01. Starter at $19/month with $45 of build credit
+would have lifted it the same day; Trey chose the reset on 2026-12-08. So 15 is
+a January build, and phase 7 is not on anybody's phone before then — the
+backend is live and waiting for a client that can speak to it.
 
 Not a way around it: a GitHub Actions macOS runner. One iOS build there costs
 about 70% of the month's whole Actions allowance, and when that runs out GitHub
