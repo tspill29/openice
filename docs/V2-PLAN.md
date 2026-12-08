@@ -752,10 +752,23 @@ read without error.
 
 #### Not yet done
 
-No build has been cut: this is 2.0.0 (15) when one is. The privacy and support
-pages are PR #40 on the website repo rather than on main — that checkout sits
-on a branch whose own work is already on main as a squash, so nothing there
-fast-forwards.
+No build has been cut, and not for want of trying. 2.0.0 (15) was started from
+8431fd5 on 2026-12-07 with tests and tsc green, and EAS refused it: the free
+plan's **15 iOS builds a month belong to the account, not to this app**, and
+December's were gone. Open Ice had used three of them (12, 13, 14) — the rest
+went to Anchor, Black Sky and Elk Glade, which build from the same `tspill29`
+account. Nothing was consumed and no build number was burned; build 14 is still
+the newest. The allowance resets 2027-01-01, or Starter is $19/month with $45 of
+build credit, which is Trey's call to make.
+
+Not a way around it: a GitHub Actions macOS runner. One iOS build there costs
+about 70% of the month's whole Actions allowance, and when that runs out GitHub
+refuses every job in every private repo — which is why those workflows are
+switched off across the other projects and this one never had one.
+
+The privacy and support pages are PR #40 on the website repo rather than on
+main — that checkout sits on a branch whose own work is already on main as a
+squash, so nothing there fast-forwards.
 
 ## What would make us turn back
 

@@ -14,9 +14,10 @@ Build 14 is also the first build carrying `ios.associatedDomains`. The
 entitlement is compiled in, so the universal link in section 11 is guaranteed
 to fail on build 12 or anything older and there is no point testing it there.
 
-Sections 18 and 19 need the Worker deployed with migration 0010 applied. Until
-that has happened the app degrades to "no keeper" — which is the correct
-failure, and is not a pass.
+Sections 18 and 19 need the Worker deployed with migration 0010 applied, which
+happened on 2026-12-07: version b12e6af9 on rinks.fjallout.com answers the claim
+and keeper endpoints, and both were checked against production. So a "no keeper"
+reading in those sections is now a real failure rather than a missing backend.
 
 One gate has its own file and is not repeated here:
 
