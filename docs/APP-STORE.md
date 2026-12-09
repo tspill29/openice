@@ -17,21 +17,47 @@ section.
 
 ## What has to happen in ASC by hand, before any of this matters
 
-Nobody can do these from here; they are web-UI fields in Trey's account.
+Five of these were done on 2026-12-09, in Trey's account, and checked on the
+page afterwards. What is left is what genuinely cannot be done from a desk in
+Windows.
 
-1. **Set the app name.** It is still the generated `Open Ice (a2dbbd)` from the
-   day the record was created. App Information > Name > `Open Ice: Outdoor
-   Rinks`.
-2. **Set the version string to 2.0.0.** The version record says 1.0. The binary
-   now says 2.0.0 (see below), and a submission is rejected if they disagree.
-3. **Deselect the European Union** under Pricing and Availability. EU trader
-   status is not declared under Business, and apps cannot be offered in the EU
-   until it is. Nothing to change in the app.
-4. **Upload the 6.7" screenshots.** They can only be taken on the phone; there
-   is no simulator on Windows. The shot list is at the bottom of this file and
-   the capture step is section 11 of DEVICE-TEST.md.
-5. **Answer the age-rating questionnaire** as set out below — the UGC answer is
-   yes, and it is now yes about four things rather than one.
+**Done 2026-12-09.**
+
+1. **App name** is `Open Ice: Outdoor Rinks`. It was the generated
+   `Open Ice (a2dbbd)` until then.
+2. **Subtitle** is `Pond hockey, skating, offline`. It had never been set --
+   this was not on the old list, which was wrong to omit it.
+3. **Categories** are Sports / Travel. Also never set, also missing from the
+   old list.
+4. **Version string** is 2.0.0, matching the binary. The record said 1.0.
+5. **Age ratings** answered: UGC yes, the other eight capabilities no, every
+   content frequency none. Calculated 4+ (A6 Brazil, ALL Korea, 00+ Vietnam),
+   override Not Applicable.
+6. **Availability** is 148 countries, the 27 EU member states excluded. Note
+   the shape of this: the old item said "deselect the European Union", but
+   availability had never been configured at all, so there was nothing to
+   deselect -- it had to be set up from scratch. The EU rows read Not
+   Available on the availability page.
+
+**Still open, and why.**
+
+- **Pricing is not set.** The Price Schedule is empty -- not Free, *unset* --
+  and a submission needs a price tier. It should be Free.
+- **The product page is empty.** Keywords, Support URL, Marketing URL,
+  Copyright, Promotional Text, Description and What's New are all blank on the
+  2.0.0 version. The copy for every one of them is in this file.
+- **No screenshots, and no build attached** to the 2.0.0 version record.
+- **Content Rights** is not set up.
+- **China mainland is in the 148.** ASC now shows two notices against it: a
+  Security Assessment and an AIGC services declaration, both filed through the
+  new App Compliance page, and it says new apps should submit immediately.
+  Nobody has decided whether Open Ice does that work or drops China the way it
+  dropped the EU. Until somebody does, this is a submission blocker hiding in
+  a territory nobody chose on purpose -- "all except the EU" selected it.
+- **Upload the 6.7" screenshots.** They can only be taken on the phone; there
+  is no simulator on Windows. The shot list is at the bottom of this file and
+  the capture step is section 11 of DEVICE-TEST.md. All five shots are of
+  phases 1-5, so build 14 can take them -- they do not wait for build 15.
 
 ## Why the binary says 2.0.0
 
