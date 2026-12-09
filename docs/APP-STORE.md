@@ -39,25 +39,43 @@ Windows.
    deselect -- it had to be set up from scratch. The EU rows read Not
    Available on the availability page.
 
+**Also done 2026-12-09, on a second pass.**
+
+7. **Price is Free** in all 175 storefronts, base United States (USD). The
+   Price Schedule had been empty -- not Free, unset -- which is its own kind of
+   blocker, because a submission needs a tier.
+8. **The product page copy is in**, pasted from the sections below and checked
+   after a reload rather than on the strength of the Save button: keywords
+   (96/100), Support URL, promotional text (133/170) and the description
+   (2,252 of 4,000, both em dashes intact, paragraph breaks preserved).
+   Marketing URL is deliberately still blank, as this file says it should be.
+
+A note for whoever types the description next: it is hard-wrapped in this file
+and must not be pasted that way. Unwrap each paragraph to a single line and
+keep the blank line between blocks, or the product page renders with a ragged
+edge. Note too that the field is long enough that the browser's type action
+reports a timeout while actually succeeding -- check the field's value before
+assuming it failed and typing it twice.
+
 **Still open, and why.**
 
-- **Pricing is not set.** The Price Schedule is empty -- not Free, *unset* --
-  and a submission needs a price tier. It should be Free.
-- **The product page is empty.** Keywords, Support URL, Marketing URL,
-  Copyright, Promotional Text, Description and What's New are all blank on the
-  2.0.0 version. The copy for every one of them is in this file.
-- **No screenshots, and no build attached** to the 2.0.0 version record.
-- **Content Rights** is not set up.
-- **China mainland is in the 148.** ASC now shows two notices against it: a
+- **The release type is "Automatically release this version."** That is the
+  ASC default and nobody chose it. As it stands, the moment App Review
+  approves, Open Ice is public in 148 countries with no human in between.
+  Manual release is the other option and costs nothing to pick.
+- **No screenshots, and no build attached** to the 2.0.0 version record. All
+  five shots are of phases 1-5, so build 14 can take them -- they do not wait
+  for build 15. The shot list is at the bottom of this file and the capture
+  step is section 11 of DEVICE-TEST.md.
+- **Copyright is blank** and **Content Rights** is not set up.
+- **The App Privacy label** has not been checked against the spec further down
+  this file.
+- **China mainland is in the 148.** ASC shows two notices against it: a
   Security Assessment and an AIGC services declaration, both filed through the
   new App Compliance page, and it says new apps should submit immediately.
   Nobody has decided whether Open Ice does that work or drops China the way it
-  dropped the EU. Until somebody does, this is a submission blocker hiding in
-  a territory nobody chose on purpose -- "all except the EU" selected it.
-- **Upload the 6.7" screenshots.** They can only be taken on the phone; there
-  is no simulator on Windows. The shot list is at the bottom of this file and
-  the capture step is section 11 of DEVICE-TEST.md. All five shots are of
-  phases 1-5, so build 14 can take them -- they do not wait for build 15.
+  dropped the EU. It arrived by selecting everything except the EU, which is
+  to say by accident.
 
 ## Why the binary says 2.0.0
 
