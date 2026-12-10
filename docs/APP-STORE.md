@@ -390,8 +390,18 @@ display" class, and large is no longer the required slot.
 So the capture device matters. Shoot on a non-Max Dynamic Island iPhone if one
 is to hand. Apple scales a provided set down to smaller classes, so one correct
 set is enough, but it does not scale a large set up into the required medium
-slot. Check the media manager on the version page before shooting — it lists
-the slots for this app specifically, and this file has been stale once already.
+slot.
+
+Confirmed in the media manager on 2026-12-10, against this app's own record:
+the device tabs on the 2.0.0 version page are "iPhone with Dynamic Island
+(medium display)" (first and selected), "iPhone Duo", "iPad 13" display" and
+"Apple Watch". Only the first one is ours. The iPad tab is offered but not
+required, because app.json sets `supportsTablet: false`; there is no watch
+target; and iPhone Duo screenshots are not required until April 2027, and then
+only for apps built against the iOS 27.1 SDK or later. ASC's own wording on
+that page: "Screenshots will automatically scale down to smaller device sizes
+unless you add specific app previews and screenshots for other device sizes."
+So one correct medium-display set is the whole job.
 Source: developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications
 
 The phone is still the only way to get them — there is no iOS simulator on
