@@ -71,7 +71,7 @@ there is no staging pause between approval and the public listing.
 - **No screenshots, and no build attached** to the 2.0.0 version record. All
   five shots are of phases 1-5, so build 14 can take them -- they do not wait
   for build 15. The shot list is at the bottom of this file and the capture
-  step is section 11 of DEVICE-TEST.md.
+  step is section 17 of DEVICE-TEST.md.
 - **Copyright is blank** and **Content Rights** is not set up.
 - **The App Privacy label** has not been checked against the spec further down
   this file.
@@ -359,10 +359,26 @@ for this and would need signing before any first sale.
 
 ## Screenshots
 
-6.7" iPhone is the required set, and the phone is the only way to get them —
-there is no simulator on Windows. Guideline 2.3.14 governs the art: about the
-app, no prices, no unverifiable claims, all audiences. Here that mostly means
-not making the ice look safe.
+**The size in this file was wrong until 2026-12-10.** It said 6.7" was the
+required set. Apple no longer names sizes in inches, and the one slot its spec
+page calls required for iPhone is now **"iPhone with Dynamic Island (medium
+display)"** — 1179 x 2556 or 1206 x 2622 portrait. That class is the iPhone 14
+Pro, 15, 15 Pro, 16, 16 Pro, 17, 17 Pro and 18 Pro: a regular handset, *not* a
+Max. A Pro Max shoots 1290 x 2796 or 1320 x 2868, which lands in the "large
+display" class, and large is no longer the required slot.
+
+So the capture device matters. Shoot on a non-Max Dynamic Island iPhone if one
+is to hand. Apple scales a provided set down to smaller classes, so one correct
+set is enough, but it does not scale a large set up into the required medium
+slot. Check the media manager on the version page before shooting — it lists
+the slots for this app specifically, and this file has been stale once already.
+Source: developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications
+
+The phone is still the only way to get them — there is no iOS simulator on
+Windows, and an EAS simulator build would spend an iOS build from a quota that
+is empty until 2027-01-01. Guideline 2.3.14 governs the art: about the app, no
+prices, no unverifiable claims, all audiences. Here that mostly means not
+making the ice look safe.
 
 Five, in this order, because the first two are what most people see:
 

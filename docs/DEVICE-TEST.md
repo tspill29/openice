@@ -250,10 +250,15 @@ prove, from the screens people actually use.
 
 ## 17. While you are in there: screenshots
 
-6.7" iPhone is the required set and this device is the only way to get them —
-there is no simulator on Windows. Guideline 2.3.14 governs the art: about the
-app, no prices, no unverifiable claims, all audiences. Here that mostly means
-not making the ice look safe.
+Check the size before you shoot. The required iPhone slot is "iPhone with
+Dynamic Island (medium display)" — 1179 x 2556 or 1206 x 2622 portrait, which
+is a non-Max iPhone 14 Pro through 18 Pro. A Pro Max produces the larger class,
+which is not the required one. This file said 6.7" until 2026-12-10 and that
+was stale; the reasoning is under "Screenshots" in docs/APP-STORE.md.
+
+This device is the only way to get them — there is no simulator on Windows.
+Guideline 2.3.14 governs the art: about the app, no prices, no unverifiable
+claims, all audiences. Here that mostly means not making the ice look safe.
 
 The five shots, in order, are listed under "Screenshots" in docs/APP-STORE.md.
 
