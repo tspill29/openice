@@ -57,12 +57,17 @@ edge. Note too that the field is long enough that the browser's type action
 reports a timeout while actually succeeding -- check the field's value before
 assuming it failed and typing it twice.
 
+**Release type: automatic, and chosen.** It was the ASC default, flagged on
+2026-12-09 because nobody had picked it on purpose. Trey decided on 2026-12-10
+to leave it as "Automatically release this version": the moment App Review
+approves, Open Ice goes public in the 148 available territories with no human
+in between. Do not change it back to manual without asking him. The practical
+consequence is that everything else on this page -- screenshots, the privacy
+label, the China question -- has to be right *before* submitting, because
+there is no staging pause between approval and the public listing.
+
 **Still open, and why.**
 
-- **The release type is "Automatically release this version."** That is the
-  ASC default and nobody chose it. As it stands, the moment App Review
-  approves, Open Ice is public in 148 countries with no human in between.
-  Manual release is the other option and costs nothing to pick.
 - **No screenshots, and no build attached** to the 2.0.0 version record. All
   five shots are of phases 1-5, so build 14 can take them -- they do not wait
   for build 15. The shot list is at the bottom of this file and the capture
