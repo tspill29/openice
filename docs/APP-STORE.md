@@ -71,16 +71,36 @@ there is no staging pause between approval and the public listing.
 - **No screenshots, and no build attached** to the 2.0.0 version record. All
   five shots are of phases 1-5, so build 14 can take them -- they do not wait
   for build 15. The shot list is at the bottom of this file and the capture
-  step is section 17 of DEVICE-TEST.md.
-- **Copyright is blank** and **Content Rights** is not set up.
-- **The App Privacy label** has not been checked against the spec further down
-  this file.
-- **China mainland is in the 148.** ASC shows two notices against it: a
-  Security Assessment and an AIGC services declaration, both filed through the
-  new App Compliance page, and it says new apps should submit immediately.
-  Nobody has decided whether Open Ice does that work or drops China the way it
-  dropped the EU. It arrived by selecting everything except the EU, which is
-  to say by accident.
+  step is section 17 of DEVICE-TEST.md. The required size is not 6.7" but a
+  non-Max Dynamic Island iPhone, 1179x2556 or 1206x2622.
+
+**Settled on 2026-12-10.** Four fields that had been open were set in ASC and
+read back after a reload. Each is a field Trey can change in one click, and
+the reasoning is here so that a change is a decision rather than a correction.
+
+- **Content Rights: yes, with the necessary rights.** The app shows
+  OpenStreetMap tiles under ODbL and Wikimedia Commons photographs under CC BY
+  and CC BY-SA, and it carries the attribution for both. Skaters' own photos
+  and text arrive under the contributor terms. "No" would have been false the
+  moment the map drew.
+- **Copyright: `2026 Fjallout`.** The brand on every public surface of this
+  app -- the privacy page says "an iPhone app from Fjallout (Colorado, USA)",
+  the support page the same. The ASC team is "Trey Spiller (Individual)" and
+  Fjallout is the filed trade name, so either would be true; this one matches
+  what a reader of the product page has already seen.
+- **China mainland: dropped.** Availability went 148 to 147. Distributing
+  there now needs a completed Security Assessment and an AIGC services
+  declaration, and that is real work with a filing behind it. Every one of the
+  1,901 rinks is in the United States or Canada, so the work buys an audience
+  the dataset cannot serve. It can be added back later; the Assessment cannot
+  be done retroactively for a listing that is already live.
+- **The App Privacy label: published.** It had never been started -- not
+  "unchecked against the spec" but empty, and the Privacy Policy URL was blank
+  too, which is a submission blocker on its own. Both are set now: the policy
+  URL is `https://fjallout.com/openice/privacy` (the canonical path; the
+  `.html` form 308s to it), and the label is exactly the spec below -- no
+  tracking, nothing linked to identity, and Device ID, Photos or Videos and
+  Other User Content under Data Not Linked to You, each for App Functionality.
 
 ## Why the binary says 2.0.0
 
