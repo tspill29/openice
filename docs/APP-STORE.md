@@ -124,13 +124,21 @@ the reasoning is here so that a change is a decision rather than a correction.
   the alias already on the support page and in the app under More, so a
   reviewer who writes to it writes where the product page said to. A phase 3
   session had proposed the personal Gmail address instead; Trey picked this one.
-- **The review notes are in** -- 2,502 of 4,000 -- and two paragraphs of the
+- **The review notes are in** -- 2,499 of 4,000 -- and two paragraphs of the
   copy below were cut before pasting, because build 14 does not contain what
   they describe. Phase 7 (`b86d72e`) is the only `app/` commit after build 14's
   `3384e4b`, and grepping that tree finds neither "look after this rink" nor
   "Add a rink you built". So the Rink keepers paragraph came out entirely and
   Contributions lost its middle clause. Both go back if a keeper build ever
   becomes the 2.0.0 binary -- see the note under Review notes.
+
+  Later the same day a second session overwrote this field with the whole
+  keeper text, 3,281 characters, and replaced the contact address with the
+  personal Gmail. It had read this file before the cut was committed. Both
+  were put back within the hour and read off the record after a reload. The
+  count moved 2,502 to 2,499 in that round trip, because the restore applied
+  the rule under Review notes literally; if those three characters ever
+  matter, the field is the truth and this line is not.
 - **Export compliance needs no answer in ASC.** `app/app.json` already carries
   `ITSAppUsesNonExemptEncryption: false`, so it travels in the binary and the
   submission flow does not stop to ask.
