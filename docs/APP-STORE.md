@@ -68,11 +68,18 @@ there is no staging pause between approval and the public listing.
 
 **Still open, and why.**
 
-- **No screenshots, and no build attached** to the 2.0.0 version record. All
-  five shots are of phases 1-5, so build 14 can take them -- they do not wait
-  for build 15. The shot list is at the bottom of this file and the capture
-  step is section 17 of DEVICE-TEST.md. The required size is not 6.7" but a
-  non-Max Dynamic Island iPhone, 1179x2556 or 1206x2622.
+- **No screenshots.** 0 of 10 on the "iPhone with Dynamic Island (medium
+  display)" tab, read off the record on 2026-12-11. All five shots are of
+  phases 1-5, so build 14 can take them -- they do not wait for build 15. The
+  shot list is at the bottom of this file and the capture step is section 17 of
+  DEVICE-TEST.md. The required size is not 6.7" but a non-Max Dynamic Island
+  iPhone, 1179x2556 or 1206x2622; a Pro Max shoots 1290x2796, which is the
+  large slot, and Apple does not scale large up into the required medium one.
+- **App Review contact information is empty** -- first name, last name, phone
+  and email, and ASC will not take a submission without them. This one is
+  Trey's to supply rather than a lookup, because the address is a choice: the
+  app's own published contact is openice@fjallout.com, the alias a reviewer
+  will already have seen on the support page.
 
 **Settled on 2026-12-10.** Four fields that had been open were set in ASC and
 read back after a reload. Each is a field Trey can change in one click, and
@@ -101,6 +108,32 @@ the reasoning is here so that a change is a decision rather than a correction.
   `.html` form 308s to it), and the label is exactly the spec below -- no
   tracking, nothing linked to identity, and Device ID, Photos or Videos and
   Other User Content under Data Not Linked to You, each for App Functionality.
+
+**Settled on 2026-12-11.**
+
+- **Build 14 is attached** to the 2.0.0 version record. It was the only 2.0.0
+  binary in the account -- the picker offered one 2.0.0 against eight 1.0.0s --
+  and it has been in TestFlight since 2026-12-07.
+- **"Sign-in required" was ticked, with no user name and no password behind
+  it,** on an app that has no accounts at all. Nobody had logged this. It is
+  off now. Left as it was, Review would have been waiting for credentials that
+  do not exist, which is a rejection by a short route.
+- **The review notes are in** -- 2,502 of 4,000 -- and two paragraphs of the
+  copy below were cut before pasting, because build 14 does not contain what
+  they describe. Phase 7 (`b86d72e`) is the only `app/` commit after build 14's
+  `3384e4b`, and grepping that tree finds neither "look after this rink" nor
+  "Add a rink you built". So the Rink keepers paragraph came out entirely and
+  Contributions lost its middle clause. Both go back if a keeper build ever
+  becomes the 2.0.0 binary -- see the note under Review notes.
+- **Export compliance needs no answer in ASC.** `app/app.json` already carries
+  `ITSAppUsesNonExemptEncryption: false`, so it travels in the binary and the
+  submission flow does not stop to ask.
+- **The China banners on the version page are stale, and that is worth knowing
+  before somebody acts on them.** Pricing and Availability reads 147 available
+  and 28 not, which is the 27 EU states plus China mainland. The two "Required
+  for China Mainland Distribution" notices on the version page, and the two
+  "Missing Info" rows on App Compliance, are left from when the app was
+  available there. Neither applies to the 147.
 
 ## Why the binary says 2.0.0
 
@@ -309,6 +342,14 @@ change. The page is `public/openice/privacy.html` in the Website repo.
 ## Review notes
 
 Guideline 2.3.1(a) rejects generic notes. This is specific.
+
+**What is below describes a keeper build.** What went into ASC on 2026-12-11 is
+this text minus the Rink keepers paragraph, and with "More > Add a rink you
+built sends in one the user made themselves," taken out of Contributions:
+neither feature is in build 14, which is the attached binary. The copy is kept
+whole here because it is right the moment a keeper build goes up. What gets
+pasted has to match the binary of the day, and that is worth checking against
+the tree rather than assuming.
 
     Open Ice is a directory of outdoor hockey rinks and skating ice in Canada
     and the US. There is no account and no login — nothing is behind a sign-in,
