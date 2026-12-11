@@ -75,11 +75,11 @@ there is no staging pause between approval and the public listing.
   DEVICE-TEST.md. The required size is not 6.7" but a non-Max Dynamic Island
   iPhone, 1179x2556 or 1206x2622; a Pro Max shoots 1290x2796, which is the
   large slot, and Apple does not scale large up into the required medium one.
-- **App Review contact information is empty** -- first name, last name, phone
-  and email, and ASC will not take a submission without them. This one is
-  Trey's to supply rather than a lookup, because the address is a choice: the
-  app's own published contact is openice@fjallout.com, the alias a reviewer
-  will already have seen on the support page.
+
+  ASC's **"Add for Review" button went live** the moment the contact block was
+  filled. That is not a readiness signal and should not be read as one: the
+  screenshot slot is still empty, and release is set to automatic, so a click
+  there is a public listing rather than a staging step.
 
 **Settled on 2026-12-10.** Four fields that had been open were set in ASC and
 read back after a reload. Each is a field Trey can change in one click, and
@@ -118,6 +118,12 @@ the reasoning is here so that a change is a decision rather than a correction.
   it,** on an app that has no accounts at all. Nobody had logged this. It is
   off now. Left as it was, Review would have been waiting for credentials that
   do not exist, which is a rejection by a short route.
+- **App Review contact is Trey Spiller, openice@fjallout.com, +1 303-349-8155,**
+  filled on Trey's say-so and read back after a reload. The address was a
+  choice rather than a lookup, and the app's own published contact won: it is
+  the alias already on the support page and in the app under More, so a
+  reviewer who writes to it writes where the product page said to. A phase 3
+  session had proposed the personal Gmail address instead; Trey picked this one.
 - **The review notes are in** -- 2,502 of 4,000 -- and two paragraphs of the
   copy below were cut before pasting, because build 14 does not contain what
   they describe. Phase 7 (`b86d72e`) is the only `app/` commit after build 14's
